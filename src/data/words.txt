@@ -1686,3 +1686,65 @@ sos|vos form of ser: you are
 acá|here
 podés|vos form of poder: you can
 decime|vos command of decir: tell me
+epa|hey, hi (Venezuela)
+chamo,chama|mate; young person (Venezuela)
+cambur|banana (Venezuela)
+caraotas|beans (Venezuela)
+cotufas|popcorn (Venezuela)
+coroto,corotos|thing, stuff (Venezuela)
+ratón|mouse; in Venezuela a hangover
+arrecho,arrecha|furious (Venezuela); aroused in Colombia
+chin|a little bit (Dominican Republic)
+manín|mate (Dominican Republic)
+zafacón|rubbish bin (Dominican Republic, Puerto Rico)
+colmado|corner shop (Dominican Republic)
+yipeta|SUV (Dominican Republic)
+jugo|juice
+china|orange, the fruit (Puerto Rico)
+chavos|money (Puerto Rico); in Mexico chavo is a boy
+janguear|to hang out (Puerto Rico)
+tapón|plug; traffic jam (Caribbean)
+mahones|jeans (Puerto Rico)
+revolú|commotion (Puerto Rico)
+insecto|insect
+bicho|bug; in Puerto Rico a vulgar word
+acostumbré|acostumbrarse: I got used to it
+patojo,patoja|boy, girl (Guatemala)
+pisto|money (Guatemala)
+chilera,chilero|nice, great (Guatemala)
+canche|fair-haired (Guatemala)
+chumpa|jacket (Guatemala)
+chunche|thing (Guatemala, Costa Rica)
+pura,puro|pure
+mae|mate (Costa Rica)
+brete|work (Costa Rica)
+almorzamos|almorzar: we had lunch
+soda|cheap eatery (Costa Rica)
+tuanis|cool (Costa Rica)
+carro|car
+goma|rubber; in Central America a hangover
+cariñosa,cariñoso|affectionate
+championes|trainers (Uruguay)
+ta|OK (Uruguay), from está
+botija|boy (Uruguay)
+chivito|steak sandwich (Uruguay)
+pileta|swimming pool (Argentina, Uruguay)
+bancame|vos command of bancar: hold on for me
+achachay|brr, how cold (Ecuador)
+chuchaqui|hangover (Ecuador)
+ñaño,ñaña|brother, sister (Ecuador)
+estadio|stadium
+dólar,dólares|dollar, dollars
+malita,malito|a little bad; no sea malita: be kind
+chompa|jumper (Bolivia, Peru)
+micro|city bus (South America)
+chaqui|hangover (Bolivia)
+llajua|hot tomato sauce (Bolivia)
+caserito,caserita|dear customer, dear seller (Bolivia)
+calientitas|nice and hot
+tereré|iced mate (Paraguay)
+vení|vos command of venir: come
+ratito|a little while
+ama|che ama: my dear (Paraguay)
+colectivo|city bus (Argentina, Paraguay)
+sentate|vos command of sentarse: sit down
