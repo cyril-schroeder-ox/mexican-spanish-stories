@@ -96,6 +96,8 @@ table{border-collapse:collapse;width:100%;font-size:16px}td{padding:5px 8px 5px 
 #veil{position:fixed;inset:0;background:#2d0a2288;display:flex;align-items:flex-end;justify-content:center;z-index:5}#veil[hidden]{display:none}
 #sheet{background:var(--bg);width:100%;max-width:760px;max-height:82%;overflow-y:auto;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px));display:grid;gap:12px;outline:0;overscroll-behavior:contain}
 #sheet h2{font-size:28px}
+.row .meter{margin-top:7px}
+.stick{position:sticky;bottom:0;background:var(--bg);padding:8px 0;margin:-8px 0}
 .mean{font-size:19px}
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
 .tabs button{flex:none;min-height:42px;padding:0 13px;border-radius:10px;background:var(--panel);font-size:15px}

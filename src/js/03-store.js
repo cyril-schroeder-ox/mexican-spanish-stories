@@ -1,6 +1,6 @@
 /* ---------- what is kept between visits ---------- */
 const KEY='mss1',MIN=6e4,DAY=864e5,STEP=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
-const fresh=()=>({v:1,sk:{},cells:{},words:{},ep:{},days:{},phr:{},wins:0});
+const fresh=()=>({v:1,sk:{},cells:{},words:{},ep:{},days:{},phr:{},glue:{},wins:0});
 let G;try{G={...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{G=fresh()}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}}
 const today=(off=0)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};

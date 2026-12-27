@@ -520,3 +520,27 @@ distinto|different
 despacito|nice and slowly
 carretera|road, highway
 suerte|luck
+sino|but rather (after a "no")
+aunque|although; even if
+hambre|hunger; tener hambre: to be hungry
+taco|taco
+además|besides, what's more
+plan|plan
+embargo|sin embargo: however
+vaso|glass
+agua|water
+válido|valid
+mientras|while
+fuerte|strong; loud, loudly
+gasolina|petrol, gas
+suéter|jumper, sweater
+mayo|May
+conmigo|with me
+cierto|true, certain; por cierto: by the way
+persona|person
+actualmente|at present, currently
+total|total; on its own: anyway, in the end
+cual,cuales|lo cual: which
+cuál|which one?
+cuyo|whose
+hecho|fact; done; de hecho: in fact

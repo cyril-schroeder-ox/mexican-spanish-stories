@@ -1,0 +1,67 @@
+@ but | Pero, sino, aunque | But, but rather, although
+Pero adds a contrast: es caro, pero me gusta. Sino corrects a "no": no es caro, sino barato. Before a conjugated verb it becomes sino que. French has mais for both.
+Aunque + indicative admits a fact: aunque llueve, salgo (although it is raining). Aunque + subjunctive says it makes no difference: aunque llueva, salgo (even if it rains).
+Sin embargo is "however", more formal than pero. En cambio sets two things side by side: "whereas, on the other hand".
+No es mi hermano, *sino* mi primo. || He isn't my brother but my cousin. | pero, sino que, aunque | After a "no" that you correct: sino. Pero would only add something.
+El vocho es viejo, *pero* todavía jala. || The Beetle is old, but it still runs. | sino, sino que, por eso | Nothing is being corrected; both halves are true. Jalar: to work, to pull (Mexico).
+No me lo prestó, *sino que* me lo vendió. || He didn't lend it to me, he sold it to me. | sino, pero, aunque | Sino needs que before a conjugated verb.
+*Aunque* no tengo hambre, me como un taco. || Although I'm not hungry, I'll eat a taco. | Como, Pero, Por eso | A fact that ought to prevent it and doesn't. The indicative shows that it is a fact.
+Voy a ir a la fiesta, *aunque* llueva. || I'm going to the party even if it rains. | como, si, porque | Aunque with the subjunctive: I don't care whether it rains. Si can never take llueva.
+Mi tía grita mucho; mi tío, *en cambio*, casi no habla. || My aunt shouts a lot; my uncle, on the other hand, hardly speaks. | además, o sea, por eso | En cambio puts two people or things side by side. It is not "in exchange" here.
+El plan parecía perfecto. *Sin embargo*, nadie pensó en doña Lucha. || The plan seemed perfect. However, nobody thought of Doña Lucha. | Por lo tanto, Además, Es decir | Sin embargo: "however". Literally "without hindrance".
+@ why | Porque, como, ya que | Because, since
+Porque gives the reason after the result: no fui porque llovía. Put the reason first and it becomes como: como llovía, no fui. French makes the same swap, parce que and comme.
+Ya que and puesto que are "since, given that", for a reason the other person already knows. Por is "because of" before a noun or an infinitive: por el tráfico, por llegar tarde.
+Por qué asks, porque answers, el porqué is the reason itself.
+*Como* no contestabas, me preocupé. || As you weren't answering, I got worried. | Porque, Por qué, Por | The reason comes first, so como. Porque can't open this sentence.
+No te oí *porque* estaba en la azotea. || I didn't hear you because I was on the roof terrace. | como, por, por qué | The reason follows the result: porque, one word, no accent.
+Llegamos tarde *por* el tráfico. || We arrived late because of the traffic. | porque, para, como | Before a noun: por. "Porque de" doesn't exist.
+*Ya que* estás de pie, tráeme un vaso de agua. || Since you're on your feet, bring me a glass of water. | Para que, Aunque, Por eso | Ya que: "seeing that". It uses something that is already the case.
+Lo regañaron *por* llegar tarde. || He was told off for arriving late. | para, porque, a | The cause, before an infinitive: por. Para would be his aim.
+@ so | Así que, por eso, entonces | So, that's why, then
+Así que and por eso bring in the consequence and take the indicative: llovía, así que me quedé. Por eso points back harder: "that is why".
+Entonces is "then, so" and keeps a conversation moving. Por lo tanto is "therefore", for writing and lawyers. De modo que and de manera que also mean "so that".
+Entonces is rarely "at that time" in speech. French donc and alors cover the same ground.
+Se fue la luz, *así que* prendimos velas. || The power went out, so we lit candles. | aunque, porque, sin embargo | The consequence: así que. Porque would turn cause and effect round.
+Beto debe dinero. *Por eso* quiere vender la casa. || Beto owes money. That's why he wants to sell the house. | Porque, Aunque, En cambio | Por eso points back to the reason just given. Porque would look forward to one.
+El contrato no está firmado; *por lo tanto*, no es válido. || The contract isn't signed; therefore it isn't valid. | en cambio, aunque, mientras | A formal conclusion. In conversation you would say así que.
+—No hay leche. —*Entonces* tomo el café solo. || "There's no milk." "Then I'll have my coffee black." | Aunque, Mientras, Además | You react to what you have just learned: entonces, "in that case".
+@ aim | Para que, con tal de que, a menos que | So that, as long as, unless
+These set an aim or a condition, and with que they all take the subjunctive: para que, con tal de que (as long as), a menos que (unless), sin que (without), en caso de que (in case).
+If both verbs have the same subject, drop que and use the infinitive: vine para verte, but vine para que me vieras. The same goes for sin.
+Siempre y cuando is "as long as" and very common in Mexico. It also takes the subjunctive.
+Habla más fuerte *para que* te oiga la abuela. || Speak louder so that Grandma can hear you. | para, porque, así que | Two different subjects, you and Grandma: para que + subjunctive.
+Vine *para* ayudarte. || I came to help you. | para que, por que, así que | The same person comes and helps, so para + infinitive.
+Te presto el coche, *siempre y cuando* le eches gasolina. || I'll lend you the car, as long as you put petrol in it. | a menos que, aunque no, para que | Siempre y cuando: "provided that". Not "always and when".
+No digo nada, *a menos que* me pregunten. || I won't say anything unless they ask me. | para que, en cuanto, ya que | A menos que: "unless", always with the subjunctive. French à moins que.
+Salió *sin que* nadie la viera. || She left without anybody seeing her. | sin, para que, a menos que | Two subjects, she and nobody: sin que + subjunctive. With one: salió sin hablar.
+Llévate un suéter *por si* hace frío. || Take a jumper in case it's cold. | para que, a menos que, así que | Por si takes the indicative, unlike en caso de que. Por si las dudas: "just in case".
+@ time | Mientras, apenas, en cuanto | While, as soon as, still
+En cuanto and apenas: "as soon as". For what is still to come they take the subjunctive: en cuanto llegue. Mientras is "while"; with the subjunctive, "as long as".
+Todavía is "still", todavía no "not yet", ya "already" or "now", ya no "no longer". Only one of them fits in each case, and French has the same four: encore, pas encore, déjà, ne plus.
+Desde is "since" a point; desde hace is "for" a length: vivo aquí desde hace dos años. In Mexico you will often hear tengo dos años viviendo aquí.
+*Mientras* tú cocinas, yo pongo la mesa. || While you cook, I'll set the table. | En cuanto, Desde, Apenas | Two things at the same time: mientras.
+*En cuanto* sepa algo, te aviso. || As soon as I know something, I'll let you know. | Mientras, Desde que, Hasta que | En cuanto: "as soon as", with the subjunctive because it is still to come.
+*Ya no* vivo ahí. Me cambié en mayo. || I don't live there any more. I moved in May. | Todavía no, Ya, Todavía | Ya no: "no longer". Todavía no would be "not yet".
+*Todavía no* llega el camión. Llevo media hora esperando. || The bus hasn't come yet. I've been waiting for half an hour. | Ya no, Ya, Todavía | Todavía no: "not yet". Mexicans say it with the present: todavía no llega.
+Trabajo aquí *desde hace* tres años. || I've been working here for three years. | desde, por, hace que | A length up to now: desde hace, with the present. Desde alone needs a starting point: desde 2023.
+*Apenas* me senté, sonó el timbre. || I had hardly sat down when the doorbell rang. | Mientras, Aunque, Hasta | Apenas: "hardly, no sooner". In Mexico it is also "only just": apenas llegué, I've only just arrived.
+@ talk | O sea, pues, de hecho | The words that steer a conversation
+O sea: "I mean, in other words". Pues: "well", to begin an answer or gain time. Es que: "the thing is", to open an excuse. De hecho: "in fact". Por cierto: "by the way".
+Actualmente is "at present", never "actually", which is de hecho or en realidad. French actuellement is the reliable friend here.
+Además is "besides, what's more". Total, on its own, is "anyway, in the end": total, no fuimos.
+—¿Por qué no viniste? —*Es que* se me hizo tarde. || "Why didn't you come?" "The thing is, I was running late." | O sea, De hecho, Además | Es que opens the excuse. It is softer than porque.
+Me dejó en visto. *O sea*, ya no quiere hablar conmigo. || He left me on read. In other words, he doesn't want to talk to me any more. | Por cierto, En cambio, Es que | O sea restates it more clearly: "that is, I mean".
+No es mala persona. *De hecho*, me ayudó mucho. || He isn't a bad person. In fact, he helped me a lot. | Actualmente, Por cierto, En cambio | De hecho backs up what you have just said: "in fact, actually". Actualmente means "currently".
+*Por cierto*, ¿ya le pagaste a doña Lucha? || By the way, have you paid Doña Lucha yet? | De hecho, Por lo tanto, O sea | Por cierto changes the subject: "by the way". It doesn't mean "for certain".
+Es tarde y, *además*, está lloviendo. || It's late and, what's more, it's raining. | sin embargo, en cambio, o sea | Además adds a further argument.
+Discutimos dos horas y, *total*, no decidimos nada. || We argued for two hours and in the end decided nothing. | por cierto, además, actualmente | Total sums up, a little tired: "anyway, in the end".
+@ rel | Lo que, el que, cuyo | What, which, whose
+Qué asks. Lo que is "what" inside a sentence, "the thing that": no entiendo lo que dices. French ce que, ce qui.
+After a preposition a thing takes el que, la que, los que, las que: la casa en la que crecí. A person takes quien: el amigo con quien vivo.
+Cuyo is "whose" and agrees with the thing owned: la vecina cuyo perro ladra. It is Latin cuius. It belongs to writing; in speech people get round it.
+No entiendo *lo que* dices. || I don't understand what you're saying. | que, el que, cual | "The thing that": lo que. You will also hear no entiendo qué dices, which is an indirect question.
+La casa en *la que* crecí ya no existe. || The house I grew up in no longer exists. | lo que, qué, quien | After en the article agrees with la casa: la que. Donde would work too.
+El señor con *quien* hablé era Julián. || The man I spoke to was Julián. | que, lo que, cuyo | A person after a preposition: quien, or el que.
+La vecina, *cuyo* perro ladra toda la noche, nos invitó a cenar. || The neighbour, whose dog barks all night, invited us to dinner. | que su, quien, cuya | Cuyo agrees with perro, not with vecina.
+Llegó dos horas tarde, *lo cual* no me sorprendió. || She arrived two hours late, which didn't surprise me. | la cual, que, cuál | "Which" for the whole idea: lo cual, or lo que. French ce qui.

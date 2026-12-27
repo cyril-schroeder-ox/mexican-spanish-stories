@@ -16,7 +16,7 @@ function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;con
   show()}
  function choice(it){const O=shuffle(it.o);card.innerHTML=(o.top?.()||'')+`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}<p class="big">${it.html||esc(it.q)}</p>`;foot.innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(x)}</button>`).join('')}</div>`;
   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==it.right;after(it,good);worked();save();foot.querySelectorAll('.opt').forEach((x,i)=>{x.disabled=true;if(O[i]==it.right)x.classList.add('r');else if(x==b)x.classList.add('f')});
-   card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.note||''}</div>`);card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
+   if(it.full)card.querySelector('.big').innerHTML=it.full;card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.note||''}</div>`);card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
    foot.querySelectorAll('.opt').forEach(x=>{if(!x.classList.contains('r')&&!x.classList.contains('f'))x.hidden=true});$('go').onclick=next})}
  next()}
 const result=(title,big,text,rows,btns)=>{screen(`${head(title)}<main class="card" style="justify-content:${rows?'flex-start':'center'}"><h2 style="font-size:38px">${big}</h2><p>${text}</p>${rows||''}</main><footer class="foot">${btns.map(([t],i)=>`<button class="btn ${i?'sec':''}" data-b="${i}" ${i?'style="margin-top:8px"':''}>${t}</button>`).join('')}</footer>`);app.querySelectorAll('[data-b]').forEach(b=>b.onclick=btns[b.dataset.b][1])};
@@ -50,6 +50,16 @@ function whatIf(){const it=shuffle(DATA.whatif).slice(0,6).map(w=>({...w,top:w.f
 /* ---- phrases: the ones never got right come first ---- */
 const phrItem=(p,i)=>({q:p.q,o:p.o,right:p.o[0],note:`<b>${esc(p.o[0])}</b><p>${esc(p.n)}</p>`,phr:i,lead:'What do you say?'});
 function phrases(){const L=shuffle(DATA.phrases.map(phrItem)).sort((a,b)=>(G.phr[a.phr]||0)-(G.phr[b.phr]||0)).slice(0,8);drill(L,{title:'What do you say?',each:(it,g)=>{G.phr[it.phr]=g?(G.phr[it.phr]||0)+1:0},end:({ok,n})=>result('What do you say?',`${ok} of ${n}`,'right the first time.','',[['Play again',phrases],['Done',goHome]])})}
+/* ---- glue words: seven families, each with its note and its sentences ---- */
+const GL=new Map(DATA.glue.flatMap(f=>f.x.map(x=>[x.es,{f,x}])));
+const glueItem=k=>{const {f,x}=GL.get(k),a=x.es.match(/\*(.+?)\*/)[1];return {glue:k,fam:f.id,lead:x.en,html:star(es(x.es),1),full:star(es(x.es)),o:[a,...x.o],right:a,note:`<p>${esc(x.n)}</p>`}};
+const gluePart=f=>{const S=f.x.map(x=>G.glue[x.es]);return S.filter(s=>s?.b>0).length/f.x.length};
+const glueEach=(it,good)=>{if(it.again)return;const s=G.glue[it.glue];if(!s){G.glue[it.glue]=good?{b:1,d:Date.now()+STEP[1]}:{b:0,d:Date.now()+STEP[0]}}else good?rise(s):lapse(s);if(good&&G.glue[it.glue].b==0)G.glue[it.glue]={b:1,d:Date.now()+STEP[1]}};
+/* missed ones first, then new ones, then those seen longest ago */
+const glueRound=f=>{const K=(f?[f]:DATA.glue).flatMap(x=>x.x.map(y=>y.es)),r=k=>{const s=G.glue[k];return !s?1:s.b==0?0:due(s)?2:3+s.b};drill(shuffle(shuffle(K).sort((a,b)=>r(a)-r(b)).slice(0,10)).map(glueItem),{title:f?f.t:'Glue words',again:1,endless:1,each:glueEach,
+ end:({missed})=>{save();const bad=[...new Set(missed.map(x=>x.glue))],n=Math.min(10,K.length);result('Glue words',`${n-bad.length} of ${n}`,'right the first time.',bad.map(k=>{const {f,x}=GL.get(k);return `<button class="row" data-fam="${f.id}"><span><b>${esc(x.es.match(/\*(.+?)\*/)[1])}</b><small>${esc(x.en)}</small></span></button>`}).join(''),[['Play again',()=>glueRound(f)],['Done',glueMenu]])}})};
+function glueMenu(){enter();screen(`${head('Glue words')}<main class="scroll"><p class="mute">The small words that tie a sentence together.</p>${DATA.glue.map(f=>`<button class="row" data-fam="${f.id}"><span><b>${f.t}</b><small>${esc(f.en)}</small><span class="meter ${gluePart(f)==1?'good':''}" style="display:block"><i style="width:${gluePart(f)*100}%"></i></span></span></button>`).join('')}</main><footer class="foot"><button class="btn" id="go">Play a mixed round</button></footer>`);$('go').onclick=()=>glueRound()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fam]');if(!b)return;const f=DATA.glue.find(f=>f.id==b.dataset.fam);sheet(`${guideHTML({t:f.t,p:f.p,x:f.x.slice(0,4).map(x=>[x.es.replace(/\*/g,''),x.en])})}<div class="stick"><button class="btn" id="fam">Practise these</button></div>${closeBtn}`);$('fam').onclick=()=>{closeSheet();glueRound(f)}});
 /* ---- gossip: a story in the past, told to Doña Lucha ---- */
 function gossipMenu(){enter();screen(`${head('Gossip round')}<main class="scroll"><p class="mute">Tell Doña Lucha what happened. She notices every tense.</p>${DATA.gossip.map((g,i)=>`<button class="row" data-g="${i}"><span><b>${g.es}</b><small>${esc(g.en)}</small></span><em>${G.gos?.[g.id]||'New'}</em></button>`).join('')}</main>`);
  app.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>gossip(DATA.gossip[b.dataset.g]))}
@@ -65,9 +75,10 @@ function cellItem(k){const [v,t]=k.split('|'),L=BANK[k];if(L&&(Math.random()<.75
 function wordItem(k){const w=G.words[k],V=VOC.get(k),x=V?.x||w.x,m=V?.m||w.m,note=`<b>${esc(k)}</b>: ${esc(m)}${V?`<p>${esc(V.n)}</p>`:''}`;
  if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:`${star(esc(x),1)}<br><span class="mute">${esc(V.xe)}</span>`,o:[s,...shuffle(DATA.vocab.filter(v=>v.k!=k)).slice(0,3).map(v=>v.x.match(/\*(.+?)\*/)[1])],right:s,note}}
  return {word:k,html:star(esc(x)),o:[m,...shuffle(DATA.vocab.filter(v=>v.k!=k&&v.m!=m)).slice(0,3).map(v=>v.m)],right:m,note}}
-const dueN=()=>dueCells().length+dueWords().length;
-function revise(n=12){bank();const c=shuffle(dueCells()).map(cellItem),w=shuffle(dueWords()).map(wordItem);let L=shuffle([...c,...w]).slice(0,n);
+const dueGlue=()=>Object.keys(G.glue).filter(k=>GL.has(k)&&due(G.glue[k]));
+const dueN=()=>dueCells().length+dueWords().length+dueGlue().length;
+function revise(n=12){bank();const c=shuffle(dueCells()).map(cellItem),w=shuffle(dueWords()).map(wordItem),gl=shuffle(dueGlue()).map(glueItem);let L=shuffle([...c,...w,...gl]).slice(0,n);
  if(L.length<Math.min(8,n)){const more=duelItems(Math.min(8,n)-L.length);L=[...L,...more]}
- drill(L,{title:'Daily revision',again:1,endless:1,each:(it,good)=>{if(it.word&&!it.again){const x=G.words[it.word];good?rise(x):lapse(x);save()}},
+ drill(L,{title:'Daily revision',again:1,endless:1,each:(it,good)=>{if(it.glue)return glueEach(it,good);if(it.word&&!it.again){const x=G.words[it.word];good?rise(x):lapse(x);save()}},
   end:({missed})=>{G.rev=today();save();const left=dueN(),bad=missed.filter(x=>!x.again).length,s=streak();result('Daily revision',s>1?`${s} days in a row`:'Done for today',`${L.length-bad} of ${L.length} right the first time.`,missRows(missed),left>3?[[`${left} more are due`,()=>revise(n)],['Done',goHome]]:[['Done',goHome]])}})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-guide]');if(b)guideSheet(b.dataset.guide)});

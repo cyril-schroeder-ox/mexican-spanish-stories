@@ -26,9 +26,10 @@ export function load(){
  const phrases=rd('phrases.txt').map((l,n)=>{const p=l.split('||').map(x=>x.trim());if(p.length!=3)die('phrases.txt',n,'three parts');return {q:p[0],o:p[1].split('|').map(x=>x.trim()),n:p[2]}});
  const check=rd('check.txt').map((l,n)=>{const [sk,r]=l.split(' | '),[es,en]=two(r,'check.txt',n);return {sk,es,en,g:gaps(es,'check.txt',n)}});
  const guide=[];for(const l of rd('guide.txt')){const m=l.match(/^(\w+) \| (.+)$/);if(m)guide.push({id:m[1],t:m[2],p:[],x:[]});else if(l.startsWith('* '))guide.at(-1).x.push(two(l.slice(2),'guide.txt',0));else guide.at(-1).p.push(l)}
+ const glue=[];rd('glue.txt').forEach((l,n)=>{if(l.startsWith('@ ')){const [id,t,en]=l.slice(2).split(' | ');glue.push({id,t,en,p:[],x:[]});return}const m=l.match(/^(.+?) \|\| (.+?) \| (.+?) \| (.+)$/);if(!m){glue.at(-1).p.push(l);return}const s=m[1].match(/\*(.+?)\*/),o=m[3].split(',').map(x=>x.trim());if(!s||o.length!=3||o.includes(s[1]))die('glue.txt',n,'needs *answer* and three others');glue.at(-1).x.push({es:m[1],en:m[2],o,n:m[4]})});
  let ep;const vocab=[];rd('vocab.txt').forEach((l,n)=>{if(l.startsWith('@ ')){ep=l.slice(2);return}const m=l.match(/^(.+?) \| (.+?) \| (.+?) \|\| (.+?) \| (.+)$/);if(!m||!/\*.+\*/.test(m[3]))die('vocab.txt',n,'cannot read');vocab.push({k:m[1],m:m[2],x:m[3],xe:m[4],n:m[5],ep})});
  const verbs={},words={};for(const l of rd('verbs.txt')){const i=l.indexOf(' ');verbs[l.slice(0,i)]=l.slice(i+1)}
  for(const l of rd('words.txt')){const [k,m]=l.split('|');for(const w of k.split(','))words[w.trim()]=m.trim()}
- return {eps,gossip,whatif,phrases,check,guide,vocab,verbs,words}}
+ return {eps,gossip,whatif,phrases,check,guide,glue,vocab,verbs,words}}
 /* All Spanish text a player can tap. */
-export function texts(D){return [...[...D.eps,...D.gossip].flatMap(e=>[...e.L.flatMap(l=>[l.es,...(l.o||[]).map(o=>o.es),...Object.values(l.re||{}).map(r=>r.es)])]),...D.whatif.flatMap(w=>[w.fact,w.es]),...D.check.map(c=>c.es),...D.vocab.map(v=>v.x.replace(/\*/g,'')),...D.phrases.flatMap(p=>p.o),...D.guide.flatMap(g=>g.x.map(x=>x[0]))]}
+export function texts(D){return [...[...D.eps,...D.gossip].flatMap(e=>[...e.L.flatMap(l=>[l.es,...(l.o||[]).map(o=>o.es),...Object.values(l.re||{}).map(r=>r.es)])]),...D.whatif.flatMap(w=>[w.fact,w.es]),...D.check.map(c=>c.es),...D.vocab.map(v=>v.x.replace(/\*/g,'')),...D.glue.flatMap(g=>g.x.flatMap(x=>[x.es.replace(/\*/g,''),...x.o])),...D.phrases.flatMap(p=>p.o),...D.guide.flatMap(g=>g.x.map(x=>x[0]))]}
