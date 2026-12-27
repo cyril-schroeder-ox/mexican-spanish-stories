@@ -1,0 +1,78 @@
+@ rebozo | un rebozo de Santa María del Río || a shawl from Santa María del Río | 900 | 620 | TEJEDORA
+Pásele, güer«ito|ita». Este rebozo tarda un mes en hacerse. Se lo dejo en {p}. || Come in, dear. This shawl takes a month to make. I'll let you have it for {p}.
+- -120 | Está precioso. ¿Lo hizo usted? || It's beautiful. Did you make it yourself? | Mi hermana y yo. Mire el nudo, mire. Para usted, {p}. || My sister and I. Look at the knotting, look. For you, {p}. | Start with the thing, not the price. Praise is part of the deal.
+- 0 | ¿Por qué tan caro? || Why so expensive? | Porque es a mano, «joven|güera». || Because it's handmade. | A complaint, and she has heard it before. Ask about the work instead.
+- +0! | Eso vale doscientos. || That's worth two hundred. | Entonces cómprelo donde valga doscientos. || Then buy it where it's worth two hundred. | Never tell a maker what her work is worth.
+¿Se lo envuelvo? || Shall I wrap it?
+- -120 | ¿Me lo dejaría en seiscientos? || Would you let me have it for six hundred? | Ay, no me alcanza ni para el hilo. {p}. || Oh, that doesn't even cover the thread. {p}. | ¿Me lo deja en…? is the phrase, and the conditional makes it softer still.
+- -40 | Dame un descuento. || Give me a discount. | Un descuentito, sale. || A little discount, all right. | Dame is an order, and tú to an older lady. Deme would already help.
+- 0 | Bueno, lo voy a pensar. || Well, I'll think about it. | Piénselo, pero es el último. || Think about it, but it's the last one. | Polite, and it works better at the very end.
+Último precio, {p}. || Final price, {p}.
+- -40 | Si me llevo dos, ¿en cuánto me los deja? || If I take two, how much would they be? | Se los dejo en {p} cada uno. Bueno, y uno también. || I'll do them for {p} each. All right, one as well. | Si + present. Buying more is the most honest argument there is.
+- 0 | Sale, me lo llevo. || All right, I'll take it. | Que le vaya bonito. || All the best to you. | A good end. Llevarse: to take, in a shop.
+- +0! | Quinientos o me voy. || Five hundred or I'm off. | Ándele, que le vaya bien. || Go on then, goodbye. | An ultimatum ends the game.
+@ mangos | dos kilos de mangos || two kilos of mangoes | 90 | 70 | FRUTERO
+¡Bara, bara! ¡Dos kilos por {p}! ¡Pruébele, sin compromiso! || Cheap, cheap! Two kilos for {p}! Try one, no obligation!
+- -10 | A ver, ¿me da a probar? || Let's see, can I try some? | Claro. Dulce, ¿verdad? {p}, porque me cayó bien. || Of course. Sweet, isn't it? {p}, because I like you. | ¿Me da a probar? is what everyone asks at a fruit stall.
+- 0 | ¿Están maduros? || Are they ripe? | Para hoy o para mañana, usted dice. || For today or for tomorrow, you say. | Useful to know: vendors choose by the day you'll eat them. Estar, since ripeness is a state.
+- +0! | Están feos. || They're ugly. | Feos, pero honrados. || Ugly but honest. | It gets you a joke and no discount.
+¿Le pongo los dos kilos? || Shall I put in the two kilos?
+- -10 | ¿Y si le compro tres? || What if I buy three? | Entonces cada dos le salen en {p}. || Then every two come to {p}. | ¿Y si…? + present, to float an idea.
+- -5 | ¿No me hace un descuentito? || Won't you give me a little discount? | Cinco pesitos. || Five little pesos. | The diminutive makes the request smaller. It asks nicely, but gives no reason.
+- 0 | Póngame los que quiera. || Give me whichever you like. | Uy, no me diga eso. || Ooh, don't tell me that. | Los que quiera: whichever you like. A generous thing to say to a man with old mangoes.
+Se me andan acabando. || I'm nearly out of them.
+- 0 | Sale, dos kilos. ¿Me da el pilón? || All right, two kilos. And one for luck? | Ahí le va uno chiquito. || Here's a little one for you. | El pilón: the extra piece a stallholder throws in. A right, nearly.
+- 0 | Gracias, luego regreso. || Thanks, I'll come back later. | Eso dicen todos. || That's what they all say. | Everybody knows it means no.
+- +5 | Ahorita no tengo cambio. || I've got no change right now. | Entonces redondeamos para arriba. || Then we'll round up. | Bring small notes to a market.
+@ alebrije | un alebrije || a painted wooden creature | 1200 | 850 | ARTESANO
+Es un gato con alas. Cada punto se pinta con una espina. {p}. || It's a cat with wings. Every dot is painted with a thorn. {p}.
+- -150 | ¡No me diga! ¿Cuánto se tardó en pintarlo? || No way! How long did it take you to paint? | Tres semanas. A usted le gusta de verdad. {p}. || Three weeks. You really like it. {p}. | Tardarse en + infinitive: to take time over. An interested question is worth more than a demand.
+- 0 | Vi uno igual en internet. || I saw one just like it on the internet. | Igual no. Este me salió guapo. || Not just like it. This one turned out handsome. | Handmade things are never iguales.
+- -50 | ¿Es lo menos? || Is that the lowest? | {p}, por ser usted. || {p}, because it's you. | ¿Es lo menos? is short, usual and polite enough. Lo menos: the least.
+¿Es para regalo? || Is it a present?
+- -100 | Quisiera llevármelo, pero no me alcanza. || I'd like to take it, but I can't afford it. | ¿Cuánto trae? Bueno, {p}. || How much have you got on you? All right, {p}. | Quisiera is softer than quiero. No me alcanza: I haven't got enough.
+- -30 | Es para mi suegra. || It's for my mother-in-law. | Entonces le urge. Un poquito menos. || Then it's urgent. A little less. | Everybody understands.
+- +0! | Es muy caro para ser de madera. || It's very expensive for something made of wood. | El violín también es de madera, «joven|güera». || A violin is made of wood too. | You lost that one.
+Ándele, anímese. || Go on, treat yourself.
+- -100 | Le doy cien menos y me lo llevo ahorita. || I'll give you a hundred less, and I'll take it right now. | … Sale. Trátemelo bien. || … Done. Treat it well for me. | A clear offer close to the real price, with ahorita as the sweetener.
+- 0 | Déjeme dar una vuelta y regreso. || Let me have a look around, and I'll be back. | Aquí lo espera el gato. || The cat will be waiting for you here. | A classic. It works when the vendor calls you back, and this one doesn't.
+- 0 | Bueno, ni modo. Me lo llevo. || Oh well. I'll take it. | Va a ver que le trae suerte. || You'll see, it'll bring you luck. | You gave up one step too early.
+@ aguacates | un kilo de aguacates || a kilo of avocados | 80 | 65 | MARCHANTA
+Aguacate Hass, de Michoacán. A {p} el kilo. || Hass avocados from Michoacán. {p} a kilo.
+- -5 | ¿A cómo me los deja si llevo dos? || How much will you make them if I take two? | A {p}. || {p}. | ¿A cómo? asks for the price of things sold by weight, which changes by the day.
+- 0 | ¿Cuánto cuestan? || How much do they cost? | Se lo acabo de decir, mi amor. || I've just told you, my love. | Correct Spanish. She had already said it.
+- +0! | En el súper están más baratos. || They're cheaper at the supermarket. | En el súper están de piedra. || At the supermarket they're like stones. | She is right.
+¿Para cuándo los quiere? || When do you want them for?
+- -5 | Para hoy. Escójamelos usted, que sabe. || For today. You choose them for me, you know best. | Así da gusto. A {p}. || That's how I like it. {p}. | Escoger: escójamelos, three words in one. Trust gets you good avocados.
+- 0 | No sé, ¿los aprieto? || I don't know, shall I squeeze them? | Ni se le ocurra. || Don't even think of it. | Rule one of the market: don't squeeze.
+- 0 | Para el sábado. || For Saturday. | Entonces estos, verdecitos. || Then these, nice and green. | Practical. No discount, but good guacamole.
+¿Algo más? ¿Limones, cilantro? || Anything else? Limes, coriander?
+- -5 | Póngame también cilantro, y así ya somos clientes. || Put in some coriander too, and that makes me a regular. | Para «el cliente|la clienta», {p}. Y el cilantro va por mi cuenta. || {p} for a regular. And the coriander's on me. | Becoming a regular is the best discount there is. In many markets you'll also be called marchante.
+- 0 | Nada más, gracias. || That's all, thanks. | Que le aproveche. || Enjoy. | Nada más: that's all.
+- +0! | No, ya gasté mucho. || No, I've spent a lot already. | Yo también, en la gasolina. || So have I, on petrol. | Nobody pities a customer.
+@ silla | una silla vieja de la Lagunilla || an old chair from the Lagunilla market | 1500 | 950 | ANTICUARIO
+Es una silla de los años cincuenta. La tenía una actriz. {p}. || It's a chair from the fifties. It belonged to an actress. {p}.
+- -250 | Qué historia. ¿Y qué actriz era? || What a story. And which actress was it? | … Una muy discreta. {p}. || … A very discreet one. {p}. | You believe him, a little. He knows you don't. Both of you enjoy it.
+- -100 | Le falta un tornillo. || It's missing a screw. | A la actriz también. {p}. || So was the actress. {p}. | Le falta un tornillo, of a person: he has a screw loose, here too.
+- +0! | Eso es mentira. || That's a lie. | Eso es leyenda, que no es lo mismo. || That's legend, which isn't the same thing. | At a flea market you don't say that aloud.
+Se la llevo hasta su coche. || I'll carry it to your car.
+- -150 | Vengo en metro. ¿Me haría un mejor precio? || I came by metro. Would you do me a better price? | En metro, con silla. Se lo ganó. {p}. || By metro, with a chair. You've earned it. {p}. | ¿Me haría…? conditional, polite. And a good story of your own.
+- 0 | ¿Acepta tarjeta? || Do you take cards? | Acepto muchas cosas, «joven|güera». Tarjeta, no. || I accept many things. Cards, no. | Cash only, at every tianguis.
+- -50 | ¿Cuánto es lo menos? || What's the lowest you'd go? | {p}. || {p}. | It works. Give a reason with it, and it works better.
+Es que me la están apartando. || The thing is, someone has asked me to hold it.
+- -150 | Pues que se la lleve otro. Lástima. Ya me había encariñado con ella. || Then let somebody else take it. Pity. I'd grown fond of it. | Espérese, espérese. {p}, y es suya. || Wait, wait. {p}, and it's yours. | Que se la lleve otro: que + subjunctive. Walking away, sadly and politely, is the strongest move.
+- 0 | Bueno, está bien, la compro. || Well, all right, I'll buy it. | Buen ojo, «joven|güera». || Good eye. | The other buyer never existed.
+- +0! | No le creo nada. || I don't believe a word. | Ni falta que hace. || No need to. | True, but expensive.
+@ flores | un ramo de cempasúchil || a bunch of marigolds | 120 | 90 | FLORISTA
+Para su ofrenda, mire qué frescas. {p} el manojo grande. || For your altar, look how fresh. {p} the big bunch.
+- -10 | Huelen riquísimo. ¿De dónde las trae? || They smell wonderful. Where do you bring them from? | De Atlixco, a las tres de la mañana. {p}. || From Atlixco, at three in the morning. {p}. | Oler: huelen, with an h. They get up early, so ask.
+- 0 | ¿Cuánto duran? || How long do they last? | Lo que dura la visita de los muertos. || As long as the visit of the dead lasts. | Durar, for things. Two days, that is.
+- +0! | Solo son flores. || They're only flowers. | Son el camino, «joven|güera». || They're the path. | On 1 November, no.
+¿Una o dos? || One or two?
+- -20 | ¿En cuánto me deja los dos manojos? || How much for the two bunches? | A {p} cada uno. || {p} each. | ¿En cuánto me deja…? en with a price you agree on.
+- -5 | Deme una rebajita, ándele. || Give me a little reduction, go on. | Cinco menos, por el ándele. || Five less, for the ándele. | Deme with usted, a diminutive and ándele: friendly begging.
+- 0 | Una. || One. | Una será. || One it is. | Clear and quick, at full price.
+¿Le pongo papel? || Shall I put paper round them?
+- 0 | Sí, por favor. Y que venda todo. || Yes, please. And I hope you sell everything. | Dios lo oiga. || May God hear you. | Que + subjunctive, a wish. It costs nothing, and she'll remember you.
+- 0 | No, gracias, así. || No, thanks, like that. | Cuidado con la ropa, mancha. || Careful with your clothes, it stains. | It really does.
+- +0! | ¿Se cobra el papel? || Is there a charge for the paper? | Se regala. Pero ya no sé. || It's free. But now I'm not sure. | A mean question in a generous place.

@@ -1,0 +1,36 @@
+gallo | el gallo | rooster | El que le cantó a San Pedro no le volverá a cantar. || The one that crowed for Saint Peter won't crow for him again.
+luna | la luna | moon | El farol de los enamorados. || The lamp of lovers.
+sol | el sol | sun | La cobija de los pobres. || The blanket of the poor.
+paraguas | el paraguas | umbrella | Para el sol y para el agua. || For the sun and for the rain.
+sandia | la sandía | watermelon | La barriga que Juan tenía, era de tanta comer… || The belly Juan had came from eating so much…
+botella | la botella | bottle | La herramienta del borracho. || The drunkard's tool.
+barril | el barril | barrel | Tanto bebió el albañil, que quedó como… || The bricklayer drank so much, he ended up like a…
+arbol | el árbol | tree | El que a buen… se arrima, buena sombra le cobija. || Whoever leans on a good one is covered by good shade.
+pera | la pera | pear | El que espera, desespera. || He who waits, despairs.
+bandera | la bandera | flag | Verde, blanco y colorado: … del soldado. || Green, white and red: the soldier's own.
+campana | la campana | bell | Tú con la… y yo con tu hermana. || You take this one, and I'll take your sister.
+mano | la mano | hand | La que saluda, la que roba y la que firma. || It greets, it steals and it signs.
+bota | la bota | boot | Una igual que la otra, y las dos te aprietan. || One just like the other, and both pinch you.
+corazon | el corazón | heart | No me extrañes, que regreso en el camión. || Don't miss me, I'm coming back on the bus.
+escalera | la escalera | ladder | Súbeme paso a pasito, no quieras pegar brinquitos. || Climb me step by little step, don't try to hop.
+estrella | la estrella | star | La guía de los marineros. || The sailors' guide.
+nopal | el nopal | prickly pear cactus | Al que todos van a ver cuando tienen que comer. || The one everybody goes to see when they need to eat.
+maceta | la maceta | flowerpot | El que nace para… no sale del corredor. || Whoever is born to be one never leaves the corridor.
+corona | la corona | crown | El sombrero de los reyes. || The hat of kings.
+pescado | el pescado | fish | El que por la boca muere, aunque mudo fuere. || It dies by its mouth, even though it's mute.
+rosa | la rosa | rose | Tiene espinas, y aun así la regalan. || It has thorns, and people still give it as a present.
+calavera | la calavera | skull | Al pasar por el panteón, me encontré con una. || Walking past the cemetery, I came across one.
+tambor | el tambor | drum | No te arrugues, cuero viejo, que te quiero para… || Don't wrinkle, old leather, I need you for one.
+alacran | el alacrán | scorpion | El que con la cola pica, le dan una paliza. || Sting with your tail and you get a thrashing.
+arana | la araña | spider | Teje toda la noche y no vende nada. || It weaves all night and sells nothing.
+arpa | el arpa | harp | Tiene cuerdas y no salta; es alta y no camina. || It has strings and doesn't skip; it's tall and doesn't walk.
+vela | la vela | candle | Llora sin ojos y baila sin pies. || It cries without eyes and dances without feet.
+llave | la llave | key | Entra por una puerta que siempre está cerrada. || It goes in through a door that is always closed.
+tijeras | las tijeras | scissors | Dos hermanas que se abrazan y todo lo que tocan lo separan. || Two sisters who hug, and everything they touch they separate.
+reloj | el reloj | clock | Camina todo el día y no sale de la pared. || It walks all day and never leaves the wall.
+maleta | la maleta | suitcase | Ha visto medio mundo y siempre está cerrada. || It has seen half the world and it's always closed.
+cuchara | la cuchara | spoon | Prueba todas las sopas y nunca engorda. || It tastes every soup and never gets fat.
+puente | el puente | bridge | Pasa el río sin mojarse los pies. || It crosses the river without getting its feet wet.
+nube | la nube | cloud | Va por el cielo sin alas y llora sin tristeza. || It goes across the sky without wings and cries without sadness.
+sombrero | el sombrero | hat | Tiene copa y no se toma; tiene ala y no vuela. || It has a cup you can't drink from, and a wing that doesn't fly.
+taza | la taza | cup | Tiene una sola oreja y todos la besan en la mañana. || It has only one ear, and everybody kisses it in the morning.

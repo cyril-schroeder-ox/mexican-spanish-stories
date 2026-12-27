@@ -7,8 +7,12 @@ const GAMES={gossip:['Gossip round','Retell what happened: pretérito or imperfe
  spain:['Mexico against Spain','Vosotros, vale, coger: who says what',()=>deckMenu('spain')],glue:['Glue words','Aunque, sino, pues, o sea, por lo tanto',()=>deckMenu('glue')],pairs:['Easily confused','Ser or estar, por or para, saber or conocer',()=>deckMenu('pairs')],
  trato:['Tú or usted','Who gets which, and how to ask nicely',()=>deckMenu('trato')],albur:['Double meanings','Why is everybody laughing?',()=>deckMenu('albur')],
  domino:['Verb dominoes','Yo + caber, and which tile fits',domino],
+ loteria:['Lotería','Riddles, pictures, and four in a line',loteria],market:['At the market','¿Me lo deja en…? Bargain, and count your change',market],
+ refran:['Refranes','Finish the proverb, and know when to say it',()=>deckMenu('refran')],fix:['Fix the message','Find the wrong verb before you send it',fixit],
+ tabu:['Tabú','Guess the word from what it does',tabu],cross:['Crossword','Clues in Spanish, irregular verbs among them',crossword],
+ pinatas:['Subjunctive piñatas','Against the clock: ojalá, para que, creo que',pinatas],race:['Combi race','Against the clock: steer into the right form',race],
  duel:['Verb duel','Ten irregular forms, one opponent',duel],phrases:['What do you say?','Ni modo, me da pena, ¿a poco?',phrases]};
-const OWN={t:['gossip','whatif'],d:['lies','said'],r:['streets','signs'],f:['trato','albur'],l:[],m:[]},ALL=['spain','glue','pairs','domino','duel','phrases'];
+const OWN={t:['gossip','whatif'],d:['lies','said'],r:['streets','signs'],f:['trato','albur'],l:['tabu','refran'],m:['loteria','market']},ALL=['pinatas','race','fix','cross','spain','glue','pairs','domino','duel','phrases'];
 function home(){leaveScreen?.();leaveScreen=null;if(!STORIES[G.story])G.story='t';const S=story(),E=epsOf(G.story),i=epNow(E),e=E[i],allDone=E.every(x=>G.ep[x.id]?.done),st=G.ep[e.id],n=dueN(),s=streak(),fresh=!G.checked&&!Object.keys(G.ep).length;
  document.documentElement.dataset.story=G.story;document.querySelector('meta[name=theme-color]')?.setAttribute('content',S.bar);
  const main=fresh?['Start with the level check','Five minutes: which tenses need work','check']:allDone?[n?`Revise ${n}`:'Daily revision',n?'':'A short round on what is shaky','rev']:[st&&!st.end&&st.i?`Continue episode ${i+1}`:`Play episode ${i+1}`,`${own(e.es)} · ${e.en}`,'ep'];

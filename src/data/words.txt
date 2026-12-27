@@ -1491,3 +1491,106 @@ siglo|century
 puño|fist, handful
 vizcaíno|from Biscay
 xviii|eighteen (Roman numeral)
+farol|street lamp, lantern
+barriga|belly
+botella|bottle
+herramienta|tool
+borracho|drunk, drunkard
+barril|barrel
+albañil|bricklayer
+colorado|red
+bota|boot
+pasito|little step
+brinquito|little hop
+marinero|sailor
+nopal|prickly pear cactus
+corredor|corridor, veranda; runner
+fuere|were, may be (old future subjunctive of ser)
+espina|thorn; fish bone
+aun|even
+calavera|skull
+tambor|drum
+cuero|leather
+alacrán|scorpion
+cola|tail; queue (Spain)
+paliza|beating
+araña|spider
+arpa|harp
+tijeras|scissors
+puente|bridge
+nube|cloud
+tristeza|sadness
+rebozo|long shawl
+güerito,güerita|fair-haired, dear (vendor's greeting)
+güero,güera|fair-haired
+seiscientos|six hundred
+descuento|discount
+descuentito|little discount
+bara|cheap (market cry, from barato)
+compromiso|obligation
+honrado|honest
+pesito|little peso
+pilón|the little extra a stallholder throws in (Mexico)
+aguacate|avocado
+hass|a variety of avocado
+súper|supermarket
+verdecito|nice and green
+clienta|customer
+actriz|actress
+discreto|discreet
+tornillo|screw
+mentira|lie
+fresco|fresh, cool
+manojo|bunch
+riquísimo|delicious, wonderful
+rebajita|little reduction
+dirección|address
+medicina|medicine
+consejo|piece of advice
+taxista|taxi driver
+futbol|football (Mexico)
+sospechoso|suspect, suspicious
+tonelada|tonne
+velorio|wake
+entierro|burial
+chisme|piece of gossip
+invierno|winter
+tigre|tiger
+obra|building site; work
+temporada|season
+charco|puddle
+hoyo|hole
+tumba|grave
+chaparro|short (Mexico)
+incluido|included
+matrimonio|marriage
+veintiocho|twenty-eight
+sobremesa|time spent chatting after a meal
+pata|leg (of an animal or a table)
+esposo|husband
+guitarra|guitar
+frontera|border
+línea|line
+pasaporte|passport
+lobo|wolf
+monte|hills, wild land
+torcido|crooked
+tronco|trunk
+jaula|cage
+cuervo|crow, raven
+palo|stick
+astilla|splinter
+trecho|stretch, distance
+pecho|chest
+candil|oil lamp
+pronto|soon, quickly
+hablador|liar (Mexico); talkative
+pa|for, to (spoken para)
+pozo|well, pit
+gozo|joy
+viuda|widow
+villa|town
+mona|female monkey
+seda|silk
+cuerpo|body
+pajarito|little bird
