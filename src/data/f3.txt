@@ -1,0 +1,74 @@
+@@ f3 | Doble sentido | Ponerse rojo, quedarse callado, volverse loco | cambio
+= Taquería El Compadre, jueves, 11:00 de la noche
+NAR: Rulo, su primo el Oso y el compadre Tacho ya están sentados. Se callan cuando llegas. Mala señal. || Rulo, his cousin Oso and old Tacho are already sitting down. They go quiet when you arrive. A bad sign.
+RULO: ¡Cuñad«o|a»! Siéntate. Donde quepas. || In-law! Sit down. Wherever you fit.
+NAR: Tacho se ríe. No entiendes por qué. || Tacho laughs. You don't understand why.
+YO: Gracias. ¿Y qué se come aquí? || Thanks. And what do people eat here?
+RULO: De todo. ¿A ti te gusta el chile? || Everything. Do you like chilli?
+YO: Sí, me encanta. || Yes, I love it.
+NAR: Silencio. Luego los tres golpean la mesa de la risa. Un mesero también. || Silence. Then all three bang on the table laughing. So does a waiter.
+TACHO: ¡Le encanta! || Loves it!
+YO: ¿Qué dije? Me {quedar.pret.0.cambio} como tont«o|a». || What did I say? I was left standing there like an idiot.
+ !imp RULO: ¿Te «quedabas»? ¿Cada cuánto te pasa? || You "used to be left"? How often does that happen to you?
+ !pres RULO: ¿Te «quedas»? No, ahorita se te pasa. || You "stay" like that? No, it'll wear off.
+ why: Quedarse + adjective: the state something leaves you in. Me quedé callado, me quedé sorda, me quedé como tonto.
+RULO: Lección número uno, cuñad«o|a». En México, el chile nunca es nada más un chile. || Lesson number one. In Mexico, a chilli is never just a chilli.
+TACHO: Se llama albur. Es como el ajedrez, pero con vergüenza. || It's called an albur. It's like chess, but with shame.
+RULO: Uno dice algo con doble sentido. El otro contesta con otro. El que se queda callado, pierde. || One person says something with a double meaning. The other answers with another. Whoever is left speechless loses.
+YO: O sea que ya {perder.pret.0}. || So I've already lost.
+ !perf TACHO: ¿«Has perdido»? No, no: perdiste. Aquí y en la Real Academia. || "Has perdido"? No, no: perdiste. Here and at the Royal Academy.
+ !imp TACHO: «Perdías», y sigues perdiendo. || You "were losing", and you still are.
+ why: Over and done, however recent: perdí. Mexico keeps he perdido for what is still open.
+TACHO: Antes de sentarte. || Before you sat down.
+
+= La lección
+NAR: Llegan los tacos. Llega la salsa. Llega el Taquero, que es juez en estos asuntos. || The tacos arrive. The salsa arrives. The taco man arrives; he is a judge in these matters.
+TAQUERO: ¿Con todo, joven? || With everything, young friend?
+YO: Con todo. Y… ¿me {pasar.pres.2.usted} la salsa, por favor? || With everything. And… would you pass me the salsa, please?
+ !tu TAQUERO: ¿De tú? Uy, ya somos amigos. Entonces te cobro como a los amigos: más. || Tú? Oh, so we're friends. Then I'll charge you what I charge friends: more.
+ why: He is a stranger doing his job, older than you, and called you joven: usted fits. With a waiter of your own age tú is common too.
+TAQUERO: ¿Cuál quiere? ¿La que pica o la que arrepiente? || Which one do you want? The one that burns or the one you regret?
+OSO: Cuidado con lo que contestas. || Careful what you answer.
+
+? Todos te miran.
+- La que aguante don Tacho. || Whichever Don Tacho can handle. => gol
+- La verde, por favor. || The green one, please. => verde
+
+@gol NAR: Tacho abre la boca. La cierra. La vuelve a abrir. Nada. || Tacho opens his mouth. Closes it. Opens it again. Nothing.
+@gol RULO: ¡Se quedó callado! ¡El compadre se quedó callado! || He's speechless! Tacho is speechless!
+@gol TAQUERO: Punto para la visita. || A point for the guest.
+@verde TACHO: La verde. Bien. Te falta calle, pero tienes modales. || The green one. Good. You lack street, but you've got manners.
+@verde RULO: Y mi mamá no se va a enterar de que pediste la verde. || And my mum won't find out that you asked for the green one.
+OSO: Regla de oro: si alguien dice «chile», «leche», «sentarse», «prestar» o «me lo echo», no contestes rápido. || Golden rule: if somebody says "chilli", "milk", "sit down", "lend" or "I'll have it", don't answer quickly.
+YO: ¿Y si solo quiero sentarme? || And what if I just want to sit down?
+NAR: Demasiado tarde. Tacho llora de risa. || Too late. Tacho is crying with laughter.
+YO: Ya me {poner.pret.0.cambio} roj«o|a» otra vez, ¿verdad? || I've gone red again, haven't I?
+ !imp RULO: ¿«Me ponía»? No, no es de antes. Es ahorita. Mírate. || You "used to go" red? No, not in the old days. Now. Look at yourself.
+ !perf TACHO: «Me he puesto»… Y además habla como mi tío de Madrid. || And on top of that you talk like my uncle in Madrid.
+ why: Ponerse + adjective: a quick change of colour, mood or health. Me puse rojo, nervioso, malo. The pretérito of poner is puse.
+RULO: Como salsa Valentina. || Like Valentina sauce.
+YO: ¿Y Sofi {saber.pres.2} de esto? || And does Sofi know about this?
+ !ps OSO: ¿Que «sepa»? Mejor que no sepa. || That she "should know"? Better that she doesn't.
+ !imp OSO: ¿«Sabía»? Sabe. Le gana a todos. || She "knew"? She knows. She beats everybody.
+ why: A plain question about now: ¿sabe? Saber de algo: to know about something.
+RULO: ¿Sofi? Sofi es campeona. Mi papá no la deja jugar en Navidad. || Sofi? Sofi is the champion. My dad won't let her play at Christmas.
+
+= La banqueta, 1:00 de la mañana
+NAR: Tacho se va en taxi. El Oso se va caminando. Rulo se queda. || Tacho leaves in a taxi. Oso leaves on foot. Rulo stays.
+RULO: Oye. En serio. || Hey. Seriously.
+RULO: Mi hermana se puso muy triste con el último. Mi mamá se volvió loca. Mi papá se quedó callado tres meses. || My sister was very sad after the last one. My mum went crazy. My dad went silent for three months.
+YO: Rulo, tu papá siempre {estar.pres.2^ser} callado. || Rulo, your dad is always quiet.
+ !ser RULO: ¿«Es» callado? También. Pero esa vez estaba más. || He "is a quiet man"? That too. But that time he was quieter.
+ !imp RULO: Estaba, y sigue. || He was, and he still is.
+ why: Both exist: es callado is his character, está callado is his state. With siempre, estar says that whenever you look, there he is in silence.
+RULO: Más callado. Se oía. || Quieter. You could hear it.
+YO: Yo no quiero que se {poner.ps.2.cambio} triste. || I don't want her to be sad.
+ !pres RULO: ¿No quieres que «se pone»? Al oído suena feo, pero te entendí. || It sounds ugly to the ear, but I got you.
+ !is RULO: ¿«Que se pusiera»? Eso ya fue. Hablo de ahora. || "Didn't want"? That's past. I'm talking about now.
+ why: Querer que takes the subjunctive, and poner has g: ponga.
+RULO: Ya sé. Si no, no te invito a los tacos. Te invito al río. || I know. Otherwise I wouldn't be inviting you for tacos. I'd be inviting you to the river.
+NAR: Se ríe. Te ríes. No estás segur«o|a» de que sea broma. || He laughs. You laugh. You aren't sure it's a joke.
+RULO: ¿Pagas tú? Se me olvidó la cartera. || Are you paying? I forgot my wallet.
+YO: Claro. Se te olvidó. || Of course. You forgot it.
+RULO: ¿Ves? Ya eres de la familia. || See? You're family now.
+> La abuela cumple noventa. Te toca llevar el pastel. || Grandma turns ninety. You're in charge of the cake.

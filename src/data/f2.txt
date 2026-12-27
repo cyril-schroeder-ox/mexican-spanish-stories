@@ -1,0 +1,78 @@
+@@ f2 | En esta casa se come a las tres | Reglas: se come, hay que, no hay que | hayque
+= Satélite, el domingo siguiente, 2:55
+SOFI: Reglas de la casa. Uno: se llega con algo en la mano. || House rules. One: you arrive with something in your hand.
+YO: Traigo gelatina. || I've brought jelly.
+SOFI: Dos: no se dice que no. Tres: la salsa verde no se comenta. || Two: you don't say no. Three: the green salsa isn't discussed.
+YO: ¿Por qué? ¿Está mala? || Why? Is it bad?
+SOFI: Está buenísima. La hizo mi tía Pilar. Mi mamá no le habla desde 2011. || It's delicious. My aunt Pilar made it. My mum hasn't spoken to her since 2011.
+YO: ¿Y a qué hora se {comer.pres.2.hayque}? || And what time do you eat?
+ !pret SOFI: ¿A qué hora «se comió»? Todavía no se come nada. || What time "was it eaten"? Nothing has been eaten yet.
+ !ps SOFI: ¿«Se coma»? ¿Es una orden o una maldición? || "May it be eaten"? Is that an order or a curse?
+ why: Se + the él form is the general "you" or "one": aquí se come a las tres. French on: on mange à trois heures.
+SOFI: A las tres. Que son las cuatro. || At three. Which means four.
+
+= La cocina
+NAR: Doña Graciela tiene cuatro ollas en el fuego y ninguna necesita ayuda. || Doña Graciela has four pots on the stove and none of them needs help.
+YO: Señora, ¿en qué le ayudo? || Señora, how can I help?
+GRACIELA: En nada, tú eres visita. || With nothing, you're a guest.
+NAR: Sofi mueve la cabeza: no. Eso también era una prueba. || Sofi shakes her head: no. That was a test too.
+
+? ¿Qué haces?
+- Lavas los platos sin preguntar. || You wash the dishes without asking. => platos
+- Pruebas la salsa y dices «mmm». || You taste the salsa and say "mmm". => salsa
+
+@platos GRACIELA: Deja eso, de veras. … El jabón está abajo. || Leave that, really. … The soap is underneath.
+@salsa GRACIELA: … La roja la hice yo. || … I made the red one.
+@salsa NAR: Has probado la salsa verde. La temperatura de la cocina baja tres grados. || You've tasted the green salsa. The temperature in the kitchen drops three degrees.
+GRACIELA: Las tortillas no se calientan en el microondas. Se calientan en el comal. || Tortillas aren't heated in the microwave. They're heated on the griddle.
+YO: ¿Y cómo se {saber.pres.2.hayque} que ya están? || And how do you know when they're ready?
+ !imp GRACIELA: ¿Cómo «se sabía»? Como se sabe ahora. Con los dedos. || How "did one know"? The same way as now. With your fingers.
+ !ps GRACIELA: ¿Cómo «se sepa»? Que se sepa, que se sepa: en esta casa no hay microondas. || Let it be known, let it be known: in this house there is no microwave.
+ why: ¿Cómo se sabe?: how does one know. Se makes it general, so nobody in particular has burnt fingers.
+GRACIELA: Se inflan. Mira. Hay que voltearlas dos veces. Ni una ni tres. || They puff up. Look. You have to turn them twice. Not once and not three times.
+NAR: Volteas una con los dedos. Duele. No dices nada. Doña Graciela lo ve y tampoco dice nada, pero de otra manera. || You turn one with your fingers. It hurts. You say nothing. Doña Graciela sees it and says nothing either, but in a different way.
+GRACIELA: No eres de tan lejos. || You aren't from so far away.
+
+= La mesa, 4:05
+NAR: Emi, el sobrino de Sofi, tiene siete años y ninguna misericordia. || Emi, Sofi's nephew, is seven years old and has no mercy.
+EMI: ¿Por qué hablas chistoso? || Why do you talk funny?
+SOFI: ¡Emi! No se pregunta eso. || Emi! You don't ask that.
+YO: Está bien. Es que {aprender.pret.0} español de grande. || It's fine. It's just that I learned Spanish as an adult.
+ !imp EMI: ¿«Aprendía»? ¿Y ya no? Con razón. || You "used to learn"? And not any more? That explains it.
+ !pres EMI: ¿«Aprendo»? Te falta. || You "learn"? You've a way to go.
+ why: A finished stretch of life: aprendí. De grande: as an adult. De niño: as a child.
+EMI: Mi maestra dice que hay que practicar diario. || My teacher says you have to practise every day.
+YO: Tu maestra tiene razón. No {haber.pres.2.hayque=hay} que tener pena. || Your teacher is right. You mustn't be shy.
+ !imp EMI: ¿«No había»? ¿Y ahora sí hay? || "There was no need"? And now there is?
+ why: Hay que + infinitive: one has to. In the negative, no hay que usually means "you shouldn't": no hay que tener pena.
+EMI: A ver, di «ferrocarril». || Go on, say ferrocarril.
+NAR: Lo dices. Emi se cae de la silla de la risa. La abuela Meche pide que lo repitas. || You say it. Emi falls off the chair laughing. Grandma Meche asks you to repeat it.
+MECHE: Otra vez. Para mis hermanas. || Again. For my sisters.
+NAR: Está grabando con el celular. || She's recording it on her phone.
+
+= El patio, el dominó
+ARTURO: Tres reglas. No se habla. No se llora. Y el que hace la mula de seises, empieza. || Three rules. No talking. No crying. And whoever has the double six begins.
+YO: ¿Y si no {tener.pres.0} ficha? || And if I don't have a tile?
+ !ps ARTURO: «Si no tenga». Eso tampoco se dice. || "Si no tenga". You don't say that either.
+ !fut ARTURO: Después de «si» no hay futuro. En esta mesa tampoco. || After si there is no future. At this table neither.
+ why: Si + present for a real condition. Neither the future nor the present subjunctive ever follows si.
+ARTURO: Pasas. Y sufres. || You pass. And you suffer.
+TACHO: El compadre Tacho, para servirle. Aquí el que pierde paga las cervezas. || Tacho, his old friend, at your service. The loser pays for the beers here.
+NAR: Pierdes. Pierdes otra vez. A la tercera, don Arturo pone una ficha, te mira y espera. || You lose. You lose again. The third time, Don Arturo puts down a tile, looks at you and waits.
+NAR: Miras tus fichas. Tienes la que cierra el juego. Si la pones, le ganas a tu suegro. || You look at your tiles. You have the one that ends the game. If you play it, you beat your father-in-law.
+? ¿La pones?
+- La pones. || You play it. => gana
+- «Paso.» || "Pass." => paso
+
+@gana ARTURO: … || …
+@gana TACHO: Uy. || Ooh.
+@gana ARTURO: El domingo que viene, revancha. || Next Sunday, a rematch.
+@paso ARTURO: Tenías la mula de tres. || You had the double three.
+@paso YO: No sé de qué me habla, don Arturo. || I don't know what you mean, Don Arturo.
+@paso ARTURO: En esta casa no se regala el juego. El domingo que viene, de verdad. || In this house games aren't given away. Next Sunday, for real.
+SOFI: ¿Oíste? «El domingo que viene.» || Did you hear? "Next Sunday."
+YO: ¿Y eso qué {querer.pres.2} decir? || And what does that mean?
+ !imp SOFI: ¿Qué «quería» decir? Lo mismo que quiere decir ahora. || What "did" it mean? The same as it means now.
+ why: Querer decir: to mean. French vouloir dire is built in the same way.
+SOFI: Que te invitó. Mi papá nunca invita a nadie. || That he invited you. My dad never invites anybody.
+> Rulo quiere llevarte por unos tacos. Solo. Sin Sofi. || Rulo wants to take you out for tacos. Alone. Without Sofi.
