@@ -70,7 +70,7 @@ w{cursor:pointer;border-radius:4px}w:active{background:var(--sun);color:#2d0a22}
 .sent{font-size:19px;line-height:1.4;margin-bottom:4px}
 .gap{display:inline-block;min-width:74px;border-bottom:3px solid var(--pink);color:var(--pinkt);font-weight:600;text-align:center;padding:0 4px}
 .gap.later{border-color:var(--line)}
-.want{color:var(--soft);font-size:16px;margin-bottom:8px}.want.tr,.card>.tr{padding:0}.foot>.en,.card>.en{margin-left:-6px;justify-self:start;align-self:flex-start}
+.want{color:var(--soft);font-size:16px;margin-bottom:8px}.want.tr,.card>.tr{padding:0}.way .tr,.foot>.tr{padding-left:0}.foot>.en,.card>.en{margin-left:-6px;justify-self:start;align-self:flex-start}
 .verb{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
 .chip{background:var(--sun);color:#2d0a22;font-weight:600;border-radius:8px;padding:3px 10px}
 .verb button{color:var(--pinkt);font-weight:600;min-height:36px;padding:0 8px;margin-left:auto}
@@ -106,6 +106,8 @@ w{cursor:pointer;border-radius:4px}w:active{background:var(--sun);color:#2d0a22}
 table{border-collapse:collapse;width:100%;font-size:16px}td{padding:5px 8px 5px 0;border-top:1px solid var(--line)}td:first-child{color:var(--soft)}tr.on td{font-weight:600;color:var(--pinkt)}
 /* somebody speaks on a card */
 .said{display:grid;gap:6px;text-align:left}
+.map .world{width:100%;height:100%;display:block}.world>path{fill:var(--line);stroke:var(--bg);stroke-width:3}.world .home{fill:var(--sun)}.world .on{fill:color-mix(in srgb,var(--pink) 38%,var(--bg));cursor:pointer}.world .done{fill:var(--pink)}.world .r{fill:var(--ok)}.world .f{fill:var(--bad)}.world g[role]{cursor:pointer}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair .btn{margin:0;font-size:16px;padding-left:6px;padding-right:6px}
 /* the newer games */
 .lot{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;padding:6px 12px}.call{min-height:104px;display:grid;align-content:center;gap:4px}.call .fact{padding:0}.call .big{font-size:20px;line-height:1.3}.call .say{margin:0}
 .board{flex:1;min-height:0;display:grid;grid-template:repeat(4,1fr)/repeat(4,1fr);gap:5px}.board button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;background:#fff6df;border-radius:8px;box-shadow:inset 0 0 0 2px #d9b25f;color:#3a1d10;padding:4px}.board svg{flex:1;min-height:0;width:100%;max-height:72px}.board small{font-size:12.5px;line-height:1.1;font-weight:600}.board small:empty{display:none}

@@ -1623,3 +1623,66 @@ gra|the start of gracias
 superstición|superstition
 lindo,linda|lovely, sweet
 pendiente|pending; quedar al pendiente: to wait to hear
+bondi|bus (Argentina, Uruguay)
+che|hey, listen (Argentina)
+laburo|work (Argentina)
+quilombo|mess (Argentina, informal)
+re|very, really (Argentina: re gustó)
+fiaca|laziness (Argentina)
+prestás|vos form of prestar: you lend
+guita|money (Argentina)
+ponete|vos command of ponerse: put on
+remera|T-shirt (Argentina)
+mirá|vos command of mirar: look
+bárbaro|great (Argentina)
+querés|vos form of querer: you want
+mezclar|to stir, to mix
+estante,estantes|shelf, shelves
+cajeta|goat's milk caramel in Mexico; a vulgar word in Argentina
+cajero|cashier
+provoca|¿le provoca…?: do you feel like…? (Colombia)
+tinto|black coffee (Colombia); elsewhere red wine
+guayabo|hangover (Colombia); a guava tree
+quihubo|hi, what's up, from ¿qué hubo?
+parce|mate (Colombia)
+trancón|traffic jam (Colombia)
+bacana,bacano|cool (Colombia)
+esfero|pen (Colombia)
+vaina|thing, matter (Colombia and the Caribbean)
+papaya|papaya; in western Cuba a vulgar word
+brilla|brillar: shines
+guagua|bus in Cuba; baby in Chile
+bolá|¿qué bolá?: what's up? (Cuba)
+asere|mate (Cuba)
+jama|food (Cuba, Peru)
+pincha|work (Cuba)
+jaba|bag (Cuba)
+almendrón|old American car used as a shared taxi (Cuba)
+ventanilla|serving window, ticket window
+formado,formada|standing in line (Mexico)
+cachái|do you get it? (Chile)
+fome|boring (Chile)
+polola,pololo|girlfriend, boyfriend (Chile)
+guata|belly (Chile)
+carrete|party (Chile)
+palta|avocado (Chile, Peru, Argentina)
+quedái|vos form of quedar in Chile: you stay
+po|from pues, at the end of a sentence (Chile)
+colegio|school
+jato|house (Peru)
+chamba|work (Mexico, Peru)
+misio,misia|broke (Peru)
+roche|embarrassment (Peru)
+yapa|a little extra (Peru)
+casera,casero|market seller, or customer (Peru)
+choclo|corn on the cob (South America)
+calato,calata|naked (Peru)
+anticuchos|grilled beef heart skewers (Peru)
+ceviche|raw fish cured in lime juice
+pisco|grape brandy (Peru, Chile)
+chileno,chilena|Chilean
+vos|you, among friends (Argentina and others)
+sos|vos form of ser: you are
+acá|here
+podés|vos form of poder: you can
+decime|vos command of decir: tell me
