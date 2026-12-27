@@ -1,0 +1,203 @@
+== tren | El último tren || The last train
+NAR: Estación de Buenavista, 1957. Llueve. Elena espera en el andén con una maleta roja. || Buenavista station, 1957. It is raining. Elena is waiting on the platform with a red suitcase.
+? NAR: Cuando Ramón llegó al andén, Elena {llorar.imp.2}. || When Ramón got to the platform, Elena … (to cry).
+* imp carta | When Ramón got to the platform, Elena was crying. | Lloraba: she was already in the middle of it when he arrived. So something else made her cry.
+ELENA: Acabo de leer la carta de tu hermano. || I've just read your brother's letter.
+RAMÓN: ¿Cuál carta? || What letter?
+* pret | When Ramón got to the platform, Elena burst into tears. | Lloró: one event after another. He arrived, and that made her cry.
+ELENA: ¡Pensé que no ibas a venir! || I thought you weren't coming!
+RAMÓN: El camión, Elena. Ya sabes cómo es el camión. || The bus, Elena. You know what the bus is like.
+.
+ELENA: ¿Ya te enteraste de que me voy a Veracruz? || Have you heard that I'm leaving for Veracruz?
+? RAMÓN: Sí. Lo {saber.imp.0} y no dije nada. || Yes. I … (to know) and didn't say anything.
+* imp frío | Yes. I knew and didn't say anything. | Sabía: he had the knowledge all along. That is worse.
+ELENA: ¿Todo este tiempo? ¿Y me dejaste hacer la maleta sola? || All this time? And you let me pack on my own?
+* pret | Yes. I found out and didn't say anything. | Supe: the moment he learned it. The pretérito of saber means to find out.
+ELENA: ¿Quién te lo dijo? || Who told you?
+RAMÓN: El de la taquilla. Habla más que el radio. || The man at the ticket office. He talks more than the radio.
+.
+NAR: El jefe de estación mira su reloj. || The stationmaster looks at his watch.
+? RAMÓN: ¿Y si {tener.pres.0} otro boleto? || And what if I … (to have) another ticket?
+* pres boleto | And what if I have another ticket? | Si tengo: a real possibility. The listener should look at his pockets.
+NAR: Ramón saca del saco un papel mojado. Asiento catorce, junto al de ella. || Ramón takes a wet piece of paper out of his jacket. Seat fourteen, next to hers.
+ELENA: ¡Ramón! || Ramón!
+* is | And what if I had another ticket? | Si tuviera: imagined, so he hasn't got one. The subjunctive gives him away.
+ELENA: Pero no lo tienes. Contigo todo es "si tuviera". || But you don't have one. With you everything is "if I had".
+.
+? ELENA: Mi mamá dijo que {venir.cond.2} a la estación. || My mum said that she … (to come) to the station.
+* cond,imp mamá | My mum said she would come to the station. | Dijo que vendría, or in everyday speech dijo que venía: seen from then, the visit was still to come.
+RAMÓN: Pues ahí viene. Con paraguas y con el padre Tomás. || Well, here she comes. With an umbrella and Father Tomás.
+* pret | My mum said she came to the station. | Dijo que vino: the visit was already over when she spoke.
+ELENA: Vino temprano y habló con el jefe de estación. Por eso el tren sale tarde. || She came early and spoke to the stationmaster. That's why the train is late.
+.
+? RAMÓN: Te quiero aunque {estar.pres.1} enojada. || I love you even if / even though you … (to be) angry.
+* pres | I love you even though you're angry. | Aunque estás: he can see it. The indicative states a fact.
+ELENA: ¿Tanto se me nota? || Is it that obvious?
+* ps | I love you even if you're angry. | Aunque estés: he isn't sure, or it makes no difference to him. The subjunctive leaves it open.
+ELENA: No estoy enojada. Estoy cansada, que es otra cosa. || I'm not angry. I'm tired, which is something else.
+.
+NAR: El tren silba. || The train whistles.
+? ELENA: Te {escribir.fut.0} todos los días. || I … (to write) to you every day.
+* fut va | I will write to you every day. | Escribiré: a promise. With the future she has already chosen to go.
+RAMÓN: Y yo te voy a contestar. Con faltas de ortografía, pero te contesto. || And I'm going to answer you. With spelling mistakes, but I'll answer.
+* cond duda | I would write to you every day. | Escribiría: she would, if she left. The condicional keeps the door open.
+RAMÓN: ¿Escribirías? ¿Entonces todavía no te vas? || You would? So you're not leaving yet?
+* imp | I used to write to you every day. | Escribía: a habit in the past, and here a reproach.
+RAMÓN: Y yo guardaba las cartas sin abrirlas. Perdóname. || And I kept the letters without opening them. Forgive me.
+.
+! duda | El tren se fue solo || The train left alone
+NAR: Elena se sienta en la maleta. El tren sale sin ella, y nadie voltea a verlo. || Elena sits down on her suitcase. The train leaves without her, and nobody turns to look at it.
+! boleto | Dos asientos || Two seats
+NAR: Asientos trece y catorce. Afuera sigue lloviendo, pero ya no importa. || Seats thirteen and fourteen. It's still raining outside, but it no longer matters.
+! | Un pañuelo en la ventanilla || A handkerchief at the window
+NAR: Ramón corre junto al tren hasta que se acaba el andén. El pañuelo se hace chiquito, chiquito. || Ramón runs beside the train until the platform ends. The handkerchief gets smaller and smaller.
+== estrella | Una voz para la radio || A voice for the radio
+NAR: Radio La Voz del Centro, 1950. Faltan diez minutos para el programa y el cantante no llega. || Radio La Voz del Centro, 1950. Ten minutes to the programme and the singer isn't here.
+? ANSELMO: ¡Licha! Busco un disco que {tener.pres.2} "Cielito lindo". || Licha! I'm looking for a record that … (to have) "Cielito lindo" on it.
+* pres rayado | Licha! I'm looking for a record that has "Cielito lindo" on it. | Que tiene: one particular record, and he knows it exists.
+LICHA: ¿El rayado? Está debajo de su café. || The scratched one? It's under your coffee.
+* ps | Licha! I'm looking for a record that has "Cielito lindo" on it, any record. | Que tenga: any record will do, if there is one. Something not yet found takes the subjunctive.
+LICHA: ¿Cualquiera? Hay uno de marimba. Dura cuarenta minutos. || Any at all? There's one with a marimba. It lasts forty minutes.
+.
+ANSELMO: ¿Y Plácido? ¿Dónde está nuestro cantante? || And Plácido? Where is our singer?
+? LICHA: Plácido no {querer.pret.2} venir. || Plácido … (not to want) to come.
+* pret solo | Plácido refused to come. | No quiso: in the pretérito, not wanting becomes refusing.
+ANSELMO: ¿Se negó? ¿A mí, que le regalé el sombrero? || He refused? Me, who gave him his hat?
+* imp | Plácido didn't want to come. | No quería: that was his mood. What he did in the end is still open.
+LICHA: Pero le hablé del pozole. Ya viene en un taxi, despacito. || But I mentioned the pozole. He's on his way in a taxi, very slowly.
+* pres | Plácido doesn't want to come. | No quiere: that is how things stand now.
+ANSELMO: Dígale que hay pozole. || Tell him there's pozole.
+.
+? LICHA: Yo {poder.cond.0} cantar, Don Anselmo. || I … (to be able) to sing, Don Anselmo.
+* cond | I could sing, Don Anselmo. | Podría: a polite offer.
+ANSELMO: ¿Usted? Usted es secretaria. || You? You're a secretary.
+LICHA: Y usted es director, y mire. || And you're a director, and look.
+* pres | I can sing, Don Anselmo. | Puedo: no false modesty at all.
+ANSELMO: ¡Eso, con seguridad! || That's it, with confidence!
+* imp antes | I used to be able to sing, Don Anselmo. | Podía: an ability she had in the past. What happened to it?
+LICHA: Hasta que entré a trabajar aquí y empecé a contestar el teléfono. || Until I started working here and answering the telephone.
+.
+? NAR: Don Anselmo {tener.pret.2} una idea. || Don Anselmo … (to have) an idea.
+* pret | Don Anselmo had an idea. | Tuvo una idea: it came to him right then.
+ANSELMO: ¡Apaguen la luz! A oscuras nadie se pone nervioso. || Turn off the light! Nobody gets nervous in the dark.
+* imp contrato | Don Anselmo had an idea in mind. | Tenía una idea: it had been in his head for some time.
+ANSELMO: Traigo el contrato en el saco desde marzo, Licha. || I've been carrying the contract in my jacket since March, Licha.
+.
+? ANSELMO: Insisto en que usted {cantar.ps.2}. || I insist that you … (to sing).
+* ps | I insist that you sing. | Insisto en que cante: he wants it to happen, so the subjunctive.
+LICHA: ¿Ahorita? ¿Con este suéter? || Right now? In this sweater?
+ANSELMO: Es radio, Licha. || It's radio, Licha.
+* pres | I insist that you do sing. | Insisto en que canta: he claims it is a fact, so the indicative.
+LICHA: ¿Quién le contó? ¿Se oye desde el baño? || Who told you? Can you hear it from the bathroom?
+ANSELMO: Se oye desde la calle. || You can hear it from the street.
+.
+? NAR: Cuando se prendió la luz roja, Licha ya {cantar.imp.2}. || When the red light went on, Licha … already (to sing).
+* imp | When the red light went on, Licha was already singing. | Ya cantaba: she was in the middle of it, and the whole country heard the rest.
+ANSELMO: No respiren. Que nadie respire. || Don't breathe. Nobody breathe.
+* plup tarde | When the red light went on, Licha had already sung. | Ya había cantado: it was over before the light went on.
+LICHA: ¿Ya? ¿Estábamos al aire? || Already? Were we on the air?
+.
+! tarde | Tres minutos de silencio || Three minutes of silence
+NAR: El público oyó tres minutos de silencio y una tos. Llegaron cuarenta cartas: que lo repitan. || The audience heard three minutes of silence and a cough. Forty letters came in: play it again.
+! contrato | Contrato por diez años || A ten-year contract
+NAR: Licha firma sin leer. Bueno, lee una línea: el director contesta el teléfono. || Licha signs without reading. Well, she reads one line: the director answers the telephone.
+! | Estrella por accidente || A star by accident
+NAR: Al día siguiente hay fila en la puerta. Plácido llega con sombrero y pide un autógrafo. || The next day there is a queue at the door. Plácido turns up in his hat and asks for an autograph.
+== faro | La luz del faro || The light in the lighthouse
+NAR: Una isla frente a Campeche. Hace treinta años que nadie prende el faro. Esta noche hay luz. || An island off Campeche. Nobody has lit the lighthouse for thirty years. Tonight there is light.
+? JULIETA: Abel, alguien {subir.pres.2} la escalera. || Abel, somebody … (to climb) the stairs.
+* pres | Abel, somebody is climbing the stairs. | Sube: it is happening right now.
+ABEL: Apaga la linterna. || Turn off the torch.
+* pret | Abel, somebody climbed the stairs. | Subió: the climb is finished. So somebody is at the top.
+ABEL: Y no ha bajado nadie. || And nobody has come down.
+* imp | Abel, somebody was climbing the stairs. | Subía: it was going on, and then something changed.
+JULIETA: Cuando pisé el primer escalón, se detuvo. || When I stepped on the first stair, they stopped.
+.
+? ABEL: Mi hermano {cuidar.imp.2} este faro. || My brother … (to look after) this lighthouse.
+* imp | My brother used to look after this lighthouse. | Cuidaba: his job, day after day, back then.
+ABEL: Hasta que una noche salió a buscar un barco y no regresó. || Until one night he went out to look for a ship and didn't come back.
+* pres vivo | My brother looks after this lighthouse. | Cuida: in the present, thirty years later.
+JULIETA: ¿Cuida? Abel, tu hermano murió. || Looks after? Abel, your brother died.
+ABEL: Eso dile a él. || Tell him that.
+* pret | My brother looked after this lighthouse. | Cuidó: a finished chapter, told from a distance.
+JULIETA: Nunca me hablas de él. || You never talk to me about him.
+.
+? JULIETA: Cuando llegué, alguien ya {cerrar.plup.2} la puerta. || When I arrived, somebody … already (to close) the door.
+* plup llave | When I arrived, somebody had already closed the door. | Ya había cerrado: it was done before she got there.
+ABEL: Con llave. Y la única llave la traigo yo. || Locked. And I have the only key.
+* imp anillo | When I arrived, somebody was already closing the door. | Ya cerraba: she arrived in the middle of it, so she saw something.
+JULIETA: Le vi la mano. Traía un anillo como el tuyo. || I saw their hand. They were wearing a ring like yours.
+.
+NAR: Una voz baja por la escalera. Julieta no entiende nada. Abel sí. || A voice comes down the stairs. Julieta can't make out a word. Abel can.
+? ABEL: Dice que {subir.ps.3}. || They say that we … (to go up).
+* ps invita | They say we should go up. | Dice que subamos: an order passed on, so the subjunctive.
+JULIETA: Pues dile que baje él. || Well, tell him to come down.
+* pres,pret | They say we're going up. | Dice que subimos: a piece of information. The voice already knows what they are about to do.
+JULIETA: ¿Y cómo sabe? No nos hemos movido. || And how does it know? We haven't moved.
+.
+? NAR: Julieta {querer.pret.2} gritar. || Julieta … (to want) to scream.
+* pret | Julieta tried to scream. | Quiso gritar: she tried, and the pretérito hints that it didn't work.
+NAR: No le salió la voz. || Her voice wouldn't come.
+* imp | Julieta wanted to scream. | Quería gritar: she felt like it. She may still do it.
+ABEL: Todavía no. Guárdalo para arriba. || Not yet. Save it for upstairs.
+.
+? JULIETA: ¿Y si {ser.pres.2} él? || And what if it … (to be) him?
+* pres | And what if it is him? | Si es: she thinks it is possible.
+ABEL: Entonces le debo una disculpa y veinte pesos. || Then I owe him an apology and twenty pesos.
+* is triste | And what if it were him? | Si fuera: she is only imagining, to comfort him.
+ABEL: No es él. Pero cómo me gustaría. || It isn't him. But how I would like it to be.
+.
+! anillo | El mismo anillo || The same ring
+NAR: Arriba, junto a la lámpara, hay un anillo mojado. Abel se mira la mano. El suyo ya no está. || At the top, next to the lamp, lies a wet ring. Abel looks at his hand. His own is gone.
+! vivo+invita | La tercera taza || The third cup
+NAR: Arriba hay una mesa con tres tazas. Dos echan humo. La tercera está vacía, y todavía está caliente. || At the top there is a table with three cups. Two are steaming. The third is empty, and still warm.
+! | Treinta años de luz || Thirty years of light
+NAR: Arriba no hay nadie. La lámpara gira sola, muy limpia. A lo lejos, un barco contesta con tres luces. || There is nobody at the top. The lamp is turning by itself, very clean. Far away, a ship answers with three lights.
+== testamento | El testamento || The will
+NAR: Don Casimiro ha muerto, o eso dice el periódico. La familia se reúne en la sala para oír el testamento. || Don Casimiro has died, or so the newspaper says. The family gathers in the living room to hear the will.
+? NOTARIO: Don Casimiro le {dejar.pret.2} todo a su perro. || Don Casimiro … (to leave) everything to his dog.
+* pret perro | Don Casimiro left everything to his dog. | Dejó: done, signed and stamped.
+RENATO: ¿A Canelo? ¡Si Canelo me mordió! || To Canelo? But Canelo bit me!
+* imp | Don Casimiro was leaving everything to his dog. | Dejaba: that was the plan. The imperfecto doesn't say that it stayed that way.
+NOTARIO: Eso decía el primer testamento. Hay otro. || That's what the first will said. There is another one.
+.
+? RENATO: Mi tío me prometió que la casa {ser.cond.2} mía. || My uncle promised me that the house … (to be) mine.
+* cond | My uncle promised me that the house would be mine. | Sería: a promise about the future, seen from the past.
+CASILDA: Prometer no empobrece, Renato. || Promising costs nothing, Renato.
+* imp papeles | My uncle assured me that the house was mine. | Era: already his at that moment. So there should be papers.
+CASILDA: ¿Era? ¿Desde cuándo? Enséñame los papeles. || Was? Since when? Show me the papers.
+.
+? CASILDA: Yo {ser.pres.0} su esposa. || I … (to be) his wife.
+* pres soy | I am his wife. | Soy: strange, for a widow.
+RENATO: Querrá decir "era", tía. || You mean "was", aunt.
+CASILDA: Yo digo lo que digo. || I say what I say.
+* imp | I was his wife. | Era: how things were while he lived.
+NOTARIO: Mi más sentido pésame, señora. || My deepest condolences, madam.
+* pret | I was his wife, once. | Fui: a chapter that closed. And not because of the funeral.
+CASILDA: Nos divorciamos hace diez años. Nadie les avisó. || We got divorced ten years ago. Nobody told you.
+.
+? NOTARIO: La casa será para el que la {cuidar.ps.2}. || The house will go to the one who … (to look after) it.
+* ps | The house will go to whoever looks after it. | El que la cuide: nobody in particular yet, so the subjunctive. The race is open.
+RENATO: ¡Yo la cuido! ¿Dónde se prende la estufa? || I'll look after it! Where do you turn on the stove?
+* pres escoba | The house will go to the one who looks after it. | El que la cuida: somebody who is already doing it. Everybody knows who that is.
+NAR: Todos miran a Casilda, que tiene la escoba en la mano. || Everybody looks at Casilda, who has the broom in her hand.
+.
+? RENATO: Siento que mi tío no {estar.ps.2} aquí. || I … that my uncle … (not to be) here.
+* ps | I'm sorry that my uncle isn't here. | Siento que no esté: regret, so the subjunctive.
+CASILDA: Qué bonito. Casi te creo. || How lovely. I almost believe you.
+* pres | I have the feeling that my uncle isn't here. | Siento que no está: sentir as sensing something, so the indicative.
+NAR: En ese momento, algo estornuda detrás de la cortina. || At that moment, something sneezes behind the curtain.
+.
+NAR: La cortina se mueve. Sale Don Casimiro, de traje negro y con mucha hambre. || The curtain moves. Out comes Don Casimiro, in a black suit and very hungry.
+? CASIMIRO: ¿Y si me {morir.pres.0} de verdad? || And what if I really … (to die)?
+* pres | And what if I really die? | Si me muero: it could happen, and he wants an answer.
+CASILDA: Te llevo flores. Y la cuenta del teléfono. || I'll bring you flowers. And the telephone bill.
+* is | And what if I really died? | Si me muriera: only imagined. He is enjoying himself.
+RENATO: Pues ensayamos otra vez, tío. || Then we'll rehearse again, uncle.
+.
+! soy+escoba | La señora de la casa || The lady of the house
+NAR: Casilda le quita las llaves a su marido y se sienta en la silla grande. Nadie discute. || Casilda takes the keys from her husband and sits down in the big chair. Nobody argues.
+! perro | Canelo, propietario || Canelo, homeowner
+NAR: Canelo se acuesta en el sofá, sobre el testamento. Desde hoy, hay que pedirle permiso. || Canelo lies down on the sofa, on top of the will. From today, you have to ask his permission.
+! | El difunto paga la cena || The deceased pays for dinner
+NAR: Hay mole para veinte. Don Casimiro brinda por su propia memoria y paga la cuenta. || There is mole for twenty. Don Casimiro drinks to his own memory and pays the bill.
