@@ -1,0 +1,126 @@
+@@ t2 | El testamento | Presente de subjuntivo y mandatos | ps
+= Narvarte, 7:30 de la mañana
+YO: ¿Xime? ¿Eres tú? ¿Dónde estás? || Xime? Is that you? Where are you?
+XIMENA: Bien lejos. No le digas a nadie que te escribí. || Far away. Don't tell anyone I wrote to you.
+YO: No voy a decir nada hasta que tú me {avisar.ps.1.cuando}. || I won't say anything until you let me know.
+ !pres XIMENA: ¿«Hasta que me avisas»? ¿Quién escribe esto? ¿Seguro que eres tú? || "Hasta que me avisas"? Who is writing this? Are you sure it's you?
+ !fut XIMENA: ¿«Hasta que me avisarás»? ¿Quién escribe esto? Pásame a mi prim«o|a». || "Hasta que me avisarás"? Who is writing this? Put my cousin on.
+ why: After hasta que, something that hasn't happened yet is subjunctive. French does the same: jusqu'à ce que tu me dises.
+
+XIMENA: Hoy leen el testamento. Fíjate bien en el licenciado. || They're reading the will today. Watch the lawyer closely.
+YO: Va. Cuando {salir.ps.0.cuando} de la notaría, te escribo. || Okay. When I leave the notary's, I'll write to you.
+ !fut XIMENA: ¿«Cuando saldré»? Ya se te pegó el francés. || "Cuando saldré"? The French has rubbed off on you.
+ !pres XIMENA: ¿«Cuando salgo»? ¿Vas a la notaría todos los días o qué? || "Cuando salgo"? Do you go to the notary's every day, or what?
+ why: The French trap: "quand je sortirai" is "cuando salga". When cuando points to the future, Spanish wants the subjunctive, never the future. "Cuando salgo" is a habit.
+NAR: Ximena ya no contesta. || Ximena doesn't answer any more.
+
+= El vocho
+BETO: ¡Súbanse, que se hace tarde! || Get in, it's getting late!
+NAR: En el vocho ya van tu tía Chayo, su bolsa y un ramo de flores. || Your aunt Chayo, her handbag and a bunch of flowers are already in the Beetle.
+YO: Tío, no creo que {caber.ps.3} todos. || Uncle, I don't think we'll all fit.
+ !pres BETO: ¿No crees que «cabemos»? ¡Claro que cabemos! Es cosa de acomodarse. || You don't think "we fit"? Of course we fit! It's a matter of squeezing up.
+ !fut BETO: ¡Que sí cabremos! «Hombre|Mujer» de poca fe. || Yes, we will fit! Oh ye of little faith.
+ why: "No creo que" casts doubt, so the verb goes into the subjunctive. It is built on yo quepo: quepa, quepas, quepa, quepamos, quepan. French agrees: je ne crois pas qu'il vienne.
+BETO: Donde caben dos, caben tres. || Where two fit, three fit.
+LUCHA: Yo me voy adelante porque [me mareo|marearse]. || I'm sitting in front because I get carsick.
+NAR: Nadie invitó a doña Lucha. || Nobody invited Doña Lucha.
+YO: Ojalá no {haber.ps.2} tráfico. || I hope there's no traffic.
+ !pres BETO: «No hay» dice, y mira nomás el Viaducto. || "There isn't any", they say, and just look at the Viaducto.
+ why: Ojalá always takes the subjunctive. It comes from Arabic, roughly "may God will it". Hay becomes haya.
+NAR: Hay tráfico. || There is traffic.
+
+= La notaría
+DAMIÁN: Buenos días. Tomen asiento, por favor. || Good morning. Please take a seat.
+DAMIÁN: La señora Remedios pidió que el testamento lo leyera su niet«o|a». Es decir, usted. || Mrs Remedios asked for her grandchild to read the will. That is, you.
+NAR: Te pasa tres hojas escritas a mano. Alguien les tiró café encima, justo sobre los verbos. || Three handwritten sheets are passed to you. Somebody spilt coffee on them, right on top of the verbs.
+YO: «Yo, Remedios Olvera Cruz, en pleno uso de mis facultades y [harta|harto] de todos ustedes…» || "I, Remedios Olvera Cruz, of sound mind and fed up with all of you…"
+CHAYO: ¡Eso no lo dice! || It doesn't say that!
+DAMIÁN: Sí lo dice, señora. Está subrayado. || It does, ma'am. It's underlined.
+
+YO: «…quiero que mis hijos {dejar.ps.4} de pelear.» || "…I want my children to stop fighting."
+ !pres CHAYO: ¿«Dejan»? ¡Pero si no hemos dejado! || "They stop"? But we haven't stopped!
+ why: Wanting somebody else to do something: querer que + subjunctive. English says "I want them to stop"; Spanish says "I want that they stop".
+CHAYO: Yo nunca peleo. || I never fight.
+BETO: ¡Siempre peleas! || You always fight!
+YO: «Prohíbo que se {vender.ps.2} la casa…» || "I forbid the house to be sold…"
+ !pres BETO: ¿«Se vende»? ¡Ahí está! ¡Dice que se vende! || "For sale"? There you go! It says it's for sale!
+ why: Verbs of forbidding, asking and ordering take the subjunctive: prohíbo que se venda. "Se vende" is what you read on the sign outside.
+YO: «…hasta que toda la familia {estar.ps.2.cuando} sentada a la misma mesa.» || "…until the whole family is sitting at the same table."
+ !pres BETO: ¿«Está» sentada? Pues ya. Aquí estamos todos sentados. ¡A vender! || "Is" sitting? Well, done. We're all sitting here. Let's sell!
+ why: Hasta que with something still to come takes the subjunctive. Esté keeps its accent, like está.
+
+NAR: Silencio. Todos piensan en la misma silla vacía. || Silence. Everyone is thinking of the same empty chair.
+YO: «Y cuando digo toda, quiero decir toda. También los que ustedes no conocen.» || "And when I say whole, I mean whole. Also the ones you don't know."
+BETO: ¿Cómo que los que no conocemos? || What does she mean, the ones we don't know?
+YO: «Rosario, no {llorar.ps.1.cmd}, que se te corre el rímel.» || "Rosario, don't cry, your mascara will run."
+ !pres CHAYO: ¿«No lloras»? ¡Claro que lloro! ¡Mírame! || "You don't cry"? Of course I cry! Look at me!
+ !cmd CHAYO: ¿«No llora»? ¿Quién no llora? || "She doesn't cry"? Who doesn't cry?
+ why: A negative command to tú is always subjunctive: no llores. Latin did it too: ne ploraveris.
+YO: «Humberto, no {hacer.ps.1.cmd} negocios con abogados.» || "Humberto, don't do business with lawyers."
+ !pres BETO: ¿«No haces»? Exacto. No hago. Muy bien, mamá. || "You don't do"? Exactly. I don't. Well said, mum.
+ !cmd BETO: «No haz»… Mi mamá jamás escribiría eso. || "No haz"… My mother would never write that.
+ why: Affirmative and negative commands use different forms: haz, but no hagas. The negative is the subjunctive.
+NAR: Damián tose. Tu tío mira al techo. || Damián coughs. Your uncle looks at the ceiling.
+YO: «Y para que nadie {decir.ps.2} que no fui justa: el vocho es para doña Lucha.» || "And so that nobody can say I wasn't fair: the Beetle goes to Doña Lucha."
+ !pres CHAYO: ¿«Para que nadie dice»? Con el café ya no se entiende nada. || "Para que nadie dice"? With that coffee you can't make anything out.
+ why: Para que always takes the subjunctive, because it names an aim and not a fact. French does the same: pour que personne ne dise.
+LUCHA: ¡Ay, Remeditos! || Oh, dear Remedios!
+BETO: ¡¿El vocho?! || The Beetle?!
+
+= La banqueta
+NAR: Afuera, tu tía llora con el rímel corrido. Doña Lucha acaricia su coche. || Outside, your aunt is crying with her mascara running. Doña Lucha strokes her car.
+BETO: Esto es una locura. Esa casa vale una [fortuna]. || This is madness. That house is worth a fortune.
+YO: Tío, necesito que me {explicar.ps.1} lo del yoga. || Uncle, I need you to explain the yoga thing to me.
+ !pres BETO: ¿Necesitas que te «explico»? Yo también necesito que me expliquen muchas cosas. || You need that I "explain"? I need quite a few things explained to me too.
+ why: Necesitar que + subjunctive. In writing, c becomes qu before e: explique, busque, saque.
+BETO: No hay ningún yoga. No sé dónde está mi hija. || There is no yoga. I don't know where my daughter is.
+? Tu tío tiene los ojos rojos.
+- La vamos a encontrar, tío. || We're going to find her, uncle. => consuela
+- ¿Cuánto dinero debes? || How much money do you owe? => presiona
+
+@consuela BETO: Gracias. Eres igual que tu abuela, pero sin la chancla. || Thank you. You're just like your grandmother, but without the slipper.
+@presiona BETO: ¿Quién te dijo…? Fue Lucha, ¿verdad? || Who told you…? It was Lucha, wasn't it?
+BETO: Hay algo que no les he dicho. || There's something I haven't told you all.
+YO: {decir.cmd.1=dímelo:me + lo}. No me voy a enojar. || Tell me. I won't get angry.
+ !pres BETO: ¿Que si te lo digo? No sé. Me da vergüenza. || Whether I tell you? I don't know. I'm ashamed.
+ why: Affirmative commands carry their pronouns on the end: di + me + lo. The written accent keeps the stress where it was: dímelo, tráemelo.
+BETO: Le debo doscientos mil pesos a… a alguien. No le digas a tu tía. || I owe two hundred thousand pesos to… to somebody. Don't tell your aunt.
+BETO: Voy por cigarros. || I'm going for cigarettes.
+NAR: Tu tío dejó de fumar en 2009. || Your uncle quit smoking in 2009.
+
+LUCHA: ¡Psst! Ven. Hay algo en la guantera del coche. De MI coche. || Psst! Come here. There's something in the glove compartment. Of MY car.
+YO: Vamos a ver qué es antes de que {volver.ps.2.cuando} mi tío. || Let's see what it is before my uncle comes back.
+ !pres LUCHA: ¿«Vuelve»? ¿Ya viene? ¡Escóndete! || "He's coming back"? He's coming already? Hide!
+ !pret LUCHA: ¿«Volvió»? ¿Ya volvió? ¡Escóndete! || "He came back"? He's back already? Hide!
+ why: Antes de que always takes the subjunctive, since what follows has not happened yet. French: avant qu'il revienne.
+LUCHA: ¡[Aguas]! Ahí viene. No, no es él. || Watch out! Here he comes. No, it's not him.
+NAR: En la guantera hay un boleto de autobús a Oaxaca, de 1974, y un número de teléfono escrito a lápiz. || In the glove compartment there is a bus ticket to Oaxaca, from 1974, and a phone number written in pencil.
+LUCHA: Yo le prometí a tu abuela que no iba a contar nada. || I promised your grandmother I wasn't going to tell anything.
+YO: No se lo digo a nadie, a menos que usted me {dar.ps.2} permiso. || I won't tell anyone unless you give me permission.
+ !pres LUCHA: ¿Que si te «doy» permiso? Todavía no te doy nada, corazón. || Do I "give" you permission? I'm not giving you anything yet, dear.
+ why: A menos que always takes the subjunctive. Dé has an accent only to tell it apart from the preposition de.
+LUCHA: ¿Y me llevas flores a la casa cada mes? || And you'll bring flowers to my house every month?
+YO: Lo que usted {querer.ps.2}, doña Lucha. || Whatever you want, Doña Lucha.
+ !pres LUCHA: ¿Lo que «quiero»? No, lo que quiero ya lo sabes. Pídeme otra cosa. || What I "want"? No, what I want you already know.
+ why: "Whatever you want", still open, is subjunctive: lo que quiera. "Lo que quiere" is the specific thing the person wants.
+
+LUCHA: En Oaxaca vive un señor que se llama Julián. Y tiene la misma nariz que tu tío Beto. || In Oaxaca there lives a man called Julián. And he has the same nose as your uncle Beto.
+
+= La azotea, de noche
+NAR: Subes a la [azotea]. Es el único lugar de la casa donde nadie te oye. Marcas el número. || You go up to the roof terrace. It's the only place in the house where nobody can hear you. You dial the number.
+XIMENA: ¿Bueno? || Hello?
+YO: ¡Xime! ¡No {colgar.ps.1.cmd}! || Xime! Don't hang up!
+ !pres XIMENA: ¿Que no «cuelgo»? Todavía no. Pero tengo muchas ganas. || That I'm not "hanging up"? Not yet. But I'd really like to.
+ !cmd XIMENA: ¿«No cuelga»? ¿Quién no cuelga? || "It doesn't hang up"? Who doesn't?
+ why: A negative command: subjunctive. Colgar changes o to ue, and g becomes gu before e: cuelgues.
+XIMENA: ¿De dónde sacaste este número? || Where did you get this number?
+YO: Del vocho. Xime, espero que {saber.ps.1} lo que haces. || From the Beetle. Xime, I hope you know what you're doing.
+ !pres XIMENA: ¿Que «sé» lo que hago? Me alegra que alguien lo crea. || That I "know" what I'm doing? I'm glad someone believes it.
+ why: Esperar que + subjunctive. Saber is irregular here: sepa, sepas, sepa, sepamos, sepan. Careful with French here: espérer que takes the indicative, esperar que does not.
+XIMENA: No. Pero ya sé qué busca Damián, y no es la casa. || No. But I know now what Damián is looking for, and it isn't the house.
+YO: Es mejor que nos {ver.ps.3}. Voy para allá. || It's better if we see each other. I'm on my way.
+ !pres XIMENA: ¿Que nos «vemos»? ¿Hoy? ¿Dónde? || We "see each other"? Today? Where?
+ !fut XIMENA: Nos veremos, sí. Pero di bien las cosas. || We will, yes. But say it properly.
+ why: "Es mejor que" passes a judgement, so it takes the subjunctive. The e of veo stays: vea, veas, vea, veamos, vean.
+XIMENA: Sí. [Vente|venirse] a Oaxaca. Y que no te siga nadie. || Yes. Come to Oaxaca. And don't let anyone follow you.
+NAR: Cuelga. En la azotea de enfrente se apaga una luz. || She hangs up. On the roof terrace across the street, a light goes out.

@@ -1,0 +1,17 @@
+name: check
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: node src/build.mjs
+      - name: Built files match the source
+        run: git diff --exit-code
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - run: node tests/run.mjs

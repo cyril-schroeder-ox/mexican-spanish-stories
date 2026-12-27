@@ -1,0 +1,69 @@
+@@ g1 | El novio de la panadería | The boyfriend from the bakery
+LUCHA: A ver, cuéntame. ¿Qué pasó con la hija del panadero? || Go on, tell me. What happened with the baker's daughter?
+YO: Pues mire: todos los días {pasar.imp.2} un muchacho por la panadería. || Well, look: every day a young man used to come by the bakery.
+ why: "Todos los días": a habit, so imperfecto.
+YO: Siempre {pedir.imp.2} lo mismo, una concha de vainilla. || He always used to order the same thing, a vanilla concha.
+ why: "Siempre": still the habit.
+YO: Pero el martes {pedir.pret.2} dos. || But on Tuesday he ordered two.
+ why: The habit breaks on one particular day, so pretérito. Pedir turns e into i: pidió.
+YO: Ella le {preguntar.pret.2} para quién era la otra. || She asked him who the other one was for.
+ why: The next event in the chain.
+YO: Él se {poner.pret.2} rojo como un tomate. || He went as red as a tomato.
+ why: A change of state happens at a moment: se puso.
+YO: Y le contestó que la otra {ser.imp.2} para ella. || And he answered that the other one was for her.
+ why: What it was, not what happened. In reported speech, "es para ti" becomes "era para ella".
+YO: Todos los que {estar.imp.4} en la fila aplaudieron. || Everyone who was in the queue clapped.
+ why: The people in the queue are the background to the applause.
+
+@@ g2 | El perro del 14 | The dog at number 14
+LUCHA: ¿Y qué fue ese escándalo de anoche? || And what was that racket last night?
+YO: {ser.imp.4} como las tres de la mañana. || It was about three in the morning.
+ why: Clock time in a story is background, so imperfecto. It follows the number of hours: era la una, eran las tres.
+YO: Yo {dormir.imp.0=dormía;estaba durmiendo} muy a gusto. || I was sleeping very soundly.
+ why: What was going on when something else happened.
+YO: De repente {oír.pret.0} un ruido en el patio. || Suddenly I heard a noise in the courtyard.
+ why: "De repente" announces an event: pretérito.
+YO: {bajar.pret.0} con una escoba, por si las dudas. || I went down with a broom, just in case.
+ why: The next step in the story.
+YO: {ser.imp.2} el perro del 14, con los tamales de mi tía en el hocico. || It was the dog from number 14, with my aunt's tamales in its mouth.
+ why: You describe what you found there.
+YO: Lo quise agarrar, pero {salir.pret.2} corriendo. || I tried to catch it, but it ran off.
+ why: One completed action. "Quise" plus an infinitive here means "I tried to".
+YO: Lo perseguí hasta la esquina, y ahí me di cuenta de que {andar.imp.0} en pijama. || I chased it to the corner, and there I realised I was going round in my pyjamas.
+ why: The state you were in when you noticed: andaba.
+
+@@ g3 | La boda sin novio | The wedding without a groom
+LUCHA: Dicen que fuiste a la boda de los Cárdenas. ¡Cuenta, cuenta! || They say you went to the Cárdenas wedding. Tell me, tell me!
+YO: La iglesia {estar.imp.2} llena y hacía un calor horrible. || The church was full and it was horribly hot.
+ why: Setting the scene: imperfecto.
+YO: La novia {llegar.pret.2} a las doce en punto. || The bride arrived at twelve on the dot.
+ why: An event at a fixed time.
+YO: Pero el novio no {aparecer.imp.2/pret} por ningún lado. || But the groom was nowhere to be seen.
+ why: A situation that goes on, minute after minute: no aparecía. "No apareció" sums up the whole wait, and is also right.
+YO: La mamá de él {decir.imp.2} que era el tráfico. || His mum kept saying it was the traffic.
+ why: "Kept saying" is repeated: decía. "Dijo" would be once.
+YO: {esperar.pret.3} dos horas. || We waited for two hours.
+ why: A stretch of time with a stated length is closed: pretérito, even though it lasted.
+YO: Al final el novio {venir.pret.2} en un camión de mudanzas. || In the end the groom came in a removal van.
+ why: The turning point. Venir: vine, vino, vinieron.
+YO: Resulta que esa mañana le {robar.plup.4} el coche. || It turns out that his car had been stolen that morning.
+ why: Earlier than his arrival, so one step further back: habían robado.
+YO: La novia se {reír.pret.2} tanto que se le corrió el maquillaje. || The bride laughed so much that her make-up ran.
+ why: A reaction at a moment. Reír: me reí, se rio, se rieron.
+
+@@ g4 | El fantasma del elevador | The ghost in the lift
+LUCHA: En el edificio de la esquina espantan. Tú viviste ahí, ¿no? || The building on the corner is haunted. You lived there, didn't you?
+YO: Sí, {vivir.pret.0} ahí tres meses. || Yes, I lived there for three months.
+ why: "Tres meses" closes the period: viví. Without a length, "cuando vivía ahí".
+YO: El elevador se {mover.imp.2} solo todas las noches. || The lift used to move by itself every night.
+ why: Every night: imperfecto.
+YO: Nadie {querer.imp.2} subirse. || Nobody wanted to get in.
+ why: A state of mind that lasted. "Nadie quiso" would be a refusal on one occasion.
+YO: Una noche los vecinos y yo {decidir.pret.3} investigar. || One night the neighbours and I decided to investigate.
+ why: "Una noche" opens the event.
+YO: {subir.pret.3} al último piso con una linterna. || We went up to the top floor with a torch.
+ why: Next event. With nosotros, subimos is the same in the present and the pretérito.
+YO: Y ahí {encontrar.pret.3} a don Chucho, el portero. || And there we found Don Chucho, the caretaker.
+ why: The discovery, one moment.
+YO: El pobre se {esconder.imp.2} en el elevador para fumar sin que su esposa lo supiera. || The poor man used to hide in the lift to smoke without his wife knowing.
+ why: His habit explains all those nights: se escondía.

@@ -1,0 +1,26 @@
+past | Cuando {llegar.pret.0} a la casa, mi tía estaba llorando. || When I got to the house, my aunt was crying.
+past | Antes {vivir.imp.3} en Puebla; ahora vivimos aquí. || We used to live in Puebla; now we live here.
+mean | Al principio no {querer.pret.2.mean} ayudarme, y cerró la puerta. || At first she refused to help me, and shut the door.
+mean | Ayer {saber.pret.0.mean} que te casas. ¡Felicidades! || Yesterday I found out that you're getting married. Congratulations!
+strong | Mis primos no {caber.pret.4} en el coche y se fueron a pie. || My cousins didn't fit in the car and went on foot.
+strong | ¿Quién {traer.pret.2} este pastel? || Who brought this cake?
+stem | Anoche los niños se {dormir.pret.4} tardísimo. || Last night the children fell asleep really late.
+stem | Mi tío {pedir.pret.2} otra cerveza. || My uncle ordered another beer.
+perf | Hoy {comer.pret.0.perf} demasiado. Ya no puedo más. || I ate too much today. I can't manage any more.
+perf | ¿Alguna vez {estar.perf.1} en Oaxaca? || Have you ever been to Oaxaca?
+pres | Yo no {caber.pres.0} en esa silla. || I don't fit in that chair.
+pres | Siempre {elegir.pres.0} la mesa del rincón. || I always choose the corner table.
+fut | Te {decir.fut.0/near} la verdad mañana. || I'll tell you the truth tomorrow.
+fut | ¿{poder.cond.2/imp} usted ayudarme? || Could you help me?
+ps | Ojalá que la abuela {tener.ps.2} razón. || I hope Grandma is right.
+ps | Te lo cuento para que lo {saber.ps.1}. || I'm telling you so that you know.
+cuando | Cuando {tener.ps.0.cuando} tiempo, te llamo. || When I have time, I'll call you.
+cuando | Quédate aquí hasta que {venir.ps.2.cuando} tu hermano. || Stay here until your brother comes.
+cmd | {decir.cmd.1=dímelo:me + lo} otra vez, por favor. || Tell me it again, please.
+cmd | No te {ir.ps.1.cmd} todavía. || Don't go yet.
+is | Si {tener.is.0} dinero, me compraría esa casa. || If I had money, I'd buy that house.
+is | Me trata como si {ser.is.0} un extraño. || He treats me as if I were a stranger.
+isp | Si {saber.isp.0} la verdad, no habría venido. || If I had known the truth, I wouldn't have come.
+isp | Ojalá me lo {decir.isp.1} antes. || I wish you had told me sooner.
+plup | Cuando llegamos, ya {cerrar.plup.4} la tienda. || When we arrived, they had already closed the shop.
+plup | Nunca {ver.plup.0} algo así. || I had never seen anything like it.

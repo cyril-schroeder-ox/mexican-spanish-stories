@@ -1,0 +1,15 @@
+No sabía que venías. No preparé nada. || Si lo {saber.isp.0}, {preparar.condp.0} algo. || If I had known, I would have prepared something.
+No me hablaste. No fui por ti. || Si me {hablar.isp.1}, {ir.condp.0} por ti. || If you had called me, I would have gone to pick you up.
+Salimos tarde. Perdimos el camión. || Si {salir.isp.3} temprano, no {perder.condp.3} el camión. || If we had left early, we wouldn't have missed the bus.
+Beto firmó. Ahora la casa está en peligro. || Si Beto no {firmar.isp.2}, la casa no {estar.cond.2} en peligro. || If Beto hadn't signed, the house wouldn't be in danger.
+No trajiste paraguas. Te mojaste. || Si {traer.isp.1} paraguas, no te {mojar.condp.1}. || If you had brought an umbrella, you wouldn't have got wet.
+No tengo dinero. No me compro el vocho. || Si {tener.is.0} dinero, me {comprar.cond.0} el vocho. || If I had money, I would buy myself the Beetle.
+No cabemos en el coche. No vamos todos. || Si {caber.is.3} en el coche, {ir.cond.3} todos. || If we fitted in the car, we would all go.
+Nadie me dijo la verdad. Me enojé. || Si me {decir.isp.4} la verdad, no me {enojar.condp.0}. || If they had told me the truth, I wouldn't have got angry.
+No hiciste la tarea. Reprobaste. || Si {hacer.isp.1} la tarea, no {reprobar.condp.1}. || If you had done the homework, you wouldn't have failed.
+Vives muy lejos. No nos vemos seguido. || Si {vivir.is.1} más cerca, nos {ver.cond.3} más seguido. || If you lived closer, we would see each other more often.
+No pusieron sal. La sopa no sabe a nada. || Si le {poner.isp.4} sal, la sopa {saber.cond.2} a algo. || If they had put salt in it, the soup would taste of something.
+Se rompió el celular. No te escribí. || Si no se me {romper.isp.2} el celular, te {escribir.condp.0}. || If my phone hadn't broken, I would have written to you.
+No es barato. No vengo diario. || Si {ser.is.2} más barato, {venir.cond.0} diario. || If it were cheaper, I would come every day.
+No oí el despertador. Llegué tarde. || Si {oír.isp.0} el despertador, no {llegar.condp.0} tarde. || If I had heard the alarm, I wouldn't have arrived late.
+No quieres. No sales con ella. || Si {querer.is.1}, {salir.cond.1} con ella. || If you wanted to, you would go out with her.
