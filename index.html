@@ -86,7 +86,7 @@ w{cursor:pointer;border-radius:4px}w:active{background:var(--sun);color:#2d0a22}
 .sent{font-size:19px;line-height:1.4;margin-bottom:4px}
 .gap{display:inline-block;min-width:74px;border-bottom:3px solid var(--pink);color:var(--pinkt);font-weight:600;text-align:center;padding:0 4px}
 .gap.later{border-color:var(--line)}
-.want{color:var(--soft);font-size:16px;margin-bottom:8px}
+.want{color:var(--soft);font-size:16px;margin-bottom:8px}.want.tr,.card>.tr{padding:0}.foot>.en,.card>.en{margin-left:-6px;justify-self:start;align-self:flex-start}
 .verb{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
 .chip{background:var(--sun);color:#2d0a22;font-weight:600;border-radius:8px;padding:3px 10px}
 .verb button{color:var(--pinkt);font-weight:600;min-height:36px;padding:0 8px;margin-left:auto}
@@ -109,7 +109,7 @@ w{cursor:pointer;border-radius:4px}w:active{background:var(--sun);color:#2d0a22}
 .card .sent{font-size:25px;line-height:1.4}.card .want{font-size:18px;margin:0}
 .card h2{font-size:28px}
 .big{font-size:23px;line-height:1.35}
-.case{justify-content:flex-start}.file{background:var(--panel);border-radius:14px;padding:4px 14px}.fact{padding:9px 0 3px;border-top:1px solid var(--line)}.fact:first-child{border-top:0}.fact .tr{padding-left:0}.fact .en,.foot>.en{margin-left:-2px}
+.case{justify-content:flex-start}.file{background:var(--panel);border-radius:14px;padding:4px 14px}.fact{padding:9px 0 3px;border-top:1px solid var(--line)}.fact:first-child{border-top:0}.fact .tr{padding-left:0}.fact .en{margin-left:-2px}
 .sign{display:inline-block;background:#1d6b45;color:#fff;border:3px solid #fff;outline:3px solid #1d6b45;border-radius:10px;padding:12px 18px;margin:6px 3px;font-weight:600;font-size:27px;line-height:1.2}.sign.door{background:#fff3c9;color:#3a1d10;border-color:#c4362a;outline-color:#fff3c9;border-radius:4px}
 .way .msg{max-width:100%;max-height:36dvh;overflow-y:auto;font-size:16px;margin-bottom:4px}.map{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:8px;--street:light-dark(#fff,#1f0f0a);--b0:light-dark(#fbe0c8,#4a2a1b);--b1:light-dark(#d8ecdf,#24443a);--b2:light-dark(#f7d3cf,#54302c)}.town{height:100%;max-width:100%;border-radius:14px}
 .dot{cursor:pointer;outline:0}.dot circle{fill:var(--bg);stroke:var(--soft);stroke-width:2.5}.dot.r circle{r:14px;fill:var(--ok);stroke:var(--ok)}.dot.f circle{r:11px;fill:var(--bad);stroke:var(--bad)}#way{stroke:var(--pink);stroke-width:7;stroke-linejoin:round;stroke-linecap:round;opacity:.85}
@@ -425,6 +425,9 @@ let leaveScreen=null;
 const screen=(html,onLeave)=>{leaveScreen?.();leaveScreen=onLeave||null;app.innerHTML=html;return app};
 const head=(t,extra='')=>`<header class="top"><button class="ic" data-home aria-label="Back">${ico('back')}</button><h2>${t}</h2>${extra}</header>`;
 let toastT;const toast=t=>{$('toast').textContent=t;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),2200)};
+/* English is there for the asking, never before: a button that shows what follows it, or the small print of the answers before it. */
+const EN='<button class="en" aria-expanded="false">EN</button>',enT=(s,cls='')=>`${EN}<p class="tr ${cls}" hidden>${esc(own(s))}</p>`;
+document.addEventListener('pointerdown',e=>{if(e.target.closest?.('.en')&&document.activeElement?.id=='ans')e.preventDefault()});
 /* «o|a»: the player's own endings. */
 const own=s=>s.replace(/«([^«»|]*)\|([^«»]*)»/g,(m,o,a)=>G.g=='a'?a:o);
 const VOC=new Map(DATA.vocab.map(v=>[v.k,v]));
@@ -452,7 +455,8 @@ function wordSheet(w,key,sent){const L=key?null:lookup(w),V=key?VOC.get(key):voc
  sheet(`<div><h2>${esc(key?w:w.toLowerCase())}</h2>${main!=w.toLowerCase()?`<p class="mute">${esc(main)}</p>`:''}<p class="mean">${esc(mean)}</p></div>${what?`<div>${what}</div>`:''}${V?`<div><p>${star(V.x)}</p><p class="mute">${esc(V.xe)}</p></div><p>${esc(V.n)}</p>`:''}${v0?`<details><summary class="mute">Forms of ${v0.v}</summary><div id="vt">${verbTable(v0.v,TABS.includes(v0.t)?v0.t:'pres',v0.p)}</div></details>`:''}<button class="btn" id="keep" ${saved?'disabled style="opacity:.55"':''}>${saved?'In your revision':'Add to revision'}</button>${closeBtn}`);
  if(!saved)$('keep').onclick=()=>{learnWord(main,V?{}:{m:mean,x:sent?sent.replace(w,`*${w}*`):`*${w}*`});$('keep').textContent='In your revision';$('keep').disabled=true;$('keep').style.opacity=.55}}
 document.addEventListener('click',e=>{const w=e.target.closest('w');if(w){e.preventDefault();const box=w.closest('[data-s]');wordSheet(w.textContent,w.dataset.k,box?.dataset.s);return}
- const en=e.target.closest('.en');if(en){const t=en.nextElementSibling;t.hidden=!t.hidden;en.setAttribute('aria-expanded',!t.hidden);if(!t.hidden)t.scrollIntoView({block:'nearest'});return}
+ const en=e.target.closest('.en');if(en){const O=en.previousElementSibling;if(O?.matches('.opts')){const on=en.getAttribute('aria-expanded')!='true';O.querySelectorAll('small').forEach(x=>x.hidden=!on);en.setAttribute('aria-expanded',on);return}
+  const t=en.nextElementSibling;t.hidden=!t.hidden;en.setAttribute('aria-expanded',!t.hidden);if(!t.hidden)t.scrollIntoView({block:'nearest'});return}
  if(e.target.closest('[data-home]'))history.back()});
 /* Android's back button closes the sheet, then the screen. */
 let deep=false;const enter=()=>{if(!deep){deep=true;history.pushState({in:1},'')}};
@@ -486,6 +490,7 @@ const say=(j,raw,g)=>{const q=`<b>${esc(tidy(raw))}</b>`,tn=t=>`${TN[t][0]} (“
  other:()=>`${q} is a form of ${g.vs}. Ser says what something is; estar says where or how it is.`,
  pron:()=>g.t=='cmd'?`Good command. Now add the pronouns to the end: ${g.cl}.`:`Right form. Now put in the pronouns: ${g.cl}.`,
  verb:()=>`${q} comes from ${j.v}. You need ${g.v}.`,
+ tilde:()=>`Only the accent is off: <b>${best(g)}</b>, not ${q}.`,
  form:()=>`${q} isn't a form of ${g.v}. Check the stem and the ending.`}[j.r]()};
 /* Where the choice between two verbs is the question, both are shown. */
 const vname=g=>g.vs?[g.v,g.vs].sort().join(' / '):g.v+(g.cl?' + '+g.cl:'');
@@ -495,7 +500,7 @@ const cap=(s,at)=>at?s[0].toUpperCase()+s.slice(1):s;
 const starts=(line,i)=>{const b=own(line).split(/\{[^}]+\}/).slice(0,i+1).join('x');return /(^|[.?!…]\s+)[«"¡¿]*$/.test(b)||/[¡¿]$/.test(b)&&!/[,;:]\s*[¡¿]$/.test(b)};
 const LET='áéíóúñü';
 /* The answer box: the sentence with its gap, what it should mean, the verb, and the field. */
-const line=(it,i,done)=>`<p class="sent" data-s="">${es(it.es,k=>k<i?`<b>${cap(done[k],starts(it.es,k))}</b>`:k==i?`<span class="gap" id="live">&nbsp;</span>`:`<span class="gap later">&nbsp;</span>`)}</p><p class="want">${esc(it.en)}</p>`;
+const line=(it,i,done)=>`<p class="sent" data-s="">${es(it.es,k=>k<i?`<b>${cap(done[k],starts(it.es,k))}</b>`:k==i?`<span class="gap" id="live">&nbsp;</span>`:`<span class="gap later">&nbsp;</span>`)}</p>${/[a-z]{2}/i.test(it.es.replace(/\{[^}]+\}/g,''))?enT(it.en,'want'):`<p class="want">${esc(it.en)}</p>`}`;
 const box=(it,i,done,o={})=>{const g=it.g[i];return `${o.note||''}${o.split?'':line(it,i,done)}<div class="verb"><span class="chip">${vname(g)}</span><span class="mute">${who(g)}</span>${o.hint===false?'':'<button id="hint">Hint</button>'}</div>
  <form class="type" id="form"><input id="ans" lang="es" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="${vname(g)}, ${who(g)}"><button aria-label="Send">${ico('send')}</button></form>
  <div class="keys">${[...LET].map(c=>`<button type="button" data-l="${c}">${c}</button>`).join('')}</div>`};
@@ -511,7 +516,7 @@ function wire(el,send,hint){const f=el.querySelector('#ans'),live=$('live');
 /* The choices made so far in this story: in this episode, and in the ones before it. @a+!b asks for a without b. */
 const flagsOf=(ep,S)=>{const old=new Set(epsOf(ep.st).filter(e=>e!=ep).flatMap(e=>G.ep[e.id]?.fl||[]));return c=>c.split('+').every(x=>x[0]=='!'?!(S.fl.includes(x.slice(1))||old.has(x.slice(1))):S.fl.includes(x)||old.has(x))};
 const bubble=(l,o={})=>{if(l.k=='scene')return `<h3 class="scene">${es(l.es)}</h3>`;
- const t=`<button class="en" aria-expanded="false">EN</button><p class="tr" hidden>${esc(own(l.en))}</p>`,s=`data-s="${esc(plain(l.es).replace(/\{[^}]+\}/g,'…'))}"`;
+ const t=enT(l.en),s=`data-s="${esc(plain(l.es).replace(/\{[^}]+\}/g,'…'))}"`;
  if(l.w=='NAR')return `<div class="nar in" ${s}>${es(l.es)}${t}</div>`;
  if(l.w=='YO')return `<div class="mine in ${o.wrong?'wrong':''}" ${s}><div class="bub">${es(l.es,i=>`<mark>${esc(cap((o.fill||[])[i]||'…',starts(l.es,i)))}</mark>`)}</div>${o.wrong?'':t}</div>`;
  return `<div class="msg in ${o.cont?'cont':''}" ${s}>${face(l.w)}<div><p class="who">${WHO[l.w]||''}</p><div class="bub">${es(l.es)}</div></div>${t}</div>`};
@@ -524,7 +529,7 @@ function play(ep,{over,store=true}={}){enter();const S=store?(G.ep[ep.id]&&!G.ep
  const prog=()=>{app.querySelector('.bar i').style.width=S.i/L.length*100+'%';if(store)save()};
  const next=(t='Continue')=>{foot.innerHTML=`<button class="btn" id="go">${t}</button>`;$('go').onclick=step;down()};
  const ro=new ResizeObserver(down);ro.observe(main);
- function ask(l){foot.innerHTML=`<div class="opts">${l.o.map((o,i)=>`<button class="opt" data-i="${i}">${plain(o.es)}<small>${esc(o.en)}</small></button>`).join('')}</div>`;down();
+ function ask(l){foot.innerHTML=`<div class="opts">${l.o.map((o,i)=>`<button class="opt" data-i="${i}">${plain(o.es)}<small hidden>${esc(o.en)}</small></button>`).join('')}</div>${EN}`;down();
   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const o=l.o[b.dataset.i];S.fl.push(o.flag);S.pick[S.i]=+b.dataset.i;put({w:'YO',es:o.es,en:o.en});S.i++;prog();step()})}
  function gap(l){const fill=[],key=S.i;let i=0,miss=0,hinted=false;
   const show=(note='')=>{foot.innerHTML=box(l,i,fill,{note});wire(foot,send,h=>{hinted=true;h.outerHTML=`<span class="mute">${TN[l.g[i].t][0]}</span>`;$('ans').focus({preventScroll:true})});down()};
@@ -579,9 +584,9 @@ function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;con
    card.insertAdjacentHTML('beforeend',`<p class="big">${es(it.es,k=>k<=i?`<b style="color:var(--${k<i||good?'ok':'bad'})">${cap(fill[k],starts(it.es,k))}</b>`:'…')}</p><p class="mute">${esc(it.en)}</p><div class="say ${good?'ok':'no'}">${good?j.r=='tilde'?`Right, with an accent: <b>${best(g)}</b>.`:j.r=='alt'?`Right. <b>${best(g)}</b> works too.`:'Right.':say(j,raw,g)}${it.why?.[i]?`<p>${esc(it.why[i])}</p>`:''}</div>${good?'':`<div class="tabs"><button data-cell="${cellOf(g)}|${g.p}">All forms of ${g.v}</button>${guide?`<button data-guide="${guide}">${skName[guide]}</button>`:''}</div>`}`);
    foot.innerHTML='<button class="btn" id="go">Continue</button>';$('go').focus({preventScroll:true});$('go').onclick=()=>{if(last)return next();i++;show()}};
   show()}
- function choice(it){const O=shuffle(it.o);card.innerHTML=(o.top?.()||'')+`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}${it.ox?it.html:`<p class="big">${it.html||esc(it.q)}</p>`}`;card.scrollTop=0;foot.innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(own(x))}${it.ox?`<small>${esc(own(it.ox[x].en))}</small>`:''}</button>`).join('')}</div>`;
+ function choice(it){const O=shuffle(it.o);card.innerHTML=(o.top?.()||'')+`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}${it.ox?it.html:`<p class="big">${it.html||esc(it.q)}</p>${it.tr?enT(it.tr):''}`}`;card.scrollTop=0;foot.innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(own(x))}${it.ox?`<small hidden>${esc(own(it.ox[x].en))}</small>`:''}</button>`).join('')}</div>${it.ox?EN:''}`;
   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==it.right;after(it,good);worked();save();foot.querySelectorAll('.opt').forEach((x,i)=>{x.disabled=true;if(O[i]==it.right)x.classList.add('r');else if(x==b)x.classList.add('f')});
-   if(it.full)card.querySelector('.big').innerHTML=it.full;card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.ox?esc(own(it.ox[O[b.dataset.i]].n)):it.note||''}</div>`);if(it.ox){const [w,t,te]=it.ox[O[b.dataset.i]].re;card.lastElementChild.insertAdjacentHTML('beforebegin',said({w,es:t,en:te}))}card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
+   if(it.full)card.querySelector('.big').innerHTML=it.full;foot.querySelector('.en')?.remove();foot.querySelectorAll('small').forEach(x=>x.hidden=false);if(it.tr){const t=card.querySelector('.tr');t.hidden=false;t.previousElementSibling.remove()}card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.ox?esc(own(it.ox[O[b.dataset.i]].n)):it.note||''}</div>`);if(it.ox){const [w,t,te]=it.ox[O[b.dataset.i]].re;card.lastElementChild.insertAdjacentHTML('beforebegin',said({w,es:t,en:te}))}card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
    foot.querySelectorAll('.opt').forEach(x=>{if(!x.classList.contains('r')&&!x.classList.contains('f'))x.hidden=true});$('go').onclick=next})}
  next()}
 const result=(title,big,text,rows,btns)=>{screen(`${head(title)}<main class="card" style="justify-content:${rows?'flex-start':'center'}"><h2 style="font-size:38px">${big}</h2><p>${text}</p>${rows||''}</main><footer class="foot">${btns.map(([t],i)=>`<button class="btn ${i?'sec':''}" data-b="${i}" ${i?'style="margin-top:8px"':''}>${t}</button>`).join('')}</footer>`);app.querySelectorAll('[data-b]').forEach(b=>b.onclick=btns[b.dataset.b][1])};
@@ -602,7 +607,7 @@ const FRAME={strong:['pret',(p,g,x)=>`Ayer ${p} ${g} ${x}.`,'Yesterday…'],stem
 function framed(sk,only){const key=sk=='fut'&&Math.random()<.5?'fut2':sk,[t,mk,en]=FRAME[key];
  const pool=DUEL.filter(([v])=>!only||v==only).flatMap(([v,x,xe,ve])=>(sk=='pres'?[0]:sk=='cmd'?[1]:sk=='stem'?[2,4]:[0,1,2,3,4]).map(p=>({v,x,xe,ve,p}))).filter(c=>{const g={v:c.v,t,p:c.p};return ['isp','cmd','plup'].includes(sk)?odd(c.v,sk=='cmd'?'ps':'part',c.p):sk=='ps'||sk=='is'?odd(c.v,t,c.p):formOf(g)==sk});
  if(!pool.length)return null;const c=pick(pool),g={v:c.v,t,p:c.p,...(sk=='cmd'?{sk:'cmd'}:{})};
- return {es:mk(pick(WHOP[c.p]),'{}',c.x).replace('{}','{x}'),en:`${en} (${c.ve||(DATA.verbs[c.v]||'').split(/[;,(]/)[0].trim()} ${c.xe})`.replace('to to ','to '),g:[g]}}
+ return {es:mk(pick(WHOP[c.p]),'{}',c.x).replace('{}','{x}'),en:`${en} (${c.ve||(DATA.verbs[c.v]||'').split(/[;,(]/)[0].trim()} ${c.xe})`.replace('to to ','to '),g:[g],...(key=='fut2'?{lead:TN.fut[0]}:{})}}
 /* Skills by weight: unknown 1, weak up to 3, solid .4. */
 const weigh=ids=>{const w=ids.map(i=>{const s=skill(i);return s==null?1:.4+2.6*(1-s)});let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<ids.length;i++)if((r-=w[i])<0)return ids[i];return ids[0]};
 const DS=['strong','stem','pres','fut','ps','is','plup','isp','cmd'];
@@ -625,9 +630,9 @@ function deckItem(k){const {f,x}=GL.get(k),o={glue:k,fam:f.id,en:x.en},a=answerO
  if(x.k=='#')return {...o,lead:x.q,html:x.say?said({w:x.say[0],es:x.say[1],en:x.say[2]}):'',o:x.o.map(y=>y.es),right:a,ox:Object.fromEntries(x.o.map(y=>[y.es,y]))};
  if(x.g)return {...o,lead:x.q,es:x.es,g:x.g,why:[...Array(x.g.length-1).fill(''),x.n]};
  if(f.deck=='signs')return {...o,lead:x.en,html:`<span class="sign ${f.id=='signs-road'?'':'door'}">${es(x.es)}</span>`,o:[a,...x.o],right:a,note};
- if(x.k=='?'||x.k=='Q')return {...o,html:`${x.k=='?'?es(x.es):esc(x.es)}<br><span class="mute">${esc(x.en)}</span>`,o:[a,...x.o],right:a,note};
- if(x.k)return {...o,lead:x.k=='ES'?'Heard in Spain. In Mexico it is…':'Heard in Mexico. In Spain it is…',html:`${star(es(x.es))}<br><span class="mute">${esc(x.en)}</span>`,o:[a,...x.o],right:a,note};
- return {...o,lead:x.en,html:star(es(x.es),1),full:star(es(x.es)),o:[a,...x.o],right:a,note}}
+ if(x.k=='?'||x.k=='Q')return {...o,...(x.k=='?'?{html:es(x.es),tr:x.en}:{html:`${esc(x.es)}<br><span class="mute">${esc(x.en)}</span>`}),o:[a,...x.o],right:a,note};
+ if(x.k)return {...o,lead:x.k=='ES'?'Heard in Spain. In Mexico it is…':'Heard in Mexico. In Spain it is…',html:star(es(x.es)),tr:x.en,o:[a,...x.o],right:a,note};
+ return {...o,tr:x.en,html:star(es(x.es),1),full:star(es(x.es)),o:[a,...x.o],right:a,note}}
 const said=l=>`<div class="said">${bubble(l)}</div>`;
 const famPart=f=>f.x.filter(x=>G.glue[x.es]?.b>0).length/f.x.length;
 const deckEach=(it,good)=>{if(it.again)return;const s=G.glue[it.glue];if(!s){G.glue[it.glue]=good?{b:1,d:Date.now()+STEP[1]}:{b:0,d:Date.now()+STEP[0]}}else good?rise(s):lapse(s);if(good&&G.glue[it.glue].b==0)G.glue[it.glue]={b:1,d:Date.now()+STEP[1]}};
@@ -652,7 +657,7 @@ const bank=()=>{for(const k in BANK)delete BANK[k];const add=(es,en,gs,why,top)=
 const FRAMEOF={pret:v=>VX[v]?.strong||VX[VX[v]?.like]?.strong?'strong':'stem',pres:()=>'pres',cond:()=>'fut',fut:()=>'fut',ps:()=>'ps',is:()=>'is',plup:()=>'plup',isp:()=>'isp'};
 function cellItem(k){const [v,t]=k.split('|'),L=BANK[k];if(L&&(Math.random()<.75||!FRAMEOF[t]))return {...pick(L),cell:k};const f=FRAMEOF[t]?.(v);return (f&&framed(f,v))||(L&&{...pick(L),cell:k})||{es:'{x}',en:`${DATA.verbs[v]||v}: ${TN[t][1]}`,g:[{v,t,p:G.cells[k]?.p??0}],lead:TN[t][0],cell:k}}
 function wordItem(k){const w=G.words[k],V=VOC.get(k),x=V?.x||w.x,m=V?.m||w.m,note=`<b>${esc(k)}</b>: ${esc(m)}${V?`<p>${esc(V.n)}</p>`:''}`;
- if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:`${star(esc(x),1)}<br><span class="mute">${esc(V.xe)}</span>`,o:[s,...shuffle(DATA.vocab.filter(v=>v.k!=k)).slice(0,3).map(v=>v.x.match(/\*(.+?)\*/)[1])],right:s,note}}
+ if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:star(esc(x),1),tr:V.xe,o:[s,...shuffle(DATA.vocab.filter(v=>v.k!=k)).slice(0,3).map(v=>v.x.match(/\*(.+?)\*/)[1])],right:s,note}}
  return {word:k,html:star(esc(x)),o:[m,...shuffle(DATA.vocab.filter(v=>v.k!=k&&v.m!=m)).slice(0,3).map(v=>v.m)],right:m,note}}
 const dueGlue=()=>Object.keys(G.glue).filter(k=>GL.has(k)&&due(G.glue[k]));
 const dueN=()=>dueCells().length+dueWords().length+dueGlue().length;
@@ -668,8 +673,7 @@ function lies(){enter();const seen=G.lies=G.lies||{},Q=shuffle(DATA.lies).sort((
  const next=()=>{app.querySelector('.bar i').style.width=n/N*100+'%';if(n==N)return result('Contradictions',`${ok} of ${N}`,ok==N?'cases closed. The commander nods.':'cases closed. The commander has kept the files open.','',[['More cases',lies],['Done',goHome]]);
   const c=Q[n],O=shuffle(c.s.map((x,i)=>({es:x[0],en:x[1],i}))),line=(es_,en,cls='')=>`<div class="fact ${cls}" data-s="${esc(es_)}"><p>${es(es_)}</p><button class="en" aria-expanded="false">EN</button><p class="tr" hidden>${esc(en)}</p></div>`;
   $('card').innerHTML=`<h2>${es(c.t)}</h2><div class="file">${c.f.map(f=>line(...f)).join('')}</div><p class="mute">Which statement can't be true?</p>`;$('card').scrollTop=0;
-  $('foot').innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(x.es)}<small hidden>${esc(x.en)}</small></button>`).join('')}</div><button class="en" id="all">EN</button>`;
-  $('all').onclick=()=>{const h=$('foot').querySelector('small').hidden;$('foot').querySelectorAll('small').forEach(x=>x.hidden=!h)};
+  $('foot').innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(x.es)}<small hidden>${esc(x.en)}</small></button>`).join('')}</div>${EN}`;
   $('foot').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i].i==c.a;n++;if(good)ok++;seen[c.t]=good?(seen[c.t]||0)+1:0;worked();save();
    $('foot').innerHTML=`<div class="opts">${O.filter((x,i)=>x.i==c.a||i==b.dataset.i).map(x=>`<div class="opt ${x.i==c.a?'r':'f'}" data-s="${esc(x.es)}">${es(x.es)}<small>${esc(x.en)}</small></div>`).join('')}</div><div class="say ${good?'ok':'no'}" style="margin-top:9px">${esc(c.n)}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=next})};
  next()}
@@ -809,7 +813,7 @@ function market(){enter();const N=3,seen=G.mkt=G.mkt||{},Q=shuffle(DATA.market).
   const main=app.querySelector('.scroll'),foot=$('foot'),down=()=>requestAnimationFrame(()=>main.scrollTo({top:main.scrollHeight,behavior:'instant'})),fill=(s,en)=>s.replace(/\{p\}/g,(m,at)=>en?p+' pesos':at&&!/[.?!] $/.test(s.slice(0,at))?words(p):cap(words(p),1));
   const put=(w,t,te)=>{$('log').insertAdjacentHTML('beforeend',bubble({w,es:fill(t),en:fill(te,1)},{cont:0}));down()};
   $('log').innerHTML=`<h3 class="scene">${es(cap(S.es,1))}</h3>`;
-  const round=()=>{if(r==S.r.length)return pay();const R=S.r[r];put(S.w,R.es,R.en);const O=shuffle(R.o);foot.innerHTML=`<div class="opts">${O.map((o,i)=>`<button class="opt" data-i="${i}">${esc(own(o.es))}<small>${esc(own(o.en))}</small></button>`).join('')}</div>`;down();
+  const round=()=>{if(r==S.r.length)return pay();const R=S.r[r];put(S.w,R.es,R.en);const O=shuffle(R.o);foot.innerHTML=`<div class="opts">${O.map((o,i)=>`<button class="opt" data-i="${i}">${esc(own(o.es))}<small hidden>${esc(own(o.en))}</small></button>`).join('')}</div>${EN}`;down();
    foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const o=O[b.dataset.i],was=p;put('YO',o.es,o.en);p+=o.d;put(S.w,o.re,o.ren);const best_=Math.min(...R.o.map(x=>x.d));r++;if(o.x)r=S.r.length;worked();
     foot.innerHTML=`<div class="say ${o.d<0||o.d==best_&&!o.x?'ok':'no'}">${o.d<0?`<b>${was} → ${p} pesos.</b> `:''}${esc(own(o.n))}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=round;down()})};
   const pay=()=>{const note=[100,200,500,1000,2000].find(x=>x>p),ch=note-p,O=shuffle([...new Set([ch,...shuffle([ch+10,ch-10,ch+100,Math.abs(ch-100),ch+5,ch+50]).filter(x=>x>0&&x!=ch).slice(0,3)])]);
@@ -825,7 +829,7 @@ function fixit(){enter();const N=8,seen=G.fix=G.fix||{},key=x=>x.en,rank=x=>Math
  screen(`${head('Fix the message')}<div class="bar"><i></i></div><main class="card chat" id="card"></main><footer class="foot" id="foot"></footer>`);const card=$('card'),foot=$('foot');
  const next=()=>{app.querySelector('.bar i').style.width=n/N*100+'%';if(n==N){save();return result('Fix the message',`${ok} of ${N}`,ok==N?'Every message went out clean.':'messages right the first time.',missRows(missed),[['More messages',fixit],['Done',goHome]])}
   const it=Q[n],T=it.es.split(/\s+/).map(t=>t.replace(/\{.+\}/,it.bad)).flatMap((t,i)=>[{t,bad:it.es.split(/\s+/)[i].includes('{')}]);
-  card.innerHTML=`<p class="mute">You're about to send this. Is a verb wrong?</p><div class="mine"><div class="bub">${T.map((x,i)=>`<button data-i="${i}">${esc(x.t)}</button>`).join(' ')}</div></div><p class="want">${esc(it.en)}</p>`;
+  card.innerHTML=`<p class="mute">You're about to send this. Is a verb wrong?</p><div class="mine"><div class="bub">${T.map((x,i)=>`<button data-i="${i}">${esc(x.t)}</button>`).join(' ')}</div></div>${enT(it.en,'want')}`;
   foot.innerHTML='<button class="btn" id="send">Nothing wrong, send it</button>';
   const done=(right,html)=>{n++;if(right)ok++;seen[key(it)]=right?(seen[key(it)]||0)+1:0;worked();save();foot.innerHTML=`<div class="say ${right?'ok':'no'}">${html}</div><button class="btn" id="go">Continue</button>`;$('go').focus({preventScroll:true});$('go').onclick=next};
   const fine=right=>{card.querySelectorAll('.bub button').forEach(b=>b.disabled=true);done(right,`<p>${esc(it.n)}</p>`)};
@@ -861,7 +865,7 @@ function weave(W,w,h){/* first word across the middle, every other word has to c
  for(let pass=0;pass<2;pass++)for(const e of W.slice(1)){if(P.length>=11||P.some(p=>p.s==e.s))continue;let best_=null;for(let y=0;y<h;y++)for(let x=0;x<w;x++)for(const d of [0,1]){const c=fits(e.s,x,y,d);if(c&&(!best_||c+Math.random()*.9>best_[3]))best_=[x,y,d,c]}if(best_)put(e,...best_)}
  return P}
 function newCross(){const T=shuffle(DATA.tabu).filter(t=>letters(t.a).length<=9).map(t=>{const c=pick(t.c);return {s:letters(t.a),a:t.a,q:c[0],qe:c[1],m:t.m}}),F=domTiles(14).filter(g=>!/ /.test(g.f)).map(g=>({s:letters(g.f),a:g.f,q:`${g.v}: ${PERS[g.p]}, ${TN[g.t][0]}`,qe:`${(DATA.verbs[g.v]||'').split(/[;(]/)[0].trim()} (${TN[g.t][1]})`,g:{v:g.v,t:g.t,p:g.p}})).filter(x=>x.s.length>2&&x.s.length<10);let best_=[];
- for(let i=0;i<40&&best_.length<11;i++){const A=shuffle(T).slice(0,14),B=shuffle(F).slice(0,8),first=A.find(x=>x.s.length>5)||A[0],P=weave([first,...shuffle([...A.filter(x=>x!=first),...B]).sort((a,b)=>b.s.length-a.s.length)],9,10);if(P.length>best_.length)best_=P}
+ for(let i=0;best_.length<(i<40?11:i<400?8:0);i++){const A=shuffle(T).slice(0,14),B=shuffle(F).slice(0,8),first=A.find(x=>x.s.length>5)||A[0],P=weave([first,...shuffle([...A.filter(x=>x!=first),...B]).sort((a,b)=>b.s.length-a.s.length)],9,10);if(P.length>best_.length)best_=P}
  return {P:best_,fill:{},help:[],shown:{}}}
 function crossword(){enter();const X=G.cross=G.cross||newCross(),P=X.P,cells=new Map(),nums=new Map();P.forEach((p,k)=>[...p.s].forEach((c,i)=>{const key=(p.x+(p.d?0:i))+','+(p.y+(p.d?i:0)),o=cells.get(key)||{c,w:[]};o.w.push(k);cells.set(key,o)}));
  [...new Set(P.map(p=>p.y*100+p.x))].sort((a,b)=>a-b).forEach((v,i)=>nums.set(v%100+','+(v/100|0),i+1));const xs=[...cells.keys()].map(k=>k.split(',').map(Number)),x0=Math.min(...xs.map(a=>a[0])),y0=Math.min(...xs.map(a=>a[1])),w=Math.max(...xs.map(a=>a[0]))-x0+1,h=Math.max(...xs.map(a=>a[1]))-y0+1;
@@ -916,9 +920,9 @@ function race(){enter();let lane=1,score=0,combo=0,lives=3,n=0,y=0,gate=null,roa
  const field=$('field'),foot=$('foot'),van=$('van'),hud=()=>{$('score').textContent=score+' km';$('combo').textContent=combo>1?combo+' in a row':'';$('lives').innerHTML=hearts(lives)};
  const steer=l=>{lane=Math.max(0,Math.min(2,l));van.style.left=`${7+(lane*2+1)/6*86}%`};
  const next=()=>{let it,k=0;do it=framed(weigh(DS));while((!it||used.slice(-12).includes(it.g[0].v+it.g[0].t))&&k++<60);const g=it.g[0],A=answers(g),right=A[0];used.push(g.v+g.t);
-  const o=new Set(),reg=asRegular(g.v,g.t,g.p)[0],add=f=>{if(f&&!A.includes(f))o.add(f)};if(reg?.length>2&&Math.random()<.6)add(reg);for(const f of shuffle([...[0,1,2,3,4].filter(p=>p!=g.p).map(p=>form(g.v,g.t,p).split('|')[0]),...['pres','pret','imp','ps','is','cond'].filter(t=>t!=g.t).map(t=>form(g.v,t,g.p).split('|')[0])]))if(o.size<2)add(f);
+  const o=new Set(),reg=asRegular(g.v,g.t,g.p)[0],add=f=>{if(f&&!A.includes(f))o.add(f)};if(reg?.length>2&&flat(reg)!=flat(right)&&Math.random()<.6)add(reg);for(const f of shuffle([...[0,1,2,3,4].filter(p=>p!=g.p).map(p=>form(g.v,g.t,p).split('|')[0]),...['pres','pret','imp','ps','is','cond'].filter(t=>t!=g.t).map(t=>form(g.v,t,g.p).split('|')[0])]))if(o.size<2)add(f);
   const O=shuffle([right,...o]),el=document.createElement('div');el.className='gate';el.innerHTML=O.map(f=>`<span data-r="${f==right?1:0}">${f}</span>`).join('');field.append(el);y=-70;gate={g,O,right,el,it};
-  $('ask').innerHTML=`<b>${g.v}</b><em>${esc((DATA.verbs[g.v]||'').split(/[;(]/)[0])}</em><span>${PERS[g.p].replace(' / usted','')} · ${TN[g.t][0].replace(/^(presente|imperfecto|pluscuamperfecto|perfecto) de subjuntivo$/,'subjuntivo, $1')}</span>`};
+  $('ask').innerHTML=`<b>${g.v}</b>${EN}<em class="tr" hidden>${esc((DATA.verbs[g.v]||'').split(/[;(]/)[0])}</em><span>${PERS[g.p].split(' / usted')[0]} · ${TN[g.t][0].replace(/^(presente|imperfecto|pluscuamperfecto|perfecto) de subjuntivo$/,'subjuntivo, $1')}</span>`};
  const step=dt=>{const H=field.clientHeight,secs=Math.max(2.800,6.500-n*.13),v=(H-60)/secs;road=(road+v*1.6*dt)%80;field.style.setProperty('--y',road+'px');y+=v*dt;gate.el.style.transform=`translateY(${y}px)`;if(y>H-150)pass()};
  const pass=()=>{const G_=gate,f=G_.O[lane],ok=f==G_.right;grade(G_.g,ok,ok?'':readAs(G_.g.v,f).some(r=>r[0]!=G_.g.t)?'tense':'form');n++;if(ok){combo++;score+=5+Math.min(10,combo);hud();const el=G_.el;el.children[lane].classList.add('r');setTimeout(()=>el.remove(),260);return next()}
   lives--;combo=0;missed.push({g:[G_.g],en:G_.it.en});hud();L.pause();stopd=true;van.classList.add('bump');G_.el.children[lane].classList.add('f');G_.el.children[G_.O.indexOf(G_.right)].classList.add('r');

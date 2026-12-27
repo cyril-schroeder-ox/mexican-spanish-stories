@@ -66,7 +66,7 @@ function market(){enter();const N=3,seen=G.mkt=G.mkt||{},Q=shuffle(DATA.market).
   const main=app.querySelector('.scroll'),foot=$('foot'),down=()=>requestAnimationFrame(()=>main.scrollTo({top:main.scrollHeight,behavior:'instant'})),fill=(s,en)=>s.replace(/\{p\}/g,(m,at)=>en?p+' pesos':at&&!/[.?!] $/.test(s.slice(0,at))?words(p):cap(words(p),1));
   const put=(w,t,te)=>{$('log').insertAdjacentHTML('beforeend',bubble({w,es:fill(t),en:fill(te,1)},{cont:0}));down()};
   $('log').innerHTML=`<h3 class="scene">${es(cap(S.es,1))}</h3>`;
-  const round=()=>{if(r==S.r.length)return pay();const R=S.r[r];put(S.w,R.es,R.en);const O=shuffle(R.o);foot.innerHTML=`<div class="opts">${O.map((o,i)=>`<button class="opt" data-i="${i}">${esc(own(o.es))}<small>${esc(own(o.en))}</small></button>`).join('')}</div>`;down();
+  const round=()=>{if(r==S.r.length)return pay();const R=S.r[r];put(S.w,R.es,R.en);const O=shuffle(R.o);foot.innerHTML=`<div class="opts">${O.map((o,i)=>`<button class="opt" data-i="${i}">${esc(own(o.es))}<small hidden>${esc(own(o.en))}</small></button>`).join('')}</div>${EN}`;down();
    foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const o=O[b.dataset.i],was=p;put('YO',o.es,o.en);p+=o.d;put(S.w,o.re,o.ren);const best_=Math.min(...R.o.map(x=>x.d));r++;if(o.x)r=S.r.length;worked();
     foot.innerHTML=`<div class="say ${o.d<0||o.d==best_&&!o.x?'ok':'no'}">${o.d<0?`<b>${was} → ${p} pesos.</b> `:''}${esc(own(o.n))}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=round;down()})};
   const pay=()=>{const note=[100,200,500,1000,2000].find(x=>x>p),ch=note-p,O=shuffle([...new Set([ch,...shuffle([ch+10,ch-10,ch+100,Math.abs(ch-100),ch+5,ch+50]).filter(x=>x>0&&x!=ch).slice(0,3)])]);

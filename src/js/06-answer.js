@@ -23,6 +23,7 @@ const say=(j,raw,g)=>{const q=`<b>${esc(tidy(raw))}</b>`,tn=t=>`${TN[t][0]} (“
  other:()=>`${q} is a form of ${g.vs}. Ser says what something is; estar says where or how it is.`,
  pron:()=>g.t=='cmd'?`Good command. Now add the pronouns to the end: ${g.cl}.`:`Right form. Now put in the pronouns: ${g.cl}.`,
  verb:()=>`${q} comes from ${j.v}. You need ${g.v}.`,
+ tilde:()=>`Only the accent is off: <b>${best(g)}</b>, not ${q}.`,
  form:()=>`${q} isn't a form of ${g.v}. Check the stem and the ending.`}[j.r]()};
 /* Where the choice between two verbs is the question, both are shown. */
 const vname=g=>g.vs?[g.v,g.vs].sort().join(' / '):g.v+(g.cl?' + '+g.cl:'');
@@ -32,7 +33,7 @@ const cap=(s,at)=>at?s[0].toUpperCase()+s.slice(1):s;
 const starts=(line,i)=>{const b=own(line).split(/\{[^}]+\}/).slice(0,i+1).join('x');return /(^|[.?!…]\s+)[«"¡¿]*$/.test(b)||/[¡¿]$/.test(b)&&!/[,;:]\s*[¡¿]$/.test(b)};
 const LET='áéíóúñü';
 /* The answer box: the sentence with its gap, what it should mean, the verb, and the field. */
-const line=(it,i,done)=>`<p class="sent" data-s="">${es(it.es,k=>k<i?`<b>${cap(done[k],starts(it.es,k))}</b>`:k==i?`<span class="gap" id="live">&nbsp;</span>`:`<span class="gap later">&nbsp;</span>`)}</p><p class="want">${esc(it.en)}</p>`;
+const line=(it,i,done)=>`<p class="sent" data-s="">${es(it.es,k=>k<i?`<b>${cap(done[k],starts(it.es,k))}</b>`:k==i?`<span class="gap" id="live">&nbsp;</span>`:`<span class="gap later">&nbsp;</span>`)}</p>${/[a-z]{2}/i.test(it.es.replace(/\{[^}]+\}/g,''))?enT(it.en,'want'):`<p class="want">${esc(it.en)}</p>`}`;
 const box=(it,i,done,o={})=>{const g=it.g[i];return `${o.note||''}${o.split?'':line(it,i,done)}<div class="verb"><span class="chip">${vname(g)}</span><span class="mute">${who(g)}</span>${o.hint===false?'':'<button id="hint">Hint</button>'}</div>
  <form class="type" id="form"><input id="ans" lang="es" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="${vname(g)}, ${who(g)}"><button aria-label="Send">${ico('send')}</button></form>
  <div class="keys">${[...LET].map(c=>`<button type="button" data-l="${c}">${c}</button>`).join('')}</div>`};

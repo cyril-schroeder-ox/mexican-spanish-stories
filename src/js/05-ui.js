@@ -4,6 +4,9 @@ let leaveScreen=null;
 const screen=(html,onLeave)=>{leaveScreen?.();leaveScreen=onLeave||null;app.innerHTML=html;return app};
 const head=(t,extra='')=>`<header class="top"><button class="ic" data-home aria-label="Back">${ico('back')}</button><h2>${t}</h2>${extra}</header>`;
 let toastT;const toast=t=>{$('toast').textContent=t;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),2200)};
+/* English is there for the asking, never before: a button that shows what follows it, or the small print of the answers before it. */
+const EN='<button class="en" aria-expanded="false">EN</button>',enT=(s,cls='')=>`${EN}<p class="tr ${cls}" hidden>${esc(own(s))}</p>`;
+document.addEventListener('pointerdown',e=>{if(e.target.closest?.('.en')&&document.activeElement?.id=='ans')e.preventDefault()});
 /* «o|a»: the player's own endings. */
 const own=s=>s.replace(/«([^«»|]*)\|([^«»]*)»/g,(m,o,a)=>G.g=='a'?a:o);
 const VOC=new Map(DATA.vocab.map(v=>[v.k,v]));
@@ -31,7 +34,8 @@ function wordSheet(w,key,sent){const L=key?null:lookup(w),V=key?VOC.get(key):voc
  sheet(`<div><h2>${esc(key?w:w.toLowerCase())}</h2>${main!=w.toLowerCase()?`<p class="mute">${esc(main)}</p>`:''}<p class="mean">${esc(mean)}</p></div>${what?`<div>${what}</div>`:''}${V?`<div><p>${star(V.x)}</p><p class="mute">${esc(V.xe)}</p></div><p>${esc(V.n)}</p>`:''}${v0?`<details><summary class="mute">Forms of ${v0.v}</summary><div id="vt">${verbTable(v0.v,TABS.includes(v0.t)?v0.t:'pres',v0.p)}</div></details>`:''}<button class="btn" id="keep" ${saved?'disabled style="opacity:.55"':''}>${saved?'In your revision':'Add to revision'}</button>${closeBtn}`);
  if(!saved)$('keep').onclick=()=>{learnWord(main,V?{}:{m:mean,x:sent?sent.replace(w,`*${w}*`):`*${w}*`});$('keep').textContent='In your revision';$('keep').disabled=true;$('keep').style.opacity=.55}}
 document.addEventListener('click',e=>{const w=e.target.closest('w');if(w){e.preventDefault();const box=w.closest('[data-s]');wordSheet(w.textContent,w.dataset.k,box?.dataset.s);return}
- const en=e.target.closest('.en');if(en){const t=en.nextElementSibling;t.hidden=!t.hidden;en.setAttribute('aria-expanded',!t.hidden);if(!t.hidden)t.scrollIntoView({block:'nearest'});return}
+ const en=e.target.closest('.en');if(en){const O=en.previousElementSibling;if(O?.matches('.opts')){const on=en.getAttribute('aria-expanded')!='true';O.querySelectorAll('small').forEach(x=>x.hidden=!on);en.setAttribute('aria-expanded',on);return}
+  const t=en.nextElementSibling;t.hidden=!t.hidden;en.setAttribute('aria-expanded',!t.hidden);if(!t.hidden)t.scrollIntoView({block:'nearest'});return}
  if(e.target.closest('[data-home]'))history.back()});
 /* Android's back button closes the sheet, then the screen. */
 let deep=false;const enter=()=>{if(!deep){deep=true;history.pushState({in:1},'')}};

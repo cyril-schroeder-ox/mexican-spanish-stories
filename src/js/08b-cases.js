@@ -4,8 +4,7 @@ function lies(){enter();const seen=G.lies=G.lies||{},Q=shuffle(DATA.lies).sort((
  const next=()=>{app.querySelector('.bar i').style.width=n/N*100+'%';if(n==N)return result('Contradictions',`${ok} of ${N}`,ok==N?'cases closed. The commander nods.':'cases closed. The commander has kept the files open.','',[['More cases',lies],['Done',goHome]]);
   const c=Q[n],O=shuffle(c.s.map((x,i)=>({es:x[0],en:x[1],i}))),line=(es_,en,cls='')=>`<div class="fact ${cls}" data-s="${esc(es_)}"><p>${es(es_)}</p><button class="en" aria-expanded="false">EN</button><p class="tr" hidden>${esc(en)}</p></div>`;
   $('card').innerHTML=`<h2>${es(c.t)}</h2><div class="file">${c.f.map(f=>line(...f)).join('')}</div><p class="mute">Which statement can't be true?</p>`;$('card').scrollTop=0;
-  $('foot').innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(x.es)}<small hidden>${esc(x.en)}</small></button>`).join('')}</div><button class="en" id="all">EN</button>`;
-  $('all').onclick=()=>{const h=$('foot').querySelector('small').hidden;$('foot').querySelectorAll('small').forEach(x=>x.hidden=!h)};
+  $('foot').innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(x.es)}<small hidden>${esc(x.en)}</small></button>`).join('')}</div>${EN}`;
   $('foot').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i].i==c.a;n++;if(good)ok++;seen[c.t]=good?(seen[c.t]||0)+1:0;worked();save();
    $('foot').innerHTML=`<div class="opts">${O.filter((x,i)=>x.i==c.a||i==b.dataset.i).map(x=>`<div class="opt ${x.i==c.a?'r':'f'}" data-s="${esc(x.es)}">${es(x.es)}<small>${esc(x.en)}</small></div>`).join('')}</div><div class="say ${good?'ok':'no'}" style="margin-top:9px">${esc(c.n)}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=next})};
  next()}
