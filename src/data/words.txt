@@ -1748,3 +1748,10 @@ ratito|a little while
 ama|che ama: my dear (Paraguay)
 colectivo|city bus (Argentina, Paraguay)
 sentate|vos command of sentarse: sit down
+encargo|errand, order; le encargo: could you get me
+verdura|vegetables; at a taco stand, onion and coriander
+suadero|suadero, tender beef brisket
+bistec|steak, thin-cut beef
+chorizo|chorizo, spicy sausage
+piña|pineapple
+horchata|horchata, rice and cinnamon water
