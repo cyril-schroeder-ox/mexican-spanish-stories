@@ -34,11 +34,12 @@ export function load(){
  const guide=[];for(const l of rd('guide.txt')){const m=l.match(/^(\w+) \| (.+)$/);if(m)guide.push({id:m[1],t:m[2],p:[],x:[]});else if(l.startsWith('* '))guide.at(-1).x.push(two(l.slice(2),'guide.txt',0));else guide.at(-1).p.push(l)}
  /* Decks of families. An item is a sentence with a gap (*answer* || en | three others | note), a question
     (? Spanish or ?? English prompt || en | right | wrong; wrong | note), a word from the other country (ES: or MX: sentence with *word* || en | right | three others | note)
+    LO: is the same from the country of the chapter, and LO!uy: may be asked on the map, where Uruguay counts too,
     or a sentence to say the Mexican way (> from Spain || en | with {gaps} | note). */
  const deck=file=>{const D=[],f=file+'.txt';rd(f).forEach((l,n)=>{if(!l.trim())return;if(l.startsWith('@ ')){const [id,t,en]=l.slice(2).split(' | ');D.push({id:file+'-'+id,t,en,p:[],x:[]});return}const F=D.at(-1),c=l.split(' | ').map(x=>x.trim()),list=s=>s.split(/[;,]/).map(x=>x.trim());
   if(/^\?\??\s/.test(l)){const [es,en]=two(c[0].replace(/^\?+ /,''),f,n);if(c.length!=4)die(f,n,'question needs four parts');F.x.push({k:l[1]=='?'?'Q':'?',es,en,a:c[1],o:c[2].split(';').map(x=>x.trim()),n:c[3]});return}
   if(l.startsWith('> ')){const [es,en]=two(c[0].slice(2),f,n);if(c.length!=3)die(f,n,'needs three parts');const g=gaps(c[1],f,n);if(!g.length)die(f,n,'no gap');F.x.push({k:'>',es,en,to:c[1],g,n:c[2]});return}
-  let m;if(m=l.match(/^(ES|MX): /)){const [es,en]=two(c[0].slice(4),f,n);if(c.length!=4||!/\*.+\*/.test(es)||list(c[2]).length!=3)die(f,n,'needs *word*, answer, three others, note');F.x.push({k:m[1],es,en,a:c[1],o:list(c[2]),n:c[3]});return}
+  let m;if(m=l.match(/^(ES|MX|LO)(?:!([\w,]*))?: /)){const [es,en]=two(c[0].slice(m[0].length),f,n);if(c.length!=4||!/\*.+\*/.test(es)||list(c[2]).length!=3)die(f,n,'needs *word*, answer, three others, note');F.x.push({k:m[1],es,en,a:c[1],o:list(c[2]),n:c[3],...(m[2]!=null?{at:m[2]?m[2].split(','):[]}:{})});return}
   /* a situation: # setting in English [|| WHO: es || en]; then + the good answer and - the others, each: es || en | WHO: es || en | note */
   const says=s=>{const m=s.match(/^([A-ZÁÉÍÓÚÑÜ]+): (.+)$/);if(!m)die(f,n,'needs WHO: Spanish || English');return [m[1],...two(m[2],f,n)]};
   if(l.startsWith('# ')){const [q,...r]=l.slice(2).split(' || ');F.x.push({k:'#',es:q,q,o:[],...(r.length?{say:says(r.join(' || '))}:{})});return}
@@ -47,7 +48,7 @@ export function load(){
   if(l.startsWith('~ ')){const [es,en]=two(c[1],f,n),g=gaps(es,f,n);if(!g.length||c.length!=3)die(f,n,'needs setting, sentence with a gap, note');F.x.push({q:c[0].slice(2),es,en,g,n:c[2]});return}
   if(!l.includes(' || ')){F.p.push(l);return}
   const [es,en]=two(c[0],f,n),s=es.match(/\*(.+?)\*/),o=list(c[1]);if(!s||o.length!=3||o.includes(s[1])||c.length!=3)die(f,n,'needs *answer* and three others');F.x.push({es,en,o,n:c[2]})});for(const F of D)for(const x of F.x)if(x.k=='#'&&(!x.a||x.o.length!=3))throw Error(`${f}: three answers, one of them good: ${x.q}`);return D};
- const decks=Object.fromEntries(['glue','spain','pairs','signs','trato','albur','refran','modales'].map(f=>[f,deck(f)]));
+ const decks=Object.fromEntries(['glue','spain','pairs','signs','trato','albur','refran','modales','mundo'].map(f=>[f,deck(f)]));
  const lies=[];rd('lies.txt').forEach((l,n)=>{if(!l.trim())return;if(l.startsWith('@ ')){const [t,en]=two(l.slice(2),'lies.txt',n);lies.push({t,en,f:[],s:[]});return}const L=lies.at(-1);if(l.startsWith('= ')){L.n=l.slice(2);return}
   const x=two(l.replace(/^[-!] /,''),'lies.txt',n);if(/^[-!] /.test(l)){if(l[0]=='!')L.a=L.s.length;L.s.push(x)}else L.f.push(x)});for(const L of lies)if(L.a==null||!L.n||L.s.length!=4)throw Error('lies.txt: '+L.t+' needs four statements, one false, and a note');
  const parts=(f,k,mk)=>rd(f).map((l,n)=>{const c=l.split(' | ').map(x=>x.trim());if(c.length!=k)die(f,n,'needs '+k+' parts');return mk(c,n)});
@@ -68,6 +69,7 @@ export function load(){
  const streets={};rd('streets.txt').forEach((l,n)=>{const [k,...r]=l.split(' | ');if(r.length!=3)die('streets.txt',n,'four parts');(streets[k]??=[]).push(r)});
  const G=new Set(guide.map(g=>g.id));for(const e of [...eps,...gossip])for(const k of [e.sk,...e.L.flatMap(l=>(l.g||[]).map(g=>g.sk))])if(k&&!G.has(k))throw Error(`${e.id}: no guide page for ${k}`);
  for(const e of eps)if(!e.next)throw Error(e.id+': needs a last line that starts with >');
- return {eps,gossip,whatif,said,react,phrases,check,guide,decks,lies,streets,loteria,market,fix,tabu,triggers,vocab,verbs,words}}
+ const map=Object.fromEntries(rd('map.txt').map(l=>[l.slice(0,l.indexOf(' ')),l.slice(l.indexOf(' ')+1)]));
+ return {map,eps,gossip,whatif,said,react,phrases,check,guide,decks,lies,streets,loteria,market,fix,tabu,triggers,vocab,verbs,words}}
 /* All Spanish text a player can tap. */
 export function texts(D){return [...[...D.eps,...D.gossip].flatMap(e=>[e.es,...(e.next||[]).map(x=>x[0]),...e.L.flatMap(l=>[l.es,...(l.o||[]).map(o=>o.es),...Object.values(l.re||{}).map(r=>r.es)])]),...[...D.whatif,...D.said].flatMap(w=>[w.fact,w.es]),...Object.values(D.react).flat().map(x=>x[0].replace('X','')),'una cuadra dos cuadras tres cuadras cuatro cinco',...Object.entries(D.streets).flatMap(([k,L])=>L.flatMap(r=>(k=='place'?[r[0]]:r.slice(0,2)).map(x=>x.replace(/\{.\}/,'')))),...D.lies.flatMap(l=>[l.t,...l.f.map(x=>x[0]),...l.s.map(x=>x[0])]),...D.check.map(c=>c.es),...D.loteria.flatMap(c=>[c.es,c.q]),...D.market.flatMap(m=>[m.es,...m.r.flatMap(r=>[r.es,...r.o.flatMap(o=>[o.es,o.re])])]).map(x=>x.replace(/\{p\}/g,'')),...D.fix.flatMap(f=>[f.es,f.bad&&!f.g?f.bad:'']),...D.tabu.flatMap(t=>[t.a,...t.c.map(c=>c[0])]),...D.triggers.map(t=>t.es),...D.vocab.map(v=>v.x.replace(/\*/g,'')),...Object.values(D.decks).flat().flatMap(g=>g.x.filter(x=>x.k!='Q').flatMap(x=>x.k=='#'?[x.say?.[1]||'',...x.o.flatMap(o=>[o.es,o.re[1]])]:[x.es.replace(/\*/g,''),...(x.to?[x.to]:[]),...(x.k||x.g?[]:x.o)])),...D.phrases.flatMap(p=>p.o),...D.guide.flatMap(g=>g.x.map(x=>x[0]))]}
