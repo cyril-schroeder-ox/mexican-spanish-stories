@@ -1,0 +1,79 @@
+@@ f5 | Hubieras avisado | Reproches: hubieras, debiste, podrías haber | hubieras
+= Un café, domingo, 1:30 de la tarde
+NAR: Sofi mueve su café. No tiene azúcar. Lleva cinco minutos moviéndolo. || Sofi is stirring her coffee. There is no sugar in it. She has been stirring it for five minutes.
+SOFI: Nada. No tengo nada. || Nothing. Nothing's wrong.
+NAR: Conoces esa palabra. En español tiene once significados. Este es el peor. || You know that word. In Spanish it has eleven meanings. This is the worst one.
+YO: Sofi, ¿qué {hacer.pret.0}? || Sofi, what did I do?
+ !pres SOFI: ¿Qué «haces»? Eso me pregunto yo. || What "do you do"? That's what I'd like to know.
+ !imp SOFI: ¿Qué «hacías»? Viendo el celular, eso hacías. || What "were you doing"? Looking at your phone, that's what.
+ why: One action, finished, and she isn't forgetting it: ¿qué hice? The strong pretérito of hacer: hice, hizo.
+SOFI: Me enteré por mi hermano de que te ofrecieron trabajo en Monterrey. ¡Por Rulo! || I found out from my brother that you've been offered a job in Monterrey. From Rulo!
+YO: Iba a decirte. || I was going to tell you.
+SOFI: Me hubieras dicho el lunes. || You should have told me on Monday.
+YO: No quería que te preocuparas. || I didn't want you to worry.
+SOFI: Pues hubieras pensado en eso antes de contárselo a Rulo. || Well, you should have thought of that before telling Rulo.
+YO: Tienes razón. {deber.pret.0.hubieras} decírtelo primero. || You're right. I should have told you first.
+ !pres SOFI: ¿«Debo» decírtelo? Ya para qué. Ya me lo dijeron. || You "must" tell me? What for. I've already been told.
+ !cond SOFI: «Debería»… No. Eso es para lo que todavía se puede hacer. || "I ought to"… No. That's for what can still be done.
+ !imp SOFI: «Debía»… Sí, debías. Y no lo hiciste. || "I was supposed to"… Yes, you were. And you didn't.
+ why: Debí + infinitive: I should have, and I didn't. Debería is for what can still be put right.
+SOFI: ¿Y vas a aceptar? || And are you going to accept?
+
+? No tienes la respuesta.
+- No sé. Quería pensarlo contigo. || I don't know. I wanted to think it over with you. => juntos
+- Es una buena oportunidad. || It's a good opportunity. => trabajo
+
+@juntos SOFI: … Eso. Eso era lo único que tenías que decir. El lunes. || … That. That was all you had to say. On Monday.
+@trabajo SOFI: Ajá. Para ti. || Right. For you.
+NAR: Le habla su mamá. Que ya está la comida. Que si van. Que hay mole. || Her mum rings. Lunch is ready. Are you coming. There's mole.
+SOFI: Vamos. Y cara de que no pasa nada. || Let's go. And act as if nothing's wrong.
+
+= Satélite, 4:00
+GRACIELA: ¿Por qué traen esa cara? || Why the long faces?
+SOFI: ¿Cuál cara? || What faces?
+NAR: Doña Graciela te sirve doble. En esta familia, la preocupación se mide en arroz. || Doña Graciela gives you a double helping. In this family, worry is measured in rice.
+EMI: ¿Se pelearon? || Did you have a fight?
+RULO: Emi, come. || Emi, eat.
+SOFI: Rulo, tú mejor ni hables. || Rulo, you'd better not say anything.
+RULO: ¡Yo pensé que ya sabías! || I thought you knew!
+YO: Rulo, te {pedir.pret.0} que no dijeras nada. || Rulo, I asked you not to say anything.
+ !imp RULO: ¿Me lo «pedías»? ¿Con los ojos? || You "were asking" me? With your eyes?
+ !plup RULO: ¿Me lo «habías pedido»? Fue el martes. Ese día no oigo. || You "had asked"? That was Tuesday. I don't hear on Tuesdays.
+ why: You asked once: pedí. After it, no dijeras, because the asking is in the past.
+RULO: Me lo hubieras puesto por escrito. || You should have put it in writing.
+MECHE: ¿Quién se va a Monterrey? || Who's going to Monterrey?
+NAR: Todos los tenedores se detienen. || Every fork stops.
+YO: Nadie, doña Meche. Todavía no {decidir.pres.0} nada. || Nobody, Doña Meche. I haven't decided anything yet.
+ !pret MECHE: ¿Que «no decidí»? Todavía estás a tiempo, entonces. || "I didn't decide"? There's still time, then.
+ !fut MECHE: ¿Que no «decidirás»? Tampoco exageres. || You "won't decide"? Don't exaggerate either.
+ why: Todavía no + present is the Mexican way for something that hasn't happened yet. Todavía no he decidido is right as well, and more careful.
+MECHE: En Monterrey hace mucho calor. Y la carne es muy buena. No sé qué decirte. || Monterrey is very hot. And the meat is very good. I don't know what to tell you.
+
+= El patio, solos
+NAR: Don Arturo saca el dominó. Reparte siete fichas para cada uno. No ha dicho una palabra. || Don Arturo gets out the dominoes. He deals seven tiles each. He hasn't said a word.
+NAR: Pone la mula de seises. || He plays the double six.
+ARTURO: Yo también me fui. A Chicago, en el ochenta y ocho. || I left too. For Chicago, in eighty-eight.
+YO: No {saber.imp.0}. || I didn't know.
+ !pret ARTURO: ¿No «supiste»? Nadie supo. No lo conté. || You "didn't find out"? Nobody did. I didn't tell anyone.
+ !pres ARTURO: Ahora ya sabes. || Now you know.
+ why: A state of not knowing until this moment: no sabía. No supe would be "I never found out".
+ARTURO: Le dije a Graciela en el aeropuerto. Pensé que así era más fácil. || I told Graciela at the airport. I thought it was easier that way.
+YO: ¿Y qué le dijo ella? || And what did she say?
+ARTURO: «Hubieras avisado, para hacerte unas tortas.» || "You should have let me know, I'd have made you some sandwiches."
+NAR: Pone otra ficha. || He plays another tile.
+ARTURO: Me hizo las tortas. No me habló en un año. || She made the sandwiches. She didn't speak to me for a year.
+YO: ¿Se {arrepentir.pret.2.usted} usted de haberse ido? || Did you regret leaving?
+ !tu ARTURO: ¿De tú? … Hoy, porque es hoy. || Tú? … Today, because it's today.
+ !imp ARTURO: Me arrepentía cada noche. Pero esa no es la pregunta. || I regretted it every night. But that isn't the question.
+ why: Arrepentirse de, with e to i in the third person: se arrepintió. The question looks at the whole thing from the end, so pretérito.
+ARTURO: De irme, no. De cómo lo dije, sí. || Leaving, no. The way I said it, yes.
+NAR: Te mira por primera vez desde junio. Tiene los ojos de Sofi. || He looks at you for the first time since June. He has Sofi's eyes.
+ARTURO: Si te vas, avisa con tiempo. Si te quedas, avisa también. A ella. No a mí. No a Rulo. || If you go, say so in good time. If you stay, say so as well. To her. Not to me. Not to Rulo.
+YO: Si usted {tener.is.2.usted} mi edad, ¿qué haría? || If you were my age, what would you do?
+ !tu ARTURO: Si «tuvieras»… No tengo tu edad, y tampoco soy tu cuate. || "If you had"… I'm not your age, and I'm not your mate either.
+ !cond ARTURO: «Si tendría». Mi hija da clases de español. Que no te oiga. || "Si tendría". My daughter teaches Spanish. Don't let her hear you.
+ !pres ARTURO: ¿Si «tengo» tu edad? Mírame bien. || If I "am" your age? Take a good look at me.
+ why: Imagined, so past subjunctive after si: si tuviera, haría. From tuvieron.
+ARTURO: Yo no sé. Pero hablaría. Yo, que no hablo. || I don't know. But I'd talk. Me, who doesn't talk.
+NAR: Pone la última ficha. Te ganó otra vez. Casi sonríe. || He plays the last tile. He has beaten you again. He almost smiles.
+> El sábado, toda la familia va a Valle de Bravo. Tienes hasta entonces. || On Saturday the whole family is going to Valle de Bravo. You have until then.

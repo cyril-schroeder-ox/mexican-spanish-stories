@@ -1,0 +1,52 @@
+@ who | Tú or usted? | Who gets which
+In Mexico usted is alive and well. Use it with your partner's parents, older people you don't know, officials, doctors and anyone called don or doña.
+Tú is for friends, people of your age, children, and most colleagues. With young waiters and shop staff both are heard.
+When in doubt start with usted. The other person can offer: háblame de tú, or tutéame. Offering is the privilege of the older one.
+Usted takes the él form of the verb, and se, su, le and lo. In many Mexican families children still say usted to their grandparents.
+?? Your partner's mother opens the door. You have never met. || First words. | ¿Cómo está, señora? | ¿Cómo estás, señora?; ¿Qué onda, señora?; ¿Cómo están, señora? | Usted with the parents until they offer something else.
+?? Your partner's cousin, about your age, offers you a beer. || At the family lunch. | Gracias. ¿Tú no tomas? | Gracias. ¿Usted no toma?; Gracias. ¿Usted gusta?; Gracias, joven. | Same generation: tú from the first minute. Usted would sound like a slight.
+?? A seven-year-old asks you something. You ask his name. || He is staring at you. | ¿Cómo te llamas? | ¿Cómo se llama usted?; ¿Cuál es su nombre?; ¿Mande usted? | Tú to children, always.
+?? A policeman stops you. || Keep it polite. | Buenas tardes, oficial. ¿Hice algo mal? Dígame. | Buenas tardes. ¿Hice algo mal? Dime.; ¿Qué quieres?; ¿Qué onda, jefe? | Usted with officials. Dígame, not dime.
+?? Your partner's father says: háblame de tú. || A great honour. | Gracias, Arturo. ¿Quieres otra cerveza? | Gracias, don Arturo. ¿Quiere otra cerveza?; Gracias, señor. ¿Usted gusta?; No, cómo cree. | Accept the offer and use it at once. Going back to usted turns it down.
+?? You speak to your friend's grandmother, ninety years old. || She likes you. | ¿Le ayudo con la bolsa? | ¿Te ayudo con la bolsa?; ¿La ayudas con la bolsa?; ¿Te ayuda con la bolsa? | Le and not te: usted. Mexico says le ayudo; lo and la are heard as well.
+?? You sell something online. The buyer writes: ¿sigue disponible? || You don't know them. | Sí, ¿cuándo pasa por ella? | Sí, ¿cuándo pasas por ella, mi vida?; Sí, ¿cuándo paso por ella?; Sí, ¿cuándo pasan por ellos? | Buyers and sellers who don't know each other mostly start with usted.
+?? Two of your friends arrive. You ask if they are hungry. || Both at once. | ¿Tienen hambre? | ¿Tenéis hambre?; ¿Tienes hambre?; ¿Tiene hambre? | In the plural the question disappears: ustedes for everybody.
+@ turn | From tú to usted | The same sentence for your mother-in-law
+Only the person changes: the verb takes the él form, te becomes se, le or lo, and tu becomes su.
+Commands take the subjunctive form: pasa becomes pase, dime becomes dígame.
+> ¿Quieres un café? || Would you like a coffee? | ¿{querer.pres.2} un café? | Quieres, quiere. The stem change stays.
+> ¿Cómo te sientes? || How are you feeling? | ¿Cómo se {sentir.pres.2}? | Te becomes se, sientes becomes siente.
+> Siéntate, por favor. || Sit down, please. | {sentar.cmd.2=siéntese:se}, por favor. | Se goes on the end of the command, and the accent keeps the stress in place.
+> Dime dónde lo pongo. || Tell me where to put it. | {decir.cmd.2=dígame:me} dónde lo pongo. | Di is irregular for tú; usted takes the subjunctive: diga + me.
+> No te preocupes. || Don't worry. | No se {preocupar.ps.2.cmd}. | A command with no is the subjunctive for tú and usted alike.
+> ¿Ya comiste? || Have you eaten? | ¿Ya {comer.pret.2}? | Ya with the pretérito. Comiste, comió.
+> Pasa, estás en tu casa. || Come in, make yourself at home. | {pasar.cmd.2}, está en su casa. | The phrase every Mexican host says. Tu becomes su.
+> Si puedes, llámame. || If you can, call me. | Si puede, {llamar.cmd.2=llámeme:me}. | Llama + me becomes llame + me, with an accent.
+> ¿Me prestas tu pluma? || Can I borrow your pen? | ¿Me {prestar.pres.2} su pluma? | Tu pluma becomes su pluma.
+> Ten cuidado con el perro. || Mind the dog. | {tener.cmd.2} cuidado con el perro. | Ten, tenga. The g comes from tengo.
+> ¿Te acuerdas de mí? || Do you remember me? | ¿Se {acordar.pres.2} de mí? | Acordarse de: te acuerdas, se acuerda.
+> Ve por allá. || Go that way. | {ir.cmd.2=vaya} por allá. | Ve can be ir or ver. Vaya is only ir.
+@ soft | Asking nicely | How to make a request smaller
+Mexican requests come wrapped. The past makes them softer: quería pedirle, quisiera. So do little words: tantito, un favorcito, si no es mucha molestia.
+¿Me regala…? and ¿me podría regalar…? don't ask for a present. They mean "could you give me".
+¿No me + verb? is the everyday form: ¿no me pasas la sal?
+?? You want the bill, politely. || In a restaurant. | ¿Me regala la cuenta, por favor? | Deme la cuenta.; ¿Me vende la cuenta?; Quiero la cuenta ya. | Regalar for dar in requests is very Mexican. Nobody expects to eat for free.
+?? You need to get past someone in the metro. || It's full. | Con permiso. | Perdón, muévase.; Provecho.; Salud. | Con permiso before you pass, perdón after you have stepped on somebody.
+?? You want to ask your mother-in-law for a favour. || A soft beginning. | Quería pedirle un favor. | Quiero un favor.; Pídame un favor.; Te pido un favor. | The imperfecto takes a step back: I was wanting to ask you.
+?? You call at an office and ask for Ms Ruiz. || On the phone. | ¿Me podría comunicar con la licenciada Ruiz? | ¿Está Ruiz?; ¿Me das a Ruiz?; ¿Quién eres? | Comunicar con: to put through to. Titles matter: licenciada, doctor, ingeniera, maestro.
+?? A guest refuses more food. You want to insist, kindly. || You are the host now. | Ándele, un poquito más. | Coma más.; Usted no come nada, qué raro.; Bueno, me lo llevo. | Ándele is ándale for usted. One refusal is only manners. Three are a no.
+?? Your neighbour's music is loud. You start gently. || Midnight. | Oiga, ¿no le podría bajar tantito? | Bájele.; Baje su música horrible.; ¿Le sube tantito? | Tantito is smaller than un poco. Bájele alone starts a war.
+?? You must say no to an invitation. || The Mexican way. | Híjole, me encantaría, pero ese día no puedo. | No.; No quiero ir.; No, gracias, me aburro. | A plain no sounds hard. Regret first, then a reason, true or not.
+?? Someone thanks you for a favour. || You say… | No hay de qué. | De acuerdo.; Con permiso.; No importa. | Also de nada, para servirle and, warmest of all, para eso estamos.
+@ names | What to call people | Don, jefe, güero, mi reina
+Don and doña go before the first name: don Arturo, doña Meche. Señor and señora go before the surname, or alone.
+Joven is any waiter or young man, up to about sixty. Señorita is safer than señora if you want to be loved.
+Compadre and comadre are your child's godparents, and by extension very good friends.
+Parents-in-law are suegro and suegra; you call them don Arturo or señora until told otherwise.
+?? A market seller calls you güero or güera. What does it mean? || You may have black hair. | Fair one: a friendly way to call a customer | Stranger: go away; Foreigner: you pay double; Rich one: buy more | Everybody is güero at a market stall. It has little to do with your hair.
+?? A man calls the taxi driver jefe. Who is he? || They have never met. | Nobody special: it is friendly respect | His boss; His father; The owner of the taxi | Jefe, jefa, patrón, maestro: a small promotion for free. Mi jefa is also my mother.
+?? Who are your concuños? || Family vocabulary. | The partners of your partner's brothers and sisters | Your cousins' cousins; Your godchildren; Your parents-in-law's parents | Cuñado is your partner's brother. His wife is your concuña. English has no word for her.
+?? Somebody calls you mijo or mija. || She is about seventy. | Dear: from mi hijo, mi hija | My enemy; My tenant; My half-brother | Said by people who aren't your parents at all.
+?? What is a yerno? || And a nuera. | A son-in-law | A father-in-law; A nephew; A godfather | Yerno and nuera, from Latin gener and nurus. French gendre.
+?? Someone introduces a friend as mi compadre. || They look nothing alike. | He is godfather to a child of his, or a very close friend | He is his business partner; He is his brother-in-law; He is his boss | Compadre: co-father. The bond is often stronger than with a brother.
+?? What is a metiche? || About an aunt. | Someone who pokes her nose into everything | Someone who cooks well; Someone very elegant; A widow | From meterse. Usually said with affection, and never to her face.

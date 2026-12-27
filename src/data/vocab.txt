@@ -212,3 +212,63 @@ copa | stemmed glass; drink | Vamos por una *copa*. || Let's go for a drink. | T
 extrañar | to miss | Te *extraño* mucho. || I miss you a lot. | In Spain: echar de menos. Me extraña que… means it surprises me.
 ola | wave | Cuidado con las *olas*. || Mind the waves. | Same sound as hola. A heat wave is una ola de calor.
 a la primera | first time, at the first attempt | Lo entendió *a la primera*. || She got it first time. | A la tercera va la vencida: third time lucky.
+@ f1
+de tú, de usted | on tú terms, on usted terms | Háblame *de tú*. || Call me tú. | Tutear a alguien says the same. The offer comes from the older person.
+suegros | parents-in-law | Mis *suegros* llegan el viernes. || My parents-in-law arrive on Friday. | Suegro and suegra, from Latin socer and socrus. The game's title in Mexico and in life.
+cuñado | brother-in-law | Mi *cuñado* me debe dinero desde 2015. || My brother-in-law has owed me money since 2015. | Latin cognatus, "born together". In Spain a cuñado is also a know-all.
+de arriba abajo | from top to bottom | Me miró *de arriba abajo*. || She looked me up and down. | Without a second preposition: arriba abajo.
+cempasúchil | Mexican marigold | En noviembre todo huele a *cempasúchil*. || In November everything smells of marigolds. | From Nahuatl cempohualxochitl, flower of twenty petals. It guides the dead home, so not a first gift.
+confianzudo | too familiar | No seas *confianzudo*, apenas nos conocemos. || Don't take liberties, we've only just met. | From confianza. With real trust you say: hay confianza.
+cabecera | head of the table | La abuela siempre se sienta en la *cabecera*. || Grandma always sits at the head of the table. | From cabeza. Also the headboard of a bed.
+asentir | to nod | *Asintió* sin decir nada. || He nodded without saying anything. | Changes like sentir: asiento, asintió.
+¿qué onda? | what's up? | *¿Qué onda?* ¿Cómo te fue? || What's up? How did it go? | Literally "what wave?". Only with people you call tú.
+@ f2
+hay que | one has to | *Hay que* llegar con algo en la mano. || You have to arrive with something in your hand. | No subject at all. French il faut.
+no hay que tener pena | there's no need to be shy | Sírvete más, *no hay que tener pena*. || Have some more, don't be shy. | The negative of hay que is advice, not a prohibition.
+comal | flat griddle for tortillas | Calienta las tortillas en el *comal*. || Heat the tortillas on the griddle. | From Nahuatl comalli. Clay in the old days, now mostly metal.
+de grande | as an adult | *De grande* quiero ser astronauta. || When I grow up I want to be an astronaut. | De niño, de joven, de grande, de viejo: at each age.
+diario | every day | Hay que practicar *diario*. || You have to practise every day. | In Mexico an adverb too. In Spain: a diario, todos los días.
+mula | mule; double tile in dominoes | Tengo la *mula* de seises. || I've got the double six. | In Spain the double is el doble. Terco como una mula: stubborn as a mule.
+pasar | to pass, to skip a turn | No tengo ficha, *paso*. || I haven't got a tile, I pass. | Pásame la sal, ¿qué pasa?, pásale: one of the hardest working verbs there is.
+revancha | rematch | Mañana quiero la *revancha*. || Tomorrow I want a rematch. | From French revanche. Its cousin venganza is less friendly.
+querer decir | to mean | ¿Qué *quieres decir*? || What do you mean? | French vouloir dire.
+@ f3
+albur | word game with a sexual double meaning | No era un *albur*, de verdad quiero chile. || It wasn't a double meaning, I really want chilli. | Alburear a alguien: to catch somebody with one.
+quedarse callado | to go silent, to say nothing | Me *quedé callado* porque no entendí. || I said nothing because I didn't understand. | Quedarse + adjective: the state you are left in.
+ponerse rojo | to go red | Se *puso rojo* como un tomate. || He went as red as a tomato. | Ponerse for quick changes that pass.
+volverse loco | to go mad | Me voy a *volver loco* con este ruido. || I'm going to go mad with this noise. | Volverse for deep changes.
+modales | manners | Tiene buenos *modales* en la mesa. || He has good table manners. | Always plural. Good upbringing is educación.
+enterarse de | to find out about | Me *enteré de* todo por mi vecina. || I found out about everything from my neighbour. | No me enteré: I didn't notice, nobody told me.
+arrepentirse de | to regret | No me *arrepiento de* nada. || I don't regret anything. | Always with a pronoun: me arrepiento, se arrepintió.
+faltarle calle | to lack street sense | Es muy listo, pero le *falta calle*. || He's very clever, but he isn't streetwise. | Tener calle is to know how life works.
+invitar | to treat, to pay for somebody | Yo *invito*. || It's on me. | Te invito un café, in Mexico without a. If somebody invites, they pay.
+@ f4
+como si nada | as if nothing had happened | Entró *como si nada*. || He came in as if nothing had happened. | The whole phrase stands without a verb.
+las mañanitas | the birthday song | Le cantaron *las mañanitas* a las seis. || They sang her the birthday song at six. | Traditionally sung at dawn, to wake somebody up.
+ensayar | to rehearse | *Ensayó* su discurso frente al espejo. || She rehearsed her speech in front of the mirror. | Latin exagium. An ensayo is a rehearsal and an essay.
+el año, con ñ | the year, with ñ | Cumplí treinta *años*. || I turned thirty. | Without the ñ it is a part of the body you don't turn thirty of.
+jarrón | vase | El *jarrón* de la abuela no se toca. || Nobody touches Grandma's vase. | Being treated like a jarrón: decorative and silent.
+sacar a bailar | to ask to dance | Me *sacó a bailar* mi tía. || My aunt got me up to dance. | Saying no to an aunt isn't possible.
+cochera | garage, driveway | Guardan las cervezas en la *cochera*. || They keep the beers in the garage. | From coche, when it was a carriage. In Spain: garaje.
+caerse bien | to like each other | Nunca se han *caído bien*. || They have never liked each other. | Reciprocal: nos caemos bien, we get on.
+ninguno de los dos | neither of the two | *Ninguno de los dos* quiso pedir perdón. || Neither of the two wanted to apologise. | The verb stays singular: ninguno quiso.
+@ f5
+hubieras avisado | you should have let me know | *Hubieras avisado* y te esperaba. || You should have let me know and I'd have waited. | A reproach in two words. No si needed.
+a tiempo | in time | Todavía estás *a tiempo* de llamarla. || There's still time for you to call her. | A tiempo: on time or before it's too late. Con tiempo: with time to spare.
+por escrito | in writing | Mándamelo *por escrito*. || Send it to me in writing. | Escrito, the irregular participle of escribir.
+cuate | mate, friend | Es un *cuate* de la prepa. || He's a mate from sixth form. | From Nahuatl coatl, twin. Twins are still cuates in Mexico.
+reproche | reproach | No es un *reproche*, es una observación. || It isn't a reproach, it's an observation. | It is always a reproach.
+poner cara de | to put on a face, to look | No *pongas cara de* sorprendido. || Don't look surprised. | Poner cara de que no pasa nada: to keep up appearances.
+haberse ido | having left | Se arrepiente de *haberse ido*. || He regrets having left. | De + haber + participle, for something earlier. The pronoun hangs on to haber.
+ofrecer | to offer | Me *ofrecieron* otro puesto. || I was offered another job. | Ofrezco. ¿Qué se le ofrece? is a shopkeeper's "how can I help?".
+exagerar | to exaggerate | No *exageres*, son dos kilos. || Don't exaggerate, it's two kilos. | Tampoco exageres is the polite Mexican "calm down".
+@ f6
+estar a mano | to be even | Tú pagaste el taxi, así que *estamos a mano*. || You paid for the taxi, so we're even. | From accounts settled by hand.
+en cuanto | as soon as | Te aviso *en cuanto* llegue. || I'll let you know as soon as I arrive. | About the future it takes the subjunctive, like cuando.
+cada quince días | every two weeks | Nos vemos *cada quince días*. || We see each other every two weeks. | Fifteen days are a fortnight; la quincena is also pay day.
+a la hora que sea | whatever the time | Llámame *a la hora que sea*. || Call me, whatever the time. | Lo que sea, donde sea, quien sea: whatever, wherever, whoever it may be.
+chaleco | waistcoat, life jacket | Ponte el *chaleco* antes de subir. || Put your life jacket on before you get in. | Chaleco salvavidas in full. From Turkish yelek.
+estar a salvo | to be safe | Aquí *estamos a salvo* de la lluvia. || We're safe from the rain here. | Sano y salvo: safe and sound.
+muelle | pier | Nos sentamos en el *muelle* a pescar. || We sat on the pier to fish. | In Spain a muelle is a metal spring as well.
+y eso que | and that's despite the fact that | Llegó tarde, *y eso que* vive enfrente. || He was late, and he only lives across the street. | Adds a fact that makes it all the more surprising. Indicative.
+repasar | to revise, to go over | *Repasa* los verbos antes de dormir. || Go over the verbs before you sleep. | Mandatory in every language game.

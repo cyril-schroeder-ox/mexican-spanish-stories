@@ -1,0 +1,77 @@
+@@ f6 | La pregunta | Deseos y decisiones: quiero que, ojalá, cuando | ps
+= Valle de Bravo, sábado, 11:00 de la mañana
+NAR: Una lancha para seis. Son ocho, una hielera y el perro. || A boat for six. There are eight of you, a cool box and the dog.
+LANCHERO: ¿Todos saben nadar? || Can everybody swim?
+MECHE: Yo no. Pero a mi edad ya no importa. || I can't. But at my age it no longer matters.
+GRACIELA: ¡Suegra! || Mother-in-law!
+YO: Doña Meche, le voy a… te voy a poner el chaleco. {levantar.cmd.1.usted} los brazos. || Doña Meche, I'm going to put your life jacket on. Lift your arms.
+ !usted MECHE: «Levante», «levante». ¿Esto es un asalto? || Is this a hold-up?
+ !pres MECHE: ¿«Levantas»? ¿Los míos o los tuyos? || Mine or yours?
+ why: The tú command is the él form of the present: levanta. She wants tú, even in an emergency.
+MECHE: Así te quería agarrar. || That's how I wanted to catch you.
+RULO: ¡Abuela! || Grandma!
+NAR: El lanchero se ríe. En todo el país, nadie está a salvo. || The boatman laughs. Nobody is safe, anywhere in the country.
+
+= En medio del lago
+NAR: El lanchero apaga el motor. Silencio. Agua. Velas a lo lejos. || The boatman switches off the engine. Silence. Water. Sails in the distance.
+GRACIELA: ¿Y bien? || Well?
+SOFI: ¿Y bien qué, mamá? || Well what, Mum?
+GRACIELA: Monterrey. Llevo una semana sin dormir, y en esta lancha nadie se puede ir a ningún lado. || Monterrey. I haven't slept for a week, and nobody can go anywhere from this boat.
+NAR: Eran demasiadas personas para una lancha. Ahora entiendes por qué escogieron la lancha. || There were too many people for one boat. Now you understand why they chose the boat.
+YO: Señora, no quiero que se {preocupar.ps.2.usted}. || Señora, I don't want you to worry.
+ !tu GRACIELA: ¿Que «no te preocupes»? Bueno, me preocupo de tú, si quieres. || Well, I'll worry in tú, if you like.
+ !pres GRACIELA: ¿No quieres que «me preocupo»? Pues me preocupo. || Well, I do worry.
+ why: No quiero que + subjunctive. And for Doña Graciela it is still usted: que se preocupe.
+GRACIELA: Soy mamá. Es mi trabajo. No tengo vacaciones. || I'm a mum. It's my job. I don't get holidays.
+
+? Todos te miran. Hasta el perro.
+- Sofi y yo ya hablamos. || Sofi and I have talked. => hablaron
+- Sofi, ¿podemos hablar tú y yo? || Sofi, can you and I talk? => ahora
+
+@hablaron SOFI: Ayer, hasta las cuatro de la mañana. Con lista de pros y contras. || Yesterday, until four in the morning. With a list of pros and cons.
+@hablaron EMI: ¿Y ganaron los pros? || And did the pros win?
+@ahora SOFI: ¿Aquí? ¿En la lancha? || Here? In the boat?
+@ahora NAR: Siete personas miran el agua con muchísimo interés. || Seven people look at the water with enormous interest.
+YO: Yo quiero que {ir.ps.3} juntos, o que nos quedemos juntos. || I want us to go together, or to stay together.
+ !pres SOFI: ¿Quieres que «vamos»? Quiero que vayas… a repasar el subjuntivo. || I want you to go… and revise the subjunctive.
+ !fut SOFI: ¿Que «iremos»? Muy segur«o|a» te veo. || That we "will go"? You look very sure.
+ why: Querer que + subjunctive when the subject changes: quiero que vayamos. Yo quiero ir, with one subject, keeps the infinitive.
+SOFI: A mí también me ofrecieron algo. || I've been offered something too.
+NAR: Nadie respira. El perro tampoco. || Nobody breathes. Neither does the dog.
+SOFI: Una escuela en Monterrey. Mandé mis papeles el lunes. No te dije nada. || A school in Monterrey. I sent off my papers on Monday. I didn't tell you.
+YO: ¡Me hubieras {avisar.part.0}! || You should have told me!
+ !pret SOFI: ¿«Hubieras avisé»? Después de «hubieras» va el participio. || After hubieras comes the participle.
+ why: Hubieras + participle is a reproach: you should have. You have earned the right to use it.
+SOFI: Ya sé. Estamos a mano. || I know. We're even.
+RULO: Y eso que yo sí sabía. || And I actually knew.
+SOFI: ¿QUÉ? || WHAT?
+
+= El muelle
+NAR: Doña Graciela no ha dicho nada desde hace seis minutos. Es un récord. || Doña Graciela hasn't said anything for six minutes. It's a record.
+YO: Señora, le prometo que {venir.fut.3/near} cada mes. || Señora, I promise you that we'll come every month.
+ !pres GRACIELA: ¿Que «venimos»? Ustedes se van, no vienen. || That we "come"? You're leaving, not coming.
+ !cond GRACIELA: ¿Que «vendríamos»? ¿Si qué? ¿Si llueve? || That we "would come"? If what? If it rains?
+ why: Venir has the short future stem vendr-: vendremos. Vamos a venir is more usual in speech and is fine too.
+GRACIELA: Cada quince días. || Every two weeks.
+YO: Cada quince días. || Every two weeks.
+GRACIELA: Y me avisan cuando lleguen. A la hora que sea. || And you let me know when you arrive. Whatever the time is.
+YO: Le mandamos un mensaje en cuanto {llegar.ps.3.cuando}. || We'll send you a message as soon as we arrive.
+ !pres GRACIELA: ¿«En cuanto llegamos»? ¿Ya llegaron? Pero si están aquí. || As soon as we "do"? You've arrived? But you're here.
+ !fut GRACIELA: «En cuanto llegaremos»… Sofi, ayúdale. || Sofi, help.
+ why: En cuanto, like cuando, takes the subjunctive when it points to the future: en cuanto lleguemos.
+GRACIELA: Un mensaje no. Una llamada. Y come bien, que estás muy flac«o|a». || Not a message. A call. And eat properly, you're very thin.
+NAR: Te da una bolsa. Adentro hay doce tortas. || She gives you a bag. Inside there are twelve sandwiches.
+GRACIELA: Y ya no me digas señora. || And stop calling me señora.
+YO: ¿Y cómo le digo? || And what shall I call you?
+GRACIELA: Suegra. Y háblame de tú. || Mother-in-law. And call me tú.
+YO: Gracias, suegra. ¿{venir.pres.1.usted} con nosotros a comer? || Thank you, mother-in-law. Are you coming with us for lunch?
+ !usted GRACIELA: Treinta años esperé que alguien me hablara de tú, y mira. || Thirty years I waited for someone to call me tú, and look.
+ why: The door has been opened, by the person who had the key. Vienes, from now on.
+NAR: La abuela Meche levanta su vaso. No es agua. || Grandma Meche raises her glass. It isn't water.
+MECHE: ¿Ves, Graciela? No era tan difícil. || See, Graciela? It wasn't so hard.
+NAR: Don Arturo te da una caja de madera. Pesa. Suena a piedras. || Don Arturo hands you a wooden box. It's heavy. It rattles like stones.
+ARTURO: Para que practiques. Me debes una revancha. || So you can practise. You owe me a rematch.
+SOFI: Es su dominó. El de Chicago. || It's his domino set. The one from Chicago.
+YO: Don Arturo… no sé qué decir. || Don Arturo… I don't know what to say.
+ARTURO: Mejor. || Good.
+> Llegan a Monterrey a las once de la noche. A las once y un minuto suena el teléfono. || You get to Monterrey at eleven at night. At one minute past eleven, the phone rings.

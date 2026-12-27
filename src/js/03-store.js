@@ -29,7 +29,7 @@ const rise=x=>{if(!due(x))return;x.b=Math.min(x.b+1,STEP.length-1);x.d=Date.now(
 const cellOf=g=>g.v+'|'+g.t;
 function grade(g,ok,how){worked();const c=cellOf(g),ch=choiceOf(g),fo=formOf(g);
  if(ok){mark(ch,1);if(fo!=ch)mark(fo,1);if(G.cells[c])rise(G.cells[c])}
- else{if(how=='tense'||how=='hint'||how=='other')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
+ else{if(how=='tense'||how=='hint'||how=='other'||how=='reg')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
  save()}
 const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,d:Date.now()+STEP[0],...o};save()}};
 const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])),dueWords=()=>Object.keys(G.words).filter(k=>due(G.words[k]));

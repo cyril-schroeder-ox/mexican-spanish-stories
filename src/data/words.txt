@@ -1090,3 +1090,120 @@ cloro|chlorine, bleach
 padrino|godfather, best man
 farmacia|chemist's, pharmacy
 fuente|fountain; source
+reja|iron gate, railings
+maceta|flowerpot
+migra|immigration police (Mexico, US)
+confianzudo|too familiar, taking liberties
+cempasúchil|Mexican marigold, the flower of the dead
+junio|June
+altar|altar
+fútbol|football
+volumen|volume
+figura|figure, figurine
+porcelana|porcelain
+cuñado|brother-in-law
+cuñada|sister-in-law
+bigote|moustache
+playera|T-shirt (Mexico)
+guapo|good-looking
+cabecera|head of the table; headboard
+abue|Gran, Grandpa
+tequila|tequila
+delicioso|delicious
+importante|important
+doctor|doctor
+tenedor|fork
+maldición|curse
+jabón|soap
+temperatura|temperature
+grado|degree
+microondas|microwave
+comal|flat griddle for tortillas
+misericordia|mercy
+maestro|teacher; master craftsman
+ferrocarril|railway
+mula|mule; double tile in dominoes
+compadre|godfather of one's child; close friend
+revancha|rematch
+taquería|taco place
+taquero|taco man
+tonto|silly, fool
+lección|lesson
+albur|play on words with a sexual double meaning
+ajedrez|chess
+real|royal; real
+academia|academy
+modales|manners
+oro|gold
+valentina|a brand of hot sauce
+campeón,campeona|champion
+feo|ugly
+contigo|with you
+mariachi|mariachi band or musician
+cochera|garage
+shh|shh
+mañanitas|las mañanitas: the Mexican birthday song
+bata|dressing gown
+trompetista|trumpet player
+violín|violin
+corchea|quaver
+condicional|conditional
+morado|purple
+lentejuela|sequin
+maquillado|made up, with make-up on
+sorpresa|surprise
+poema|poem
+ano|anus. With ñ, año: year
+tilde|the mark on ñ; an accent mark
+ñ|the letter ñ
+n|the letter n
+ingenioso|clever, ingenious
+sesenta|sixty
+carpa|marquee, tent
+beso|kiss
+talco|talcum powder
+concurso|contest
+novecientos|nine hundred
+anécdota|anecdote
+jarrón|vase
+cumbia|cumbia, a dance from Colombia at home in Mexico
+cadera|hip
+azúcar|sugar
+oportunidad|opportunity
+ajá|uh-huh, right
+preocupación|worry
+fácil|easy
+cuate|mate, friend (Mexico); twin
+clase|class, lesson
+lancha|small motor boat
+chaleco|waistcoat; life jacket
+asalto|robbery, hold-up
+lanchero|boatman
+lago|lake
+vacaciones|holidays
+pro|point in favour
+contra|against
+subjuntivo|subjunctive
+escuela|school
+participio|participle
+muelle|pier, jetty
+récord|record
+flaco|thin
+piedra|stone
+pez|fish (alive)
+colmo|height, last straw
+electricista|electrician
+corriente|current; common
+matemáticas|maths
+químico|chemist, scientist
+ácido|acid
+placer|pleasure
+awkward|not a Spanish word
+actuemos|let's act
+astronauta|astronaut
+discurso|speech
+espejo|mirror
+prepa|sixth form, high school (Mexico)
+reproche|reproach
+observación|remark
+ninguno|none, neither

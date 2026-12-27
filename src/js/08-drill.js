@@ -9,7 +9,7 @@ function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;con
   const show=()=>{top();card.insertAdjacentHTML('beforeend',line(it,i,fill));foot.innerHTML=box(it,i,fill,{hint:!!o.hint,split:1});wire(foot,send,h=>{bad=true;h.outerHTML=`<span class="mute">${TN[it.g[i].t][0]}</span>`;$('ans').focus({preventScroll:true})})};
   const send=raw=>{const g=it.g[i],j=judge(raw,g),good=['ok','alt','tilde'].includes(j.r);if(!it.again)grade(g,good&&!bad,bad?'hint':j.r);else if(good){worked();save()}fill[i]=good&&j.r!='tilde'?tidy(raw):best(g);if(!good)bad=true;const last=i==it.g.length-1;
    if(good&&!last){i++;return show()}
-   const guide=['tense','other'].includes(j.r)?choiceOf(g):formOf(g)||choiceOf(g);
+   const guide=j.r=='reg'?'usted':['tense','other'].includes(j.r)?choiceOf(g):formOf(g)||choiceOf(g);
    if(last)after(it,!bad);top();
    card.insertAdjacentHTML('beforeend',`<p class="big">${es(it.es,k=>k<=i?`<b style="color:var(--${k<i||good?'ok':'bad'})">${cap(fill[k],starts(it.es,k))}</b>`:'…')}</p><p class="mute">${esc(it.en)}</p><div class="say ${good?'ok':'no'}">${good?j.r=='tilde'?`Right, with an accent: <b>${best(g)}</b>.`:j.r=='alt'?`Right. <b>${best(g)}</b> works too.`:'Right.':say(j,raw,g)}${it.why?.[i]?`<p>${esc(it.why[i])}</p>`:''}</div>${good?'':`<div class="tabs"><button data-cell="${cellOf(g)}|${g.p}">All forms of ${g.v}</button>${guide?`<button data-guide="${guide}">${skName[guide]}</button>`:''}</div>`}`);
    foot.innerHTML='<button class="btn" id="go">Continue</button>';$('go').focus({preventScroll:true});$('go').onclick=()=>{if(last)return next();i++;show()}};
@@ -52,11 +52,11 @@ const whatIf=turned('What if…?',DATA.whatif,6),heSaid=turned('He said, she sai
 const phrItem=(p,i)=>({q:p.q,o:p.o,right:p.o[0],note:`<b>${esc(p.o[0])}</b><p>${esc(p.n)}</p>`,phr:i,lead:'What do you say?'});
 function phrases(){const L=shuffle(DATA.phrases.map(phrItem)).sort((a,b)=>(G.phr[a.phr]||0)-(G.phr[b.phr]||0)).slice(0,8);drill(L,{title:'What do you say?',each:(it,g)=>{G.phr[it.phr]=g?(G.phr[it.phr]||0)+1:0},end:({ok,n})=>result('What do you say?',`${ok} of ${n}`,'right the first time.','',[['Play again',phrases],['Done',goHome]])})}
 /* ---- decks: families of small things to tell apart, each with its note and its items ---- */
-const DECKS={glue:['Glue words','The small words that tie a sentence together.'],spain:['Mexico against Spain','What changes when you cross the ocean, and what people hear.'],pairs:['Easily confused','Two or three Spanish words where English has one.'],signs:['Read the signs','What is written along the road and on every door.']};
+const DECKS={glue:['Glue words','The small words that tie a sentence together.'],spain:['Mexico against Spain','What changes when you cross the ocean, and what people hear.'],pairs:['Easily confused','Two or three Spanish words where English has one.'],signs:['Read the signs','What is written along the road and on every door.'],trato:['Tú or usted','Who gets which, and how to ask for things.'],albur:['Double meanings','Words that make the whole table laugh.']};
 const FAMS=Object.entries(DATA.decks).flatMap(([k,L])=>L.map(f=>Object.assign(f,{deck:k}))),GL=new Map(FAMS.flatMap(f=>f.x.map(x=>[x.es,{f,x}])));
 const answerOf=x=>x.a||(x.g?best(x.g[0]):x.es.match(/\*(.+?)\*/)[1]);
 function deckItem(k){const {f,x}=GL.get(k),o={glue:k,fam:f.id,en:x.en},a=answerOf(x),note=`<p>${esc(x.n)}</p>`;
- if(x.k=='>')return {...o,lead:'Heard in Spain. How do they say it in Mexico?',top:x.es,es:x.to,g:x.g,why:[...Array(x.g.length-1).fill(''),x.n]};
+ if(x.k=='>')return {...o,lead:f.deck=='trato'?'To a friend. Now say it to your mother-in-law.':'Heard in Spain. How do they say it in Mexico?',top:x.es,es:x.to,g:x.g,why:[...Array(x.g.length-1).fill(''),x.n]};
  if(f.deck=='signs')return {...o,lead:x.en,html:`<span class="sign ${f.id=='signs-road'?'':'door'}">${es(x.es)}</span>`,o:[a,...x.o],right:a,note};
  if(x.k=='?'||x.k=='Q')return {...o,html:`${x.k=='?'?es(x.es):esc(x.es)}<br><span class="mute">${esc(x.en)}</span>`,o:[a,...x.o],right:a,note};
  if(x.k)return {...o,lead:x.k=='ES'?'Heard in Spain. In Mexico it is…':'Heard in Mexico. In Spain it is…',html:`${star(es(x.es))}<br><span class="mute">${esc(x.en)}</span>`,o:[a,...x.o],right:a,note};

@@ -1,0 +1,66 @@
+@@ f4 | Como si nada | Como si fuera, como si hubiera | comosi
+= Satélite, sábado, 5:40 de la mañana
+NAR: Es de noche. Hay doce personas en pijama en el pasillo, y un mariachi en la cochera. || It's dark. There are twelve people in pyjamas in the corridor, and a mariachi band in the garage.
+SOFI: Shh. Las mañanitas se cantan antes de que se despierte. || Shh. The birthday song is sung before she wakes up.
+YO: ¿Y la abuela no sospecha? || And Grandma doesn't suspect?
+SOFI: Lleva tres días comportándose como si no supiera nada. Se compró una bata nueva. || For three days she's been acting as if she knew nothing. She bought a new dressing gown.
+MARIACHI: ¿Ya mero? El trompetista tiene otra fiesta a las siete. || Nearly ready? The trumpet player has another party at seven.
+YO: Un momento. Hablan como si no {haber.is.2.comosi} nadie dormido. || One moment. You're talking as if nobody were asleep.
+ !pres MARIACHI: ¿«Como si no hay»? Joven, a estas horas no afina ni el violín. || "Como si no hay"? At this hour, not even the violin is in tune.
+ !imp MARIACHI: ¿«Como si no había»? Casi. Le falta una corchea. || Nearly. It's a quaver short.
+ !cond SOFI: ¿«Como si no habría»? Con «si» nunca va el condicional. || The conditional never goes with si.
+ why: Como si always takes the past subjunctive: como si hubiera, as if there were. French comme si takes the imparfait, which is why había sounds tempting.
+NAR: Una puerta. Una bata morada con lentejuelas. La abuela Meche, maquillada, a las seis de la mañana. || A door. A purple dressing gown with sequins. Grandma Meche, with make-up on, at six in the morning.
+MECHE: ¡Ay, qué sorpresa! || Oh, what a surprise!
+NAR: Llora como si no lo hubiera ensayado. || She cries as if she hadn't rehearsed it.
+
+= La cocina, el pastel
+NAR: El pastel es de tres pisos. Lo trajiste tú, en metro, a las cinco. Un poema. || The cake has three tiers. You brought it, on the metro, at five. A work of art.
+GRACIELA: ¿Y aquí qué dice? || And what does it say here?
+NAR: En el pastel, con letras de crema, dice: «Felices 90 anos, Meche». Sin la tilde. || On the cake, in cream lettering, it says "Felices 90 anos, Meche". Without the tilde.
+YO: Ay, no. || Oh, no.
+SOFI: Año, con ñ, es un año. Ano, sin ñ, es… otra cosa. || Año, with ñ, is a year. Ano, without ñ, is… something else.
+RULO: ¡Noventa! ¡Pobre abuela! || Ninety! Poor Grandma!
+
+? Quedan diez minutos.
+- Pones una pasa encima de la n. || You put a raisin on top of the n. => pasa
+- Volteas el pastel hacia la pared. || You turn the cake to the wall. => pared
+
+@pasa NAR: Una pasa y media. Si no te acercas, es una tilde. || One and a half raisins. If you don't get close, it's a tilde.
+@pasa GRACIELA: Ingenios«o|a». || Ingenious.
+@pared NAR: Doña Graciela mira la pared, el pastel y a ti. En ese orden. || Doña Graciela looks at the wall, the cake and you. In that order.
+YO: Señora, actuemos como si no {pasar.is.2.comosi} nada. || Señora, let's act as if nothing were wrong.
+ !pret GRACIELA: ¿«Como si no pasó»? Pues pasó, y dice noventa. || Well, it did happen, and it says ninety.
+ !pres GRACIELA: ¿«Como si no pasa»? Sí pasa, sí pasa. || Something is wrong, it certainly is.
+ !imp GRACIELA: ¿«Como si no pasaba»? Entre el pastel y tus verbos, me quieres matar. || Between the cake and your verbs, you want to kill me.
+ why: Como si nada, on its own, means the same. The -ra form is built from pasaron: pasara.
+GRACIELA: Treinta años llevo haciendo eso en esta familia. Dame las velas. || I've been doing that in this family for thirty years. Give me the candles.
+
+= El patio, 3:00 de la tarde
+NAR: Sesenta invitados. Una carpa. Un señor que nadie conoce baila con todas las tías. || Sixty guests. A marquee. A man nobody knows is dancing with all the aunts.
+GRACIELA: Ahí viene Pilar. || Here comes Pilar.
+NAR: La tía Pilar, la de la salsa verde. Las dos hermanas se saludan con un beso que no toca nada. || Aunt Pilar, she of the green salsa. The two sisters greet each other with a kiss that touches nothing.
+PILAR: Graciela. || Graciela.
+GRACIELA: Pilar. || Pilar.
+YO: Sofi, se saludan como si no se {conocer.is.4.comosi}. || Sofi, they're greeting each other as if they didn't know each other.
+ !imp SOFI: ¿«Como si no se conocían»? Se conocían, ese es el problema. || They did know each other, that's the problem.
+ !pres SOFI: ¿«Como si no se conocen»? Ay, si no se conocieran, se caerían bien. || If they didn't know each other, they'd get on.
+ why: Como si + past subjunctive, for something that isn't so: they know each other all too well.
+SOFI: Nadie se acuerda de por qué se pelearon. Ellas tampoco. || Nobody remembers why they fell out. Neither do they.
+MECHE: Yo sí me acuerdo. || I remember.
+NAR: La abuela te llama con el dedo. Te sientas a su lado. Huele a talco y a mezcal. || Grandma beckons you with her finger. You sit down beside her. She smells of talcum powder and mezcal.
+MECHE: Fue por mí. Yo le dije a Pilar que su salsa era mejor. Y luego le dije a Graciela que la suya. || It was because of me. I told Pilar that her salsa was better. And then I told Graciela that hers was.
+YO: ¿Y cuál {ser.imp.2} mejor? || And which one was better?
+ !pret MECHE: ¿Cuál «fue»? No fue un concurso. … Bueno, sí. || Which "was"? It wasn't a contest. … Well, yes.
+ !cond MECHE: ¿Cuál «sería»? Buena pregunta. No voy a contestar. || Which "would be"? Good question. I'm not going to answer.
+ why: A quality in the past, with no beginning or end: era.
+MECHE: Ninguna. Yo compraba la mía en el mercado. || Neither. I used to buy mine at the market.
+NAR: Se lleva un dedo a la boca. Ahora tú también guardas el secreto. || She puts a finger to her lips. Now you're keeping the secret too.
+YO: Doña Meche, ¿por qué me lo {contar.pres.1.usted} a mí? || Doña Meche, why are you telling me?
+ !usted MECHE: De tú, te dije. Tengo noventa, no novecientos. || Tú, I said. I'm ninety, not nine hundred.
+ !pret MECHE: ¿Que por qué te lo «conté»? Porque a los noventa ya no hay secretos, hay anécdotas. || Because at ninety there are no secrets any more, only anecdotes.
+ why: She asked for tú on the first day, so cuentas. Contar changes o to ue.
+MECHE: Porque me ves como si fuera una persona, y no un jarrón. || Because you look at me as if I were a person, and not a vase.
+MECHE: Ahora sácame a bailar. Y no me bailes como si me fuera a romper. || Now ask me to dance. And don't dance as if I were going to break.
+NAR: Bailan una cumbia. La abuela tiene mejor cadera que tú. Todo el patio aplaude. || You dance a cumbia. Grandma has better hips than you. The whole patio applauds.
+> Don Arturo te vio bailar. Quiere hablar contigo. El domingo. || Don Arturo saw you dance. He wants to talk to you. On Sunday.

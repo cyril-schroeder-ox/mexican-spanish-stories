@@ -1,0 +1,74 @@
+@@ f1 | ¿Tú o usted? | A quién se le habla de tú | usted
+= Satélite, domingo, 2:10 de la tarde
+NAR: Una casa con reja blanca, tres macetas y un perro que ya te odia. || A house with a white gate, three flowerpots and a dog who already hates you.
+SOFI: Respira. Son mis papás, no la migra. || Breathe. They're my parents, not immigration.
+YO: ¿Y cómo les hablo? ¿De tú o de usted? || And how do I talk to them? Tú or usted?
+SOFI: A mi mamá, de usted, hasta que ella te diga otra cosa. A mi papá, de usted, siempre. A mi abuela, de usted y fuerte. || To my mum, usted, until she tells you otherwise. To my dad, usted, always. To my grandmother, usted and loudly.
+YO: ¿Y a tu hermano? || And to your brother?
+SOFI: A Rulo, como quieras. Pero no le contestes nada. || To Rulo, however you like. But don't answer anything he says.
+YO: ¿Por qué no? || Why not?
+SOFI: Ya vas a ver. || You'll see.
+
+NAR: Se abre la puerta. Una señora con mandil te mira de arriba abajo. Empieza por los zapatos. || The door opens. A lady in an apron looks you up and down. She starts with the shoes.
+GRACIELA: Así que tú eres el famos«o|a». || So you're the famous one.
+YO: Mucho gusto, señora. ¿Cómo {estar.pres.2.usted}? || Pleased to meet you, señora. How are you?
+ !tu GRACIELA: ¿«Estás»? Ay, qué confianzud«o|a». Todavía ni te sientas. || "Estás"? My, how familiar. You haven't even sat down yet.
+ why: She is your partner's mother and you have just met: usted. She calls you tú, and that doesn't mean you may do the same.
+GRACIELA: Bien, gracias a Dios. ¿Y esas flores? || Well, thank God. And those flowers?
+YO: Son para usted. Espero que le {gustar.ps.4}. || They're for you. I hope you like them.
+ !pres GRACIELA: ¿Que me «gustan»? Eso lo decido yo. || That I "do like" them? I'll decide that.
+ why: Esperar que takes the subjunctive, and the verb agrees with the flowers: que le gusten.
+GRACIELA: Cempasúchil. En junio. Qué… original. || Marigolds. In June. How… original.
+NAR: Sofi te dice al oído que son flores de muertos. || Sofi whispers in your ear that they're flowers for the dead.
+
+? Doña Graciela todavía tiene las flores en la mano.
+- Perdón, señora. Me gustó el color. || I'm sorry, señora. I liked the colour. => sincero
+- Es que en mi país son de la suerte. || It's just that in my country they bring luck. => cuento
+
+@sincero GRACIELA: Pues sí es bonito. Se las voy a poner a mi suegra en su altar. Le va a dar gusto. || Well, it is pretty. I'll put them on my mother-in-law's altar. She'll be pleased.
+@cuento GRACIELA: ¿Ah, sí? ¿De la suerte de quién? || Oh, really? Whose luck?
+
+= La sala
+NAR: En el sillón hay un señor que ve el fútbol sin volumen. Es don Arturo. Asiente. Eso fue el saludo. || In the armchair there is a man watching the football with no sound. It is Don Arturo. He nods. That was the greeting.
+YO: Buenas tardes, don Arturo. ¿Quién {ir.pres.2} ganando? || Good afternoon, Don Arturo. Who's winning?
+ !imp ARTURO: ¿Quién «iba»? Yo, hasta que tocaste el timbre. || Who "was"? I was, until you rang the bell.
+ !pret ARTURO: ¿Quién «fue»? Todavía no se acaba. || Who "did"? It isn't over yet.
+ why: Ir + gerundio is something that develops: va ganando, he is ahead so far.
+ARTURO: Nadie. || Nobody.
+NAR: Pasan dos minutos. Cuentas las figuras de porcelana. Son cuarenta y una. || Two minutes go by. You count the porcelain figures. There are forty-one.
+RULO: ¡Cuñad«o|a»! || Brother- or sister-in-law!
+NAR: Un hombre con bigote y playera del Cruz Azul te abraza como si te debiera dinero. || A man with a moustache and a Cruz Azul shirt hugs you as if he owed you money.
+RULO: ¿Qué onda? ¿Ya te dieron algo de tomar? || What's up? Have they given you anything to drink?
+YO: No, gracias. ¿Tú {ser.pres.1.usted} Rulo, verdad? || No, thanks. You're Rulo, right?
+ !usted RULO: ¿«Es»? ¿De usted? ¿Pues cuántos años me calculas? || "Es"? Usted? Why, how old do you think I am?
+ why: Same generation, and he has just hugged you: tú. Usted would sound cold, or make him feel old.
+RULO: El mismo. El guapo de la familia. || The very same. The good-looking one of the family.
+ARTURO: El que no ha pagado la luz. || The one who hasn't paid the electricity bill.
+
+= La mesa
+NAR: Son nueve en una mesa para seis. En la cabecera está la abuela Meche. Oye lo que quiere. || There are nine of you at a table for six. Grandma Meche is at the head. She hears what she wants to.
+MECHE: ¿Y est«e|a» quién es? || And who's this?
+SOFI: Es mi novi«o|a», abue. || My partner, Gran.
+MECHE: ¿Otr«o|a»? || Another one?
+NAR: Silencio. Rulo se tapa la boca con una tortilla. || Silence. Rulo covers his mouth with a tortilla.
+YO: Mucho gusto, doña Meche. ¿Le {servir.pres.0} un poco de agua? || Pleased to meet you, Doña Meche. Shall I pour you some water?
+ !ps MECHE: ¿Que «le sirva»? ¿A quién le voy a servir yo, a mis noventa? || That I "should pour"? Whom am I going to serve, at ninety?
+ !pret MECHE: ¿Que me «serviste»? Este vaso está vacío. || You "poured" it? This glass is empty.
+ why: An offer is a plain present in Spanish: ¿le sirvo? Servir turns e into i. The le shows that you are speaking to her as usted.
+MECHE: Agua no. Tequila. Es para el corazón. || Not water. Tequila. It's for the heart.
+GRACIELA: Come más. Casi no comiste. || Eat more. You've hardly eaten.
+YO: Estaba delicioso, señora, pero ya no me {caber.pres.2} nada. || It was delicious, señora, but I can't fit anything else in.
+ !imp GRACIELA: ¿«Ya no te cabía»? Entonces ahorita sí. || "Couldn't"? Then now you can.
+ !cond GRACIELA: ¿«No te cabría»? Vamos a ver. || "Wouldn't fit"? Let's see.
+ why: The subject is nada: nothing fits in me any more. Caber is irregular only for yo: quepo.
+NAR: Te sirve otro plato. Aprendes algo importante: «ya no» quiere decir «un poquito». || She gives you another plateful. You learn something important: "no more" means "a little bit".
+MECHE: A mí me hablas de tú, eh. De usted me hablan los doctores. || You can call me tú, you know. It's doctors who call me usted.
+YO: Gracias, doña Meche. ¿{querer.pres.1.usted} más tequila? || Thank you, Doña Meche. Would you like more tequila?
+ !usted MECHE: ¿Qué te acabo de decir? Y luego la sorda soy yo. || What did I just tell you? And they say I'm the deaf one.
+ why: She offered: háblame de tú. When an older person says so, take it. Going back to usted would be a small refusal.
+NAR: Doña Graciela deja el tenedor en el plato. || Doña Graciela puts her fork down on her plate.
+GRACIELA: A mí llevo treinta años hablándole de usted, suegra. || I've been calling you usted for thirty years, mother-in-law.
+MECHE: Porque tú nunca me ofreciste tequila. || Because you never offered me tequila.
+NAR: Don Arturo se ríe. Dura medio segundo. Sofi te aprieta la mano debajo de la mesa. || Don Arturo laughs. It lasts half a second. Sofi squeezes your hand under the table.
+ARTURO: ¿Juegas dominó? || Do you play dominoes?
+> Nadie ha sobrevivido al dominó de don Arturo. || Nobody has survived Don Arturo's dominoes.
