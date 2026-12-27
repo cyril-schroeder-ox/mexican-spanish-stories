@@ -1,0 +1,28 @@
+open | Me da {t}, por favor. || Could I have {t}, please? | Me da…, literally "you give me", is the normal way to order. No need for quiero.
+open | ¿Me regala {t}? || Could you give me {t}? | Regalar in a request: nobody expects to eat for free.
+open | Quisiera {t}. || I'd like {t}. | Quisiera is the imperfect subjunctive of querer, and softer than quiero.
+open | Deme {t}, jefe. || Give me {t}, boss. | Deme is the usted command of dar. Among regulars it isn't rude.
+open | Póngame {t}. || Put me down for {t}. | Póngame, from poner. The g comes from pongo.
+open | Van a ser {t}. || It'll be {t}. | Van a ser: ir a + infinitive, the future everybody uses.
+open | Buenas. Le encargo {t}. || Evening. Could you get me {t}? | Encargar: to ask somebody to see to something.
+all | con todo || with everything | Con todo: onion, coriander, pineapple and salsa.
+none | sin nada || with nothing on them | Sin nada: no toppings at all.
+none | solitos || plain | Solitos: all by themselves, so without any toppings.
+one | con todo menos {a} || with everything except {a} | Menos: minus, except.
+one | con todo, pero sin {a} || with everything but without {a} | Sin takes away one thing. The rest of con todo stays.
+one | que no lleven {a}, lo demás sí || without {a}, but with everything else | Que no lleven: a wish, so the subjunctive of llevar. Lo demás: the rest.
+one | con todo, nomás no les ponga {a} || with everything, just don't put any {a} on them | No les ponga: a command with no is a subjunctive. Nomás: just, only.
+two | sin {a} ni {b}, pero con lo demás || without {a} or {b}, but with the rest | Sin … ni …: neither the one nor the other.
+two | con todo menos {a} y {b} || with everything except {a} and {b} | Menos takes away both.
+only | nada más con {a} || with {a} only | Nada más con: with nothing but this.
+only | solo con {a} || only with {a} | Solo con: only with.
+verd | con verdura, sin más || with onion and coriander, nothing else | At a taco stand la verdura is the onion and the coriander. No vegetables anywhere.
+salad | con verdura y salsa || with onion, coriander and salsa | La verdura is onion and coriander, so three toppings in all. No pineapple.
+here | para comer aquí || to eat here | Para comer aquí: no bag needed.
+go | para llevar || to take away | Para llevar: into a bag.
+drink | y {d} || and {d} | Agua fresca: water with fruit, flowers or rice, and with plenty of sugar.
+sorry | Ay, no, mejor {t}. || Oh, no, {t} instead. | Mejor: better, so rather. The new tacos replace the first ones.
+sorry | Perdón, que sean {t}. || Sorry, make it {t}. | Que sean: let them be. The subjunctive corrects the order.
+if | Si todavía hay {f}, {n}. Si no, {m}. || If there's still {f}, {n}. If not, {m}. | Look at what has run out first: si no means the second wish counts.
+each | Uno de cada uno || one of each | Uno de cada uno: one taco of every kind that is left.
+same | Lo mismo que {w}, pero {x}. || The same as {w}, but {x}. | Lo mismo que: the same as the customer before.
