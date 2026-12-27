@@ -1,0 +1,64 @@
+@@ r5 | Dos mil curvas | Llevamos tres horas manejando: lo que dura | dur
+= Sierra Sur, viernes, 4:00 de la tarde
+NAR: Curva. Curva. Curva. Itzel ha dejado de hablar. Está del color de la salsa verde. || Bend. Bend. Bend. Itzel has stopped talking. She is the colour of green salsa.
+TOÑO: ¿Falta mucho? || Is it much further?
+YO: {llevar.pres.3.dur} tres horas manejando y hemos avanzado noventa kilómetros. || We've been driving for three hours and we've covered ninety kilometres.
+ !imp TOÑO: ¿«Llevábamos»? ¿Y qué pasó después? || We "had been"? And then what happened?
+ why: Something that began in the past and is still going on: llevar + time + gerundio, in the present. French uses the present too: ça fait trois heures qu'on roule.
+NAR: La niebla se come la carretera. Después se come el cofre de la combi. || The fog eats the road. Then it eats the bonnet of the van.
+ITZEL: Párate. Por favor. Párate ya. || Stop. Please. Stop now.
+
+= San José del Pacífico
+NAR: Un pueblo colgado de la montaña. Hay humo de leña, perros con suéter y una señora que vende chocolate. || A village hanging from the mountain. There is wood smoke, dogs in jumpers and a lady selling hot chocolate.
+SEÑORA: Tómese esto, mija. Es té de poleo. || Drink this, dear. It's pennyroyal tea.
+YO: ¿Hace cuánto que {vivir.pres.2.dur} aquí, señora? || How long have you lived here, señora?
+ !pret SEÑORA: ¿Cuánto «viví»? Pero si todavía no me muero. || How long "did I live"? But I'm not dead yet.
+ !perf SEÑORA: ¿«He vivido»? Vivo, vivo. Desde que nací. || "Have I lived"? I live, I live. Since I was born.
+ why: Still true today, so the present: ¿hace cuánto que vive aquí? English needs "have lived"; Spanish and French don't.
+SEÑORA: Setenta y un años. Bajé al mar una vez. Había mucha gente. || Seventy-one years. I went down to the sea once. There were a lot of people.
+NAR: Itzel recupera su color. Toño mira la niebla. No ha dicho un chiste en una hora. || Itzel gets her colour back. Toño is looking at the fog. He hasn't made a joke in an hour.
+
+? ¿Qué haces?
+- Siéntate conmigo, Toño. || Sit with me, Toño. => amable
+- ¿Qué traes, Toño? || What's up with you, Toño? => directo
+
+@amable NAR: Se sienta. Le das la mitad de tu chocolate. Se lo toma todo. || He sits down. You give him half your chocolate. He drinks all of it.
+@directo TOÑO: Nada. Frío. || Nothing. I'm cold.
+@directo NAR: Hace frío. Pero no es eso. || It is cold. But it isn't that.
+TOÑO: Acabo de darme cuenta de algo. || I've just realised something.
+TOÑO: Llevo tres años sin hablarle a mi mejor amigo. Por una canción. || I haven't spoken to my best friend for three years. Over a song.
+YO: ¿Y él? ¿Te {buscar.pret.2}? || And him? Did he get in touch with you?
+ !imp TOÑO: ¿Que si me «buscaba»? Al principio, sí. Cada semana. || Whether he "used to"? At first, yes. Every week.
+ !perf TOÑO: ¿Que si me «ha buscado»? Hoy no. || Whether he "has"? Not today.
+ why: Did it happen or not: ¿te buscó? He answers with the imperfecto, because it happened every week.
+TOÑO: Le puse «visto» a todo. || I left everything on read.
+YO: Todavía {estar.pres.1^ser} a tiempo. || You're still in time.
+ !ser TOÑO: ¿«Soy» a tiempo? Ni a tiempo ni puntual. || "Soy" a tiempo? Neither in time nor punctual.
+ why: Estar a tiempo de: to be in time, not too late. A situation, so estar.
+TOÑO: ¿Y qué le digo? «¿Perdón por tres años?» || And what do I say to him? "Sorry for the three years"?
+YO: Dile que lo {extrañar.pres.1}. || Tell him you miss him.
+ !ps TOÑO: ¿Que lo «extrañe»? ¿Le vas a ordenar que lo extrañe yo? || That I "should miss" him? Are you ordering me to?
+ !pret TOÑO: ¿Que lo «extrañaste» tú? || That "you missed" him?
+ why: Decir que + a fact takes the indicative: dile que lo extrañas. With the subjunctive, dile que venga, you pass on an order.
+TOÑO: Eso es muy cursi. || That's very soppy.
+YO: Es una boda, Toño. Hoy se vale. || It's a wedding, Toño. Today it's allowed.
+NAR: Toño saca el celular. No hay señal. Claro que no hay señal. || Toño takes out his phone. There is no signal. Of course there is no signal.
+
+= La bajada, de noche
+NAR: Bajan. El aire se pone tibio. Huele a tierra, a mango y a frenos. || You go down. The air turns warm. It smells of earth, of mango and of brakes.
+ITZEL: Borré la tabla. || I've deleted the spreadsheet.
+TOÑO: ¿QUÉ? || WHAT?
+ITZEL: No tenía columna para guajolotes. || It had no column for turkeys.
+YO: Yo nunca {ver.plup.0} tantas estrellas. || I had never seen so many stars.
+ !pret ITZEL: ¿Que nunca «viste»? ¿Y estas qué son? || You never "saw"? And what are these?
+ !perf ITZEL: ¿Que nunca «has visto»? Las estás viendo. || You "have never seen"? You're seeing them.
+ why: Up to that moment, never: nunca había visto. The participle of ver is visto. French: je n'avais jamais vu.
+NAR: Toño apaga el motor un momento. Se oye algo a lo lejos. No es la combi. || Toño switches off the engine for a moment. You can hear something in the distance. It isn't the van.
+ITZEL: Es el mar. || It's the sea.
+YO: {seguir.pres.3.dur} siendo amigos, ¿verdad? Los tres. || We're still friends, aren't we? The three of us.
+ !ps ITZEL: ¿Que «sigamos»? Nadie ha propuesto lo contrario. || "Let's go on"? Nobody has suggested otherwise.
+ why: Seguir + gerundio: "to still be doing". Seguimos siendo amigos is more common than todavía somos amigos.
+TOÑO: Yo sí. Ella, según la tabla. || I am. She is, according to the spreadsheet.
+NAR: Suena el celular. Por fin hay señal. Doce mensajes de Marisol. || The phone rings. There is a signal at last. Twelve messages from Marisol.
+MARISOL: Rodrigo no aparece. || Rodrigo has disappeared.
+> El novio salió en la tarde y no ha vuelto. || The groom went out this afternoon and hasn't come back.

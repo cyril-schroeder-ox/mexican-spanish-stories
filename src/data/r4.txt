@@ -1,0 +1,74 @@
+@@ r4 | ¿Se te antoja? | Verbos como gustar: me falta, te queda, le duele | gus
+= Oaxaca, 9:30 de la noche
+NAR: La combi muere con dignidad frente a una mezcalería. || The van dies with dignity outside a mezcal bar.
+TOÑO: Es una señal. || It's a sign.
+ITZEL: Es una avería. || It's a breakdown.
+YO: A mí me {doler.pres.2} todo. || Everything hurts.
+ !pret TOÑO: ¿Te «dolió»? ¿Y ya no? Qué rápido. || It "hurt"? And it doesn't any more? That was quick.
+ why: Doler works like gustar: what hurts is the subject. Todo is singular, so duele. Me duelen los pies.
+NAR: Llevas doce horas sentad«o|a» entre un vestido y una llanta. || You have been sitting between a dress and a tyre for twelve hours.
+MESERA: Buenas noches. ¿Qué les damos? || Good evening. What can we get you?
+YO: ¿Qué se te {antojar.pres.2}, Itzel? || What do you fancy, Itzel?
+ !ps ITZEL: Lo que se me antoje, sí. Pero me preguntas ahorita. || "Whatever I fancy", yes. But you're asking me now.
+ why: The craving is the subject, not you: ¿qué se te antoja? Se me antojan unas tlayudas.
+ITZEL: Una silla que no se mueva. || A chair that doesn't move.
+TOÑO: Tres mezcales y unas [tlayudas|tlayuda]. || Three mezcals and some tlayudas.
+MESERA: ¿Con chapulines? || With grasshoppers?
+
+? Te miran los tres.
+- Con chapulines. || With grasshoppers. => chapulines
+- ¿Los chapulines van aparte? || Can the grasshoppers come on the side? => aparte
+
+@chapulines NAR: Crujen. Saben a limón y a ajo. Te comes el plato entero. || They crunch. They taste of lime and garlic. You eat the whole plate.
+@chapulines TOÑO: Ya eres de aquí. || You're a local now.
+@aparte MESERA: Aparte, y mirándote. || On the side, and looking at you.
+YO: Me {encantar.pres.2} este lugar. || I love this place.
+ !pret MESERA: ¿Te «encantó»? ¿Ya te vas? || You "loved" it? Are you leaving already?
+ why: Encantar is gustar, only stronger: me encanta. It never takes mucho.
+NAR: A los dos mezcales, Toño habla con las sillas. || Two mezcals in, Toño is talking to the chairs.
+TOÑO: Tengo que decirles algo. El novio… || I have to tell you something. The groom…
+ITZEL: ¿Rodrigo? || Rodrigo?
+TOÑO: Rodrigo era mi mejor amigo. Hace tres años que no nos hablamos. || Rodrigo was my best friend. We haven't spoken for three years.
+YO: ¿Y te {caer.imp.2} bien antes? || And did you like him before?
+ !pret TOÑO: ¿Que si me «cayó» bien? El primer día. Y todos los demás. || Did I "take to" him? On the first day. And on all the others.
+ why: Caerle bien a alguien: somebody finds you likeable. Rodrigo is the subject. For years, so imperfecto: te caía.
+TOÑO: Era como mi hermano. Y ahora va a ser mi hermano. Qué coraje. || He was like my brother. And now he's going to be my brother. It makes me so angry.
+ITZEL: ¿Qué pasó? || What happened?
+TOÑO: Una tontería. Me dijo que mi grupo tocaba mal. || Something silly. He told me my band played badly.
+YO: ¿Y {tocar.imp.4} mal? || And did you play badly?
+ !pret TOÑO: ¿Que si «tocamos» mal? ¿Qué noche? Hubo varias. || Did we "play" badly? Which night? There were several.
+ why: How it was in general: tocaban. Tú and your band together are ustedes.
+TOÑO: …Horrible. || …Horribly.
+
+= La mañana siguiente, viernes, 8:00
+NAR: Un gallo canta dentro de tu cabeza. || A cock is crowing inside your head.
+ITZEL: ¿Dónde está el vestido? || Where is the dress?
+NAR: Nadie contesta. || Nobody answers.
+ITZEL: ¿DÓNDE está el VESTIDO? || WHERE is the DRESS?
+YO: Se nos {quedar.pret.2.seme} en la mezcalería. || We left it at the mezcal bar.
+ !imp ITZEL: ¿Que se nos «quedaba»? ¿Es una costumbre? || We "used to leave" it? Is it a habit?
+ why: Se nos quedó: it stayed behind, and it happened to us. The gentlest way to confess in Spanish. It won't help you with Itzel.
+NAR: Corren cinco cuadras. Toño corre descalzo. Nadie le pregunta por qué. || You run five blocks. Toño runs barefoot. Nobody asks him why.
+MESERA: Buenos días. Lo guardé en el refri. || Good morning. I put it in the fridge.
+ITZEL: ¿En el REFRI? || In the FRIDGE?
+MESERA: Con este calor, se arruga. Mi mamá es costurera. || In this heat it creases. My mum is a dressmaker.
+NAR: El vestido está mejor que ayer. Huele un poco a queso. || The dress is better than it was yesterday. It smells slightly of cheese.
+YO: No sé cómo darle las gracias. ¿Le {hacer.pres.2} falta algo de la costa? || I don't know how to thank you. Do you need anything from the coast?
+ !ps MESERA: Que no les «haga» falta nada a ustedes, mejor. || May you lack for nothing, that's better.
+ why: Hacerle falta algo a alguien: to need, to miss. The thing is the subject: me hace falta café, me haces falta tú.
+MESERA: Sí. Que me cuenten cómo acaba. || Yes. For you to tell me how it ends.
+
+= El taller del Tuercas
+TUERCAS: ¿Quién les dijo que vinieran conmigo? || Who told you to come to me?
+YO: Don Chuy. || Don Chuy.
+TUERCAS: Ese me debe una llanta. || That man owes me a tyre.
+YO: No, no nos mandó don Chuy. || No, it wasn't Don Chuy who sent us.
+TUERCAS: Ah, bueno. Me quedan dos bandas. Una es roja. || Ah, good. I have two belts left. One is red.
+TOÑO: ¡La roja! || The red one!
+TUERCAS: La roja no sirve. Me gusta el color. || The red one doesn't work. I like the colour.
+ITZEL: ¿Cuánto falta para la boda? || How long until the wedding?
+YO: Nos {quedar.pres.4} treinta y dos horas. || We have thirty-two hours left.
+ !pret ITZEL: ¿Nos «quedaron»? ¿Ya se acabaron? || We "had" left? Are they over already?
+ why: What is left is the subject, in the plural: nos quedan treinta y dos horas. Quedarle algo a alguien: to have something left.
+ITZEL: Y una sierra. || And a mountain range.
+> Entre Oaxaca y el mar hay dos mil curvas. Toño las contó una vez. Perdió la cuenta. || Between Oaxaca and the sea there are two thousand bends. Toño once counted them. He lost count.

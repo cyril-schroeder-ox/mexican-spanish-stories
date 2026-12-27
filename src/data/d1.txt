@@ -1,0 +1,91 @@
+@@ d1 | La cámara fría | Testigos: ¿ser o estar?, ¿pasó o pasaba? | serestar
+= Colonia Roma, 11:50 de la noche
+NAR: Es tu primer día de trabajo. Bueno, tu primera noche. || It is your first day at work. Well, your first night.
+NAR: La comandante Irma Quiroga se jubiló hace tres años. Desde entonces resuelve casos en la mesa del fondo de una cantina. || Commander Irma Quiroga retired three years ago. Since then she has been solving cases at the back table of a cantina.
+QUIROGA: Llegas tarde. || You're late.
+YO: Perdón, comandante. El metro {estar.imp.2^ser} cerrado. || Sorry, commander. The metro was closed.
+ !pret QUIROGA: ¿Que «estuvo» cerrado? ¿Y luego lo abrieron? Entonces no tienes excusa. || It "was" closed for a while? And then they opened it? Then you have no excuse.
+ !ser QUIROGA: ¿Que «era» cerrado? ¿De carácter? || It "was" closed? As a personality trait?
+ why: Being open or closed is a state something is in, so estar. The state was there when you arrived, so imperfecto: estaba.
+
+QUIROGA: Pide algo. Y cuéntame qué ves en esa mesa. || Order something. And tell me what you see at that table.
+NAR: En la mesa junto a la rocola hay un hombre que no toca su cerveza. || At the table by the jukebox there is a man who isn't touching his beer.
+YO: Un señor. {ser.pres.2^estar} mesero: trae el [mandil] debajo del saco. || A gentleman. He's a waiter: he's wearing his apron under his jacket.
+ !estar QUIROGA: ¿«Está» mesero? ¿Hasta qué hora? || He "is being" a waiter? Until what time?
+ why: A profession says who somebody is, so ser, and without an article: es mesero.
+QUIROGA: ¿Y cómo está? || And how is he?
+YO: {estar.pres.2^ser} nervioso. No deja de ver la puerta. || He's nervous. He keeps looking at the door.
+ !ser QUIROGA: ¿«Es» nervioso? ¿Lo conoces de toda la vida? || He "is a nervous person"? Have you known him all your life?
+ why: Está nervioso: tonight, how he is. Es nervioso would describe his character, and you have only known him for a minute.
+QUIROGA: Muy bien. Ese señor me llamó hace una hora. Vamos. || Very good. That gentleman called me an hour ago. Let's go.
+
+= Restaurante La Perla, calle Orizaba
+NAR: La Perla es famosa por una sola cosa: el [mole] negro de don Evaristo. || La Perla is famous for one thing only: Don Evaristo's black mole.
+JACINTO: Gracias por venir. Soy Jacinto. Soy mesero aquí desde hace veinte años. || Thank you for coming. I'm Jacinto. I've been a waiter here for twenty years.
+JACINTO: A las diez y media bajé por limones. La puerta de la cámara fría no abría. || At half past ten I went down for limes. The door of the cold room wouldn't open.
+YO: ¿Y quién {estar.imp.2^ser} adentro? || And who was inside?
+ !pret JACINTO: ¿Quién «estuvo»? Uy, por ahí pasa todo el mundo. || Who "has been" in there? Oh, everybody goes through there.
+ !ser JACINTO: ¿Quién «era»? Don Evaristo. Pero no lo vi luego luego. || Who "was" it? Don Evaristo. But I didn't see him straight away.
+ why: Where somebody is, at that moment: estaba. Position always takes estar.
+JACINTO: Don Evaristo. En el suelo. Con un [chichón] así y un huachinango congelado junto a la cabeza. || Don Evaristo. On the floor. With a bump this big and a frozen red snapper next to his head.
+QUIROGA: ¿Un qué? || A what?
+JACINTO: Un pescado, comandante. De cuatro kilos. || A fish, commander. Four kilos.
+NAR: La Quiroga saca una libreta y escribe: «Arma: pescado». || Quiroga takes out a notebook and writes: "Weapon: fish".
+
+YO: ¿Dónde está don Evaristo ahora? || Where is Don Evaristo now?
+JACINTO: En el hospital. Está bien, pero está dormido. Le dieron algo. || In hospital. He's fine, but he's asleep. They gave him something.
+YO: ¿Y qué {faltar.pres.2} del restaurante? || And what is missing from the restaurant?
+ why: Faltar works like gustar: the missing thing is the subject. ¿Qué falta?
+JACINTO: El recetario. || The recipe book.
+NAR: Lo dice en voz baja, como quien dice «el corazón». || He says it in a low voice, as one might say "the heart".
+JACINTO: Un cuaderno rojo. Ahí está el mole. Sin ese cuaderno, La Perla es una fonda con manteles. || A red notebook. The mole is in there. Without that notebook, La Perla is a cheap diner with tablecloths.
+
+= La cámara fría
+NAR: Hace un frío de los mil demonios. En la repisa de arriba hay siete huachinangos. Hay un hueco para el octavo. || It is cold as hell. On the top shelf there are seven red snappers. There is a gap for the eighth.
+QUIROGA: ¿Qué te dice eso? || What does that tell you?
+? Miras la repisa.
+- Que alguien tomó el pescado para pegarle. || That somebody took the fish to hit him with. => golpe
+- Que la repisa está muy alta. || That the shelf is very high. => repisa
+
+@golpe QUIROGA: Puede ser. O puede no ser. Apúntalo a lápiz. || Could be. Or could not be. Write it down in pencil.
+@repisa QUIROGA: Mmm. Eso apúntalo con pluma. || Hmm. Write that down in ink.
+YO: La puerta {tener.pres.2} seguro por fuera. Alguien lo encerró. || The door has a bolt on the outside. Somebody locked him in.
+ why: A fact you can see in front of you: tiene, with e to ie.
+QUIROGA: O se cerró. || Or it closed.
+YO: ¿Las puertas se cierran solas? || Do doors close by themselves?
+QUIROGA: En este país todo pasa solo. Ya verás. || In this country everything happens by itself. You'll see.
+
+= La cocina
+NAR: En la cocina hay tres personas y nadie se mira. || There are three people in the kitchen and nobody is looking at anybody.
+NAR: Fabiola, la segunda de cocina, limpia un cuchillo que ya está limpio. || Fabiola, the second in command, is wiping a knife that is already clean.
+NAR: Néstor, el hijo de don Evaristo, habla por teléfono con alguien que ya colgó. || Néstor, Don Evaristo's son, is talking on the phone to somebody who has already hung up.
+NAR: Gael, el [barista] de enfrente, come pan. Nadie sabe quién lo invitó. || Gael, the barista from across the street, is eating bread. Nobody knows who invited him.
+YO: Buenas noches. ¿Quién {ver.pret.2} a don Evaristo por última vez? || Good evening. Who was the last to see Don Evaristo?
+ !imp FABIOLA: ¿Quién lo «veía»? Todos, todos los días. Es el dueño. || Who "used to see" him? Everybody, every day. He's the owner.
+ why: One last time: vio.
+FABIOLA: Yo no fui. || It wasn't me.
+NÉSTOR: Yo tampoco fui. || It wasn't me either.
+GAEL: Yo vine por el pan. || I came for the bread.
+YO: Nadie dijo que {ser.imp.4/is} ustedes. || Nobody said it was you.
+ !pret FABIOLA: ¿Que «fuimos» nosotros? ¡Lo está diciendo! || That it "was" us? You're saying it!
+ why: Reporting what nobody claimed: nadie dijo que eran. Because of the "nobody", you will also hear the subjunctive, que fueran, and both are right.
+QUIROGA: Empezamos bien. || We're off to a good start.
+
+YO: Fabiola, ¿qué {hacer.imp.1} a las diez? || Fabiola, what were you doing at ten?
+ !pret FABIOLA: ¿Que qué «hice»? ¡Nada! ¡No hice nada! || What did I "do"? Nothing! I did nothing!
+ why: What was in progress at ten o'clock: hacías, or estabas haciendo. Hiciste already sounds like an accusation.
+FABIOLA: Estaba en mi casa. Salí a las nueve. || I was at home. I left at nine.
+NÉSTOR: Yo estaba en el cine. Solo. En una película muy larga. || I was at the cinema. Alone. At a very long film.
+QUIROGA: ¿Cuál? || Which one?
+NÉSTOR: …Una larga. || …A long one.
+GAEL: Yo cerré a las ocho y me fui a dormir. Los que vendemos café madrugamos. || I closed at eight and went to bed. We coffee people get up early.
+NAR: La Quiroga cierra la libreta. || Quiroga closes her notebook.
+
+= La calle
+QUIROGA: ¿Y bien? || Well?
+YO: Los tres {estar.pres.4^ser} mintiendo. || All three of them are lying.
+ !ser QUIROGA: «Son mintiendo»… Tú estás cansad«o|a». || "Son mintiendo"… You're tired.
+ why: What is happening right now: estar + gerundio. Mentir gives mintiendo.
+QUIROGA: No. Dos mienten. Uno solo tiene hambre. || No. Two are lying. One is just hungry.
+QUIROGA: Mañana vamos a averiguar qué dijo cada uno. Y qué dijo que dijo el otro. || Tomorrow we're going to find out what each of them said. And what they said the other one said.
+> Alguien dijo la verdad. El problema es quién. || Somebody told the truth. The problem is who.

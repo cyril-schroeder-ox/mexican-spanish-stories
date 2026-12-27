@@ -1,0 +1,85 @@
+@@ r6 | La boda | Todo junto: deseos, recuerdos y un brindis | is
+= Mazunte, sábado, 7:00 de la mañana
+NAR: El mar está ahí, enorme, como si nada. || The sea is there, enormous, as if nothing had happened.
+MARISOL: Salió ayer a las cuatro. Dijo que iba por hielo. || He left yesterday at four. He said he was going for ice.
+ITZEL: ¿Quién tarda quince horas en ir por hielo? || Who takes fifteen hours to get ice?
+YO: Marisol, ¿{pasar.pret.2} algo ayer? || Marisol, did anything happen yesterday?
+ !imp MARISOL: ¿Que si «pasaba» algo? Pasaba de todo, era un día antes de mi boda. || Whether something "was going on"? Everything was, it was the day before my wedding.
+ why: One event, yes or no: ¿pasó algo?
+MARISOL: Me preguntó si Toño iba a venir. Le dije que no sabía. || He asked me if Toño was going to come. I told him I didn't know.
+NAR: Toño mira la arena. || Toño looks at the sand.
+TOÑO: Yo sé dónde está. || I know where he is.
+
+= Punta Cometa
+NAR: Al final del camino, una roca sobre el mar. En la roca, un hombre dormido junto a una [hielera] llena de agua. || At the end of the path, a rock above the sea. On the rock, a man asleep beside a cool box full of water.
+TOÑO: Aquí veníamos a tocar. Los dos solos. Tocábamos horrible. || We used to come here to play. Just the two of us. We played horribly.
+YO: Ve. Si no {hablar.pres.1} con él ahora, no lo vas a hacer nunca. || Go. If you don't talk to him now, you never will.
+ !ps TOÑO: «Si no hables»… Hasta con miedo te corrijo. || "Si no hables"… Even scared, I'm correcting you.
+ !is TOÑO: ¿Si no «hablara»? Pero sí voy a hablar. Creo. || If I "didn't"? But I am going to talk. I think.
+ !fut TOÑO: ¿Si no «hablaré»? Después de «si» no va futuro, ¿no? || No future after "si", right?
+ why: A real condition: si + present. Not the future, not the present subjunctive.
+NAR: Toño camina hasta la roca. Rodrigo abre un ojo. || Toño walks to the rock. Rodrigo opens one eye.
+RODRIGO: Pensé que no ibas a venir. || I thought you weren't going to come.
+TOÑO: Pensé que no querías que viniera. || I thought you didn't want me to come.
+RODRIGO: Te escribí cuarenta mensajes. || I wrote you forty messages.
+TOÑO: Cuarenta y tres. || Forty-three.
+NAR: Silencio. Una ola. Otra ola. || Silence. A wave. Another wave.
+TOÑO: Tocábamos muy mal, ¿verdad? || We played really badly, didn't we?
+RODRIGO: Como dos gatos en una lavadora. || Like two cats in a washing machine.
+NAR: Se ríen. Se abrazan. Uno de los dos llora. Los dos dicen que fue el otro. || They laugh. They hug. One of them cries. Each says it was the other.
+? Miras el reloj.
+- ¡La boda es en dos horas! || The wedding is in two hours! => prisa
+- Los dejas un minuto más. || You give them one more minute. => minuto
+
+@prisa RODRIGO: ¿DOS HORAS? || TWO HOURS?
+@minuto NAR: Un minuto. Dos. Una gaviota se roba el pan de Toño. Se acabó el minuto. || One minute. Two. A seagull steals Toño's bread. The minute is over.
+
+= La playa, 11:00
+NAR: Sillas en la arena. Flores amarillas. El vestido, perfecto, con un ligero aroma a queso. || Chairs on the sand. Yellow flowers. The dress, perfect, with a light aroma of cheese.
+MARISOL: ¿Y mis medias? || And my stockings?
+NAR: Nadie sabe nada. Nadie ha visto nada. || Nobody knows anything. Nobody has seen anything.
+ITZEL: Se nos perdieron. || They got lost.
+MARISOL: Mejor. Las odiaba. || Good. I hated them.
+YO: Me alegra que {estar.ps.1^ser} contenta. || I'm glad you're happy.
+ !pres MARISOL: ¿Te alegra que «estoy»? Te lo perdono porque trajiste el vestido. || I'll forgive you because you brought the dress.
+ !ser MARISOL: ¿Que «sea» contenta? Hoy estoy. Mañana, ya veremos. || Today I am. Tomorrow, we'll see.
+ why: Feelings about something take the subjunctive: me alegra que estés. And contento is a state, so estar.
+RODRIGO: Falta la música. El grupo no llegó. || There's no music. The band didn't turn up.
+NAR: Toño y Rodrigo se miran. || Toño and Rodrigo look at each other.
+ITZEL: No. || No.
+MARISOL: Por favor, no. || Please, no.
+NAR: Tocan. Es horrible. Es la mejor canción del mundo. || They play. It is horrible. It is the best song in the world.
+
+= El brindis
+MARISOL: ¡Que hable! ¡Que hable! || Speech! Speech!
+NAR: Todos te miran. Alguien te pone una copa en la mano. || Everyone looks at you. Somebody puts a glass in your hand.
+YO: Hace tres días yo no {saber.imp.0} qué era una banda de motor. || Three days ago I didn't know what a fan belt was.
+ !pret ITZEL: ¿No «supiste»? ¿Se lo preguntaron y no contestaste? || You "didn't find out"? Did they ask you and you didn't answer?
+ why: The state you were in: no sabía.
+YO: Toño nos dijo que {conocer.imp.2} un atajo. || Toño told us he knew a short cut.
+ !pret TOÑO: Lo «conocí» ese día, la verdad. || To be honest, I "first met" it that day.
+ why: He said "conozco un atajo". Told from the past, conocía.
+TOÑO: ¡Y lo conozco! || And I do!
+YO: Si nos {ir.isp.3} por la autopista, habríamos llegado el jueves. || If we had taken the motorway, we would have arrived on Thursday.
+ !plup ITZEL: «Si nos habíamos ido»… Estás nervios«o|a». Respira. || You're nervous. Breathe.
+ !is ITZEL: ¿Si nos «fuéramos»? ¿Ya te quieres ir? || If we "left"? Do you want to leave already?
+ !condp ITZEL: «Si nos habríamos»… Ese mezcal ya te hizo efecto. || That mezcal is working.
+ why: The road not taken: si nos hubiéramos ido, habríamos llegado. The participle of ir is ido.
+YO: Pero no habríamos comido gelatina. Ni sandía. Ni chapulines. || But we wouldn't have eaten jelly. Or watermelon. Or grasshoppers.
+YO: Marisol, Rodrigo: les deseo que se {perder.ps.4} muchas veces. || Marisol, Rodrigo: I wish you to get lost many times.
+ !pres RODRIGO: ¿Que nos «perdemos»? Hoy, no. || That we "get lost"? Not today.
+ !fut RODRIGO: Seguro que nos perderemos. Pero deséanoslo bien. || We surely will. But wish it to us properly.
+ why: Desear que + subjunctive: que se pierdan. The e becomes ie, as in pierdo.
+YO: Y que, cuando se {perder.ps.4.cuando}, vayan juntos. || And that when you get lost, you go together.
+ !pres MARISOL: ¿«Cuando nos perdemos»? ¿Tan seguido va a ser? || "When we get lost"? Is it going to be that often?
+ !fut MARISOL: ¿«Cuando nos perderemos»? Ay, qué francés. || "Cuando nos perderemos"? Oh, how French.
+ why: Cuando pointing to the future, once more: cuando se pierdan. You have probably stopped noticing how hard this used to be.
+NAR: Nadie habla. Luego hablan todos a la vez. Itzel se suena la nariz con una corbata. || Nobody speaks. Then everybody speaks at once. Itzel blows her nose on a necktie.
+TOÑO: ¡Salud! || Cheers!
+
+= La combi, al atardecer
+NAR: El sol se mete en el mar como quien se mete en la cama. || The sun gets into the sea like someone getting into bed.
+ITZEL: Mañana hay que regresar. || Tomorrow we have to go back.
+TOÑO: Conozco un atajo. || I know a short cut.
+YO: Vamos. || Let's go.
+> La combi arranca a la primera. Nadie sabe por qué. || The van starts first time. Nobody knows why.

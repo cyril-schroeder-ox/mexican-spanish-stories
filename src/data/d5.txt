@@ -1,0 +1,75 @@
+@@ d5 | No creo que haya sido él | Dudar: no creo que haya, es posible que | doubt
+= Fonda Las Tres Cazuelas, 1:30 de la tarde
+NAR: Siete mesas, manteles de plástico, una fila que llega a la esquina. || Seven tables, plastic tablecloths, a queue that reaches the corner.
+SOCORRO: ¿Dos? Siéntense. Hay mole o hay mole. || Two? Sit down. There's mole or there's mole.
+NAR: La Quiroga prueba una cucharada. Deja la cuchara en la mesa, como un arma. || Quiroga tries a spoonful. She lays the spoon on the table, like a weapon.
+QUIROGA: Es este. || This is the one.
+YO: No creo que {ser.ps.2} el mismo. || I don't think it's the same one.
+ !pres QUIROGA: ¿No crees que «es»? ¿Entonces es o no es? Decídete. || You don't think it "is"? Is it or isn't it? Make up your mind.
+ !imp QUIROGA: ¿Que «era»? Lo tienes enfrente. || That it "was"? It's in front of you.
+ why: Creo que es, but no creo que sea: the "no" turns a belief into a doubt, and doubt takes the subjunctive. French: je ne crois pas que ce soit.
+QUIROGA: Pruébalo. || Taste it.
+NAR: Lo pruebas. Es el mismo. Es mejor: está caliente. || You taste it. It is the same one. It's better: it's warm.
+
+YO: Señora Socorro, ¿conoce usted a Evaristo Paredes? || Señora Socorro, do you know Evaristo Paredes?
+SOCORRO: No. || No.
+NAR: Lo dice tan rápido que un mesero voltea. || She says it so fast that a waiter turns round.
+SOCORRO: Estuve casada con él once años. Eso no es conocer a alguien. || I was married to him for eleven years. That isn't knowing someone.
+YO: La mujer de la foto… Él {recortar.pret.2} su cara. || The woman in the photo… He cut out your face.
+ !imp SOCORRO: ¿Que la «recortaba»? ¿Tenía varias? || He "used to cut" it out? Did he have several?
+ why: A finished act: recortó.
+SOCORRO: No, la recorté yo. Para que se acordara de quién faltaba. || No, I cut it out. So that he would remember who was missing.
+QUIROGA: Me cae bien esta señora. || I like this lady.
+
+= La cocina de la fonda
+NAR: Tres cazuelas de barro, negras de tantos años. || Three clay pots, black from so many years.
+SOCORRO: El mole es de mi abuela. Evaristo viene por él a las cinco de la mañana, desde hace veinte años. || The mole is my grandmother's. Evaristo comes for it at five in the morning. He has for twenty years.
+SOCORRO: Me paga bien. Y me pide que no diga nada. || He pays me well. And he asks me not to say anything.
+YO: ¿Entonces el recetario no existe? || So the recipe book doesn't exist?
+SOCORRO: Existe. Se lo regalé yo cuando nos casamos. Rojo, precioso. || It exists. I gave it to him when we got married. Red, beautiful.
+SOCORRO: Nunca escribió ni una palabra. || He never wrote a single word in it.
+YO: Es posible que alguien lo {descubrir.psp.2}. Y que por eso le pegaran. || It's possible that somebody has found that out. And that this is why he was hit.
+ !perf SOCORRO: ¿Es posible que «ha descubierto»? Mi abuela también corregía, ¿sabe? || "Es posible que ha descubierto"? My grandmother corrected people too, you know.
+ !ps SOCORRO: ¿Que lo «descubra»? ¿Mañana? Yo creo que ya pasó. || That they "discover" it? Tomorrow? I think it has already happened.
+ !pret SOCORRO: ¿Que lo «descubrió»? ¿Es posible o es seguro? || That they "discovered" it? Is it possible or certain?
+ why: Es posible que + something that may already have happened: haya + participle. The participle of descubrir is descubierto.
+SOCORRO: ¿Pegarle? ¿A Evaristo? No hace falta. Se pega solo. || Hit him? Evaristo? There's no need. He does it by himself.
+QUIROGA: ¿Dónde estaba usted el jueves a las diez? || Where were you on Thursday at ten?
+SOCORRO: Aquí, moliendo chiles. Tengo doce testigos y una licuadora. || Here, grinding chillies. I have twelve witnesses and a blender.
+
+= Una banca de la Plaza Río de Janeiro
+NAR: La Quiroga le da pepitas a una paloma. La paloma no confía en ella. || Quiroga feeds pumpkin seeds to a pigeon. The pigeon doesn't trust her.
+QUIROGA: A ver. ¿Fue Néstor? || Let's see. Was it Néstor?
+YO: No creo que {ser.psp.2} él. Durmió dos noches en el hospital. || I don't think it was him. He slept at the hospital for two nights.
+ !perf QUIROGA: ¿No crees que «ha sido»? Con ese verbo no convences a un juez. || With that verb you won't convince a judge.
+ !pret QUIROGA: ¿No crees que «fue»? Suena a que sí lo crees. || You don't believe it "was"? It sounds as if you do.
+ !ps QUIROGA: ¿Que «sea»? ¿El culpable de mañana? || That it "is"? Tomorrow's culprit?
+ why: Doubt now about something past: no creo que haya sido él. French: je ne crois pas que ç'ait été lui.
+QUIROGA: ¿Fabiola? || Fabiola?
+YO: Fabiola quería la receta. Si le pega, se {quedar.pres.2} sin receta. || Fabiola wanted the recipe. If she hits him, she ends up without a recipe.
+ !ps QUIROGA: Después de «si», nunca «pegue», y aquí tampoco «quede». || Never "pegue" after "si", and no "quede" here either.
+ why: An ordinary "if" that states a rule: si + present, then the present. The subjunctive never follows si in the present.
+QUIROGA: ¿Gael? || Gael?
+YO: Es probable que Gael {saber.ps.2} más de lo que dice. Pero vive de ese mole. || It's likely that Gael knows more than he says. But he lives off that mole.
+ !pres QUIROGA: ¿Es probable que «sabe»? Es probable que te corrija. || It's likely that he "knows"? It's likely that I'll correct you.
+ why: Es probable que, es posible que, puede que: all take the subjunctive. Saber gives sepa.
+? ¿A quién acusas?
+- A nadie. No hubo golpe. || Nobody. There was no blow. => nadie
+- A don Evaristo. || Don Evaristo. => evaristo
+
+@nadie NAR: La Quiroga se queda con una pepita en el aire. || Quiroga freezes with a pumpkin seed in mid-air.
+@nadie QUIROGA: Sigue. || Go on.
+@evaristo QUIROGA: ¿De pegarse a sí mismo con un pescado? || Of hitting himself with a fish?
+@evaristo YO: De mentir. Lo demás se cayó solo. || Of lying. The rest fell by itself.
+YO: La repisa está muy alta. El que {poner.pret.2} algo ahí, tuvo que estirarse. || The shelf is very high. Whoever put something up there had to stretch.
+ !imp QUIROGA: ¿El que «ponía» algo? ¿Todos los días? Yo pienso en una sola noche. || Whoever "used to put" something there? Every day? I'm thinking of one night only.
+ why: One act on that night: puso, from the strong stem pus-.
+QUIROGA: ¿Y qué puso? || And what did they put there?
+YO: No creo que el cuaderno {salir.psp.2} del restaurante. || I don't think the notebook has left the restaurant.
+ !pret QUIROGA: ¿No crees que «salió»? Dilo con la duda puesta. || You don't believe it "left"? Say it with the doubt switched on.
+ !perf QUIROGA: ¿No crees que «ha salido»? Le falta la duda. || It lacks the doubt.
+ !ps QUIROGA: ¿Que «salga»? ¿Y ya salió o no? || That it "leaves"? But has it left or not?
+ why: Doubt now, event before now: haya salido.
+NAR: La Quiroga se levanta. La paloma también. || Quiroga gets up. So does the pigeon.
+QUIROGA: Diles a todos que los quiero mañana en La Perla. A las ocho. Con hambre. || Tell them all I want them at La Perla tomorrow. At eight. And hungry.
+> Faltan ocho sillas y un culpable. || Eight chairs are needed, and one culprit.

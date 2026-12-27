@@ -1,0 +1,84 @@
+@@ d2 | Dicen que dijo | Lo que dijo otro: dijo que había, que iba, que haría | said
+= La cantina, mediodía
+NAR: La Quiroga desayuna a las doce. Café, huevos y tres declaraciones. || Quiroga has breakfast at twelve. Coffee, eggs and three statements.
+QUIROGA: Hablaste con Fabiola. ¿Qué te dijo? || You talked to Fabiola. What did she tell you?
+YO: Dijo que {salir.plup.2/pret} a las nueve. || She said she had left at nine.
+ !imp QUIROGA: ¿Que «salía» a las nueve? ¿Siempre? Yo pregunto por el jueves. || That she "used to leave" at nine? Always? I'm asking about Thursday.
+ !pres QUIROGA: ¿Que «sale» a las nueve? ¿Hoy? Pues hay que apurarse. || That she "leaves" at nine? Today? Then we'd better hurry.
+ why: Her words were "salí a las nueve". Told from the past, the pretérito steps back to había salido. In speech people often leave it as salió, and that is accepted.
+QUIROGA: ¿Y te dijo adónde iba? || And did she tell you where she was going?
+YO: Dijo que {estar.imp.2^ser} cansada y que iba a su casa. || She said she was tired and was going home.
+ !pret QUIROGA: ¿Que «estuvo» cansada? ¿Y luego se le quitó? || That she "was" tired for a while? And then it passed?
+ !ser QUIROGA: ¿Que «era» cansada? Pobre. ¿De nacimiento? || That she "was" tiring? Poor thing. From birth?
+ why: She said "estoy cansada". In reported speech the present turns into the imperfecto: estaba.
+
+NAR: La Quiroga pone una foto sobre la mesa. Es de la cámara del banco de la esquina. || Quiroga puts a photo on the table. It is from the camera of the bank on the corner.
+QUIROGA: Jueves, diez y diez de la noche. ¿Quién es? || Thursday, ten past ten at night. Who is it?
+YO: Fabiola. Con una olla enorme. || Fabiola. With an enormous pot.
+QUIROGA: Dijo que estaba en su casa. No dijo nada de una olla. || She said she was at home. She said nothing about a pot.
+
+= El Cine Tonalá
+NAR: La taquillera masca chicle y lee una novela de vampiros. || The ticket seller is chewing gum and reading a vampire novel.
+YO: Buenas tardes. Néstor Paredes dice que el jueves {venir.pret.2} solo al cine. || Good afternoon. Néstor Paredes says that on Thursday he came to the cinema alone.
+ !imp TAQUILLERA: ¿Que «venía»? ¿Y se perdió en el camino? || That he "was coming"? And got lost on the way?
+ !pres TAQUILLERA: ¿Que «viene» el jueves? Lo espero. || That he "is coming" on Thursday? I'll be waiting for him.
+ why: He says it now (dice), about a finished event: vino. With a present "dice", nothing shifts.
+TAQUILLERA: ¿El jueves? El jueves no abrimos. Se fue la luz en toda la cuadra. || Thursday? We didn't open on Thursday. The power was out on the whole block.
+YO: Entonces nos {mentir.pret.2}. || Then he lied to us.
+ !imp TAQUILLERA: ¿Que les «mentía»? ¿Por costumbre? || He "used to lie" to you? Out of habit?
+ why: One lie, told once: mintió, with i in the third person.
+TAQUILLERA: Todos mienten sobre el cine, corazón. Nadie quiere decir que vio la de vampiros. || Everybody lies about the cinema, dear. Nobody wants to admit they saw the vampire one.
+
+= Café Gael
+NAR: Gael prepara un café con la concentración de un cirujano. || Gael makes a coffee with the concentration of a surgeon.
+GAEL: Se los dije ayer. Me fui a dormir a las ocho. || I told you yesterday. I went to bed at eight.
+QUIROGA: Me dijiste que habías cerrado a las ocho. No es lo mismo. || You told me you had closed at eight. It's not the same.
+GAEL: … || …
+? La Quiroga te mira. Es tu turno.
+- Nadie te está acusando, Gael. || Nobody is accusing you, Gael. => suave
+- Tienes harina de pan en la foto del banco. || You have bread flour on you in the bank's photo. => duro
+
+@suave GAEL: Eso dicen siempre antes de acusarte. || That's what they always say before they accuse you.
+@duro GAEL: ¿Hay una foto? || There's a photo?
+@duro QUIROGA: No. Pero ahora sabemos que podría haber una. || No. But now we know there could be one.
+YO: Nos dijiste que no {conocer.imp.1} bien a don Evaristo. || You told us you didn't know Don Evaristo well.
+ !pret GAEL: ¿Que no lo «conocí» bien? No, si lo sigo conociendo. || That I never "met" him properly? No, I still know him.
+ !pres GAEL: ¿Que no lo «conoces»? Yo hablaba de mí. || That "you don't know" him? I was talking about me.
+ why: He said "no lo conozco bien". In the past: no lo conocías bien.
+GAEL: Lo veo todos los días. A las seis de la mañana. || I see him every day. At six in the morning.
+YO: ¿A las seis? El restaurante abre a la una. || At six? The restaurant opens at one.
+GAEL: Por eso me fijo. Llega en un taxi. Baja unas ollas. Muchas ollas. || That's why I notice. He comes in a taxi. He unloads some pots. A lot of pots.
+GAEL: Una vez le pregunté qué traía. Me dijo que era ropa sucia. || Once I asked him what he was carrying. He told me it was dirty washing.
+QUIROGA: ¿En ollas? || In pots?
+GAEL: Eso pensé yo. || That's what I thought.
+YO: ¿Y por qué no nos lo {decir.pret.1} anoche? || And why didn't you tell us last night?
+ !imp GAEL: ¿Que por qué no se lo «decía»? ¿A quién? ¡Si los acabo de conocer! || Why wasn't I "telling" you? I've only just met you!
+ why: One moment when he kept quiet: no dijiste. With no i in dijeron, remember.
+GAEL: Porque don Evaristo me pidió que no se lo contara a nadie. || Because Don Evaristo asked me not to tell anyone.
+YO: ¿Te dijo que te {pagar.cond.2}? || Did he tell you he would pay you?
+ !fut GAEL: ¿Que me «pagará»? Ojalá. Dígaselo usted. || That he "will pay" me? I wish. You tell him.
+ !pret GAEL: ¿Que ya me «pagó»? No me ha pagado nada. || That he "paid" me? He hasn't paid me anything.
+ why: His words were "te pagaré". Seen from the past, the future becomes the conditional: dijo que te pagaría.
+GAEL: Con mole. Un litro cada viernes. || In mole. A litre every Friday.
+NAR: La Quiroga deja de mover el café. || Quiroga stops stirring her coffee.
+QUIROGA: ¿Y qué tal el mole? || And how is the mole?
+GAEL: El mejor del mundo. Aunque… || The best in the world. Although…
+QUIROGA: Aunque ¿qué? || Although what?
+GAEL: Siempre me lo da frío. ¿Quién hace mole y te lo da frío? || He always gives it to me cold. Who makes mole and gives it to you cold?
+
+= La cantina, de noche
+QUIROGA: Resume. || Sum up.
+YO: Fabiola dijo que se {ir.plup.2/pret} a las nueve, pero estaba en la calle a las diez. || Fabiola said she had gone at nine, but she was in the street at ten.
+ !imp QUIROGA: ¿Que se «iba» a las nueve? Una cosa es irse y otra es haberse ido. || That she "was leaving" at nine? Leaving is one thing and having left is another.
+ why: Earlier than what she said: se había ido. The participle of ir is ido.
+YO: Néstor dijo que {ver.plup.2/pret} una película en un cine cerrado. || Néstor said he had seen a film in a closed cinema.
+ !imp QUIROGA: ¿Que «veía» una película? ¿Sigue ahí? || That he "was watching" a film? Is he still there?
+ why: He said "vi una película". One step back: había visto. Irregular participle: visto.
+YO: Y Gael prometió que no {contar.cond.2} nada, y contó todo. || And Gael promised he wouldn't tell anything, and told everything.
+ !fut QUIROGA: ¿Que no «contará»? Tarde. Ya contó. || That he "won't tell"? Too late. He already has.
+ !is QUIROGA: ¿Que no «contara»? ¿Él lo prometió o se lo pidieron? || "Contara"? Did he promise it or was he asked?
+ why: He said "no contaré nada". A promise seen from the past takes the conditional: no contaría.
+QUIROGA: ¿Y a quién le crees? || And whom do you believe?
+YO: Al pescado. || The fish.
+QUIROGA: Aprendes rápido. || You learn fast.
+> Esta noche hay una luz encendida en La Perla. Y está cerrado. || Tonight there is a light on at La Perla. And it's closed.

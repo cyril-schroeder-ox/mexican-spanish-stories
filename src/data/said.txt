@@ -1,0 +1,20 @@
+«Estoy cansado», dijo Beto. || Beto dijo que {estar.imp.2} cansado. || Beto said he was tired.
+«Tengo hambre», dijo Chayo. || Chayo dijo que {tener.imp.2} hambre. || Chayo said she was hungry.
+«No sé nada», dijo el mesero. || El mesero dijo que no {saber.imp.2} nada. || The waiter said he didn't know anything.
+«Vamos a la fonda», dijeron. || Dijeron que {ir.imp.4} a la fonda. || They said they were going to the fonda.
+«Cerré la puerta con llave», juró Jacinto. || Jacinto juró que {cerrar.plup.2/pret} la puerta con llave. || Jacinto swore that he had locked the door.
+«No vi a nadie», dijo Fabiola. || Fabiola dijo que no {ver.plup.2/pret} a nadie. || Fabiola said she hadn't seen anybody.
+«Se rompió solo», dijo el niño. || El niño dijo que se {romper.plup.2/pret} solo. || The boy said it had broken by itself.
+«Escribí la receta yo», dijo Evaristo. || Evaristo dijo que él {escribir.plup.2/pret} la receta. || Evaristo said that he had written the recipe.
+«Vendré mañana», prometió el plomero. || El plomero prometió que {venir.cond.2} al otro día. || The plumber promised that he would come the next day.
+«Te pagaré el viernes», me dijo. || Me dijo que me {pagar.cond.2} el viernes. || He told me he would pay me on Friday.
+«Haremos una fiesta», anunciaron. || Anunciaron que {hacer.cond.4} una fiesta. || They announced that they would throw a party.
+«Diré la verdad», prometió Néstor. || Néstor prometió que {decir.cond.2} la verdad. || Néstor promised that he would tell the truth.
+«Ven temprano», me pidió Marisol. || Marisol me pidió que {venir.is.0} temprano. || Marisol asked me to come early.
+«No le digas a nadie», me dijo Lucha. || Lucha me dijo que no le {decir.is.0} a nadie. || Lucha told me not to tell anybody.
+«Tráiganme el vestido», nos dijo. || Nos dijo que le {traer.is.3} el vestido. || She told us to bring her the dress.
+«Pon la mesa», me pidió mi abuela. || Mi abuela me pidió que {poner.is.0} la mesa. || My grandmother asked me to set the table.
+«¿Dónde vives?», me preguntó. || Me preguntó dónde {vivir.imp.0}. || He asked me where I lived.
+«¿Has comido?», le preguntó su mamá. || Su mamá le preguntó si {comer.plup.2}. || His mum asked him if he had eaten.
+«Quiero que te quedes», me dijo Ximena. || Ximena me dijo que quería que me {quedar.is.0}. || Ximena told me she wanted me to stay.
+«Hoy es mi cumpleaños», dijo Gael. || Gael dijo que ese día {ser.imp.2} su cumpleaños. || Gael said it was his birthday that day.

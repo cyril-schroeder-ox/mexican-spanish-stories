@@ -1,0 +1,71 @@
+@@ d4 | Se me cayó | Nadie tiene la culpa: se me olvidó, se nos perdió | seme
+= Departamento de Néstor, 9:00 de la mañana
+NAR: Néstor abre la puerta dos centímetros. || Néstor opens the door two centimetres.
+QUIROGA: Buenos días. ¿Cómo estuvo la película? || Good morning. How was the film?
+NÉSTOR: ¿Cuál película? Ah. Larga. || What film? Oh. Long.
+YO: El cine estaba cerrado. Y anoche se te {olvidar.pret.2.seme} cerrar la puerta de atrás. || The cinema was closed. And last night you forgot to lock the back door.
+ !imp NÉSTOR: ¿Que se me «olvidaba»? ¿Me espían desde hace mucho? || I "kept forgetting"? Have you been spying on me for long?
+ why: Se te olvidó: literally "it forgot itself on you". What was forgotten is the subject, so the verb is in the third person. It sounds much less like an accusation than olvidaste.
+NAR: Néstor abre la puerta los otros ochenta centímetros. || Néstor opens the door the other eighty centimetres.
+NÉSTOR: Está bien. Pasen. Cuidado con… || All right. Come in. Mind the…
+NAR: ¡Crash! || Crash!
+YO: ¡Perdón! Se me {caer.pret.2.seme} el florero. || Sorry! I dropped the vase.
+ !imp NÉSTOR: ¿Que se te «caía»? Pues ya terminó de caerse. || It "was falling"? Well, it has finished falling.
+ why: Se me cayó: the vase fell, and it happened to me. In Spanish you don't "drop" things; they fall on you. Tiré el florero would be on purpose.
+NÉSTOR: No importa. Era de mi mamá. || It doesn't matter. It was my mother's.
+YO: Ay. || Oh.
+NÉSTOR: Lo odiaba. || She hated it.
+
+NAR: En la mesa está la caja de cartón. La Quiroga la mira. Néstor mira a la Quiroga mirando la caja. || The cardboard box is on the table. Quiroga looks at it. Néstor looks at Quiroga looking at the box.
+QUIROGA: ¿Qué hay ahí? || What's in there?
+NÉSTOR: Nada. Recuerdos. || Nothing. Keepsakes.
+? ¿Quién habla?
+- Néstor, tu papá está en el hospital. || Néstor, your dad is in hospital. => hijo
+- La abrimos nosotr«os|as», si se te rompieron las manos. || We'll open it, if your hands are broken. => ironia
+
+@hijo NÉSTOR: Ya sé. Dormí ahí dos noches. En la silla. || I know. I slept there for two nights. On the chair.
+@ironia NÉSTOR: Qué chistos«o|a». || Very funny.
+@ironia QUIROGA: Yo le enseñé. || I taught my assistant that.
+NAR: Néstor abre la caja. Hay casetes, un babero y un cuaderno rojo. || Néstor opens the box. There are cassettes, a bib and a red notebook.
+QUIROGA: El recetario. || The recipe book.
+NÉSTOR: No. Es una copia que compré yo. Para la tele. Ábranlo. || No. It's a copy that I bought. For the television. Open it.
+NAR: Está en blanco. || It is blank.
+NÉSTOR: Iba a llenarlo con recetas de internet. || I was going to fill it with recipes from the internet.
+YO: ¿Y el original? ¿Se les {perder.pret.2.seme}? || And the original? Did you lose it?
+ !imp NÉSTOR: ¿Que se nos «perdía»? ¿Cada semana? No es un gato. || We "kept losing" it? Every week? It isn't a cat.
+ why: Se les perdió: it got lost, and "les" says whom it happened to: you and your father. French would say vous l'avez perdu and sound harsher.
+NÉSTOR: Yo nunca lo vi. Le pedí a mi papá que me lo enseñara para la grabación. Se puso pálido. || I never saw it. I asked my dad to show it to me for the filming. He turned pale.
+NÉSTOR: Me dijo: «Se me quemó». Al otro día: «Se me perdió». Y el jueves: «Me lo robaron». || He told me: "It got burnt". The next day: "It got lost". And on Thursday: "They stole it from me".
+QUIROGA: ¿El jueves a qué hora? || On Thursday at what time?
+NÉSTOR: A las nueve. Antes del golpe. || At nine. Before the blow.
+NAR: La Quiroga cierra los ojos. Es su manera de gritar. || Quiroga closes her eyes. It is her way of shouting.
+YO: Tu papá denunció el robo antes de que {ocurrir.is.2}. || Your father reported the theft before it happened.
+ !pret NÉSTOR: ¿Antes de que «ocurrió»? Así habla mi abuela cuando se quita los dientes. || That's how my grandmother talks with her teeth out.
+ !ps NÉSTOR: ¿Antes de que «ocurra»? ¿Todavía no ocurre? || Before it "happens"? It hasn't happened yet?
+ why: Antes de que + subjunctive, and in a story about the past the past one: ocurriera.
+
+= Hospital General, cuarto 14
+NAR: Don Evaristo está despierto. Tiene una venda en la cabeza y cara de niño que rompió algo. || Don Evaristo is awake. He has a bandage on his head and the face of a child who has broken something.
+EVARISTO: ¡Comandante! No recuerdo nada. Se me borró todo. || Commander! I remember nothing. It has all been wiped out.
+QUIROGA: Qué conveniente. ¿Qué es lo último que recuerda? || How convenient. What is the last thing you remember?
+EVARISTO: Bajé por limones. || I went down for limes.
+YO: Jacinto bajó por limones. || Jacinto went down for limes.
+EVARISTO: Éramos dos con la misma idea. || There were two of us with the same idea.
+YO: ¿Y los limones? ¿Se le {acabar.plup.4.seme/pret}? || And the limes? Had you run out of them?
+ !imp EVARISTO: ¿Que se me «acababan»? Siempre se acaban, hij«o|a». Los limones y los años. || They "kept running out"? They always do. Limes and years.
+ why: Se me acabaron los limones: I ran out of limes. The limes are the subject, so the verb is plural. Earlier than the fall: se le habían acabado.
+EVARISTO: Exacto. Se me habían acabado. || Exactly. I had run out.
+NAR: Sobre la mesita hay una bolsa. Alguien le trajo comida: un táper con mole. Todavía está caliente. || There is a bag on the bedside table. Somebody has brought him food: a plastic box of mole. It is still warm.
+YO: ¿Quién le trajo esto? || Who brought you this?
+EVARISTO: No sé. Estaba dormido. || I don't know. I was asleep.
+NAR: En la tapa hay una etiqueta: «Fonda Las Tres Cazuelas». || On the lid there is a label: "Fonda Las Tres Cazuelas".
+EVARISTO: ¡Deme eso! || Give me that!
+NAR: Se pone tan nervioso que tira el agua. || He gets so nervous that he knocks over the water.
+EVARISTO: Se me cayó. || It fell.
+YO: A usted todo se le {caer.pres.2.seme}, don Evaristo. || Everything falls on you, Don Evaristo.
+ !pret EVARISTO: ¿Todo se me «cayó»? ¿Cuándo? Fue solo el agua. || Everything "fell"? When? It was only the water.
+ why: A general truth about him: todo se le cae. Todo is singular, so cae.
+NAR: Don Evaristo se queda muy quieto. || Don Evaristo goes very still.
+EVARISTO: El pescado pesaba cuatro kilos. Pregúntenle a mi cabeza. || That fish weighed four kilos. Ask my head.
+QUIROGA: ¿Qué pescado? Nadie le ha dicho con qué le pegaron. || What fish? Nobody has told you what you were hit with.
+> Dos cuadras al sur, tres cazuelas hierven a fuego lento. || Two blocks south, three pots are simmering.

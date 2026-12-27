@@ -1,0 +1,19 @@
+imp ¿Siempre? ¿O fue una sola vez? || Always? Or was it just once?
+imp ¿Y eso pasaba todos los días? || And that happened every day?
+imp ¿Y al final qué pasó? || And what happened in the end?
+pret ¿Eso fue una vez, o así era siempre? || Was that once, or was it always like that?
+pret ¿Una sola vez? Yo entendí otra cosa. || Just once? That's not what I understood.
+pres ¿Ahorita? ¿En este momento? || Now? At this very moment?
+fut ¿Y tú cómo sabes lo que va a pasar? || And how do you know what is going to happen?
+t ¿«X»? A ver, otra vez, despacito. || "X"? Let's hear that again, slowly.
+t ¿«X»? Se te nota Lyon, mi vida. || "X"? Lyon is showing, darling.
+t ¿Cómo que «X»? || What do you mean, "X"?
+t ¿«X»? Tu abuela te habría corregido. || "X"? Your grandmother would have corrected you.
+d ¿«X»? Eso no lo puedo poner en el informe. || "X"? I can't put that in the report.
+d «X». Interesante. Falso, pero interesante. || "X". Interesting. False, but interesting.
+d Repite eso. Con calma. || Say that again. Slowly.
+d ¿«X»? Un testigo diría otra cosa. || "X"? A witness would say something else.
+r ¿«X»? Creo que se me metió arena en el oído. || "X"? I think I've got sand in my ear.
+r ¿«X»? Eso no viene en mi tabla. || "X"? That isn't in my spreadsheet.
+r ¿Cómo que «X»? La combi hace ese mismo ruido. || What do you mean, "X"? The van makes that same noise.
+r A ver, otra vez. Con el motor se oye raro. || Let's hear it again. It sounds odd over the engine.

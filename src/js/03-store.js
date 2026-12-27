@@ -1,6 +1,6 @@
 /* ---------- what is kept between visits ---------- */
 const KEY='mss1',MIN=6e4,DAY=864e5,STEP=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
-const fresh=()=>({v:1,sk:{},cells:{},words:{},ep:{},days:{},phr:{},glue:{},wins:0});
+const fresh=()=>({v:1,sk:{},cells:{},words:{},ep:{},days:{},phr:{},glue:{},wins:0,story:'t'});
 let G;try{G={...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{G=fresh()}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}}
 const today=(off=0)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
@@ -29,7 +29,7 @@ const rise=x=>{if(!due(x))return;x.b=Math.min(x.b+1,STEP.length-1);x.d=Date.now(
 const cellOf=g=>g.v+'|'+g.t;
 function grade(g,ok,how){worked();const c=cellOf(g),ch=choiceOf(g),fo=formOf(g);
  if(ok){mark(ch,1);if(fo!=ch)mark(fo,1);if(G.cells[c])rise(G.cells[c])}
- else{if(how=='tense'||how=='hint')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
+ else{if(how=='tense'||how=='hint'||how=='other')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
  save()}
 const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,d:Date.now()+STEP[0],...o};save()}};
 const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])),dueWords=()=>Object.keys(G.words).filter(k=>due(G.words[k]));

@@ -1,0 +1,110 @@
+@ vos | Vosotros and ustedes | Talking to more than one person
+Mexico has one word for "you all": ustedes, with friends, children and strangers alike. It takes the third person plural: ustedes quieren.
+Spain keeps vosotros for people you call tú, with its own endings: queréis, habéis, sois. Its commands end in -d: venid. The pronoun is os, and "your" is vuestro.
+For you: hear -áis, -éis, -ís and think ustedes. In Mexico, os becomes les, los or se, and vuestro becomes su or de ustedes.
+> ¿Queréis más café? || Do you all want more coffee? | ¿{querer.pres.4} más café? | Queréis is vosotros. Ustedes takes quieren, with the stem change.
+> Venid a comer, que se enfría. || Come and eat, it's getting cold. | {venir.cmd.4} a comer, que se enfría. | Venid drops the r of venir for a d. The ustedes command is the subjunctive: vengan.
+> No os vayáis todavía. || Don't leave yet, you two. | No se {ir.ps.4.cmd} todavía. | Os becomes se, and vayáis becomes vayan.
+> ¿Dónde estabais anoche? || Where were you all last night? | ¿Dónde {estar.imp.4} anoche? | Estabais, estaban.
+> Vosotros sois los últimos. || You are the last ones. | Ustedes {ser.pres.4} los últimos. | Sois is the vosotros form of ser. Compare French vous êtes and Latin estis.
+> ¿Qué hicisteis el sábado? || What did you all do on Saturday? | ¿Qué {hacer.pret.4} el sábado? | The pretérito of vosotros is the tú form plus -is: hiciste, hicisteis. Ustedes: hicieron.
+> Sentaos, por favor. || Sit down, please. | {sentar.cmd.4=siéntense:se}, por favor. | Sentad + os loses its d: sentaos. In Mexico: siéntense.
+> Si tuvierais tiempo, os llevaría al mercado. || If you had time, I'd take you to the market. | Si {tener.is.4} tiempo, los llevaría al mercado. | Tuvierais, tuvieran. Os is the object here: los llevaría.
+> Decidme la verdad. || Tell me the truth, both of you. | {decir.cmd.4=díganme:me} la verdad. | Decid + me. In Mexico: díganme.
+> Quiero que seáis felices. || I want you to be happy. | Quiero que {ser.ps.4} felices. | Seáis, sean.
+? ¿Os apetece un helado? || Do you all fancy an ice cream? | ¿Se les antoja un helado? | ¿Les duele un helado?; ¿Se les olvidó un helado?; ¿Los llevo a un helado? | Two changes: os becomes les, and apetecer becomes antojarse.
+? ¿Es vuestro este perro? || Is this dog yours? | ¿Es suyo este perro? | ¿Es tuyo este perro?; ¿Es nuestro este perro?; ¿Es mío este perro? | Vuestro becomes suyo, or de ustedes when suyo could be anybody's.
+@ comi | He comido and comí | The same morning, two tenses
+In most of Spain, today counts as "still open": hoy he comido bien, esta mañana he visto a Ana. Mexico closes the action as soon as it is over: hoy comí bien.
+Mexico still uses he comido for experience and for what hasn't happened yet: nunca he comido insectos, no ha llegado.
+Spain also says le for a man you see: le vi ayer. Mexico says lo vi.
+> Hoy he desayunado churros. || I had churros for breakfast today. | Hoy {desayunar.pret.0} churros. | The breakfast is over, so desayuné, even if it was ten minutes ago.
+> ¿Has dormido bien? || Did you sleep well? | ¿{dormir.pret.1} bien? | The night is over: ¿dormiste bien?
+> Esta mañana he perdido el autobús. || I missed the bus this morning. | Esta mañana {perder.pret.0} el camión. | One event, finished: perdí. And the bus is a camión.
+> ¿Qué ha dicho? No la he oído. || What did she say? I didn't hear her. | ¿Qué {decir.pret.2}? No la oí. | ¿Qué dijo? In Spain, ¿qué ha dicho?, if it was just now.
+> Nos hemos encontrado con tu hermano en el metro. || We ran into your brother on the underground. | Nos {encontrar.pret.3} a tu hermano en el metro. | Nos encontramos looks like the present. Only the context tells them apart.
+> Se me ha caído el móvil. || I've dropped my phone. | Se me {caer.pret.2} el celular. | Se me cayó, with a y between the vowels.
+> ¿Le has visto? Es muy alto. || Have you seen him? He's very tall. | ¿Lo {ver.pret.1}? Es muy alto. | Le for a man as direct object belongs to Spain. In Mexico it is lo. Viste has no accent.
+> Ya han puesto la mesa. || They've already set the table. | Ya {poner.pret.4} la mesa. | Ya with the pretérito is the normal Mexican "already": ya pusieron, ya comí, ya llegó.
+? Nunca he estado en Mérida. || I've never been to Mérida. | The same | Nunca estuve en Mérida; Nunca estaba en Mérida; Nunca había estado en Mérida | Experience up to now is still open, so both countries say nunca he estado.
+? Todavía no ha llegado el pan. || The bread hasn't arrived yet. | The same | Todavía no llegó el pan; Todavía no llegaba el pan; Todavía no llegaría el pan | Not yet, but it may still arrive. This is where Mexico keeps the perfecto.
+@ home | House and street | Coche is fine everywhere, móvil isn't
+You will be understood with either word. But some of these make a Mexican smile, and a few make them think of something else.
+ES: Se me ha roto el *móvil*. || My phone has broken. | celular | cajón, enchufe, cable | Celular, or simply el cel.
+ES: Voy a *aparcar* aquí. || I'm going to park here. | estacionar | encargar, apagar, arrancar | Estacionar, estacionamiento.
+ES: Mi *piso* tiene dos habitaciones. || My flat has two bedrooms. | departamento | azotea, patio, suelo | In Mexico piso is the floor you stand on, or the storey: vivo en el tercer piso.
+ES: Se ha estropeado el *ordenador*. || The computer has broken down. | computadora | licuadora, regadera, lavadora | Ordenador follows French ordinateur; computadora follows English.
+ES: Coge el *autobús* número siete. || Take the number seven bus. | camión | carro, tranvía, carril | A city bus is a camión in Mexico City. In Spain a camión is a lorry.
+ES: Baja al *trastero* a por la escalera. || Go down to the storeroom for the ladder. | bodega | cocina, sala, alberca | Bodega in Spain is a wine cellar. In Mexico it is any storeroom.
+ES: El niño está en la *piscina*. || The child is in the pool. | alberca | tina, fuente, regadera | Alberca comes from Arabic, a water tank. Latin piscina held fish.
+ES: ¿Dónde está el *grifo*? || Where is the tap? | la llave | el foco, el enchufe, la manija | La llave is the key and the tap. The water one is la llave del agua.
+ES: Se ha fundido la *bombilla*. || The light bulb has gone. | el foco | la vela, el apagador, la lámpara | In Mexico: se fundió el foco.
+ES: Me doy una *ducha* y salgo. || I'll have a shower and go. | un baño | una alberca, un trapo, una toalla | Me baño means I shower. The shower itself is la regadera, which in Spain is a watering can.
+ES: Hace frío, ponte la *cazadora*. || It's cold, put your jacket on. | chamarra | playera, falda, pijama | Do not say chaqueta: in Mexico it has a sexual meaning.
+ES: Llevo una *camiseta* blanca. || I'm wearing a white T-shirt. | playera | cobija, corbata, bufanda | Playera, because you wear it at the playa. A camiseta is the vest underneath.
+MX: Pásame la *cobija*. || Pass me the blanket. | manta | sábana, almohada, toalla | In Mexico a manta is more often a cloth banner.
+MX: Vive a tres *cuadras*. || He lives three blocks away. | manzanas | esquinas, casas, plazas | In Spain blocks are manzanas, like apples, and a cuadra is a stable.
+@ food | Food | Order without surprises
+Most of the difference is in the vegetables: many Mexican words come from Nahuatl, the language of the Aztecs, such as aguacate, chile, cacahuate, elote, ejote and guajolote.
+ES: Un *zumo* de naranja, por favor. || An orange juice, please. | jugo | caldo, licuado, refresco | Zumo exists only in Spain. Compare French jus and Latin ius.
+ES: Quiero *patatas* fritas. || I want chips. | papas | pepinos, calabazas, zanahorias | Papa is the original word, from Quechua. Spain mixed it with batata.
+ES: Una *tortilla* con cebolla. || An omelette with onion. | tortilla de huevo | tostada, empanada, tlayuda | In Mexico a tortilla is made of maize. For the potato one, say tortilla española.
+ES: Me pones un *bocadillo* de jamón. || Can I get a ham sandwich. | torta | pastel, tamal, bolillo | A torta is a filled roll in Mexico. In Spain, a torta is a flat cake or a slap.
+ES: Hay *tarta* de cumpleaños. || There is birthday cake. | pastel | torta, galleta, nieve | Pastel for the big cake. In Spain a pastel is a small one.
+ES: Un *melocotón* maduro. || A ripe peach. | durazno | aguacate, mamey, membrillo | Durazno comes from Latin duracinus, with firm flesh.
+ES: Ensalada de *judías verdes*. || Green bean salad. | ejotes | elotes, nopales, chícharos | From Nahuatl exotl. Elote is the corn cob. One letter changes your dinner.
+ES: Arroz con *guisantes*. || Rice with peas. | chícharos | ejotes, frijoles, garbanzos | Chícharo is a pea. In parts of southern Spain it can be a bean or a chickpea.
+ES: Un paquete de *cacahuetes*. || A packet of peanuts. | cacahuates | pepitas, nueces, almendras | From Nahuatl tlalcacahuatl, "cacao of the earth". Spain changed the ending.
+ES: Tráigame *una pajita*. || Bring me a straw. | un popote | un tenedor, un vaso, un palillo | From Nahuatl popotl, a kind of straw for brooms.
+ES: Ponme una *caña*. || Give me a small draught beer. | una cerveza de barril | un café de olla, un mezcal, una botella | In Mexico caña is sugar cane. You could say una chela for a beer among friends.
+MX: ¿Agua fría o *al tiempo*? || Cold water or at room temperature? | natural, del tiempo | hervida, caliente, con gas | Al tiempo: not from the fridge. In Spain you hear agua natural or del tiempo.
+MX: ¿Le pongo *crema* a los tacos? || Shall I put cream on your tacos? | nata | mantequilla, queso, salsa | Nata in Mexico is the skin on boiled milk.
+MX: Unos *hot cakes*, por favor. || Some pancakes, please. | tortitas | bocadillos, churros, magdalenas | Written in English, pronounced jotkeis.
+@ talk | People and slang | How friends talk
+Mexican chat runs on a few words: güey (mate), chido and padre (cool), neta (truly), órale (come on), sale (OK), ni modo (oh well).
+Peninsular chat runs on others: tío, guay, vale, venga, joder, qué va.
+ES: ¡Qué *guay*! || How cool! | padre | feo, fresa, codo | ¡Qué padre! Or ¡qué chido!, more street. Está padrísimo for more of it.
+ES: *Vale*, nos vemos a las ocho. || OK, see you at eight. | Sale | Pena, Ni modo, Aguas | Sale, or sale y vale. Vale comes from Latin vale, "be well", the Roman goodbye.
+ES: *Tío*, no me lo creo. || Mate, I don't believe it. | Güey | Señor, Primo, Jefe | Güey, written wey in messages. Only with friends. From buey, ox.
+ES: Tengo que *currar* mañana. || I have to work tomorrow. | chambear | cotorrear, chismear, regatear | La chamba is the job. Mañana hay chamba.
+ES: No tengo *pasta*. || I'm broke. | lana | masa, chela, ropa | Lana, literally wool. Also varo for a peso: cien varos.
+ES: Tu madre es muy *maja*. || Your mum is really nice. | buena onda | codo, metiche, fresa | Ser buena onda, to be good company. Its opposite is mala onda.
+ES: Está *enfadada* conmigo. || She's angry with me. | enojada | cansada, apenada, cruda | Enojar comes from the same Latin as French ennuyer.
+ES: Menuda *resaca* tengo. || I've got a terrible hangover. | cruda | muela, gripa, cobija | Ando crudo: I'm hungover, literally raw.
+ES: Los *críos* están durmiendo. || The kids are asleep. | niños | cuates, suegros, cuñados | Also chamacos, or escuincles when they are being a pest, from the Nahuatl for a dog.
+ES: ¡*Date prisa*! || Hurry up! | Apúrate | Aguántate, Cállate, Fíjate | Apurarse. In Spain estar apurado is to be in trouble.
+ES: *Venga*, hasta luego. || Right, see you. | Órale pues | Ay, Híjole, Ni modo | Both close a conversation. In Mexico you may need four of them before anyone hangs up.
+MX: *¿Mande?* || Pardon? | ¿Qué? ¿Cómo? | ¿Quién?, ¿Cuándo?, ¿Cuánto? | Mexican children are taught to say mande rather than qué when they didn't hear.
+MX: Es muy *codo*. || He's very stingy. | tacaño | listo, alto, guapo | Codo is an elbow. People tap theirs to say it in silence.
+MX: Me da *pena* preguntarle. || I'm embarrassed to ask him. | vergüenza | tristeza, miedo, risa | In Spain, me da pena means it makes me sad. In Mexico it is embarrassment.
+@ risk | Words that get you into trouble | Innocent on one side of the ocean
+Coger is the famous one. In Spain you coge the bus, the phone and the child. In Mexico the verb is sexual, so say agarrar or tomar.
+It also works the other way round: a Mexican in Spain who asks people to correrse a little will get looks.
+?? In Spain: Voy a coger el autobús. How do you say it in Mexico? || I'm going to take the bus. | Voy a tomar el camión | Voy a coger el camión; Voy a pescar un coche; Voy a jalar el camión | Tomar or agarrar el camión. Coger is vulgar in Mexico.
+?? In Mexico: ¿Te corres tantito? What are they asking? || Said to you on a bench. | Move over a little | Run a little; Leave right now; Pay for me | Recorrerse and correrse are to shift along. In Spain correrse is sexual, so there you'd say ¿te mueves un poco?
+?? A Spaniard buys una chaqueta. What should they ask for in Mexico City? || A jacket. | Una chamarra | Una chaqueta; Una camisa; Una cobija | Chaqueta is slang for masturbation in Mexico. The shop assistant will be polite about it.
+?? In Spain: Te voy a dar una torta. What is coming? || Not lunch. | A slap | A sandwich; A cake; A pat on the back | In Mexico it would be lunch.
+?? In Mexico: Ahorita te lo traigo. When does it come? || Said by a waiter. | Any time between now and never | Within ten seconds; Tomorrow at the latest; When you pay | In Spain ahora mismo means at once. The Mexican ahorita promises nothing.
+?? In Spain: Estoy constipado. What is wrong? || At the chemist's. | They have a cold | They can't go to the toilet; They have a fever; They are drunk | In Mexico people say tengo gripa. Constipated is estreñido.
+?? In Mexico: ¡Aguas! What do you do? || Shouted in the street. | Watch out | Offer them water; Look for rain; Say thank you | ¡Aguas! means careful. The story goes that people shouted it before emptying a bucket out of the window.
+?? A Spanish recipe says: pídeselo al pinche. Who is that? || In a restaurant kitchen. | The kitchen assistant | The owner; The damned cook; The butcher | In Spain a pinche washes and chops. In Mexico pinche is a swear word, like "bloody".
+?? In Mexico: Está bien cañón. What is it? || About an exam. | Really tough | Very loud; Very easy; Out of date | Está cañón: hard, intense. The more vulgar version starts with ca- too.
+?? In Mexico: Me vale. How does the person feel? || Two words, one shrug. | They couldn't care less | They think it is worth it; They agree; They are grateful | Me vale is rather rude. In Spain me vale means "that works for me".
+?? In Mexico: ¡Qué padre! ¡Qué poca madre! Which one is a compliment? || Both are shouted. | The first one | The second one; Both; Neither | Qué padre: great. Qué poca madre: what a nerve, and vulgar. The word madre needs care in Mexico.
+?? In Spain: ¡Qué chulo! And in Mexico? || About a dress. | Both mean pretty | In Mexico it means arrogant; In Mexico it means cheap; In Mexico it means dirty | A chulo as a person is cocky in Spain. In Mexico chulo and chula are affectionate: ¿cómo estás, chula?
+@ who | Who is talking? | Mexico or Spain
+Listen for vosotros, for he comido, for le instead of lo, and for vale. On the other side: ahorita, the many -ito endings, nomás, and ustedes for everyone.
+?? Venga, tío, que llegamos tarde. || Come on, mate, we're late. | Spain | Mexico | Venga and tío. In Mexico: ándale, güey, que se nos hace tarde.
+? Ándale, güey, ya se nos hizo tarde. || Come on, mate, we're late already. | Mexico | Spain | Ándale, güey, and the pretérito for something that is true now.
+? ¿Me regala su firma aquí, por favor? || Could you sign here, please? | Mexico | Spain | Regalar for "give" in a polite request. Nobody is giving presents.
+? Me ha dicho que os espera en la puerta. || She told me she's waiting for you all at the door. | Spain | Mexico | Ha dicho for something just said, and os.
+?? Al rato te marco, ahorita ando en el metro. || I'll ring you later, I'm on the underground now. | Mexico | Spain | Al rato, marcar for phoning and andar for estar. In Spain: luego te llamo.
+?? He quedado con Ana a las nueve. || I'm meeting Ana at nine. | Spain | Mexico | Quedar con is to arrange to meet. In Mexico: quedé de ver a Ana.
+? No manches, ¿neta? || No way, seriously? | Mexico | Spain | No manches is the polite cousin of a ruder expression. La neta is the truth.
+?? A ese chico le conozco yo del instituto. || I know that boy from school. | Spain | Mexico | Le for a male direct object, and instituto. In Mexico: lo conozco de la prepa.
+? ¿Qué onda? ¿Qué han hecho? || What's up? What have you all been up to? | Mexico | Spain | Qué onda. The perfecto fits here because it covers the whole time until now.
+?? ¿Bueno? ¿Quién habla? || Hello? Who's speaking? | Mexico | Spain | Mexicans answer the phone with ¿bueno? In Spain: ¿sí? or ¿diga?
+? Joder, qué frío hace aquí. || Bloody hell, it's cold in here. | Spain | Mexico | Joder is as common as rain in Spain. A Mexican would pick another word from a long list.
+?? Está petado, no cabemos. || It's packed, we won't fit. | Spain | Mexico | Petado is packed. In Mexico: está hasta el tope, or está llenísimo.
+? Nomás tantito, no me tardo. || Just a little bit, I won't be long. | Mexico | Spain | Nomás for "only", tantito for un poquito, and tardarse with a pronoun.
+? Pásenle, pásenle, ¿qué les sirvo? || Come in, come in, what can I get you? | Mexico | Spain | Pásenle: a command with a le that means nothing and makes it warm.

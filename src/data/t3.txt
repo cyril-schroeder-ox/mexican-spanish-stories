@@ -122,3 +122,4 @@ NAR: Te subes. || You get in.
 
 NAR: En la caseta de Puebla te llega una foto de Ximena. Un señor con la nariz de tu tío Beto. La caja de galletas, abierta. || At the Puebla toll booth a photo from Ximena arrives. A man with your uncle Beto's nose. The biscuit tin, open.
 XIMENA: Ya abrí la caja. Ahora entiendo por qué Damián la quiere. Apúrense. || I've opened the tin. Now I understand why Damián wants it. Hurry up.
+> Al final de la carretera hay un hombre con la nariz del tío Beto. || At the end of the road there is a man with Uncle Beto's nose.

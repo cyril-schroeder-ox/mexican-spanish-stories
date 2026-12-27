@@ -1,0 +1,35 @@
+@ road | On the highway | Commands, usted and infinitives
+Road signs speak to you as usted: disminuya, conserve, ceda. Prohibitions use no + subjunctive: no rebase, no tire basura.
+Cuota is the toll road, libre the free one. A caseta is where you pay.
+? TOPE || Yellow, just before a village | A speed bump is coming | The road ends; Low bridge; Bus stop | From topar, to bump into. Mexico has very many, and not all of them have a sign.
+? CURVA PELIGROSA || On the way down to the sea | Dangerous bend | Steep slope; Danger of falling rocks; Crossroads | Curva is a bend. A crossroads is un crucero.
+? CEDA EL PASO || Red triangle | Give way | Do not enter; Pedestrian crossing; Take the next exit | Ceder: to yield. The usted command: ceda.
+? NO REBASE || Two solid lines | No overtaking | No stopping; Do not go over the limit; No U-turns | Rebasar: to overtake. In Spain, adelantar.
+? DISMINUYA SU VELOCIDAD || School ahead | Slow down | Keep your distance; Maximum speed; Use your lights | Disminuir takes a y: disminuyo, disminuya. Like huir.
+? CASETA DE COBRO A 500 M || Slow down and look for coins | Toll booth in 500 m | Phone box; Petrol station; Police checkpoint | Cobrar: to charge. The caseta is where they do it.
+? CUOTA ↑ LIBRE → || The road splits | Toll road ahead, free road to the right | Closed ahead, open to the right; Lorries ahead, cars to the right; City ahead, beach to the right | La libre is slower, has topes and better food.
+? RETORNO || Every few kilometres | A place to turn round | A return ticket office; End of the road works; Back to the toll road | You drive past your exit and wait for the next retorno.
+? CONSERVE SU DERECHA || Two lanes | Keep to the right | You have right of way; Exit on the right; Keep your ticket | Conservar: to keep. Conserve su distancia is its cousin.
+? ZONA DE DERRUMBES || In the sierra | Area with landslides | Area with thick fog; Building site; Danger of flooding | Derrumbarse: to collapse. After rain, take it seriously.
+? CON LLUVIA, DISMINUYA LA VELOCIDAD || In the rainy season | Slow down when it rains | No driving in the rain; The road floods; Lights on in the rain | Con lluvia, con niebla: when there is any.
+? FRENE CON MOTOR || Long descent | Use the engine to brake | Check your brakes; Switch off your engine; Emergency braking ramp | Stay in a low gear. The ramp for lorries without brakes is a rampa de emergencia.
+? VADO || The road dips | The road crosses a stream bed | Speed camera; Loose gravel; Road narrows | Dry for most of the year. In Spain, vado permanente is a driveway you mustn't block.
+? POBLADO PRÓXIMO || Fields all around | You are coming to a village | Next village: closed; No services ahead; Last petrol station | Poblado: a small settlement. Expect topes.
+? NO TIRE BASURA || A bin beside it | Do not drop litter | Do not sleep here; Rubbish tip; Do not pull | Tirar is to throw away. To pull a door is jalar.
+@ town | In town | What is written on doors, buses and walls
+Shop signs like the impersonal se: se vende, se renta, se solicita. The subject comes afterwards: se rentan cuartos, rooms for rent.
+Jale and empuje are on every door, and everybody gets them wrong.
+? SE RENTA || On a balcony | For rent | For sale; Closed for holidays; Renovated | Rentar is Mexican. In Spain: se alquila.
+? JALE || On a door | Pull | Push; Closed; Ring the bell | Jalar. In Spain: tirar. On the other side it says empuje.
+? SE SOLICITA MESERO || Café window | Waiter wanted | Please wait to be seated; Ask the waiter; Self-service | Solicitar: to request. In Spain: se busca camarero.
+? FAVOR DE NO RECARGARSE || On the metro doors | Please do not lean | Please do not reload cards here; Do not run; Mind the gap | Recargarse: to lean. Recargar without se: to top up.
+? PROHIBIDO ESTACIONARSE. SE USARÁ GRÚA || On a garage | No parking, cars will be towed | Station closed, crane at work; Parking with permit; No waiting for taxis | Grúa is a crane and a tow truck.
+? ANTES DE ENTRAR, PERMITA SALIR || At the metro | Let people off first | Show your ticket before entering; No exit here; Ask before you enter | Permita: usted command of permitir. An aspiration more than a rule.
+? HOY NO CIRCULA || In Mexico City | Today your car must stay at home | The buses are on strike; One-way street today; Road closed | On one weekday, by the last digit of the number plate, against the smog.
+? FUERA DE SERVICIO || On a lift | Out of order | Staff only; Outdoor service; Free of charge | In conversation: no sirve, está descompuesto.
+? HOMBRES TRABAJANDO || Cones and a hole | Road works | Men's changing room; Job centre; Factory gate | Gerundio: men working.
+? RUTA DE EVACUACIÓN || Green sign with an arrow | Way out in an earthquake or fire | Drains; Ambulance route; Bus route | Beside it you often see qué hacer en caso de sismo: no corro, no grito, no empujo.
+? CAMBIO DE ACEITE || Hand-painted, by a workshop | Oil change | Bureau de change; Olive oil shop; Oil well | Aceite is any oil. Petróleo is crude oil, and olivo is the tree.
+? COMIDA CORRIDA || Chalk board, 1 pm | Set lunch of several courses | Fast food; Leftovers; Kitchen closed | Soup, rice, main course and agua de sabor for one price. In Spain: menú del día.
+? AGUA NO POTABLE || Above a tap | Do not drink this water | Water is running out; Drinking water; Pot plants only | From Latin potare, to drink.
+? BAJADA || Bus stop, or a mountain road | Get off here, or: the road goes down | Discount; Low ceiling; Cloakroom | From bajar. You shout ¡bajan! when you want to get off the bus.

@@ -1,0 +1,72 @@
+@@ d3 | ¿Quién será? | Adivinar: serán las once, estaría dormido | guess
+= Un coche, 11:00 de la noche
+NAR: Llevan dos horas en el coche de la Quiroga, frente a La Perla. Huele a [pepitas] y a paciencia. || You have been in Quiroga's car for two hours, across from La Perla. It smells of pumpkin seeds and patience.
+QUIROGA: ¿Qué hora es? || What time is it?
+NAR: Tu celular ya no tiene pila. || Your phone's battery is dead.
+YO: No sé. {ser.fut.4} como las once. || I don't know. It must be about eleven.
+ !pres QUIROGA: ¿«Son» las once? ¿Lo sabes o lo adivinas? || It "is" eleven? Do you know or are you guessing?
+ !cond QUIROGA: ¿«Serían»? ¿Cuándo? ¿Ayer? || "Serían"? When? Yesterday?
+ why: A guess about now takes the future: serán las once, "it must be about eleven". French does it with devoir. It has nothing to do with tomorrow.
+
+NAR: Adentro se enciende una luz. || A light goes on inside.
+QUIROGA: Mira. || Look.
+YO: ¿Quién {ser.fut.2}? || Who can it be?
+ !pres QUIROGA: ¿Que quién «es»? Si lo supiera, estaría en mi cama. || Who "is" it? If I knew, I'd be in bed.
+ why: Wondering aloud: ¿quién será? "¿Quién es?" expects somebody to know.
+QUIROGA: Alguien con llave. La cerradura no está forzada. || Someone with a key. The lock hasn't been forced.
+YO: ¿Qué {estar.fut.2} buscando a estas horas? || What can he be looking for at this hour?
+ !pres QUIROGA: ¿Qué «está» buscando? Pregúntale y nos ahorramos la noche. || What "is" he looking for? Ask him and we'll save ourselves the night.
+ !cond QUIROGA: ¿Qué «estaría» buscando? Eso me lo preguntas mañana. || What "would he have been" looking for? Ask me that tomorrow.
+ why: Still guessing, about something in progress: estará buscando.
+QUIROGA: Lo mismo que nosotr«os|as». Pásame las pepitas. || The same thing as us. Pass me the pumpkin seeds.
+
+? La sombra pasa frente a la ventana. Lleva algo grande.
+- ¡Vamos por él! || Let's go and get him! => corre
+- Esperamos. || We wait. => espera
+
+@corre QUIROGA: Siéntate. El que corre se cansa, y yo ya me cansé en 1987. || Sit down. Those who run get tired, and I got tired in 1987.
+@espera QUIROGA: Por eso te contraté. Bueno, por eso y porque eres barat«o|a». || That's why I hired you. Well, that and because you're cheap.
+NAR: La sombra sale por la puerta de atrás. Es Néstor. Lleva una caja de cartón. || The shadow comes out of the back door. It is Néstor. He is carrying a cardboard box.
+NAR: Se sube a un taxi. Ustedes no pueden seguirlo, porque el coche de la Quiroga no arranca. || He gets into a taxi. You can't follow him, because Quiroga's car won't start.
+QUIROGA: Es la batería. O el motor. O el karma. || It's the battery. Or the engine. Or karma.
+
+= La oficina de La Perla
+NAR: La puerta de atrás quedó abierta. Entran. Un cajón está en el suelo. || The back door has been left open. You go in. A drawer is on the floor.
+NAR: Entre los papeles hay un contrato de televisión: «Los secretos de La Perla, seis capítulos. El chef mostrará el recetario original ante las cámaras». || Among the papers there is a television contract: "The secrets of La Perla, six episodes. The chef will show the original recipe book on camera."
+QUIROGA: La grabación era el viernes. El recetario desapareció el jueves. || The filming was on Friday. The recipe book disappeared on Thursday.
+YO: Alguien no {querer.cond.2} que saliera en la tele. || Somebody probably didn't want it to be on television.
+ !imp QUIROGA: ¿«No quería»? ¿Ya estás segur«o|a»? Yo todavía no. || "Didn't want"? Are you sure already? I'm not yet.
+ !fut QUIROGA: ¿«No querrá»? Eso es hoy. Yo hablo del jueves. || "Must not want"? That's today. I'm talking about Thursday.
+ why: A guess about the past takes the conditional: no querría, "probably didn't want". The guess about the present would be no querrá.
+QUIROGA: ¿Y a qué hora entró Néstor el jueves? || And what time did Néstor come in on Thursday?
+YO: {ser.cond.4} las diez, más o menos. || It must have been about ten.
+ !fut QUIROGA: ¿«Serán»? Ahora es más tarde. || "Serán"? It's later than that now.
+ !imp QUIROGA: ¿«Eran»? ¿Lo dice un reloj o lo dices tú? || "Eran"? Does a clock say so or do you?
+ why: Guessing at a time in the past: serían las diez. If you were certain, eran las diez.
+NAR: En la pared hay una foto de 1995: don Evaristo, joven, con una mujer. Alguien recortó la cara de ella. || On the wall there is a photo from 1995: Don Evaristo, young, with a woman. Someone has cut out her face.
+YO: ¿Quién {recortar.cond.2/fut} la foto? || I wonder who cut up the photo.
+ !pret QUIROGA: ¿Quién la «recortó»? Esa es la pregunta, sí. Pero dila como duda. || Who "cut" it? That's the question, yes. But say it like you're wondering.
+ why: Wondering about the past: ¿quién recortaría la foto? In speech you will also hear habrá recortado.
+QUIROGA: El que la recortó no la tiró. La colgó así. Eso duele más. || Whoever cut it didn't throw it away. They hung it up like that. That hurts more.
+
+= La casa de Fabiola
+NAR: Fabiola abre en pijama. Huele a chile tostado, a chocolate y a canela. || Fabiola opens in her pyjamas. It smells of toasted chilli, chocolate and cinnamon.
+FABIOLA: Es muy tarde. || It's very late.
+QUIROGA: Es muy tarde para cocinar mole, sí. || It's very late to be making mole, yes.
+FABIOLA: … Pasen. || … Come in.
+NAR: En la estufa hay una olla enorme. La de la foto. || On the stove there is an enormous pot. The one in the photo.
+FABIOLA: Llevo dos años tratando de copiarlo. No me sale. Pruébenlo. || I've been trying to copy it for two years. I can't get it right. Taste it.
+YO: Le falta algo. ¿{ser.fut.2} canela? || Something is missing. Could it be cinnamon?
+ !pres FABIOLA: ¿«Es» canela? ¿Sí? ¿Estás segur«o|a»? ¡Llevo dos años! || It "is" cinnamon? Really? Are you sure? I've been at it for two years!
+ why: A suggestion, not a fact: ¿será canela? It is the politest way to have an opinion about somebody's mole.
+FABIOLA: Ya le puse canela. Le puse de todo. || I've put cinnamon in. I've put everything in.
+FABIOLA: ¿Saben qué es lo raro? En dos años, nunca vi a don Evaristo hacer mole. || Do you know what's strange? In two years, I never saw Don Evaristo make mole.
+QUIROGA: ¿Nunca? || Never?
+FABIOLA: Decía que lo hacía de madrugada. Que el mole era tímido. || He said he made it before dawn. That mole was shy.
+YO: ¿Y usted le {creer.imp.2}? || And did you believe him?
+ !pret FABIOLA: ¿Que si le «creí»? El primer día, sí. || Did I "believe" him? On the first day, yes.
+ why: Over all that time, did you believe him: le creía. Le creyó is one moment of falling for it.
+FABIOLA: Quería creerle. Es distinto. || I wanted to believe him. It's different.
+NAR: La Quiroga moja una tortilla en la olla, la prueba y cierra los ojos. || Quiroga dips a tortilla in the pot, tastes it and closes her eyes.
+QUIROGA: Yo este mole ya lo comí. Pero no fue en La Perla. || I've eaten this mole before. But it wasn't at La Perla.
+> ¿Dónde habrá sido? || Where could it have been?

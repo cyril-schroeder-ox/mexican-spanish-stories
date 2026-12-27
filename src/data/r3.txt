@@ -1,0 +1,70 @@
+@@ r3 | Se nos ponchó | Lo que buscas: alguien que sepa, algo que sirva | rel
+= Carretera, kilómetro 118
+NAR: Una llanta ya no es una llanta. Es un recuerdo de llanta. || One tyre is no longer a tyre. It is the memory of a tyre.
+YO: Se nos {ponchar.pret.2.seme} la llanta. || We've got a flat tyre.
+ !imp TOÑO: ¿Se nos «ponchaba»? No, ya se ponchó. Completita. || It "was going flat"? No, it has gone flat. All of it.
+ why: Se nos ponchó: it went flat, and it happened to us. In the pretérito, because it is over. Ponchar is Mexican, from English "puncture"; Spain says pinchar.
+TOÑO: No hay problema. Traigo refacción. || No problem. I've got a spare.
+NAR: La [refacción] también está ponchada. Desde 1996. || The spare is flat too. Since 1996.
+ITZEL: Respira, Itzel. || Breathe, Itzel.
+YO: Necesitamos a alguien que {saber.ps.2.rel} de combis. || We need somebody who knows about vans.
+ !pres TOÑO: ¿Alguien que «sabe»? ¿Quién? ¡Preséntamelo! || Somebody who "knows"? Who? Introduce me!
+ why: You don't know if this person exists, so the subjunctive: alguien que sepa. With "sabe" you would have a particular person in mind. Same idea in French: quelqu'un qui sache.
+TOÑO: Yo sé de combis. || I know about vans.
+ITZEL: Alguien que sepa y que no seas tú. || Somebody who knows and who isn't you.
+
+NAR: Pasa un coche. No para. Pasa otro. Tampoco. Pasa un vocho amarillo lleno de gente que grita. Tampoco. || A car goes by. It doesn't stop. Another goes by. Neither does that one. A yellow Beetle full of shouting people goes by. Neither does that.
+ITZEL: ¿Esa señora iba regando plantas en el coche? || Was that lady watering plants in the car?
+? Hay que hacer algo.
+- Yo camino al pueblo. || I'll walk to the village. => camina
+- Alguien va a parar. Sonrían. || Somebody will stop. Smile. => espera
+
+@camina NAR: Caminas dos kilómetros. Regresas en la caja de una camioneta, con un mecánico, un perro y una sandía. || You walk two kilometres. You come back in the bed of a pickup, with a mechanic, a dog and a watermelon.
+@espera NAR: Sonríen cuarenta minutos. Para una camioneta. Baja un hombre con un perro y una sandía. || You smile for forty minutes. A pickup stops. A man gets out with a dog and a watermelon.
+
+= La sombra de un mezquite
+CHUY: Jesús Morales, Chuy para los amigos. ¿Qué le duele? || Jesús Morales, Chuy to my friends. Where does it hurt?
+TOÑO: Nada, gracias. || Nowhere, thanks.
+CHUY: A la combi. || The van.
+NAR: Chuy se mete debajo de la combi. Se oyen golpes y un «híjole». || Chuy goes under the van. You hear banging and an "oh dear".
+CHUY: No es solo la llanta. Se les rompió la banda. || It isn't just the tyre. Your fan belt has broken.
+YO: ¿Tiene una que {servir.ps.2.rel} para este modelo? || Have you got one that works for this model?
+ !pres CHUY: ¿Una que «sirve»? ¿Usted sabe que la tengo? Porque yo no. || One that "works"? You know I have it? Because I don't.
+ why: You are asking for something that may not exist: una que sirva. If he shows you one, it becomes esta sí sirve.
+CHUY: De 1983 no hay ni en los museos. || Not even museums have one from 1983.
+CHUY: Pero hay quien usa una media. || But some people use a stocking.
+TOÑO: ¿Una qué? || A what?
+CHUY: Una media. De mujer. Aguanta cien kilómetros. || A stocking. A woman's. It lasts a hundred kilometres.
+NAR: Se miran. Miran a Itzel. Itzel mira el vestido. Junto al vestido cuelga una bolsita. || You all look at each other. You look at Itzel. Itzel looks at the dress. Next to the dress hangs a little bag.
+ITZEL: No. || No.
+YO: ¿Hay algo ahí que no {ser.ps.2.rel} indispensable? || Is there anything in there that isn't essential?
+ !pres ITZEL: ¿Algo que no «es» indispensable? ¡Todo es indispensable! ¡Es una boda! || Something that "isn't" essential? Everything is essential! It's a wedding!
+ why: ¿Hay algo que…? asks for something unknown, so the subjunctive: que no sea.
+ITZEL: Las medias de la novia… || The bride's stockings…
+TOÑO: Mi hermana se casa en la playa. Descalza. || My sister is getting married on the beach. Barefoot.
+NAR: Silencio. Itzel abre la bolsita como quien desactiva una bomba. || Silence. Itzel opens the little bag like somebody defusing a bomb.
+ITZEL: Esto no pasó nunca. || This never happened.
+
+= Kilómetro 118, una hora después
+NAR: La combi enciende. Suena casi elegante. || The van starts. It sounds almost elegant.
+CHUY: Vayan despacio. Y no frenen con el motor. Ni con los pies. || Go slowly. And don't brake with the engine. Or with your feet.
+YO: ¿Conoce un lugar donde nos {vender.ps.4.rel} una banda nueva? || Do you know a place where they would sell us a new belt?
+ !pres CHUY: ¿Donde se la «venden»? ¿Ya lo conoce usted? Entonces dígame a mí. || Where they "sell" it to you? You already know it? Then tell me.
+ !cond CHUY: ¿Donde se la «venderían»? Si existiera, sí. || Where they "would"? If it existed, yes.
+ why: English says "would", Spanish the subjunctive: a place you are looking for and don't know yet.
+CHUY: En Oaxaca. Pregunten por el Tuercas. Dígale que va de parte mía. Y si se enoja, que no va de parte mía. || In Oaxaca. Ask for "el Tuercas". Tell him I sent you. And if he gets angry, that I didn't.
+YO: ¿Cuánto le debemos? || How much do we owe you?
+CHUY: Nada. Pero no voy a poder solo con esta sandía. || Nothing. But I can't manage this watermelon by myself.
+NAR: Se comen la sandía los cinco, contando al perro. || The five of you eat the watermelon, counting the dog.
+YO: No hay nadie en el mundo que {ser.ps.2.rel} más amable que usted, don Chuy. || There's nobody in the world who is kinder than you, Don Chuy.
+ !pres CHUY: ¿Nadie que «es»? Bueno, mi esposa. || Nobody who "is"? Well, my wife.
+ why: No hay nadie que + subjunctive: you deny that such a person exists. French: il n'y a personne qui soit.
+CHUY: Dígaselo a mi suegra. || Tell my mother-in-law that.
+ITZEL: ¿Cuántos kilómetros dijo que aguanta la media? || How many kilometres did he say the stocking lasts?
+TOÑO: Cien. || A hundred.
+ITZEL: ¿Y cuántos faltan para Oaxaca? || And how many are left to Oaxaca?
+YO: {faltar.pres.4} ciento diez. || There are a hundred and ten to go.
+ !pret ITZEL: ¿«Faltaron»? ¿Ya llegamos? || There "were" left? Are we there already?
+ why: The kilometres are what is missing, so the plural: faltan ciento diez.
+TOÑO: Los últimos diez, con cariño. || The last ten, with love.
+> A lo lejos, las luces de Oaxaca. Y un olor a media quemada. || In the distance, the lights of Oaxaca. And a smell of burnt stocking.

@@ -487,7 +487,6 @@ zapato|shoe
 va|okay (also: goes)
 vamos|let's go; we go
 salgo|I go out, I leave (from salir)
-modo|way
 abierto|open
 cerrado|closed
 sentado|sitting
@@ -544,3 +543,550 @@ cual,cuales|lo cual: which
 cuál|which one?
 cuyo|whose
 hecho|fact; done; de hecho: in fact
+discusión|argument, discussion
+taller|workshop
+ellos|they, them
+brazo|arm
+tipo|guy; type
+boletín|report card; bulletin
+contraseña|password
+pelo|hair
+pinta|look, appearance
+jaguar|jaguar
+disfrazado|dressed up, disguised
+sabio|wise, wise person
+nosotros|we, us
+lejano|distant
+regreso|return, way back
+noviembre|November
+balneario|spa, bathing resort with pools
+pincel|paintbrush
+tampoco|neither, not either
+conejo|rabbit
+papa|potato
+miedo|fear
+etiqueta|label
+valor|courage; value
+chueco|crooked
+dedal|thimble
+abajo|below, underneath, downstairs
+fondo|bottom, back
+falso|false
+genio|genius; temper
+forro|lining
+diecinueve|nineteen
+momento|moment
+cincuenta|fifty
+veracruz|Veracruz, the port on the Gulf
+bisabuelo|great-grandfather
+golpe|knock, blow
+peor|worse, worst
+cantidad|amount
+correspondencia|mail, correspondence
+señorita|Miss, young lady
+r|the letter R
+lic|short for licenciado: lawyer, graduate
+delito|crime
+trámite|paperwork, formality
+resuelto|solved, sorted
+luna|moon
+oferta|special offer
+chocolate|chocolate
+bajito|quietly; short
+risa|laughter, laugh
+oscuras|a oscuras: in the dark
+oscuro|dark
+educado|polite, well brought up
+estacionado|parked
+perfectamente|perfectly
+rápido|quick, quickly
+madera|wood
+pintado|painted
+oreja|ear
+cuadrado|square
+grande|big
+gran|great, big (before a noun)
+polvo|dust, powder
+alergia|allergy
+sentimental|sentimental
+idea|idea
+arte|art
+moderno|modern
+caro|expensive
+iva|VAT, sales tax
+envoltura|wrapping
+nervioso|nervous
+frase|sentence, phrase
+debajo|underneath
+historia|story, history
+copia|copy
+papelería|stationer's, copy shop
+tarjeta|card
+eh|hey, right?
+zamudio|a surname
+internet|the internet
+videollamada|video call
+club|club
+puerto|port, harbour
+grupo|group, band
+tercero|third
+izquierda|left
+dedo|finger
+banco|bank; bench
+parte|part
+ficha|tile, counter; index card
+suelo|floor, ground
+noticia|news, piece of news
+página|page
+durante|during, for
+entero|whole
+ventana|window
+siete|seven
+vivo|alive
+gris|grey
+préstamo|loan
+interés,intereses|interest
+nueve|nine
+adiós|goodbye
+lavado|washed
+cuidado|care; careful!
+cariño|affection; darling
+arroz|rice
+tortilla|tortilla. In Spain: omelette
+broma|joke
+episodio|episode
+perdón|sorry; forgiveness
+malo|bad
+trampa|trap, cheating
+vuelo|flight
+cortina|curtain
+cámara|camera; chamber. Cámara fría: cold room
+primer|first (before a masculine noun)
+comandante|commander, police chief
+caso|case
+cantina|traditional Mexican bar
+metro|underground; metre
+excusa|excuse
+carácter|character, temper
+rocola|jukebox
+mesero|waiter
+restaurante|restaurant
+perla|pearl
+famoso|famous
+negro|black
+limón|lime
+mundo|world; todo el mundo: everybody
+huachinango|red snapper
+congelado|frozen
+pescado|fish (on a plate)
+kilo|kilo
+libreta|small notebook
+arma|weapon
+recetario|recipe book
+cuaderno|notebook, exercise book
+fonda|small, cheap family restaurant
+mantel|tablecloth
+demonio|demon; ¡demonios!: damn
+repisa|shelf
+arriba|up, above
+hueco|gap, hollow
+octavo|eighth
+alto|tall, high; loud
+mmm|mmm
+país|country
+cuchillo|knife
+limpio|clean
+dueño|owner
+cine|cinema
+largo|long
+cansado|tired
+mediodía|midday
+huevo|egg
+declaración|statement
+jueves|Thursday
+nacimiento|birth
+olla|pot
+enorme|enormous
+tonalá|Tonalá, a street and a town
+taquillero|ticket seller
+chicle|chewing gum
+vampiro|vampire
+costumbre|habit, custom
+concentración|concentration
+cirujano|surgeon
+turno|shift, turn
+harina|flour
+sucio|dirty
+litro|litre
+frente|front; forehead
+paciencia|patience
+pila|battery; pile
+cama|bed
+cerradura|lock
+forzado|forced
+sombra|shadow, shade
+cartón|cardboard
+batería|battery; drums
+motor|engine
+karma|karma
+oficina|office
+cajón|drawer
+televisión|television
+capítulo|chapter, episode
+chef|chef
+original|original
+ante|before, in front of
+grabación|recording
+reloj|clock, watch
+cara|face
+chile|chilli
+tostado|toasted
+canela|cinnamon
+estufa|cooker
+madrugada|the small hours
+tímido|shy
+prueba|proof; test
+sur|south
+cazuela|clay cooking pot
+fuego|fire
+lento|slow
+departamento|flat; department
+centímetro|centimetre
+ochenta|eighty
+crash|crash
+florero|vase
+recuerdo|memory, souvenir
+chistoso|funny
+casete|cassette
+babero|bib
+receta|recipe; prescription
+gato|cat; car jack
+pálido|pale
+diente|tooth
+general|general
+conveniente|convenient; advisable
+mesita|small table
+táper|plastic food box, from "Tupperware"
+tapa|lid
+tan|so, such; tan… como: as… as
+quieto|still
+culpable|guilty, culprit
+plástico|plastic
+cucharada|spoonful
+varios|several
+barro|clay, mud
+precioso|beautiful, precious
+palabra|word
+posible|possible
+descubierto|discovered
+testigo|witness
+licuadora|blender
+banca|bench
+plaza|square
+janeiro|Janeiro
+paloma|pigeon, dove; a tequila and grapefruit drink
+juez|judge
+probable|likely
+pepita|pumpkin seed
+aire|air
+demás|the rest, the others
+doblado|folded; bent; dubbed
+cruzado|crossed
+asistente|assistant
+garganta|throat
+escalera|stairs, ladder
+quiebra|bankruptcy
+ladrillo|brick
+culpa|blame, fault
+gramática|grammar
+comedor|dining room
+programa|programme
+cable|cable
+organillo|barrel organ, still played in the streets of Mexico City
+chango|monkey
+combi|VW camper van; small shared bus
+setecientos|seven hundred
+kilómetro|kilometre
+vestido|dress
+tabla|board; table, spreadsheet
+virgen|virgin; la Virgen: the Virgin Mary
+arruga|crease, wrinkle
+error|mistake
+corbata|tie
+regla|rule; ruler
+calzada|wide avenue
+zaragoza|Zaragoza, an avenue and a general
+siquiera|ni siquiera: not even
+querétaro|Querétaro, a city north of Mexico City
+hernández|a surname
+gasolinera|petrol station
+aguja|needle
+olor|smell
+tanque|tank
+columna|column
+mero|mere, very; el mero mero: the big boss
+ubicación|location
+volcán|volcano
+derecho|straight ahead; law; right
+derecha|right, right-hand side
+hacia|towards
+humo|smoke
+algún|some, any
+campo|field, countryside
+maíz|maize
+mapa|map
+laguna|lagoon, small lake
+burro|donkey
+disculpa|sorry; apology
+duro|hard
+capilla|chapel
+árbol|tree
+formal|formal, reliable
+bifurcación|fork in the road
+vaca|cow
+pueblo|village, small town; people
+letrero|sign
+enojón|bad-tempered
+autopista|motorway
+llanta|tyre
+completito|complete, down to the last bit
+ponchado|flat, punctured
+camioneta|pick-up truck, van
+mecánico|mechanic
+sandía|watermelon
+mezquite|mesquite tree
+jesús|Jesus, also a first name
+morales|a surname
+banda|band; belt; the gang
+modelo|model
+museo|museum
+bolsita|little bag
+indispensable|essential
+playa|beach
+descalzo|barefoot
+bomba|bomb; pump
+elegante|elegant
+despacio|slowly
+amable|kind
+suegra|mother-in-law
+suegro|father-in-law
+ciento|a hundred (and something)
+curva|bend, curve
+dignidad|dignity
+mezcalería|mezcal bar
+mezcal|mezcal, an agave spirit
+señal|signal, sign
+avería|breakdown (of a machine)
+chapulín|grasshopper, eaten toasted in Oaxaca
+aparte|besides; separately
+ajo|garlic
+siguiente|next
+gallo|cockerel
+dentro|inside, within
+refri|fridge, for refrigerador
+refrigerador|fridge
+costurero|sewing box
+costurera|seamstress
+queso|cheese
+costa|coast; cost
+sierra|mountain range; saw
+salsa|salsa, sauce
+noventa|ninety
+niebla|fog
+cofre|bonnet of a car; chest
+san|Saint
+montaña|mountain
+leña|firewood
+té|tea
+poleo|pennyroyal, a wild mint used for tea
+setenta|seventy
+chiste|joke
+mitad|half
+canción|song
+puntual|punctual
+cursi|soppy, corny
+tibio|lukewarm, warm
+tierra|earth, soil
+mango|mango; handle
+freno|brake
+estrella|star
+propuesto|suggested
+hielo|ice
+quince|fifteen
+arena|sand
+cometa|comet; Punta Cometa: a cape in Mazunte
+punta|tip, point
+roca|rock
+futuro|future
+ola|wave
+lavadora|washing machine
+gaviota|seagull
+ligero|light
+aroma|aroma, scent
+brindis|toast (with a glass)
+copa|glass with a stem; treetop
+efecto|effect
+deseo|wish
+atardecer|sunset, dusk
+sol|sun
+fantasma|ghost
+plomero|plumber
+cumpleaños|birthday
+informe|report
+interesante|interesting
+desaparecido|missing
+carne|meat
+ensalada|salad
+parque|park
+guardia|guard
+sordo|deaf
+aparato|device; hearing aid
+cartero|postman
+pasillo|corridor
+miércoles|Wednesday
+piano|piano
+despacho|office
+cualquiera|anyone, any
+ladrón|thief
+confianza|trust
+retraso|delay
+previsto|planned, expected
+chat|chat
+herencia|inheritance
+menor|younger, smaller; youngest
+mayor|older, bigger; eldest
+salvo|except; safe
+tamaño|size
+queréis|you want (vosotros, Spain). In Mexico: quieren
+venid|come! (vosotros, Spain). In Mexico: vengan
+vayáis|you go (vosotros, Spain). In Mexico: vayan
+estabais|you were (vosotros, Spain). In Mexico: estaban
+vosotros|you all, with friends (Spain). In Mexico: ustedes
+sois|you are (vosotros, Spain). In Mexico: son
+hicisteis|you did (vosotros, Spain). In Mexico: hicieron
+sentaos|sit down! (vosotros, Spain). In Mexico: siéntense
+tuvierais|you had (vosotros, Spain). In Mexico: tuvieran
+decidme|tell me! (vosotros, Spain). In Mexico: díganme
+seáis|you are (vosotros, Spain). In Mexico: sean
+vuestro|your, yours (vosotros, Spain). In Mexico: su, de ustedes
+os|you, to you (vosotros, Spain). In Mexico: los, les, se
+feliz,felices|happy
+helado|ice cream; frozen
+móvil|mobile phone (Spain). In Mexico: celular
+habitación,habitaciones|bedroom, room
+ordenador|computer (Spain). In Mexico: computadora
+trastero|storeroom (Spain). In Mexico: bodega
+piscina|pool (Spain). In Mexico: alberca
+grifo|tap (Spain). In Mexico: llave
+bombilla|light bulb (Spain). In Mexico: foco
+ducha|shower (Spain). In Mexico: regadera, baño
+cazadora|short jacket (Spain). In Mexico: chamarra
+camiseta|T-shirt (Spain). In Mexico: playera
+zumo|juice (Spain). In Mexico: jugo
+naranja|orange
+patata|potato (Spain). In Mexico: papa
+frito|fried
+cebolla|onion
+bocadillo|filled roll (Spain). In Mexico: torta
+jamón|ham
+tarta|cake (Spain). In Mexico: pastel
+melocotón|peach (Spain). In Mexico: durazno
+maduro|ripe; mature
+judía|judía verde: green bean (Spain). In Mexico: ejote
+guisante|pea (Spain). In Mexico: chícharo
+cacahuete|peanut (Spain). In Mexico: cacahuate
+pajita|drinking straw (Spain). In Mexico: popote
+caña|small draught beer (Spain); cane
+crema|cream
+hot|hot cakes: pancakes
+cakes|hot cakes: pancakes
+guay|cool (Spain). In Mexico: padre, chido
+pasta|pasta; money (Spain, slang). In Mexico: lana
+majo|nice (Spain). In Mexico: buena onda
+enfadado|angry (Spain). In Mexico: enojado
+menudo|what a…! (Spain); small
+resaca|hangover (Spain). In Mexico: cruda
+crío|kid (Spain). In Mexico: niño, chamaco
+prisa|hurry
+codo|elbow; stingy (Mexico)
+güey|mate, dude (Mexico)
+manchar|no manches: no way! (Mexico)
+manches|no manches: no way! (Mexico)
+neta|the truth; ¿neta?: really? (Mexico)
+chico|boy; small
+instituto|institute; secondary school (Spain)
+onda|wave; ¿qué onda?: what's up? (Mexico)
+joder|vulgar: damn, bloody hell (Spain)
+petado|packed (Spain)
+aburrido|bored; boring
+listo|ready; clever
+cuadro|painting; square
+loco|crazy
+edad|age
+quinientos|five hundred
+estación|station; season
+camisa|shirt
+temblor|earthquake, tremor
+aún|still, yet
+tope|speed bump; limit
+peligroso|dangerous
+velocidad|speed
+cobro|charge, collecting money
+m|metres
+cuota|fee; toll
+libre|free; the toll-free road
+retorno|return; place to turn round
+zona|area
+derrumbe|landslide
+lluvia|rain
+vado|ford, dip in the road
+poblado|settlement, village
+próximo|next, coming up
+basura|rubbish
+renta|rent
+grúa|tow truck; crane
+servicio|service
+ruta|route
+evacuación|evacuation
+aceite|oil
+potable|drinkable
+buenísimo|really good
+gas|gas
+paso|step; way, passage
+enfermo|ill
+deme|give me (usted)
+varias|several
+nosotras|we, us (all women)
+alebrije|carved animal in bright patterns
+copal|tree resin burnt as incense
+pañuelo|handkerchief
+mandil|apron
+chichón|bump on the head
+barista|barista
+atajo|short cut
+mecate|rope
+guajolote|turkey
+refacción|spare part
+tlayuda|large crisp tortilla from Oaxaca
+mariposa|butterfly
+ajeno|somebody else's
+bicicleta|bicycle
+cartulina|thin card
+veracruzano|from Veracruz
+aceituna|olive
+cupón|coupon
+examen|exam
+sobra|leftover
+tobillo|ankle
+veintitrés|twenty-three
+frijol|bean
+foco|light bulb
+irritado|irritated
+gorra|cap
+agujeta|shoelace
+semáforo|traffic light
+crudo|raw; hungover
+cloro|chlorine, bleach
+padrino|godfather, best man
+farmacia|chemist's, pharmacy
+fuente|fountain; source

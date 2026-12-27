@@ -1,0 +1,84 @@
+@@ d6 | La última cena | Si no hubiera mentido: la solución | isp
+= La Perla, 8:00 de la noche
+NAR: Manteles blancos. Velas. En cada plato, una servilleta doblada como pescado. || White tablecloths. Candles. On each plate, a napkin folded like a fish.
+JACINTO: Fue idea mía. || It was my idea.
+NAR: Están todos: Fabiola, Néstor, Gael, Jacinto, doña Socorro al fondo, con los brazos cruzados. Y don Evaristo, con su venda. || They are all here: Fabiola, Néstor, Gael, Jacinto, Socorro at the back with her arms crossed. And Don Evaristo, with his bandage.
+QUIROGA: Gracias por venir. Mi asistente va a explicar el caso. || Thank you for coming. My assistant is going to explain the case.
+YO: ¿Yo? || Me?
+QUIROGA: A mí me duele la garganta. || I've got a sore throat.
+NAR: No le duele nada. || She hasn't.
+
+YO: Bueno. El jueves, tres personas {entrar.pret.4} aquí después de las nueve. || Well. On Thursday, three people came in here after nine.
+ !imp FABIOLA: ¿Que «entraban»? ¿Y salían y volvían a entrar? || They "were coming in"? And going out and coming in again?
+ why: A counted event at a known time: entraron.
+YO: Fabiola se llevó una olla con lo que quedaba del mole, para copiarlo. || Fabiola took a pot with what was left of the mole, to copy it.
+FABIOLA: Tomé prestado. || I borrowed it.
+YO: Néstor {buscar.imp.2} el recetario para la televisión. || Néstor was looking for the recipe book for the television people.
+ !pret NÉSTOR: Lo «busqué» y no lo encontré. Pero cuente bien: ¿qué estaba haciendo yo? || I "looked" and didn't find it. But tell it properly: what was I doing?
+ why: Describing what he was busy with: buscaba. The result comes later.
+NÉSTOR: Iba a ser nuestro gran momento. || It was going to be our big moment.
+YO: Y don Evaristo bajó a la cámara fría. No por limones. || And Don Evaristo went down to the cold room. Not for limes.
+EVARISTO: … || …
+
+? Todos te miran.
+- Don Evaristo, ¿quiere contarlo usted? || Don Evaristo, do you want to tell it yourself? => gentil
+- Jacinto, traiga una escalera. || Jacinto, bring a ladder. => escalera
+
+@gentil EVARISTO: No. Cuéntelo usted. A mí se me quiebra la voz. || No. You tell it. My voice breaks.
+@escalera JACINTO: ¿Para la repisa de los huachinangos? || For the red snapper shelf?
+@escalera NAR: Alguien, al fondo, dice «ay». || Someone at the back says "oh dear".
+NAR: Jacinto sube a la escalera de la cámara fría. Mete la mano detrás de los siete huachinangos. || Jacinto climbs the ladder in the cold room. He reaches behind the seven red snappers.
+JACINTO: ¡Está aquí! ¡Está congelado! || It's here! It's frozen!
+NAR: Pone el cuaderno rojo sobre la mesa. Suena como un ladrillo. || He puts the red notebook on the table. It sounds like a brick.
+
+YO: Usted lo escondió ahí para que nadie {ver.is.2} que está en blanco. || You hid it there so that nobody would see that it's blank.
+ !imp EVARISTO: ¿Para que nadie «veía»? Joven, déjeme la culpa pero no la gramática. || Leave me the guilt, but not the grammar.
+ !ps EVARISTO: ¿Para que nadie «vea»? Ya lo están viendo todos. || So that nobody "sees"? Everyone is seeing it now.
+ why: Para que + subjunctive. The hiding is in the past, so the past form: viera.
+FABIOLA: ¿En blanco? || Blank?
+NÉSTOR: ¿En blanco? || Blank?
+GAEL: ¿Entonces el mole…? || Then the mole…?
+YO: Cuando estiró el brazo, se le {caer.pret.2.seme} encima un huachinango. || When he stretched out his arm, a red snapper fell on him.
+ !imp GAEL: ¿Que se le «caía»? ¿En cámara lenta? || It "was falling"? In slow motion?
+ why: Se le cayó encima: it fell, and it happened to him. Nobody threw it. That is the whole solution of the case, in one little "se".
+YO: Y la puerta se cerró. Sola. || And the door closed. By itself.
+QUIROGA: En este país todo pasa solo. || In this country everything happens by itself.
+GAEL: ¿No hay culpable? || There's no culprit?
+QUIROGA: Hay un pescado. || There's a fish.
+YO: Si Jacinto no {bajar.isp.2} por limones, usted se habría congelado. || If Jacinto hadn't gone down for limes, you would have frozen.
+ !plup JACINTO: ¿Si no «había bajado»? Pero bajé, ¿no? || If I "hadn't" gone down? But I did, didn't I?
+ !is JACINTO: ¿Si no «bajara»? Bajo cada noche. || If I "didn't" go down? I go down every night.
+ !condp JACINTO: «Si no habría»… Con todo respeto, ni en la cocina hablamos así. || With all due respect, we don't talk like that even in the kitchen.
+ why: He did go down, so this "if" runs against the past: si no hubiera bajado.
+
+NAR: Don Evaristo se quita la venda. El chichón ya casi no se ve. || Don Evaristo takes off the bandage. You can hardly see the bump any more.
+EVARISTO: El mole es de Socorro. Siempre fue de Socorro. || The mole is Socorro's. It was always Socorro's.
+EVARISTO: Yo no sé hacer ni arroz. || I can't even make rice.
+SOCORRO: Eso es cierto. || That's true.
+YO: ¿Por qué no lo {decir.pret.2} antes? || Why didn't you say so before?
+ !imp EVARISTO: ¿Que por qué no lo «decía»? Cada mañana casi lo decía. || Why "wasn't I saying" it? Every morning I almost did.
+ why: The single moment that never came: no lo dijo.
+EVARISTO: Porque me dio pena. Y luego me dio más pena que me hubiera dado pena. || Because I was embarrassed. And then I was more embarrassed that I had been embarrassed.
+YO: Si usted {decir.isp.2} la verdad, nadie se habría enojado. || If you had told the truth, nobody would have got angry.
+ !plup EVARISTO: ¿Si «había dicho» la verdad? No, no la había dicho. || If I "had told" the truth? No, I hadn't.
+ !is EVARISTO: ¿Si la «dijera»? La estoy diciendo, por fin. || If I "told" it? I'm telling it, at last.
+ why: Si hubiera dicho, and in the other half, se habría enojado. Mexicans also say nadie se hubiera enojado.
+SOCORRO: Yo sí. || I would have.
+NAR: Doña Socorro cruza el comedor. Saca una pluma del pelo. Abre el cuaderno congelado en la primera página. || Socorro crosses the dining room. She takes a pen out of her hair. She opens the frozen notebook at the first page.
+SOCORRO: «Mole negro de mi abuela». Escribe, Evaristo. Yo dicto. || "My grandmother's black mole". Write, Evaristo. I'll dictate.
+
+= La cantina, medianoche
+NAR: El programa se va a llamar «Los secretos de Socorro». Seis capítulos. Néstor lleva los cables. || The programme is going to be called "Socorro's secrets". Six episodes. Néstor carries the cables.
+QUIROGA: No estuvo mal. || Not bad.
+YO: ¿Usted ya lo {saber.imp.2}? || Did you already know?
+ !pret QUIROGA: ¿Que cuándo lo «supe»? Con la primera cucharada. || When did I "find out"? At the first spoonful.
+ !plup QUIROGA: ¿Que si lo «había sabido»? Lo sabía y lo sigo sabiendo. || Whether I "had known"? I knew and I still know.
+ why: The state of knowing: sabía. She answers with the moment, which would be supe.
+QUIROGA: Desde el primer día. El que esconde algo siempre baja «por limones». || From the first day. People who hide something always go down "for limes".
+YO: ¿Y por qué no me dijo? || And why didn't you tell me?
+QUIROGA: Porque si te lo hubiera dicho, no lo habrías visto tú. || Because if I had told you, you wouldn't have seen it for yourself.
+NAR: Suena el teléfono de la cantina. La Quiroga contesta, escucha y cuelga. || The cantina phone rings. Quiroga answers, listens and hangs up.
+QUIROGA: Se robaron un organillo en Coyoacán. Con todo y el chango. || Somebody has stolen a barrel organ in Coyoacán. Monkey and all.
+YO: ¿Y si se les perdió? || And what if they just lost it?
+QUIROGA: Súbete al coche. Si arranca. || Get in the car. If it starts.
+> Caso cerrado. || Case closed.
