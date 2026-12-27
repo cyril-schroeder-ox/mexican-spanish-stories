@@ -1,0 +1,52 @@
+@@ l2 | El Callejón del Beso | Mientras, de repente, al abrir: hilar una historia | cuento
+= La Posada del Silencio, segunda noche, 11:00
+NAR: Se va la luz. Hay huéspedes nuevos: una pareja de recién casados que no se suelta ni para estornudar. || The lights go out. There are new guests: a newly married couple who don't let go of each other even to sneeze.
+CHEMA: Para ellos, el Callejón del Beso. Está a tres cuadras. Mide setenta centímetros de ancho. || For them, the Alley of the Kiss. It's three blocks away. It's seventy centimetres wide.
+LEO: Como la puerta del baño. || Like the bathroom door.
+YO: Doña Ana era hija de un hombre rico y celoso. Carlos era minero y no {tener.imp.2} ni un peso. || Doña Ana was the daughter of a rich and jealous man. Carlos was a miner and didn't have a single peso.
+ !pret NOVIA: ¿No «tuvo» ni un peso? ¿Nunca, en toda su vida? Pobrecito. || He "never got" a single peso? In his whole life? Poor thing.
+ why: The background of the story, so imperfecto: era, tenía.
+YO: Se veían en la iglesia. Mientras el padre {rezar.imp.2.cuento}, ellos se pasaban cartas. || They used to see each other in church. While the priest prayed, they passed each other letters.
+ !pret MAESTRA: ¿Mientras «rezó»? Mientras necesita una acción que se estira. || Mientras needs an action that stretches.
+ !pres NOVIO: ¿Mientras «reza»? ¿Siguen ahí? || Are they still there?
+ why: Mientras + imperfecto for the action that was going on in the background. Both were habits here.
+NAR: El padre de doña Ana se enteró. La encerró en su cuarto, con un balcón que daba al callejón. || Doña Ana's father found out. He locked her in her room, with a balcony overlooking the alley.
+NOVIA: ¿Y Carlos? || And Carlos?
+YO: Carlos {comprar.pret.2} la casa de enfrente. Le costó todo el oro que había sacado en su vida. || Carlos bought the house opposite. It cost him all the gold he had ever dug out.
+ !imp MAESTRA: ¿«Compraba» la casa? Una casa se compra una vez. || One buys a house once.
+ !plup NOVIO: ¿«Había comprado»? ¿Antes de conocerla? Qué suerte. || Before he met her? What luck.
+ why: The next step of the story: compró. What came before it goes in the pluscuamperfecto: había sacado.
+NOVIO: ¿Con ese precio, tendría vista? || At that price, did it have a view?
+
+= El balcón
+CHEMA: Más despacio. Aquí se apagan las velas solas. || Slower. This is where the candles go out by themselves.
+YO: Una noche, al {abrir.inf.2.cuento} la ventana, ella lo vio a un brazo de distancia. || One night, on opening the window, she saw him an arm's length away.
+ !ger MAESTRA: ¿«Al abriendo»? Al, y luego infinitivo. || Al, and then the infinitive.
+ !pret NOVIA: ¿«Al abrió»? O «cuando abrió», o «al abrir». || Either cuando abrió or al abrir.
+ why: Al + infinitive: on doing, the moment you do. Al abrir, al verla, al llegar. French en ouvrant.
+NOVIA: Ay. || Oh.
+YO: Se estaban besando cuando, de repente, el padre {entrar.pret.2.cuento}. || They were kissing when, suddenly, her father came in.
+ !imp LEO: ¿De repente «entraba»? ¿Poquito a poquito? || Suddenly he "was coming in"? Little by little?
+ !pres NOVIA: ¡¿«Entra»?! ¡No, que no entre! || He "comes in"?! No, don't let him!
+ why: De repente announces what breaks in on the scene, so pretérito. Estaban besando was already going on.
+NAR: La novia le aprieta la mano al novio. El novio le aprieta la mano a Leo. Leo se queja. || The bride squeezes the groom's hand. The groom squeezes Leo's. Leo complains.
+? El final es triste.
+- Lo cuentas como es. || You tell it as it is. => triste
+- Lo cambias. Están recién casados. || You change it. They've just got married. => feliz
+
+@triste YO: El padre llevaba un puñal. Carlos sostuvo la mano de doña Ana hasta que {enfriar.pret.2=se enfrió:se}. || Her father was carrying a dagger. Carlos held Doña Ana's hand until it went cold.
+ !imp MAESTRA: «Hasta que» pone un final. Pretérito. || Hasta que sets an end. Pretérito.
+ why: Hasta que, looking back at something that did happen: indicative, se enfrió.
+@triste NAR: Los novios lloran. El ingeniero también, por la nariz. || The couple cry. So does the engineer, through his nose.
+@feliz YO: El padre los miró, miró el callejón, y se {dar.pret.2} cuenta de que podía cruzar de un brinco. Se rieron los tres. || Her father looked at them, looked at the alley, and realised he could cross it in one jump. All three of them laughed.
+ !imp MAESTRA: ¿Se «daba» cuenta? ¿Todos los días? || He "used to realise"? Every day?
+ why: Darse cuenta happens in an instant: se dio cuenta.
+@feliz CHEMA: Así no fue. || That's not how it was.
+@feliz YO: ¿Y usted cómo sabe? || And how do you know?
+@feliz CHEMA: … Me lo contaron. || … I was told.
+CHEMA: Dicen que si te besas en el tercer escalón, son siete años de felicidad. || They say that if you kiss on the third step, you get seven years of happiness.
+NOVIO: ¿Y si no? || And if you don't?
+CHEMA: Siete de lo otro. || Seven of the other thing.
+NAR: Los novios ya no están. Se oyen pasos que corren hacia el callejón. || The couple are gone. You can hear footsteps running towards the alley.
+NAR: Vuelve la luz. Sobre el mostrador hay una llave que no estaba. Tiene el número 13. || The lights come back. On the counter there is a key that wasn't there before. It has the number 13.
+> El cuarto 13 no aparece en el libro de huéspedes desde 1958. || Room 13 hasn't appeared in the guest book since 1958.

@@ -17,16 +17,16 @@ function script(f){const E=[];let ep,beat,last;rd(f).forEach((l,n)=>{
  if(l.startsWith('> ')){const m=l.match(/^> (?:@(\w+(?:\+\w+)*) )?(.+)$/),[es,en]=two(m[2],f,n);(ep.next??=[]).push([es,en,...(m[1]?[m[1]]:[])]);return}
  if(l.startsWith('= ')){ep.L.push({k:'scene',es:l.slice(2)});beat=1;return}
  let m;if(m=l.match(/^ why: (.+)/)){if(!last?.g)die(f,n,'why without a gap');(last.why??=[]).push(m[1]);return}
- if(m=l.match(/^ !(\w+) ([A-ZÁÉÍÓÚÑ]+): (.+?)(?: #(\w+))?$/)){if(!V.TN[m[1]]&&!(['tu','usted'].includes(m[1])&&last?.g?.some(g=>g.rg))&&!last?.g?.some(g=>g.vs==m[1]))die(f,n,'no tense '+m[1]);const [es,en]=two(m[3],f,n);(last.re??={})[m[1]]={w:m[2],es,en,...(m[4]?{flag:m[4]}:{})};return}
+ if(m=l.match(/^ !(\w+) ([A-ZÁÉÍÓÚÑÜ]+): (.+?)(?: #(\w+))?$/)){if(!V.TN[m[1]]&&!(['tu','usted'].includes(m[1])&&last?.g?.some(g=>g.rg))&&!last?.g?.some(g=>g.vs==m[1]))die(f,n,'no tense '+m[1]);const [es,en]=two(m[3],f,n);(last.re??={})[m[1]]={w:m[2],es,en,...(m[4]?{flag:m[4]}:{})};return}
  if(l.startsWith('? ')){last={k:'ask',es:l.slice(2),o:[],b:1};ep.L.push(last);beat=1;return}
  if(l.startsWith('- ')){const [,t,fl]=l.match(/^- (.+) => (\w+)$/)||die(f,n,'option');const [es,en]=two(t,f,n);last.o.push({es,en,flag:fl});beat=1;return}
- if(m=l.match(/^(?:@(!?\w+(?:\+!?\w+)*) )?([A-ZÁÉÍÓÚÑ]+): (.+)$/)){const [es,en]=two(m[3],f,n),g=gaps(es,f,n);last={k:'line',w:m[2],es,en};if(m[1])last.if=m[1];if(g.length){for(const x of g)x.sk??=BYEP[ep.sk]?.[x.t];if(m[2]!='YO')die(f,n,'only the player fills gaps');last.g=g}if(beat)last.b=1;beat=0;ep.L.push(last);return}
+ if(m=l.match(/^(?:@(!?\w+(?:\+!?\w+)*) )?([A-ZÁÉÍÓÚÑÜ]+): (.+)$/)){const [es,en]=two(m[3],f,n),g=gaps(es,f,n);last={k:'line',w:m[2],es,en};if(m[1])last.if=m[1];if(g.length){for(const x of g)x.sk??=BYEP[ep.sk]?.[x.t];if(m[2]!='YO')die(f,n,'only the player fills gaps');last.g=g}if(beat)last.b=1;beat=0;ep.L.push(last);return}
  die(f,n,'cannot read: '+l)});
  for(const e of E)for(const l of e.L){if(l.g&&(!l.why||l.why.length!=l.g.length))throw Error(`${f} ${e.id}: why missing for ${l.es}`);
   const fl=new Set(e.L.flatMap(x=>[...(x.o||[]).map(o=>o.flag),...Object.values(x.re||{}).map(r=>r.flag)]));for(const x of(l.if||'').replace(/!/g,'').split('+'))if(x&&!fl.has(x)&&!KNOWN[e.st]?.has(x))throw Error(`${e.id}: flag ${x} is never set`)}
  for(const e of E)for(const l of e.L)for(const o of l.o||[])(KNOWN[e.st]??=new Set()).add(o.flag);return E}
 export function load(){
- const eps=[...'tdrf'].flatMap(s=>[1,2,3,4,5,6,7,8,9,10].filter(n=>fs.existsSync(path.join(SRC,'data',s+n+'.txt'))).flatMap(n=>script(s+n+'.txt'))),gossip=script('gossip.txt');
+ const eps=[...'tdrflm'].flatMap(s=>[1,2,3,4,5,6,7,8,9,10].filter(n=>fs.existsSync(path.join(SRC,'data',s+n+'.txt'))).flatMap(n=>script(s+n+'.txt'))),gossip=script('gossip.txt');
  const [whatif,said]=['whatif.txt','said.txt'].map(f=>rd(f).map((l,n)=>{const p=l.split('||').map(x=>x.trim());if(p.length!=3)die(f,n,'three parts');const g=gaps(p[1],f,n);if(f=='said.txt')for(const x of g)x.sk='said';return {fact:p[0],es:p[1],en:p[2],g}}));
  const phrases=rd('phrases.txt').map((l,n)=>{const p=l.split('||').map(x=>x.trim());if(p.length!=3)die('phrases.txt',n,'three parts');return {q:p[0],o:p[1].split('|').map(x=>x.trim()),n:p[2]}});
  const check=rd('check.txt').map((l,n)=>{const [sk,r]=l.split(' | '),[es,en]=two(r,'check.txt',n);return {sk,es,en,g:gaps(es,'check.txt',n)}});

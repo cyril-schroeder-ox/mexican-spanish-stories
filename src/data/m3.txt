@@ -1,0 +1,45 @@
+@@ m3 | Sábado de Gloria | Semana Santa: lo que hacíamos cuando éramos niños | past
+= La Espiga, abril, Viernes Santo
+NAR: Media ciudad se fue a la playa. La otra media está haciendo fila por capirotada. || Half the city has gone to the seaside. The other half is queuing for capirotada.
+YO: ¿Qué es la capirotada? || What's capirotada?
+CUCA: Pan viejo con miel, queso, cacahuates y culpa. || Stale bread with syrup, cheese, peanuts and guilt.
+NAR: No se vende carne. Nadie sube la voz. Por la calle pasa una procesión en silencio, con velas moradas. || No meat is sold. Nobody raises their voice. A silent procession goes down the street with purple candles.
+PERLA: Mañana es Sábado de Gloria. Cuidado con las cubetas. || Tomorrow is Holy Saturday. Watch out for buckets.
+YO: ¿Qué cubetas? || What buckets?
+PERLA: Ya nadie avienta agua. Está prohibido. Es una falta de respeto para el agua. || Nobody throws water any more. It's banned. It's disrespectful to the water.
+CUCA: Pero en mis tiempos… || But in my day…
+YO: ¿Qué {hacer.imp.4} cuando era niña, doña Cuca? || What did you all use to do when you were a girl, Doña Cuca?
+ !pret CUCA: ¿Qué «hicieron»? ¿Quiénes? ¿Qué te dijeron de nosotros? || What "did they do"? Who? What have people told you about us?
+ !pres CUCA: ¿«Hacen»? Ahora, nada. Ven la tele. || Now? Nothing. They watch TV.
+ why: Cuando era niña opens a whole period of habits: hacían, imperfecto. Ustedes, for her and the other children.
+CUCA: Nos levantábamos a las cinco, llenábamos los botes y esperábamos a mi hermano. || We used to get up at five, fill the tubs and wait for my brother.
+NACHO: Yo era el hermano. || I was the brother.
+YO: ¿Y siempre lo {mojar.imp.4}? || And did they always soak you?
+ !pret NACHO: ¿Siempre me «mojaron»? Siempre me mojaban. Eran organizados. || They always used to. They were organised.
+ why: Siempre + a habit in the past: imperfecto, mojaban.
+NACHO: Todos los años. Menos uno. || Every year. Except one.
+YO: ¿Qué {pasar.pret.2} ese año? || What happened that year?
+ !imp NACHO: ¿Qué «pasaba»? No, no. Fue una vez. Una. || No, no. It was once. One time.
+ why: Ese año breaks the habit: a single event, pretérito.
+NACHO: Conocí a Lupita. Iba pasando con un vestido blanco. Le cayó la cubeta que era para mí. || I met Lupita. She was walking past in a white dress. The bucket meant for me landed on her.
+CUCA: La aventé yo. De nada. || I threw it. You're welcome.
+NACHO: Estaba empapada. Me miró. Yo pensé: aquí me muero. Y ella se rio. || She was soaked. She looked at me. I thought: I'm going to die right here. And she laughed.
+NAR: Es la primera vez que lo oyes hablar tanto. El pan se está quemando. Nadie se mueve. || It's the first time you've heard him say so much. The bread is burning. Nobody moves.
+
+= Sábado de Gloria, 6:00 de la mañana
+NAR: En el patio de la panadería hay una cubeta llena. Güicho viene llegando en su bicicleta, cantando. || In the bakery yard there is a full bucket. Güicho is just arriving on his bicycle, singing.
+? Miras la cubeta. Miras a Güicho.
+- Es una tradición. || It's a tradition. => agua
+- El agua no se desperdicia. || You don't waste water. => regar
+
+@agua NAR: ¡Splash! Güicho deja de cantar. La bicicleta sigue sola tres metros. || Splash! Güicho stops singing. The bicycle goes on by itself for three metres.
+@agua GÜICHO: … ¿Don Nacho? || … Don Nacho?
+@agua NACHO: Yo no fui. Pero me gustó. || It wasn't me. But I enjoyed it.
+@regar NAR: Riegas las plantas. Entonces te cae encima una cubeta que no habías visto. || You water the plants. Then a bucket you hadn't seen comes down on you.
+@regar PERLA: ¡Sábado de Gloria! || Holy Saturday!
+YO: Don Nacho, ¿y usted qué le {decir.pret.2} a Lupita? || Don Nacho, and what did you say to Lupita?
+ !imp NACHO: ¿Qué le «decía»? Después, muchas cosas. Ese día, una. || What "did I use to say"? Later on, lots of things. That day, one.
+ why: That day, that one sentence: dijo, for usted.
+NACHO: «¿Quiere una toalla o un pan?» Quiso las dos cosas. Veintiséis años. || "Would you like a towel or some bread?" She wanted both. Twenty-six years.
+NAR: En la esquina truena un Judas de cartón. La gente aplaude. || At the corner a cardboard Judas explodes. People clap.
+> El domingo, todo el barrio amanece con sol. Y con catarro. || On Sunday the whole neighbourhood wakes up to sunshine. And a cold.

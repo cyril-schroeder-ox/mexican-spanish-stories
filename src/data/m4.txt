@@ -1,0 +1,48 @@
+@@ m4 | Diez de mayo | Día de las Madres: se me quemó, se nos olvidó | seme
+= La Espiga, 10 de mayo, 3:00 de la mañana
+NAR: En México, el Día de las Madres es siempre el 10 de mayo. Aunque sea martes. Aunque se caiga el mundo. || In Mexico, Mother's Day is always 10 May. Even if it's a Tuesday. Even if the sky falls in.
+NACHO: Ciento veinte pasteles. El primero sale a las cinco, con mariachi. || A hundred and twenty cakes. The first one goes out at five, with a mariachi band.
+YO: ¿A las cinco de la MAÑANA? || Five in the MORNING?
+CUCA: Las mañanitas se cantan al amanecer. Si no lloras dormida, no cuenta. || The birthday serenade is sung at dawn. If you don't cry half asleep, it doesn't count.
+NAR: Huele a algo. No huele a pastel. || Something smells. It doesn't smell of cake.
+NACHO: ¿Qué es ese olor? || What's that smell?
+YO: Don Nacho… {quemar.pret.4.seme=se me quemaron:se me} doce pasteles. || Don Nacho… I've burnt twelve cakes.
+ why: Se me quemaron: they burnt on me. The cakes are the subject, so the verb is plural; me is the one left standing there.
+NAR: Don Nacho cierra los ojos. Cuenta hasta doce. || Don Nacho closes his eyes. He counts to twelve.
+NACHO: A mí se me quemaron treinta en 1989. Fue el día que nació mi hija. Prende el otro horno. || I burnt thirty in 1989. It was the day my daughter was born. Light the other oven.
+
+= 6:30
+NAR: Los nombres. Cada pastel lleva un nombre: Lourdes, Socorro, Mamá Chuy. || The names. Each cake has a name on it: Lourdes, Socorro, Mamá Chuy.
+PERLA: ¿Dónde está la lista? || Where's the list?
+GÜICHO: Yo la traía. || I had it.
+YO: ¿Y qué pasó, Güicho? ¿{perder.pret.2.seme=se te perdió;se te cayó:se te}? || And what happened, Güicho? Did you lose it?
+ why: Se te perdió: it got lost on you. Kinder than la perdiste, which puts the blame on him.
+GÜICHO: Se me mojó. Se me cayó en el café. || It got wet. I dropped it in the coffee.
+NAR: La lista se lee a medias: «Lour…», «Soc…», «Mamá…». || You can read half the list: "Lour…", "Soc…", "Mamá…".
+? Hay ciento ocho pasteles y ningún nombre.
+- «A todas les ponemos MAMÁ.» || "We'll put MAMÁ on all of them." => mama
+- «Hablamos con cada familia.» || "We'll call every family." => llamas
+
+@mama CUCA: Es genial. Todas se llaman así. || That's brilliant. That's what they're all called.
+@llamas NAR: Llamas a ciento ocho casas a las seis y media de la mañana. En todas contesta la mamá. || You phone a hundred and eight homes at half past six in the morning. In every one of them it's the mother who answers.
+@llamas PERLA: Adiós, sorpresa. || Goodbye, surprise.
+
+= 10:00
+NAR: Las calles están llenas de flores, de tráfico y de hijos con culpa. || The streets are full of flowers, traffic and guilty sons and daughters.
+INÉS: ¿Me das una concha, joven? Nada más una. || Would you give me a concha? Just one.
+CUCA: Doña Inés, ¿y sus hijos? || Doña Inés, what about your children?
+INÉS: Viven en Chicago. Seguro se les fue el día. Trabajan mucho. || They live in Chicago. I expect the day slipped past them. They work a lot.
+YO: No creo que se les haya {olvidar.part.2}. || I don't think they've forgotten.
+ !ger INÉS: ¿«Haya olvidando»? Haya, y luego olvidado. || Haya, and then olvidado.
+ !inf INÉS: ¿«Haya olvidar»? Haya olvidado, corazón. || Haya olvidado, dear.
+ why: Haya + participle: se les haya olvidado. No creo que asks for the subjunctive, and the forgetting would already have happened.
+NAR: En ese momento entra Güicho con un pastel enorme. Lo mandaron de Chicago en marzo. Pagado, con nombre y todo. || At that moment Güicho comes in with an enormous cake. It was ordered from Chicago in March. Paid for, with a name and everything.
+GÜICHO: Este sí tenía nombre: «Para la jefa». || This one did have a name: "For the boss".
+INÉS: Ay, mis muchachos. || Oh, my boys.
+YO: ¿Ve? No {olvidar.pret.2.seme=se les olvidó:se les}. || You see? They didn't forget.
+ why: What was forgotten is one thing, the day, so singular: olvidó. Les marks the sons. Se les olvidó.
+NAR: Llora sobre la concha. Dice que está muy buena, un poco salada. || She cries over the concha. She says it's very good, a little salty.
+NACHO: Perla. Hoy vamos a ver a tu abuela. || Perla. Today we're going to see your grandmother.
+PERLA: Abue, no hemos ido desde… || Grandpa, we haven't been since…
+NACHO: Ya sé desde cuándo. || I know since when.
+> Se llevan flores blancas y el pastel que quedó bien. Vuelven tarde. Don Nacho trae los zapatos llenos de tierra y la cara más ligera. || They take white flowers and the cake that turned out well. They come back late. Don Nacho has earth all over his shoes, and a lighter face.

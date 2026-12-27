@@ -20,3 +20,11 @@ r A ver, otra vez. Con el motor se oye raro. || Let's hear it again. It sounds o
 f ¿«X»? Tranquil«o|a», nadie nació hablando español. || "X"? Relax, nobody was born speaking Spanish.
 f ¿«X»? Eso suena a albur. || "X"? That sounds like a double meaning.
 f ¿Cómo que «X»? La abuela ya paró la oreja. || What do you mean, "X"? Grandma has pricked up her ears.
+l ¿«X»? Hasta la vela tembló. || "X"? Even the candle flickered.
+l ¿«X»? Así no se cuenta una leyenda. || "X"? That's not how you tell a legend.
+l «X». Algo se movió en el pasillo. Otra vez, por favor. || "X". Something moved in the corridor. Once more, please.
+l ¿Cómo que «X»? El miedo te cambia los verbos. || What do you mean, "X"? Fear is changing your verbs.
+m ¿«X»? A esa frase le falta horno. || "X"? That sentence needs more time in the oven.
+m ¿«X»? Otra vez, que se me quema el pan. || "X"? Again, my bread is burning.
+m ¿Cómo que «X»? Amásalo otra vez. || What do you mean, "X"? Knead it again.
+m ¿«X»? Con más calma, son las cuatro de la mañana. || "X"? Take it easy, it's four in the morning.

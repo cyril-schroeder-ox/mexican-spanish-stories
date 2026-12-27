@@ -1,0 +1,53 @@
+@@ m7 | La silla de Lupita | Día de Muertos: le gustaba, le encantaban, le hacían falta | gus
+= La Espiga, finales de octubre, 5:00 de la mañana
+NAR: En todas las panaderías del país huele a azahar. En La Espiga, no. || In every bakery in the country it smells of orange blossom. Not at La Espiga.
+CUCA: Mi hermano no ha hecho pan de muerto desde hace dos años. Era de ella. La receta. || My brother hasn't made pan de muerto for two years. It was hers. The recipe.
+YO: ¿Y dónde está la receta? || And where is the recipe?
+CUCA: En su cabeza. En la de Lupita, digo. || In her head. In Lupita's, I mean.
+NAR: La gente entra, mira las charolas, no pregunta. Sale con conchas. || People come in, look at the trays, and don't ask. They leave with conchas.
+PERLA: Yo me acuerdo de una parte. Le ponía ralladura de naranja y cantaba. || I remember part of it. She used to put in orange zest, and sing.
+INÉS: Y té de anís. A mí me lo dijo en la iglesia. Era un secreto. || And aniseed tea. She told me in church. It was a secret.
+GÜICHO: Y tantita sal. Yo iba por ella. || And a tiny bit of salt. I used to fetch it.
+? Tienen tres pedazos de una receta.
+- Hacen una prueba esta noche, a escondidas. || You try it out tonight, in secret. => escondidas7
+- Se lo dicen a don Nacho. || You tell Don Nacho. => decirle
+
+@escondidas7 NAR: A las tres de la mañana, el pan sale del horno. Sabe a casi. || At three in the morning the bread comes out of the oven. It tastes of almost.
+@escondidas7 NACHO: Le falta mantequilla. Y lo están amasando con miedo. || It needs butter. And you're kneading it as if you were scared.
+@escondidas7 NAR: Está en la puerta. No se sabe desde cuándo. || He is in the doorway. No one knows since when.
+@decirle NAR: Don Nacho escucha. Se quita el mandil. Sale. Pasan diez minutos. Vuelve con un costal de naranjas. || Don Nacho listens. He takes off his apron. He goes out. Ten minutes go by. He comes back with a sack of oranges.
+@decirle NACHO: Con las de aquí no sale. A ella le gustaban estas. || It doesn't work with the ones here. She liked these.
+
+= La ofrenda, 1 de noviembre
+NAR: En medio de la panadería hay una mesa de siete pisos: papel picado, velas, copal, flores de cempasúchil. El camino de pétalos empieza en la calle. || In the middle of the bakery there is a seven-tiered table: cut paper, candles, copal incense, marigolds. The path of petals begins in the street.
+PERLA: Es para que encuentren la casa. La flor los guía. || It's so that they can find the house. The flower guides them.
+CUCA: Hoy vienen los niños. Mañana, los grandes. Se les pone lo que les gustaba. || Today the children come. Tomorrow, the grown-ups. You put out what they liked.
+YO: Don Nacho, ¿qué le {gustar.imp.2.gus} a Lupita? || Don Nacho, what did Lupita like?
+ !pret NACHO: ¿Qué le «gustó»? ¿De la fiesta? Todavía no llega. || What "did she enjoy"? At the party? She hasn't arrived yet.
+ !pres NACHO: ¿Qué le «gusta»? … Sí. También puede ser. || What "does she like"? … Yes. That's possible too.
+ why: What she liked, always: le gustaba. The thing liked is the subject: qué, singular.
+NACHO: El café con demasiada azúcar. Los boleros. Ganar en la lotería. || Coffee with too much sugar. Boleros. Winning at lotería.
+YO: ¿Y los dulces? || And sweets?
+PERLA: ¡Las calaveritas de azúcar! || Sugar skulls!
+YO: Es cierto, en la foto trae una. ¿Le {encantar.imp.4.gus}, no? || That's right, she's holding one in the photo. She loved them, didn't she?
+ !pret PERLA: ¿Le «encantaron»? ¿Esa vez? Siempre le encantaban. || She "loved them" that once? She always loved them.
+ !pres CUCA: ¿Le «encantan»? Esta noche te decimos. || We'll tell you tonight.
+ why: The skulls are the subject, so plural: le encantaban las calaveritas.
+NAR: Cada quien pone algo. Cuca, una cubeta chiquita. Güicho, sal. Perla, un pedazo de encaje. || Everybody puts something. Cuca, a tiny bucket. Güicho, salt. Perla, a piece of lace.
+NACHO: ¿Y tú? Tú no la conociste. || And you? You never met her.
+YO: No. Pero me {hacer.imp.4.gus} falta sus historias. || No. But I needed her stories.
+ !pret NACHO: ¿Me «hicieron»? Ya las tienes, casi todas. || You've got them now, nearly all of them.
+ !pres NACHO: ¿Te «hacen»? Todavía hay más. Siéntate. || You "still need" them? There are more. Sit down.
+ why: Hacer falta works like gustar: the stories are the subject, so me hacían falta. The missing had been going on.
+NAR: Don Nacho pone el pan. Redondo, con sus huesitos de masa y azúcar. Pone la silla. No la tuya. La que nadie usa. || Don Nacho puts down the bread. Round, with its little bones of dough, and sugar. He sets the chair. Not yours. The one nobody uses.
+
+= Medianoche
+NACHO: Lupita. Se nos quemaron doce pasteles en mayo. La niña bailó. Te cosieron la otra manga. || Lupita. We burnt twelve cakes in May. The girl danced. They sewed your other sleeve.
+NAR: Habla mucho rato. Nadie lo interrumpe. Las velas se mueven, aunque la puerta está cerrada. || He talks for a long time. Nobody interrupts. The candles flicker, although the door is closed.
+YO: Mire, don Nacho. Al pan le {faltar.pres.2.gus} un pedazo. || Look, Don Nacho. There's a piece missing from the bread.
+ !imp NACHO: ¿Le «faltaba»? ¿Desde antes? No. Estaba entero. || It "was missing"? From before? No. It was whole.
+ !pret NACHO: ¿Le «faltó»? Le falta. Ahí está el hueco. || It's missing. There's the gap.
+ why: Faltar, to be missing: the piece is the subject, the bread is where you notice it. Al pan le falta un pedazo.
+NAR: Güicho mira al techo. Tiene azúcar en la nariz. Nadie dice nada. || Güicho looks at the ceiling. He has sugar on his nose. Nobody says anything.
+NACHO: Le gustó. || She liked it.
+> El 3 de noviembre, La Espiga vende cuatrocientos panes de muerto. Un día tarde. Nadie se queja. || On 3 November La Espiga sells four hundred loaves of pan de muerto. A day late. Nobody complains.

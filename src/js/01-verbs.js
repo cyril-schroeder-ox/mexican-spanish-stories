@@ -20,7 +20,7 @@ const VX={
  hacer:{y:'hago',strong:'hic',fut:'har',part:'hecho',cmd:'haz'},
  decir:{y:'digo',ch:'i',strong:'dij',fut:'dir',part:'dicho',cmd:'di'},
  traer:{y:'traigo',strong:'traj'},
- caer:{y:'caigo'},
+ caer:{y:'caigo'},cocer:{ch:'ue',y:'cuezo',ps:'cueza cuezas cueza cozamos cuezan'},
  oír:{pres:'oigo oyes oye oímos oyen',ps:'oiga',fut:'oir',cmd:'oye'},
  poder:{ch:'ue',strong:'pud',fut:'podr',ger:'pudiendo'},
  querer:{ch:'ie',strong:'quis',fut:'querr'},
@@ -33,7 +33,7 @@ const VX={
  convenir:{like:'venir',pre:'con'},proponer:{like:'poner',pre:'pro'},suponer:{like:'poner',pre:'su'},oponer:{like:'poner',pre:'o'},componer:{like:'poner',pre:'com'},
  deshacer:{like:'hacer',pre:'des'},distraer:{like:'traer',pre:'dis'},atraer:{like:'traer',pre:'a'},devolver:{like:'volver',pre:'de'},envolver:{like:'volver',pre:'en'},descubrir:{like:'cubrir',pre:'des'},describir:{like:'escribir',pre:'d'},sonreír:{like:'reír',pre:'son',pret:'sonreí sonreíste sonrió sonreímos sonrieron'},
  enviar:{acc:1},fiar:{acc:1},espiar:{acc:1},enfriar:{acc:1},oler:{pres:'huelo hueles huele olemos huelen',ps:'huela huelas huela olamos huelan'},confiar:{acc:1},desconfiar:{acc:1},guiar:{acc:1},variar:{acc:1},continuar:{acc:1},actuar:{acc:1},prohibir:{acc:1},reunir:{acc:1}};
-for(const [ch,L] of [['ie','pensar cerrar empezar comenzar sentar despertar entender perder defender encender encerrar quebrar negar regar calentar confesar atravesar recomendar tropezar temblar apretar enterrar heredar0'],['ue','contar encontrar recordar acordar mostrar costar probar soñar volar colgar almorzar rogar mover doler llover resolver volver jugar sonar acostar apostar soltar demostrar rodar moler morder tronar colar'],['ie/i','sentir mentir preferir sugerir divertir advertir arrepentir convertir referir herir hervir asentir'],['ue/u','dormir morir'],['i','pedir servir seguir repetir elegir vestir despedir conseguir perseguir corregir medir impedir']])
+for(const [ch,L] of [['ie','pensar cerrar empezar comenzar sentar despertar entender perder defender encender encerrar quebrar negar regar calentar confesar atravesar aventar recomendar tropezar temblar apretar enterrar heredar0'],['ue','contar encontrar recordar acordar mostrar costar probar soñar volar colgar almorzar rogar mover doler llover resolver volver jugar sonar acostar apostar soltar demostrar rodar moler morder tronar colar cocer aprobar'],['ie/i','sentir mentir preferir sugerir divertir advertir arrepentir convertir referir herir hervir asentir'],['ue/u','dormir morir'],['i','pedir servir seguir repetir elegir vestir despedir conseguir perseguir corregir medir impedir']])
  for(const v of L.split(' '))if(!v.endsWith('0'))VX[v]={...VX[v],ch};
 const ACUTE={a:'á',e:'é',i:'í',o:'ó',u:'ú'},flat=s=>s.normalize('NFD').replace(/\u0301/g,'').normalize('NFC');
 const lastSub=(s,f,t)=>{const i=s.lastIndexOf(f);return i<0?s:s.slice(0,i)+t+s.slice(i+f.length)};

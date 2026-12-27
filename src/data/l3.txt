@@ -1,0 +1,48 @@
+@@ l3 | La Planchada | Dicen que había, contó que vio: repetir lo que otros dijeron | said
+= La Posada del Silencio, tercera noche, 10:50
+NAR: Una enfermera jubilada pide un té y la mesa más lejos de la ventana. || A retired nurse orders tea and the table furthest from the window.
+AURORA: Trabajé treinta años en el Hospital Juárez, en la capital. De noche. || I worked for thirty years at the Juárez Hospital, in the capital. At night.
+CHEMA: Entonces usted la conoció. || Then you knew her.
+AURORA: ¿A la Planchada? Yo no. Mi compañera, sí. || La Planchada? I didn't. My colleague did.
+NAR: Se va la luz. Leo ya no aprieta la mano de nadie. Aprieta una linterna. || The lights go out. Leo no longer squeezes anyone's hand. He squeezes a torch.
+AURORA: Cuéntela usted. Yo le corrijo los detalles. || You tell it. I'll correct the details.
+YO: Dicen que en ese hospital {haber.imp.2.said} una enfermera que se llamaba Eulalia. || They say that in that hospital there was a nurse called Eulalia.
+ !pret AURORA: ¿Dicen que «hubo»? Hubo un incendio, hubo una fiesta. Una enfermera, había. || There was a fire, there was a party: hubo. A nurse who was there: había.
+ !pres LEO: ¿Que «hay»? ¿Ahorita? || That there "is"? Right now?
+ why: Había introduces somebody who was there; hubo reports an event. One form for singular and plural: había dos enfermeras.
+AURORA: Almidonada. Impecable. Ni una arruga. Por eso le decían la Planchada. || Starched. Spotless. Not a crease. That's why they called her "the Ironed One".
+YO: Un médico le dijo que se {casar.cond.2.said/imp} con ella al volver de un viaje. || A doctor told her that he would marry her when he got back from a journey.
+ !fut MAESTRA: ¿Le dijo que «se casará»? ¿Sigue de viaje? || Is he still travelling?
+ !pret AURORA: ¿Que se «casó»? Eso hubiera querido ella. || That he "married her"? That's what she would have wanted.
+ why: A promise about the future, told from the past: se casaría. Se casaba is common in speech too.
+MAESTRA: No volvió. || He didn't come back.
+AURORA: Nunca vuelven de esos viajes. || They never come back from those journeys.
+YO: Un día le contaron que el doctor ya se {casar.plup.2.said} con otra, en el norte. || One day she was told that the doctor had already married someone else, up north.
+ !pret AURORA: Casi. Ya estaba hecho cuando se lo contaron. || Nearly. It was already done when they told her.
+ !imp LEO: ¿Ya se «casaba»? ¿En ese momento? || He "was marrying"? At that very moment?
+ why: He married first, she heard about it afterwards: se había casado. Le contaron is the point you look back from.
+NAR: La enfermera Aurora mueve el té. La cuchara no hace ruido. Eso te gusta menos. || Nurse Aurora stirs her tea. The spoon makes no sound. You like that less.
+YO: Desde entonces dejó de cuidar a los enfermos. Los {dejar.imp.2} solos toda la noche. || From then on she stopped looking after the patients. She would leave them alone all night long.
+ !pret AURORA: ¿Los «dejó»? Una noche, vaya y pase. Fueron años. || One night, fair enough. It was years.
+ why: What she did night after night: dejaba. Dejó de cuidar is the turning point, once.
+AURORA: Se enfermó. Se murió en ese mismo hospital, sola, en una cama mal tendida. || She fell ill. She died in that same hospital, alone, in a badly made bed.
+
+= Lo que contó la compañera
+AURORA: Una noche mi compañera se quedó dormida. Tenía un enfermo muy grave en la cama nueve. || One night my colleague fell asleep. She had a very sick patient in bed nine.
+AURORA: Cuando despertó, corrió a verlo. Estaba sentado. Tenía color. || When she woke up she ran to see him. He was sitting up. He had colour in his cheeks.
+? Aurora baja la voz.
+- ¿Y quién lo había cuidado? || And who had looked after him? => quien3
+- ¿Cómo estaba tendida la cama? || How was the bed made? => cama
+
+@quien3 AURORA: Él dijo que la otra enfermera. La del uniforme antiguo. || He said the other nurse. The one in the old uniform.
+@cama AURORA: Perfecta. Ni una arruga. Las sábanas, almidonadas. En ese hospital ya no había almidón desde 1960. || Perfect. Not a crease. The sheets were starched. That hospital had had no starch since 1960.
+YO: ¿Y su compañera le preguntó al enfermo qué le {decir.plup.2.said} esa enfermera? || And did your colleague ask the patient what that nurse had said to him?
+ !pret AURORA: También se vale en la plática. Pero vamos por orden: primero habló, luego le preguntaron. || Fine in conversation too. But let's keep the order: first she spoke, then they asked him.
+ !imp AURORA: ¿Qué le «decía»? ¿Toda la noche? Fue una sola frase. || What she "was saying"? All night long? It was a single sentence.
+ why: Asked afterwards about something earlier: qué le había dicho. Indirect questions keep the accent on qué.
+AURORA: «Perdón por la tardanza.» || "I'm sorry I took so long."
+NAR: Nadie habla. La linterna de Leo se apaga. || Nobody speaks. Leo's torch goes out.
+CHEMA: Qué bonito. Volver para terminar el trabajo. || How beautiful. Coming back to finish the job.
+NAR: Lo dice mirando su escoba. || He says it looking at his broom.
+NAR: Vuelve la luz. Todas las camas del hotel están tendidas. Ni una arruga. || The lights come back. Every bed in the hotel is made. Not a crease.
+> Le preguntas a la dueña a qué hora entra don Chema. La dueña te pregunta: «¿Quién?» || You ask the owner what time Don Chema starts work. The owner asks you: "Who?"

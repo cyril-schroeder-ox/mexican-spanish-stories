@@ -1,0 +1,61 @@
+@@ l6 | Cuarto 13 | Todos los pasados, en la última noche | cuento
+= La Posada del Silencio, última noche, 3:00 de la mañana
+NAR: No se fue la luz a las once. Nadie sabía qué hacer. Los huéspedes esperaron una hora y se fueron a dormir, decepcionados. || The lights didn't go out at eleven. Nobody knew what to do. The guests waited for an hour and went to bed, disappointed.
+NAR: Tú no. Tú estás en el pasillo, frente a una puerta que ayer era un dibujo. || Not you. You are in the corridor, in front of a door that yesterday was a drawing.
+CHEMA: Sabía que iba a venir. || I knew you'd come.
+YO: Don Chema, ¿por qué no me lo {decir.plup.2}? || Don Chema, why hadn't you told me?
+ !pret CHEMA: ¿Por qué no se lo «dije»? Se lo dije. Cada noche, un poquito. || Why "didn't I tell" you? I did. A little every night.
+ !imp CHEMA: ¿Por qué no se lo «decía»? Por educación. || Out of politeness.
+ why: Up to now, looking back: había dicho, for usted. No me lo dijo is fine in speech as well, but he takes it literally.
+CHEMA: No es fácil. Uno dice «estoy muerto» y la gente se va. || It isn't easy. You say "I'm dead" and people leave.
+YO: ¿Qué {pasar.pret.2} esa noche? || What happened that night?
+ !imp CHEMA: ¿Qué «pasaba»? Lo de siempre: truenos, turistas, un gato. || What "used to happen"? The usual: thunder, tourists, a cat.
+ why: That one night, that one event: pasó.
+CHEMA: Cuénteme usted. Yo nunca he oído mi propia historia. || You tell me. I've never heard my own story.
+
+= Las 3:05
+NAR: Se apagan las luces del pasillo, una por una. Enciendes una vela. || The lights in the corridor go out one by one. You light a candle.
+YO: Era octubre y {llover.imp.2}. En el cuarto 13 dormía una familia. || It was October and it was raining. A family was sleeping in room 13.
+ !pret CHEMA: ¿«Llovió»? ¿Y ya había parado? Yo recuerdo la lluvia. || And it had stopped by then? I remember the rain.
+ why: The scenery of the night: era, llovía, dormía.
+YO: Un poste cayó sobre el techo. De repente, todo el hotel se {quedar.pret.2.cuento} a oscuras. || A pole fell on the roof. Suddenly the whole hotel was plunged into darkness.
+ !imp CHEMA: ¿De repente se «quedaba»? No. Fue como cerrar un ojo. || Suddenly it "was becoming"? No. It was like closing an eye.
+ why: De repente + pretérito: se quedó a oscuras.
+YO: Mientras los demás {gritar.imp.4.cuento}, usted subió las escaleras. || While the others were screaming, you climbed the stairs.
+ !pret CHEMA: ¿Mientras «gritaron»? Era un solo grito largo. Seguía cuando yo subía. || It was a single long scream. It was still going on as I went up.
+ why: Mientras + imperfecto is the noise in the background; subió is the action in front of it.
+CHEMA: Había una niña. || There was a little girl.
+YO: Al {ver.inf.2.cuento} el fuego, usted no lo pensó. || On seeing the fire, you didn't think twice.
+ !ger CHEMA: ¿«Al viendo»? Viendo, o al ver. || Viendo, or al ver.
+ !pret CHEMA: ¿«Al vi»? Cuando lo vi. O al ver. || Cuando lo vi. Or al ver.
+ why: Al + infinitive: the moment he saw it.
+CHEMA: No había tiempo de pensar. || There was no time to think.
+YO: Sacó a la niña en brazos. Y luego volvió, porque se le {olvidar.plup.2.seme} el sombrero. || You carried the little girl out in your arms. And then you went back, because you had forgotten your hat.
+ !pret CHEMA: ¿Se me «olvidó»? Pues sí. Pero antes. Por eso volví. || Well, yes. But earlier. That's why I went back.
+ !imp CHEMA: ¿Se me «olvidaba»? A mí nunca se me olvidaba. Solo esa vez. || I never used to forget it. Just that once.
+ why: He forgot it first and went back afterwards: se le había olvidado.
+CHEMA: … Era un sombrero muy bueno. || … It was a very good hat.
+NAR: El reloj de la sala marca las tres y diez. Esta vez es verdad. || The clock in the lounge says ten past three. This time it's true.
+YO: La niña era doña Remigia. || The little girl was Doña Remigia.
+CHEMA: ¿Está bien? ¿Creció? || Is she all right? Did she grow up?
+YO: Creció. Es la dueña. Todavía le tiene miedo a la oscuridad. || She grew up. She's the owner. She's still afraid of the dark.
+CHEMA: Entonces no terminé el trabajo. || Then I haven't finished the job.
+
+? La llave del cuarto 13 pesa en tu mano.
+- Abres la puerta. «Ya terminó, don Chema.» || You open the door. "You have finished, Don Chema." => abre
+- Despiertas a doña Remigia. || You wake Doña Remigia. => despierta6
+- Guardas la llave. «Quédese.» || You put the key away. "Stay." => quedese
+
+@abre NAR: Detrás de la puerta no hay cuarto. Hay una mañana. Huele a pan y a lluvia que ya pasó. || Behind the door there is no room. There is a morning. It smells of bread and of rain that has passed.
+@abre CHEMA: Mire nomás. Ya amaneció. || Well, look at that. It's morning.
+@abre NAR: Se quita el sombrero. Te lo pone. Te queda perfecto. || He takes off his hat. He puts it on you. It fits you perfectly.
+@despierta6 REMIGIA: ¿Chema? || Chema?
+@despierta6 CHEMA: Mi niña. ¿Le cuento una? || My little girl. Shall I tell you one?
+@despierta6 NAR: Se sientan en la escalera. Tú no oyes la leyenda. No es para ti. || They sit down on the stairs. You don't hear the legend. It isn't for you.
+@quedese CHEMA: ¿No le da miedo trabajar con un muerto? || Aren't you afraid to work with a dead man?
+@quedese YO: He tenido peores compañeros. || I've had worse colleagues.
+@quedese CHEMA: Mañana toca la del Nahual. || Tomorrow it's the one about the Nahual.
+NAR: En la sala, el reloj hace un ruido pequeño. Son las tres y once. || In the lounge the clock makes a small sound. It's eleven minutes past three.
+> @abre La luz no volvió a irse. A las once, de todos modos, los huéspedes la apagan. || The lights never went out again. At eleven, all the same, the guests turn them off.
+> @despierta6 Doña Remigia duerme ahora con la luz apagada. A veces, a las tres y diez, se ríe. || Doña Remigia now sleeps with the light off. Sometimes, at ten past three, she laughs.
+> El hotel busca recepcionista de día. De noche ya hay dos. || The hotel is looking for a day receptionist. At night there are already two.

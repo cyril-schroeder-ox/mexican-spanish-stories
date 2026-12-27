@@ -1,0 +1,55 @@
+@@ l5 | La Mulata de Córdoba | Lo que ya había pasado: había dibujado, no había visto | plup
+= La Posada del Silencio, quinta noche, 10:40
+NAR: Hoy llegas temprano. Quieres hablar con don Chema antes de que se vaya la luz. No está. || Today you arrive early. You want to talk to Don Chema before the lights go out. He isn't there.
+REMIGIA: ¿Qué haces viendo esa foto? || Why are you looking at that photo?
+YO: Este señor, el de la escoba. ¿Quién {ser.imp.2^estar}? || This man, the one with the broom. Who was he?
+ !pret REMIGIA: ¿Quién «fue»? Ay, qué solemne. Un velador, no un presidente. || How solemn. A night watchman, not a president.
+ !pres REMIGIA: ¿Quién «es»? Era. La foto es del 58. || Was. The photo is from '58.
+ !estar REMIGIA: ¿Quién «estaba»? Ahí están todos. || They're all there.
+ why: Who somebody was, as background: era. Identity always takes ser.
+REMIGIA: José María. Chema. Cuidaba el hotel cuando yo era niña. Me contaba leyendas para que no tuviera miedo cuando se iba la luz. || José María. Chema. He looked after the hotel when I was a little girl. He used to tell me legends so that I wouldn't be scared when the lights went out.
+YO: ¿Y qué le pasó? || And what happened to him?
+REMIGIA: Una noche salió a revisar el cuarto 13. A las tres y diez. || One night he went to check room 13. At ten past three.
+NAR: Se va la luz. Faltaban quince minutos para las once. || The lights go out. It was fifteen minutes to eleven.
+
+CHEMA: Buenas noches. ¿Empezamos? || Good evening. Shall we begin?
+NAR: Está donde siempre. La vela de la mesa ilumina la escoba. No ilumina a don Chema. || He is where he always is. The candle on the table lights up the broom. It doesn't light up Don Chema.
+LEO: Hoy quiero una donde gane alguien. || Today I want one where somebody wins.
+CHEMA: La Mulata de Córdoba. Ella gana. || The Mulata of Córdoba. She wins.
+
+= Córdoba, Veracruz, hace cuatrocientos años
+YO: En Córdoba vivía una mujer hermosa que curaba con hierbas. Nadie sabía de dónde {venir.plup.2}. || In Córdoba there lived a beautiful woman who healed with herbs. Nobody knew where she had come from.
+ !imp MAESTRA: ¿De dónde «venía»? Se entiende. Pero ya había llegado, ¿no? || Understandable. But she'd already arrived, hadn't she?
+ !pret MAESTRA: ¿De dónde «vino»? En la plática, sí. Contando, un paso más atrás. || In conversation, yes. In telling a tale, one step further back.
+ why: Before the moment you're describing: había venido. French: d'où elle était venue.
+YO: Decían que no {envejecer.imp.2} y que estaba en dos lugares a la vez. || People said that she didn't grow older and that she was in two places at once.
+ !pret LEO: ¿Que no «envejeció»? ¿Nunca? ¿Y ahora? || She "never aged"? And now?
+ !plup MAESTRA: ¿No «había envejecido»? Hasta entonces, puede ser. Pero hablan de una costumbre. || Up to then, perhaps. But they're talking about something habitual.
+ why: What people kept saying about how she was: imperfecto after decían.
+NAR: El alcalde se enamoró de ella. Ella le dijo que no. El alcalde fue con la Inquisición. || The mayor fell in love with her. She said no. The mayor went to the Inquisition.
+MAESTRA: Un clásico. || A classic.
+YO: La encerraron en San Juan de Ulúa, una cárcel dentro del mar. Nadie {salir.plup.2} vivo de ahí. || They locked her up in San Juan de Ulúa, a prison in the sea. Nobody had ever left there alive.
+ !pret CHEMA: ¿Nadie «salió»? Espere, espere. Todavía no llegamos al final. || Nobody "left"? Wait, wait. We haven't got to the end yet.
+ !imp CHEMA: ¿Nadie «salía»? Bien, como costumbre. Pero yo digo: nadie, nunca, antes de ella. || Fine, as a habit. But I mean nobody, ever, before her.
+ why: Never up to that moment: nadie había salido.
+CHEMA: La última noche, ella pidió un pedazo de carbón. || On her last night she asked for a piece of charcoal.
+YO: Cuando el guardia volvió, ella {dibujar.plup.2} un barco en la pared. || When the guard came back, she had drawn a ship on the wall.
+ !pret LEO: ¿Cuando volvió «dibujó»? ¿Tan rápido? || She "drew" it when he came back? That fast?
+ !imp LEO: ¿Lo «dibujaba»? ¿Todavía no estaba terminado? || She "was drawing" it? It wasn't finished yet?
+ why: Finished before he came back: había dibujado.
+YO: «¿Qué le falta a este barco?», le {preguntar.pret.2} ella. || "What is this ship missing?" she asked him.
+ !imp MAESTRA: ¿Le «preguntaba»? ¿Una y otra vez? || She "kept asking" him? Over and over?
+ why: One question, and the story moves on: preguntó.
+? El guardia mira el barco. ¿Qué contesta?
+- «Que navegue.» || "To set sail." => navegue
+- «Viento.» || "Wind." => viento5
+
+@navegue CHEMA: Eso mismo dijo. || Those were his very words.
+@viento5 NAR: En la sala se mueven todas las velas hacia el mismo lado. Las ventanas están cerradas. || In the lounge all the candles lean the same way. The windows are closed.
+YO: «Pues mire cómo navega.» Subió al barco de un salto, y el barco se {ir.pret.2} por la pared. || "Then watch it sail." She leapt aboard, and the ship sailed away along the wall.
+ !imp LEO: ¿Se «iba»? ¿Y se fue o no se fue? || It "was leaving"? And did it leave or not?
+ why: The great moment, once and for ever: se fue.
+LEO: ¡Ganó! || She won!
+CHEMA: A veces solo hace falta que alguien dibuje la puerta. || Sometimes all it takes is for someone to draw the door.
+NAR: Vuelve la luz. En la pared, donde nunca hubo nada, alguien dibujó con carbón una puerta pequeña. || The lights come back. On the wall, where there had never been anything, somebody has drawn a small door in charcoal.
+> La puerta tiene un número: 13. En la bolsa de tu saco, la llave está fría. || The door has a number: 13. In your jacket pocket, the key is cold.

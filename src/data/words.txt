@@ -1331,3 +1331,163 @@ militar|military
 caldo|broth
 sueño|dream; sleep
 vámonos|let's go
+llorona|weeping woman, crybaby
+posada|inn; December party
+recepcionista|receptionist
+trece|thirteen
+compañía|company
+ciudad|city
+condesa|countess
+apellido|surname
+ingeniero|engineer
+aquella,aquel|that (far off)
+búsqueda|search
+aaay|ohhh
+pareja|couple, partner
+minero|miner
+pobrecito|poor thing
+acción|action
+balcón|balcony
+distancia|distance
+infinitivo|infinitive
+puñal|dagger
+pretérito|pretérito, simple past
+tercer|third
+felicidad|happiness
+planchado|ironed
+capital|capital
+incendio|fire
+almidonado|starched
+impecable|spotless
+médico|doctor
+antiguo|old, ancient
+plática|chat, conversation (Mexico)
+charro|Mexican horseman
+caballo|horse
+cliente|customer
+empedrado|cobbled
+reservación|reservation (Mexico)
+educadísimo|extremely polite
+empleado|employee
+mulata|woman of mixed African and European descent (dated)
+quinto|fifth
+solemne|solemn
+presidente|president
+cuatrocientos|four hundred
+hermoso|beautiful
+inquisición|Inquisition
+clásico|classic
+pequeño|small
+decepcionado|disappointed
+dibujo|drawing
+educación|politeness, manners; education
+turista|tourist
+oscuridad|darkness
+rosca|ring-shaped bread
+rey|king
+mago|magician, wise man
+veintisiete|twenty-seven
+veintiséis|twenty-six
+trescientos,trescientas|three hundred
+forma|shape, way
+fruta|fruit
+febrero|February
+cuento|tale, short story
+adolescente|teenager
+listón|ribbon (Mexico)
+gobierno|government
+extra|extra
+maldad|wickedness
+candelaria|Candlemas
+moño|bow; bun
+manteca|lard (Mexico)
+raja|strip, slice
+tamaliza|tamale party
+bata|gown, dressing gown
+bolita|little ball
+correo|post, mail
+enemigo|enemy
+barrio|neighbourhood
+futbolista|footballer
+equipo|team
+gloria|glory
+abril|April
+santo|holy, saint
+capirotada|bread pudding eaten in Lent
+splash|splash
+lour|the start of a name
+soc|the start of a name
+genial|brilliant
+marzo|March
+salón|hall, function room; classroom
+julio|July
+misa|mass
+vals|waltz
+chambelán|escort at a fifteenth birthday
+principal|main
+izquierdo|left
+encaje|lace
+modista|dressmaker
+canapé|canapé
+oficialmente|officially
+septiembre|September
+trenza|braid, plait
+independencia|independence
+cura|priest; cure
+gringo|person from the United States
+corneta|horn, bugle
+espuma|foam
+perejil|parsley
+héroe|hero
+patria|homeland
+cohete|firework, rocket
+azahar|orange blossom
+anís|aniseed
+costal|sack
+pétalo|petal
+guía|guide
+bolero|slow love song
+lotería|Mexican bingo; lottery
+dulce|sweet
+calaverita|little skull
+redondo|round
+huesito|little bone
+piñata|piñata
+diciembre|December
+inglés|English
+vendado|bandaged, blindfolded
+ceja|eyebrow
+náhuatl|Nahuatl, the language of the Aztecs
+tilma|cloak
+imagen|image
+peregrino|pilgrim
+millón|million
+moto|motorbike
+tunante|rogue (old word)
+pico|point, beak
+ciego|blind
+mandarina|mandarin
+colación|traditional hard sweets
+tino|aim
+técnica|technique
+excelente|excellent
+tejocote|Mexican hawthorn fruit
+guayaba|guava
+uva|grape
+romerito|seepweed, a green eaten at Christmas
+manzana|apple; city block
+pavo|turkey
+acaso|by any chance
+pesebre|manger
+inocente|innocent; gullible
+palomita|little dove; popcorn
+campanada|chime
+séptimo|seventh
+alegría|joy
+susto|fright
+entrevista|interview
+águila|eagle
+siglo|century
+puño|fist, handful
+vizcaíno|from Biscay
+xviii|eighteen (Roman numeral)

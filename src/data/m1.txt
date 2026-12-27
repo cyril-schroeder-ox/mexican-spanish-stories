@@ -1,0 +1,43 @@
+@@ m1 | La rosca de Reyes | 6 de enero: quiero que me traigan… | ps
+= Panadería La Espiga, 5 de enero, 4:00 de la mañana
+NAR: Afuera está oscuro. Adentro huele a naranja, a mantequilla y a gente que no ha dormido. || Outside it is dark. Inside it smells of oranges, butter and people who haven't slept.
+NACHO: ¿Tú eres «el nuevo|la nueva»? Lávate las manos. Tenemos que hacer trescientas roscas. || Are you the new one? Wash your hands. We've got three hundred roscas to make.
+YO: ¿Trescientas? ¿Para cuándo? || Three hundred? For when?
+NACHO: Para ayer. || For yesterday.
+CUCA: Mañana es Día de Reyes. Los Reyes Magos les traen juguetes a los niños, y nosotros les traemos la rosca a todos los demás. || Tomorrow is Three Kings' Day. The Three Kings bring the children toys, and we bring everybody else the rosca.
+NAR: Una rosca es un pan en forma de corona, con fruta seca encima. Adentro hay muñecos de plástico, escondidos. || A rosca is a crown-shaped bread with candied fruit on top. Inside there are plastic dolls, hidden.
+YO: ¿Y si alguien se come uno? || And if somebody eats one?
+CUCA: El que encuentra el muñeco, paga los tamales el 2 de febrero. Nadie se lo come. Lo esconden. || Whoever finds the doll pays for the tamales on 2 February. Nobody eats it. They hide it.
+NACHO: Mete seis muñecos en cada rosca grande. Por abajo, sin que se note. || Put six dolls in each large rosca. From underneath, so that it doesn't show.
+YO: ¿Y usted quiere que los {contar.ps.0} uno por uno? || And you want me to count them one by one?
+ !pres NACHO: ¿«Quiere que los cuento»? No, los cuentos en la noche. Ahorita, los muñecos. || No, tales are for the evening. Right now, the dolls.
+ !fut NACHO: ¿«Contaré»? Contarás, sí. Pero después de «quiere que», no. || You will, yes. But not after quiere que.
+ why: Quiere que + subjunctive. Contar changes o to ue: cuente.
+NACHO: Quiero que los cuentes dos veces. El año pasado una señora encontró nueve. Pagó tamales para toda la calle. || I want you to count them twice. Last year one lady found nine. She paid for tamales for the whole street.
+
+= El mostrador, 7:00 de la tarde
+NAR: La fila llega hasta la farmacia. Una niña alta, casi adolescente, corta listón sin mirarlo. || The queue reaches the pharmacy. A tall girl, nearly a teenager, cuts ribbon without looking at it.
+PERLA: Soy Perla. Trabajo aquí desde los seis años, pero no le digas al gobierno. || I'm Perla. I've worked here since I was six, but don't tell the government.
+NIÑO: ¿Aquí es donde se dejan las cartas? || Is this where you leave the letters?
+PERLA: Aquí mero. Los Reyes siempre pasan por pan. || Right here. The Kings always stop by for bread.
+YO: A ver. ¿Qué les pides a los Reyes? || Let's see. What are you asking the Kings for?
+NIÑO: Un camión, una tortuga y que mi papá ya no ronque. || A lorry, a tortoise, and for my dad to stop snoring.
+YO: Espero que te {traer.ps.4} todo. || I hope they bring you everything.
+ !pres NIÑO: ¿«Espero que te traen»? ¿Ya los viste? ¿Ya vienen? || Have you seen them? Are they coming?
+ !fut NIÑO: ¿Me lo «traerán»? ¡Dijo que sí! ¡Mamá, dijo que sí! || They "will"? They said yes! Mum, it's a yes!
+ why: Esperar que + subjunctive. Built on traigo: traiga, traigan.
+? Perla te enseña la carta. La tortuga va subrayada tres veces.
+- Le escribes: «Las tortugas viven cien años. Piénsalo.» || You write: "Tortoises live a hundred years. Think about it." => piensalo
+- Escondes un muñeco extra en su rosca. || You hide an extra doll in their rosca. => extra
+
+@piensalo NAR: Lo firmas «Melchor». Perla aprueba con la cabeza. || You sign it "Melchior". Perla nods her approval.
+@extra PERLA: Qué maldad. Ya eres de los nuestros. || How wicked. You're one of us now.
+NAR: A las once de la noche queda una sola rosca. La última siempre es para la casa. || At eleven at night there is only one rosca left. The last one is always for the house.
+NACHO: Corta. || Cut it.
+YO: Ojalá no me {tocar.ps.2} el muñeco. || I hope I don't get the doll.
+ !pres CUCA: ¿«Ojalá no me toca»? Con esa gramática, te toca. || With that grammar, you'll get it.
+ !is CUCA: ¿«Tocara»? Con tanto miedo, seguro te sale. || With that much fear, it's sure to be you.
+ why: Ojalá + present subjunctive. C becomes qu before e: toque. Me toca: it's my turn, it falls to me.
+NAR: Muerdes algo duro. Todos dejan de masticar. Todos sonríen. || You bite something hard. Everybody stops chewing. Everybody smiles.
+CUCA: Dos de febrero. Somos muchos. || Second of February. There are a lot of us.
+> En casa, el muñeco te mira desde un plato. Faltan veintisiete días. || At home the doll looks at you from a plate. Twenty-seven days to go.

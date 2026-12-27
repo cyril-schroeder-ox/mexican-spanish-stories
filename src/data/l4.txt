@@ -1,0 +1,51 @@
+@@ l4 | El Charro Negro | Supo, quiso, no pudo: verbos que cambian de sentido | mean
+= La Posada del Silencio, cuarta noche, 10:55
+YO: Don Chema, ¿usted trabaja aquí? || Don Chema, do you work here?
+CHEMA: Más que nadie. || More than anyone.
+YO: La dueña dice que no lo {conocer.pres.2}. || The owner says she doesn't know you.
+ !pret CHEMA: ¿Que no me «conoció»? Eso es verdad. Era muy niña. || That she "never met" me? That's true. She was very small.
+ !imp CHEMA: ¿No me «conocía»? ¿Y ya me conoce? || She "didn't know" me? And now she does?
+ !ps CHEMA: Decir no pide subjuntivo, si solo cuenta lo que cree. || Decir doesn't call for the subjunctive when it only reports what she believes.
+ why: What she says is reported as information, so indicative: dice que no lo conoce.
+CHEMA: Doña Remigia ve poco. Ya son las once. || Doña Remigia doesn't see much. It's eleven o'clock.
+NAR: Se va la luz. Esta noche hay un trailero que perdió la carretera, y un vendedor de seguros que no pierde el tiempo. || The lights go out. Tonight there is a lorry driver who has lost his way, and an insurance salesman who never wastes any time.
+VENDEDOR: ¿Alguien aquí tiene seguro de vida? || Does anyone here have life insurance?
+CHEMA: Demasiado tarde. || Too late.
+TRAILERO: Yo me sé una de camino. Pero cuéntela usted, que a mí me tiembla la voz. || I know one from the road. But you tell it, my voice shakes.
+
+= El camino viejo
+YO: Un arriero volvía a su pueblo de noche. No le tenía miedo a nada. Una noche {conocer.pret.2.mean} a un jinete vestido de negro. || A mule driver was on his way back to his village at night. He was afraid of nothing. One night he met a rider dressed in black.
+ !imp TRAILERO: ¿Ya lo «conocía»? Entonces ya sabía. Y no sabía. || He already "knew" him? Then he knew. And he didn't know.
+ why: Conocer in the pretérito is the first meeting: conoció, he met. Conocía: he already knew him.
+YO: El traje era elegante; el caballo, enorme. No se le {ver.imp.2} la cara. || The suit was elegant, the horse enormous. You couldn't see his face.
+ !pret VENDEDOR: ¿No se le «vio»? ¿Y en algún momento sí se le veía? || And at some point could you see it?
+ why: Description of how he looked the entire time: imperfecto. Ver keeps its e: veía.
+TRAILERO: El Charro le dijo: «Súbase. Lo llevo.» || The Charro said to him: "Get on. I'll take you."
+YO: El arriero estaba cansado. {querer.pret.2.mean} decir que no, pero su boca dijo que sí. || The mule driver was tired. He tried to say no, but his mouth said yes.
+ !imp CHEMA: «Quería» es tener ganas. Este hombre hizo el intento. || Quería is feeling like it. This man made the attempt.
+ why: Quiso + infinitive: he tried to, he meant to, and it came to nothing. Quería only says what he felt.
+VENDEDOR: Eso les pasa a mis clientes. || That happens to my clients.
+NAR: Afuera, en la calle empedrada, se oye un caballo. Despacio. Un caballo que no tiene prisa. || Outside, on the cobbled street, you can hear a horse. Slowly. A horse in no hurry.
+TRAILERO: Eso es un caballo. || That's a horse.
+INGENIERO: Es una tubería. || It's a pipe.
+LEO: Las tuberías no relinchan. || Pipes don't neigh.
+
+= Tocan a la puerta
+NAR: Tres golpes. Lentos. || Three knocks. Slow ones.
+? ¿Qué haces?
+- «El hotel está lleno.» || "The hotel is full." => lleno
+- «Buenas noches. ¿Trae reservación?» || "Good evening. Do you have a reservation?" => reserva
+
+@lleno NAR: Silencio. Por debajo de la puerta entra un papel. Es una propina. Quinientos pesos, de 1920. || Silence. A piece of paper comes in under the door. It's a tip. Five hundred pesos, from 1920.
+@reserva NAR: Una voz educadísima, desde afuera: «No esta noche. Pero gracias por preguntar. Nadie pregunta.» || An extremely polite voice from outside: "Not tonight. But thank you for asking. Nobody asks."
+CHEMA: Siga. No se deja un cuento a la mitad. || Go on. You don't leave a story in the middle.
+YO: El caballo empezó a volar. El arriero quiso bajar, pero no {poder.pret.2.mean}. || The horse began to fly. The mule driver tried to get off, but he couldn't.
+ !imp TRAILERO: ¿No «podía»? ¿Y al final sí? || He "wasn't able"? And in the end he was?
+ why: He tried and failed: no pudo. No podía leaves the outcome open.
+YO: En la mañana lo encontraron en su puerta, con el pelo blanco. Nadie {saber.pret.2.mean} nunca qué le había pasado. || In the morning they found him at his door, his hair white. Nobody ever found out what had happened to him.
+ !imp VENDEDOR: ¿Nadie «sabía»? Y luego sí. ¿Quién? ¿Cuánto cobró? || Nobody "knew"? And then somebody did. Who? How much did they charge?
+ why: Saber in the pretérito: to find out. Nadie supo nunca: nobody ever found out. Irregular stem sup-.
+TRAILERO: Traía una moneda en la mano. La moneda estaba caliente. || He had a coin in his hand. The coin was hot.
+NAR: El caballo se aleja. Vuelve la luz. El vendedor de seguros firma su propio contrato. || The horse moves away. The lights come back. The insurance salesman signs his own contract.
+NAR: En la pared, cerca del reloj, hay una foto vieja de los empleados. Año 1958. El de la escoba no mira a la cámara. || On the wall, near the clock, there is an old photo of the staff. The year 1958. The one with the broom isn't looking at the camera.
+> El de la foto lleva el mismo sombrero. || The one in the photo is wearing the same hat.

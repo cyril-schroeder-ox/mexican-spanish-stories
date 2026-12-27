@@ -1,0 +1,61 @@
+@@ m10 | Las doce uvas | Nochebuena y Año Nuevo: lo que hemos vivido, lo que vendrá | perf
+= Casa de don Nacho, 24 de diciembre, 10:00 de la noche
+NAR: Bacalao, romeritos con mole, ensalada de manzana y un pavo que cocinó Güicho. Hay arroz, por si acaso. || Salt cod, romeritos in mole, apple salad, and a turkey cooked by Güicho. There's rice, just in case.
+CUCA: Se cena a las doce. Antes, se tiene hambre. || Dinner is at midnight. Before that, you're hungry.
+PERLA: ¿Habías probado los romeritos? || Had you ever tried romeritos?
+YO: No, nunca los {probar.plup.0}. Parecen pasto. || No, I'd never tried them. They look like grass.
+ !pret PERLA: ¿Nunca los «probaste»? O sea, sí, se entiende. Pero los tienes en la boca. || I mean, yes, I understand. But they're in your mouth.
+ !perf PERLA: ¿Nunca los «has probado»? Los estás probando. || You're trying them now.
+ why: Never until this bite: nunca los había probado.
+CUCA: Es pasto. Con mole, todo se perdona. || It is grass. With mole, all is forgiven.
+NAR: A las doce, doña Inés acuesta al Niño Dios en el pesebre. Lleva el uniforme del Puebla. El equipo no ha ganado. || At midnight Doña Inés lays the baby Jesus in the manger. He is wearing the Puebla kit. The team hasn't won.
+NACHO: ¡Feliz Navidad! || Merry Christmas!
+NAR: Todos se abrazan. En México se abraza a todos, uno por uno, aunque sean cuarenta. || Everybody hugs. In Mexico you hug everyone, one by one, even if there are forty of them.
+
+= La Espiga, 28 de diciembre
+GÜICHO: ¡Se quemó la panadería! || The bakery has burnt down!
+NAR: Corres seis cuadras. La panadería está perfecta. Güicho está sentado en la puerta con un letrero. || You run six blocks. The bakery is perfect. Güicho is sitting at the door with a sign.
+GÜICHO: «Inocente palomita, que te dejaste engañar…» Es el Día de los Inocentes. || "Innocent little dove, you let yourself be fooled…" It's Holy Innocents' Day.
+YO: Eres un… Me {asustar.pret.1}. || You are a… You scared me.
+ !imp GÜICHO: ¿Te «asustabas»? ¿Mientras corrías? || You "were getting scared"? While you were running?
+ !perf GÜICHO: ¿Me «has asustado»? Eso me lo dijo una turista de Madrid. || A tourist from Madrid said that to me.
+ why: It happened just now and it's over: in Mexico, pretérito, me asustaste. Spain would say me has asustado.
+CUCA: Hoy no prestes nada. Lo que se presta el 28 no se devuelve. || Don't lend anything today. What is lent on the 28th is never returned.
+
+= La azotea, 31 de diciembre, 11:50 de la noche
+NAR: Doce uvas en cada plato. Doce campanadas, doce deseos. Cuca trae una maleta vacía: si das la vuelta a la cuadra con ella, viajas. Perla trae calzones amarillos, para el dinero. No hay que preguntar cómo se sabe. || Twelve grapes on each plate. Twelve chimes, twelve wishes. Cuca has an empty suitcase: if you walk it round the block, you travel. Perla is wearing yellow underwear, for money. There's no need to ask how anyone knows.
+INÉS: Este año, ¿qué han aprendido? || This year, what have you all learnt?
+YO: {aprender.perf.0} a hacer tamales. Más o menos. || I've learnt to make tamales. More or less.
+ !pret INÉS: «Aprendí». También. Pero el año todavía no se acaba. || Fine too. But the year isn't over yet.
+ !imp INÉS: ¿«Aprendía»? ¿Y ya no? || You "were learning"? And not any more?
+ why: The year is still open and the result counts now. Here Mexicans use the perfecto too: he aprendido.
+CUCA: Menos. || Less.
+YO: Y nunca {reír.perf.0=me he reído:me} tanto a las cuatro de la mañana. || And I've never laughed so much at four in the morning.
+ why: Nunca, up to today: me he reído. The participle needs its accent: reído, French ri.
+NACHO: Yo he vuelto a hacer pan de muerto. || I've gone back to making pan de muerto.
+NAR: Nadie sabe qué decir. No hace falta. || Nobody knows what to say. There's no need.
+? Faltan dos minutos. Don Nacho te da una llave.
+- «¿Es de la panadería?» || "Is it for the bakery?" => llave10
+- «Don Nacho, tengo que decirle algo.» || "Don Nacho, there's something I have to tell you." => irse
+
+@llave10 NACHO: Yo ya estoy viejo para las cuatro de la mañana. A las seis llego. || I'm too old for four in the morning. I'll be in at six.
+@llave10 YO: ¿Y las trescientas roscas? || And the three hundred roscas?
+@llave10 NACHO: Son trescientas cincuenta. || It's three hundred and fifty.
+@llave10 YO: Las {hacer.fut.0/near}. Pero Güicho las cuenta. || I'll make them. But Güicho counts them.
+ !cond CUCA: ¿Las «harías»? ¿Si qué? || You "would" make them? If what?
+ !pres CUCA: ¿Las «haces»? ¿Ahorita? Come tus uvas. || You're making them? Right now? Eat your grapes.
+ why: A promise: haré. The short stem har-. Voy a hacer is what you would mostly hear.
+@irse YO: Quiero abrir mi propia panadería. Lejos. || I want to open my own bakery. Far away.
+@irse NAR: Don Nacho se queda callado. Es su forma de gritar. || Don Nacho goes quiet. It's his way of shouting.
+@irse NACHO: La llave es de tu casa, entonces. Para cuando vengas. || Then it's the key to your home. For when you come back.
+@irse YO: {volver.fut.0/near} para Muertos. Se lo prometo. || I'll come back for the Day of the Dead. I promise.
+ !cond NACHO: ¿«Volverías»? No me lo pongas en condicional. || You "would"? Don't put it in the conditional.
+ !pres NACHO: «Vuelvo». Eso. Así suena más cierto. || That's it. It sounds more certain that way.
+ why: Volveré, a promise. The present, vuelvo para Muertos, is common as well.
+NAR: Suena la primera campanada. || The first chime rings.
+CUCA: ¡Las uvas! ¡Una por campanada! ¡No se rían! || The grapes! One per chime! Don't laugh!
+NAR: En la quinta, Güicho se ríe. En la séptima, se ahogan todos. En la doce, cada quien ha pedido lo suyo y nadie va a decir qué. || At the fifth, Güicho laughs. At the seventh, everybody chokes. By the twelfth, each has made their wish and nobody will say what it was.
+NACHO: ¡Feliz año! || Happy New Year!
+NAR: Cohetes sobre toda la ciudad. Abajo, el horno sigue tibio. || Fireworks over the entire city. Downstairs the oven is still warm.
+> @irse En otra ciudad, a las cuatro de la mañana, alguien prende un horno. Huele a naranja. || In another city, at four in the morning, somebody lights an oven. It smells of oranges.
+> 5 de enero, 4:00 de la mañana. Entra alguien nuevo. «Lávate las manos», dices. «Tenemos que hacer trescientas cincuenta roscas.» || 5 January, 4:00 in the morning. Somebody new comes in. "Wash your hands," you say. "We've got three hundred and fifty roscas to make."

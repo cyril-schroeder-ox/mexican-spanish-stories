@@ -1,0 +1,49 @@
+@@ m8 | Llevan tres días caminando | 12 de diciembre: cuánto tiempo, desde cuándo | dur
+= La carretera a la capital, 10 de diciembre, 7:00 de la noche
+NAR: Miles de personas caminan por la orilla de la carretera. Llevan velas, cobijas y a la Virgen de Guadalupe amarrada a la espalda. || Thousands of people are walking along the edge of the road. They carry candles, blankets and the Virgin of Guadalupe tied to their backs.
+NACHO: Todos los años ponemos una mesa. Café, pan, sillas. No se cobra. || Every year we set up a table. Coffee, bread, chairs. We don't charge.
+YO: ¿Desde cuándo lo {hacer.pres.4.dur}? || Since when have you been doing it?
+ !pret NACHO: ¿Desde cuándo lo «hicieron»? Lo seguimos haciendo. || We're still doing it.
+ !perf NACHO: En inglés, así. Aquí, presente: lo hacemos desde 1985. || That's how English does it. Here, present: we've done it since 1985.
+ why: Still going on, so the present: ¿desde cuándo lo hacen? English says have been doing; French agrees with Spanish.
+NACHO: Desde el temblor. Ese año nos trajeron pan a nosotros. || Since the earthquake. That year people brought bread to us.
+NAR: Llega un señor con los pies vendados y una bicicleta con luces de colores. || A man arrives with bandaged feet and a bicycle with coloured lights.
+PEREGRINO: Buenas noches. ¿Es aquí lo del café? || Good evening. Is this where the coffee is?
+YO: Aquí es. Siéntese. ¿Cuánto {llevar.pres.2.dur} caminando? || It is. Sit down. How long have you been walking?
+ !imp PEREGRINO: ¿«Llevaba»? Y todavía me falta. || And I've still got a way to go.
+ !pret PEREGRINO: ¿«Llevó»? Todavía no llego. || I'm not there yet.
+ why: Llevar + time + gerund: how long, up to now. ¿Cuánto lleva caminando?
+PEREGRINO: Tres días. Vengo de la sierra. Prometí ir si mi hija salía del hospital. || Three days. I've come from the mountains. I promised to go if my daughter came out of hospital.
+YO: ¿Y salió? || And did she?
+PEREGRINO: Es la de la bicicleta. || She's the one with the bicycle.
+NAR: Una niña de nueve años toma chocolate con las dos manos. Te saluda con las cejas. || A nine-year-old girl is drinking hot chocolate with both hands. She greets you with her eyebrows.
+
+= La historia
+GÜICHO: ¿Por qué el 12 de diciembre? || Why 12 December?
+CUCA: En 1531, a un hombre que se llamaba Juan Diego se le apareció la Virgen en un cerro. Le habló en náhuatl. || In 1531 the Virgin appeared to a man called Juan Diego on a hill. She spoke to him in Nahuatl.
+CUCA: El obispo no le creyó. Le pidió una prueba. Era diciembre, y en el cerro había rosas. || The bishop didn't believe him. He asked for proof. It was December, and there were roses on the hill.
+PERLA: Las llevó en su tilma. Cuando la abrió, las rosas cayeron y la imagen estaba en la tela. || He carried them in his cloak. When he opened it, the roses fell out and the image was on the cloth.
+INÉS: Uno puede creer o no creer. Pero hace casi quinientos años que la gente camina. || You can believe or not believe. But people have been walking for nearly five hundred years.
+? El peregrino se levanta. Cojea.
+- «Yo lo acompaño un rato.» || "I'll walk with you for a while." => acompana
+- «Llévese pan para el camino.» || "Take some bread for the road." => camino8
+
+@acompana NAR: Caminas con él dos horas. Hablan de tortugas, de bicicletas y de nada. Vuelves en un camión de flores. || You walk with him for two hours. You talk about tortoises, bicycles and nothing. You come back in a flower lorry.
+@camino8 PEREGRINO: Dios se lo pague. || God bless you for it.
+@camino8 NAR: Es la forma más antigua de decir gracias, y la única que no se puede contestar con «de nada». || It's the oldest way of saying thank you, and the only one you can't answer with "de nada".
+
+= Medianoche, 12 de diciembre
+NAR: En la tele de la panadería, millones de personas le cantan Las mañanitas a la Virgen. Don Nacho apaga el horno para oír. || On the bakery television millions of people are singing the birthday song to the Virgin. Don Nacho turns off the oven to listen.
+YO: ¿Usted ha ido, don Nacho? || Have you ever been, Don Nacho?
+NACHO: Una vez, con Lupita. En moto. || Once, with Lupita. On a motorbike.
+YO: ¿Hace cuánto que {ir.pret.4}? || How long ago did you go?
+ !pres NACHO: ¿Hace cuánto que «van»? No vamos. Fuimos. Una vez. || We don't go. We went. Once.
+ !imp NACHO: ¿Que «iban»? Ojalá hubiéramos ido más. || I wish we'd gone more often.
+ why: Hace + time + pretérito: ago. ¿Hace cuánto que fueron?: how long ago did you go? With the present it would mean how long have you been going.
+NACHO: Hace cuarenta años. Se nos descompuso la moto en el mismo lugar donde ponemos la mesa. || Forty years ago. The motorbike broke down in the very place where we set up the table.
+NAR: Ahora entiendes lo de la mesa. || Now you understand about the table.
+YO: Llevamos casi un año trabajando juntos y nunca me lo {decir.plup.2}. || We've been working together for nearly a year and you'd never told me.
+ !imp NACHO: ¿Nunca te lo «decía»? Nunca preguntaste. || I "never used to tell" you? You never asked.
+ !perf NACHO: ¿Nunca «ha dicho»? Pues ya lo dije. || I "have never said"? Well, now I have.
+ why: Never up to this evening: nunca me lo había dicho, for usted.
+> Falta poco para las posadas. En La Espiga ya están llenando piñatas. || It's nearly time for the posadas. At La Espiga they're already filling piñatas.

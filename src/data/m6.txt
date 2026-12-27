@@ -1,0 +1,51 @@
+@@ m6 | ¡Que viva! | 15 de septiembre: que viva, que te vaya bien | queviva
+= La Espiga, 15 de septiembre, 5:00 de la tarde
+NAR: Todo es verde, blanco y rojo: las banderas, los moños, las trenzas de Cuca y tres pasteles que nadie pidió. || Everything is green, white and red: the flags, the bows, Cuca's braids and three cakes nobody ordered.
+GÜICHO: ¿Mañana es la Independencia, o es hoy? || Is Independence Day tomorrow or today?
+CUCA: El día es mañana. La fiesta es hoy. || The day is tomorrow. The party is tonight.
+NAR: En 1810, un cura llamado Hidalgo tocó una campana en la madrugada y llamó al pueblo a levantarse. Cada año, a las once de la noche, el presidente la vuelve a tocar. || In 1810 a priest called Hidalgo rang a bell in the small hours and called on the people to rise up. Every year, at eleven at night, the president rings it again.
+PERLA: No es el 5 de mayo. Díselo a los gringos. || It isn't 5 May. Tell the gringos.
+NACHO: El 5 de mayo es de Puebla. Le ganamos a Francia. || 5 May belongs to Puebla. We beat France.
+YO: Una sola batalla, don Nacho. || One single battle, Don Nacho.
+NACHO: Pero la ganamos. || But we won it.
+NAR: Tres clientes se van con pozole en una olla propia. || Three customers leave with pozole in their own pot.
+YO: ¡Que les {ir.ps.2.queviva} bien! || Have a good evening!
+ !pres CUCA: ¿«Que les va bien»? ¿Cómo sabes? || They're "doing fine"? How do you know?
+ !cmd CUCA: ¿«Que les ve bien»? ¿Quién los ve? || Who's seeing them?
+ why: Que + subjunctive, on its own: a wish. Que te vaya bien, que les vaya bien. The verb stays singular: may it go well.
+CUCA: Y que devuelvan la olla. || And may they bring the pot back.
+
+= La plaza, 10:40 de la noche
+NAR: No cabe un alfiler. Hay cornetas, espuma, bigotes de cartón y un bebé dormido a pesar de todo. || You couldn't fit a pin in. There are horns, spray foam, cardboard moustaches and a baby asleep in spite of everything.
+INÉS: ¿Ya comieron chiles en nogada? Solo hay en estas semanas. Verde el perejil, blanca la nogada, roja la granada. || Have you had chiles en nogada yet? You only get them these few weeks. Green parsley, white walnut sauce, red pomegranate.
+GÜICHO: Es la bandera, pero con carne. || It's the flag, but with meat.
+? El alcalde no llega. Son las once menos cinco.
+- «Que lo grite don Nacho.» || "Let Don Nacho shout it." => nacho6
+- «Que lo grite Perla.» || "Let Perla shout it." => perla6
+
+@nacho6 NACHO: ¿Yo? Yo no grito. Yo hago pan. || Me? I don't shout. I make bread.
+@nacho6 YO: Pues que {gritar.ps.2.queviva} el que hace el pan. || Well then, let the one who makes the bread do the shouting.
+ !pres NACHO: ¿«Que grita»? Yo no grito nunca. || That he "shouts"? I never shout.
+ why: Que + subjunctive passes the order on: que grite él, let him shout. French qu'il crie.
+@nacho6 NAR: Don Nacho sube a una caja de refrescos. Se aclara la garganta. Tarda años. || Don Nacho climbs onto a crate of soft drinks. He clears his throat. It takes him years.
+@perla6 PERLA: ¿Enfrente de todos? || In front of everybody?
+@perla6 YO: Que te {oír.ps.4.queviva} hasta Chicago. || Let them hear you all the way to Chicago.
+ !pres PERLA: ¿«Que me oyen»? Todavía ni abro la boca. || I haven't even opened my mouth yet.
+ why: Que + subjunctive as a challenge: que te oigan. The yo form oigo gives the stem oig-.
+@perla6 NAR: Perla sube a una caja de refrescos. Con tenis. No le tiembla nada. || Perla climbs onto a crate of soft drinks. In trainers. Nothing about her is shaking.
+NAR: Once en punto. Silencio. || Eleven o'clock sharp. Silence.
+@nacho6 NACHO: ¡Mexicanas! ¡Mexicanos! ¡Vivan los héroes que nos dieron patria! || Women and men of Mexico! Long live the heroes who gave us our country!
+@perla6 PERLA: ¡Mexicanas! ¡Mexicanos! ¡Vivan los héroes que nos dieron patria! || Women and men of Mexico! Long live the heroes who gave us our country!
+YO: ¡{vivir.ps.4.queviva}! || Long live the heroes!
+ !pres INÉS: ¿«Viven»? Murieron todos, corazón. Por eso gritamos. || They "live"? They all died, dear. That's why we're shouting.
+ !imp INÉS: ¿«Vivían»? Sí, en 1810. || They "were alive"? Yes, in 1810.
+ why: ¡Viva! and ¡vivan! are subjunctives: long live. Vivan agrees with los héroes.
+@nacho6 NACHO: ¡Viva la Independencia! ¡Y viva el pan! || Long live Independence! And long live bread!
+@perla6 PERLA: ¡Viva la Independencia! ¡Viva mi abuela Lupita! || Long live Independence! Long live my grandmother Lupita!
+@nacho6 NAR: Eso no viene en la historia. Nadie se queja. || That isn't in the history books. Nobody complains.
+@perla6 NAR: La plaza grita «¡Viva!» sin saber quién es. Don Nacho sí sabe. || The square shouts "¡Viva!" without knowing who she is. Don Nacho knows.
+YO: ¡Que {vivir.ps.2.queviva} México! || Long live Mexico!
+ !pres GÜICHO: ¿«Que vive»? Claro que vive. Míralo. || Of course it lives. Look at it.
+ why: Que viva: may it live.
+NAR: Las campanas, los cohetes, el himno. El bebé sigue dormido. || The bells, the fireworks, the anthem. The baby is still asleep.
+> El 16 de septiembre nadie se levanta. El 17, llega un aviso: faltan seis semanas para Muertos. || On 16 September nobody gets up. On the 17th there is a note: six weeks to go until the Day of the Dead.
