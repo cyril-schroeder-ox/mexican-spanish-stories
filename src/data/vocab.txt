@@ -272,3 +272,122 @@ estar a salvo | to be safe | Aquí *estamos a salvo* de la lluvia. || We're safe
 muelle | pier | Nos sentamos en el *muelle* a pescar. || We sat on the pier to fish. | In Spain a muelle is a metal spring as well.
 y eso que | and that's despite the fact that | Llegó tarde, *y eso que* vive enfrente. || He was late, and he only lives across the street. | Adds a fact that makes it all the more surprising. Indicative.
 repasar | to revise, to go over | *Repasa* los verbos antes de dormir. || Go over the verbs before you sleep. | Mandatory in every language game.
+@ t7
+derecho | right-handed; straight; law | Ella es *derecha*, su hermano es zurdo. || She is right-handed, her brother is left-handed. | Zurdo is left-handed. Derecho is also the subject lawyers study, and todo derecho is straight on.
+darle algo a uno | to have a fit, a turn | Si se entera, *le va a dar algo*. || If he finds out, he'll have a fit. | Literally something will be given to him: the kind of shock grandmothers predict.
+bajito | quietly; short | Habla *bajito*, el bebé está dormido. || Speak quietly, the baby is asleep. | From bajo. Mexican diminutives soften nearly everything.
+nada más | just, only | *Nada más* quería saludarte. || I just wanted to say hello. | Used far more than solamente. ¿Nada más? in a shop: is that all?
+prisa | hurry | Tengo *prisa*, luego te hablo. || I'm in a hurry, I'll call you later. | Tener prisa, or in Mexico also llevar prisa; de prisa is quickly.
+corbata | tie | Llegó con *corbata* y sin zapatos. || He arrived with a tie and no shoes. | Like French cravate.
+timbre | doorbell; stamp | No sirve el *timbre*, toca la puerta. || The bell doesn't work, knock on the door. | In Mexico also a postage stamp, sello in Spain.
+caérsele a uno | to drop by accident | *Se me cayó* el vaso. || I dropped the glass. | It fell, and I'm the one it happened to: se me cae, se te cae, se le cae.
+piso | floor; tier | Un pastel de tres *pisos*. || A three-tier cake. | In Spain un piso is also a flat, departamento in Mexico.
+@ t8
+azotea | flat roof | Las llaves de la *azotea* las tiene la vecina. || The neighbour has the keys to the roof. | Where Mexican buildings keep water tanks, washing lines and dogs. From Arabic.
+candado | padlock | Alguien cambió el *candado*. || Someone has changed the padlock. | French cadenas, same Latin chain.
+cajón | drawer; parking space | El *cajón* de los cables. || The drawer with the cables. | On a sign, cajón de estacionamiento is one parking space.
+polvo | dust | Hay *polvo* en todos los muebles. || There's dust on all the furniture. | En polvo: powdered, as in leche en polvo.
+gemelo | twin | Son *gemelos*, pero uno es más serio. || They're twins, but one is more serious. | Identical twins; cuates are the non-identical kind in Mexico, and also good friends.
+a menos que | unless | Voy a pie, *a menos que* llueva. || I'm walking, unless it rains. | Always followed by the subjunctive.
+sin que | without (somebody doing) | Entró *sin que* la oyéramos. || She came in without our hearing her. | With one subject: sin hacer ruido. With two: sin que + subjunctive.
+ajá | uh-huh | *Ajá*. ¿Y luego? || Uh-huh. And then? | Agreement, or polite disbelief. The tone decides.
+auxilio | help! | ¡*Auxilio*! ¡Se me cierra la puerta! || Help! The door is closing on me! | The formal cry; ¡ayuda! works too. Primeros auxilios: first aid.
+@ t9
+cubeta | bucket | Trae la *cubeta*, está goteando. || Bring the bucket, it's dripping. | Mexican; cubo in Spain.
+martillo | hammer | ¿Me prestas el *martillo*? || Will you lend me the hammer? | French marteau.
+arrugado | creased, wrinkled | Llegó con la camisa *arrugada*. || He arrived with a creased shirt. | From arruga, a wrinkle, on cloth or on a face.
+cárcel | prison | Salió de la *cárcel* en mayo. || He came out of prison in May. | Latin carcer. In slang: el bote, the can.
+enterarse | to find out | ¿Cómo *te enteraste*? || How did you find out? | Enterarse de algo: news reaches you. Supe says the same in one word.
+callarse | to be quiet, to shut up | *Se calló* cuando entré. || He went quiet when I came in. | ¡Cállate! is strong, but in Mexico it can also mean no way!
+suéter | jumper, sweater | Llévate un *suéter*, va a refrescar. || Take a jumper, it's going to get chilly. | English sweater, written the Spanish way.
+almohada | pillow | Lo voy a consultar con la *almohada*. || I'll sleep on it. | Another Arabic word, with its al-.
+escondido | hidden | El dinero estaba *escondido* en la harina. || The money was hidden in the flour. | A escondidas: in secret.
+@ t10
+oponerse | to object, to be against | ¿Alguien *se opone*? || Does anybody object? | Built on poner: me opongo, me opuse.
+juez | judge; registrar at a wedding | El *juez* llegó tarde. || The registrar was late. | In Mexico only the civil wedding, before a juez, is legally valid.
+servilleta | napkin | Anótalo en una *servilleta*. || Write it down on a napkin. | French serviette.
+guiñar un ojo | to wink | Me *guiñó un ojo* y se fue. || She winked at me and left. | Un guiño: a wink.
+nudo en la garganta | lump in the throat | Se me hizo un *nudo en la garganta*. || I got a lump in my throat. | Nudo is a knot, French nœud.
+huella | print, trace | Dejó sus *huellas* en el vidrio. || He left his fingerprints on the glass. | Huella digital: fingerprint. Digital from dedo, long before computers.
+encendido | on, lit | Dejaste la luz *encendida*. || You left the light on. | In Mexico prendido is more common.
+rebanada | slice | Una *rebanada* de pastel. || A slice of cake. | Of bread, cake, melon. In Spain bread is cut in rebanadas and cake in trozos.
+fila | row, queue | Primera *fila*, a la izquierda. || Front row, on the left. | Hacer fila: to queue, hacer cola in Spain.
+@ d7
+organillo | barrel organ | Hay un *organillo* en la esquina. || There's a barrel organ on the corner. | Organilleros in brown uniforms still play in Mexico City; the organs came from Germany in the 1880s.
+chango | monkey | Se trepa como *chango*. || He climbs like a monkey. | Mexican. Mono in Spain, which there also means cute.
+bache | pothole | Cuidado con el *bache*. || Mind the pothole. | Also a bad patch in life.
+globo | balloon | Se me voló el *globo*. || My balloon flew away. | Also globe, and el globo terráqueo is the one on a desk.
+elote | corn on the cob | Un *elote* con todo, por favor. || A corn on the cob with everything, please. | From Nahuatl. With mayonnaise, cheese, lime and chilli.
+dona | doughnut | Media docena de *donas*. || Half a dozen doughnuts. | From English. In Spain, dónut.
+suelto | loose; small change | El perro anda *suelto*. || The dog is on the loose. | ¿Tiene suelto? asks for change; in Mexico more often ¿tiene cambio?
+morder | to bite | El perro no *muerde*. || The dog doesn't bite. | Una mordida is a bite, and in Mexico also a bribe.
+arrancar | to tear off; to start (an engine) | El coche no *arranca*. || The car won't start. | Pulling something out by force, or an engine into life.
+@ d8
+valioso | valuable | Una pista muy *valiosa*. || A very valuable clue. | From valer. Priceless is invaluable or no tiene precio.
+prestar | to lend | ¿Me *prestas* tu pluma? || Can I borrow your pen? | Spanish has no everyday verb for borrow: you ask somebody to lend. Pedir prestado.
+convenir | to suit, to be a good idea | No te *conviene*. || It's not in your interest. | Built on venir: me conviene, me convino.
+venda | bandage | Le pusieron una *venda*. || They put a bandage on him. | From the same root as vendar; una curita is a plaster.
+pulgar | thumb | Se cortó el *pulgar*. || He cut his thumb. | Like Latin pollex. El dedo gordo is the big toe.
+bigote | moustache | Le queda bien el *bigote*. || The moustache suits him. | Singular in Mexico, as in English.
+sótano | basement | El *sótano* se inundó. || The basement flooded. | French sous-sol has the same first idea: below.
+escalón | step, stair | Son cuarenta *escalones*. || There are forty steps. | From escala; la escalera is the whole staircase or a ladder.
+dueño | owner | ¿Quién es el *dueño* del perro? || Who is the owner of the dog? | From Latin dominus, like don.
+@ d9
+recibo | receipt, bill | Llegó el *recibo* de la luz. || The electricity bill has come. | In a shop you ask for el ticket or la nota.
+borroso | blurred | La foto salió *borrosa*. || The photo came out blurred. | From borrar, to erase.
+gorra | cap | Se quitó la *gorra*. || He took off his cap. | De gorra: without paying, as a freeloader.
+temblar | to tremble, to shake | ¿Sentiste? *Está temblando*. || Did you feel it? It's an earthquake. | E to ie: tiembla. In Mexico City, also the everyday word for an earthquake.
+esconder | to hide | ¿Dónde lo *escondiste*? || Where did you hide it? | Las escondidas: hide-and-seek.
+panteón | cemetery (Mexico) | Fuimos al *panteón* con flores. || We went to the cemetery with flowers. | Cementerio elsewhere.
+palabra | word | Te doy mi *palabra*. || I give you my word. | Tener palabra: to be someone who keeps promises.
+probar | to prove; to try, to taste | No lo puedo *probar*. || I can't prove it. | One verb for proof and for salsa. Probarse: to try on.
+constar | to be known for certain | Me *consta* que es verdad. || I know for a fact that it's true. | Que conste: for the record.
+@ d10
+regalado | given; dirt cheap | A ese precio, está *regalado*. || At that price it's a giveaway. | From regalar, to give as a present.
+tarea | homework, task | ¿Ya hiciste la *tarea*? || Have you done your homework? | In Spain school homework is deberes.
+durar | to last | ¿Cuánto *dura* la película? || How long is the film? | Things last with durar; people take their time with tardar.
+desafinado | out of tune | Canta *desafinado*, pero feliz. || He sings out of tune, but happily. | From afinar, to tune; also what a mechanic does to an engine.
+ruidoso | noisy | Es una calle *ruidosa*. || It's a noisy street. | From ruido.
+puede que | maybe | *Puede que* llueva. || It may rain. | Always with the subjunctive. Tal vez and quizás allow both.
+tener la palabra | to have the floor | La abuela *tiene la palabra*. || Grandma has the floor. | In meetings and at long family lunches.
+quedarse con | to keep | ¿Quién *se queda con* el perro? || Who gets to keep the dog? | Quédate con el cambio: keep the change.
+@ r7
+sargento | sergeant | El *sargento* pidió los papeles. || The sergeant asked for the papers. | From Latin serviens, one who serves, like French sergent.
+guajolote | turkey (Mexico) | Mole con *guajolote*. || Mole with turkey. | Nahuatl. Pavo elsewhere, and in the supermarket.
+aguantar | to put up with, to hold out | *Aguanta* tantito. || Hold on a second. | Physical or moral endurance. No lo aguanto: I can't stand him.
+amanecer | to dawn; to wake up (in some state) | *Amanecí* con dolor de cabeza. || I woke up with a headache. | Cities and people both amanecen: Tijuana amaneció nublada.
+confiarse | to get overconfident | No *te confíes*. || Don't get complacent. | Confiar en alguien is to trust; the reflexive is trusting too much.
+retén | checkpoint | Hay un *retén* militar adelante. || There's a military checkpoint ahead. | Common on Mexican highways; they ask where you're from and where you're going.
+cinturón | belt | Ponte el *cinturón*. || Put your seat belt on. | From cintura, waist, French ceinture.
+tráiler | articulated lorry | Un *tráiler* bloqueó la carretera. || A lorry blocked the road. | From English trailer, for the entire lorry.
+volante | steering wheel; flyer | Las dos manos en el *volante*. || Both hands on the wheel. | French volant.
+@ r8
+viento | wind | Hace mucho *viento*. || It's very windy. | Weather with hacer. In Mexico also hay mucho aire.
+hoja | sheet; leaf | Una *hoja* de papel. || A sheet of paper. | French feuille covers both as well.
+alcanzar | to reach, to catch up; to be enough | No me *alcanza* el dinero. || I don't have enough money. | Ahorita te alcanzo: I'll catch up with you in a moment.
+mandar | to be in charge; to send | Aquí *manda* mi abuela. || My grandmother is in charge here. | ¿Mande? is the polite Mexican what?
+terciopelo | velvet | Un vestido de *terciopelo* negro. || A black velvet dress. | Literally third hair, from the way it is woven.
+huipil | embroidered blouse or tunic | Su abuela bordaba *huipiles*. || Her grandmother embroidered huipiles. | Nahuatl. The velvet ones from Juchitán are the ones Frida Kahlo wore.
+negar | to deny; to refuse | No lo *niego*. || I don't deny it. | Negarse a: to refuse to. E to ie.
+camarón | prawn, shrimp | Caldo de *camarón*. || Prawn broth. | Gamba in Spain. Camarón que se duerme, se lo lleva la corriente: you snooze, you lose.
+descalzo | barefoot | Andaba *descalza* por la casa. || She went around the house barefoot. | Latin discalceatus; calzado is footwear.
+@ r9
+ancho | wide | La calle es más *ancha* aquí. || The street is wider here. | Its opposite is angosto in Mexico, estrecho in Spain.
+tarima | wooden platform | Bailan sobre una *tarima*. || They dance on a wooden platform. | In a son jarocho the dancer's shoes are the drum.
+verso | verse; line | Le contestó con un *verso*. || He answered her with a verse. | In son jarocho verses are often invented on the spot.
+guardar | to keep, to put away | Te *guardé* un lugar. || I saved you a seat. | Also to save a file. Guardar un secreto.
+cuerda | string, rope | Se rompió una *cuerda*. || A string broke. | Darle cuerda a alguien: to egg someone on.
+rimar | to rhyme | «Amor» *rima* con «dolor». || "Amor" rhymes with "dolor". | Too easily, say the poets.
+nieve | snow; sorbet | Una *nieve* de limón. || A lime sorbet. | In Mexico nieve is made with water, helado with milk.
+guanábana | soursop | Agua de *guanábana*. || Soursop drink. | White, sweet and sour, with big black seeds.
+ronda | round (of drinks) | Yo invito la *ronda*. || This round is on me. | In Mexico invitar means to pay: te invito un café.
+@ r10
+horario | timetable, opening hours | ¿Qué *horario* tienen? || What are your opening hours? | From hora. A calendar is calendario; a diary, agenda.
+aceptar | to accept | ¿*Aceptan* tarjeta? || Do you take cards? | Everywhere on shop doors.
+mirador | viewpoint | Hay un *mirador* antes de la curva. || There's a viewpoint before the bend. | From mirar. Drivers stop here for photos and for overheated engines.
+padre | great, cool (Mexico); father | ¡Qué *padre* está tu casa! || Your house is so cool! | Qué chido is more street; qué padre works with your mother-in-law.
+calentarse | to heat up, to overheat | *Se calentó* el motor. || The engine overheated. | E to ie: se calienta.
+suspirar | to sigh | *Suspiró* y cerró la puerta. || She sighed and closed the door. | Suspiros are also little meringues.
+humo | smoke | Sale *humo* de la cocina. || There's smoke coming from the kitchen. | French fumée: the Latin f became a silent h, as in hacer, hijo, horno.
+favor | favour | Me debes un *favor*. || You owe me a favour. | ¿Me haces un favor? works for everything from salt to moving house.
+yo que tú | if I were you | *Yo que tú*, no contestaba. || If I were you, I wouldn't answer. | In speech also with the imperfecto, as here.

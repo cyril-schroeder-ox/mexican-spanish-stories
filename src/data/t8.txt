@@ -1,0 +1,61 @@
+@@ t8 | Antes de que firme | Para que, antes de que, sin que, a menos que | paraque
+= La azotea de doña Lucha, lunes, 6:00 de la mañana
+NAR: Binoculares, termo, libreta, dos sillas y un perico. El centro de inteligencia de la Narvarte. || Binoculars, thermos flask, notebook, two chairs and a parakeet. The intelligence centre of Narvarte.
+@sospecha LUCHA: Llegaste. Y con conchas. Tienes futuro. || You came. And with conchas. You've got a future.
+@!sospecha LUCHA: Ah, viniste. ¿Ya no es el amor? || Ah, you came. So it isn't love any more?
+@!sospecha YO: No pude dormir, doña Lucha. || I couldn't sleep, Doña Lucha.
+LUCHA: Anota. Seis y cuatro. Sale el licenciado. || Write this down. Four minutes past six. The lawyer comes out.
+YO: ¿Le tomo una foto? || Shall I take a photo of him?
+LUCHA: Sí, pero sin que te vea. || Yes, but without him seeing you.
+YO: Hay que hacer algo antes de que mi tía {firmar.ps.2.paraque}. || We have to do something before my aunt signs.
+ !pres LUCHA: ¿«Antes de que firma»? Si firma, ya no hay antes. || If she signs, there's no before any more.
+ !pret LUCHA: ¿«Firmó»? ¿Ya firmó? ¡Ay, Dios! || She "signed"? She's signed already? Oh, God!
+ !fut LUCHA: «Antes de que firmará»… El perico habla mejor. || The parakeet speaks better.
+ why: Antes de que always takes the subjunctive, because the thing hasn't happened yet. French avant qu'elle signe.
+LUCHA: ¿Y qué va a firmar, exactamente? || And what exactly is she going to sign?
+YO: Unos papeles, para que la casa {quedar.ps.2.paraque} a nombre de los dos. || Some papers, so that the house is in both their names.
+ !pres LUCHA: ¿«Para que queda»? A mí me quedan dos dientes, y con ellos te digo que no. || I've two teeth left, and with them I'm telling you no.
+ !is LUCHA: ¿«Para que quedara»? ¿Entonces ya firmó? || "So that it would be"? So she's already signed?
+ why: Para que + subjunctive: a purpose for somebody or something else. With the same subject, para + infinitive: para quedar bien.
+LUCHA: Ajá. Y luego de uno solo. || Uh-huh. And then in only one.
+PERICO: ¡Fraude! ¡Fraude! || Fraud! Fraud!
+
+= La notaría Ferrer
+NAR: Mientras el licenciado desayuna, tú y Ximena entran a la notaría. La secretaria está de vacaciones. La puerta, no. || While the lawyer is having breakfast, you and Ximena go into the notary's office. The secretary is on holiday. The door isn't.
+XIMENA: Rápido. Tenemos veinte minutos, a menos que pida postre. || Quick. We've got twenty minutes, unless he orders dessert.
+NAR: Hay polvo en el escritorio. Una taza con café de hace dos semanas. Y una foto en un cajón. || There is dust on the desk. A cup of coffee from two weeks ago. And a photo in a drawer.
+NAR: Dos bebés. El mismo gorro. La misma nariz. Atrás dice: «Damián y Fabián, 1975». || Two babies. The same bonnet. The same nose. On the back it says: "Damián and Fabián, 1975".
+XIMENA: No. || No.
+YO: No. || No.
+XIMENA: ¡¿UN GEMELO?! || A TWIN?!
+NAR: Se va la luz. Truena. Es junio, siempre truena. Pero qué momento. || The lights go out. It thunders. It is June, it always thunders. But what timing.
+YO: Vámonos antes de que nos {encontrar.ps.2.paraque} aquí. || Let's go before he finds us here.
+ !pres XIMENA: ¿«Encuentra»? ¿Quién? ¿Dónde? ¡Me asustaste! || "He finds"? Who? Where? You scared me!
+ !fut XIMENA: ¿Nos «encontrará»? ¡No digas eso! || He "will find" us? Don't say that!
+ why: Antes de que + subjunctive, with o to ue: encuentre.
+FABIÁN: ¿Buscan algo? || Are you looking for something?
+NAR: Está en la puerta. Sonríe con todos los dientes. || He is in the doorway. He smiles with all his teeth.
+? ¿Qué haces?
+- ¿Dónde está Damián, Fabián? || Where is Damián, Fabián? => frente8
+- Una pluma, licenciado. Para la boda. || A pen, Licenciado. For the wedding. => trampa8
+
+@frente8 FABIÁN: … Qué imaginación tiene la juventud. || … What an imagination young people have.
+@frente8 NAR: Cierra la puerta con mucho cuidado. Ahora sabe que lo sabes. || He closes the door very carefully. Now he knows that you know.
+@trampa8 FABIÁN: Qué detalle. Quédensela. || How thoughtful. Keep it.
+@trampa8 NAR: Te la da con la mano izquierda. Ximena ya tiene la foto debajo de la blusa. || He gives it to you with his left hand. Ximena already has the photo under her blouse.
+
+= Calle Petén, de noche
+XIMENA: Hay que decirle a mi tía. || We have to tell my aunt.
+YO: No nos va a creer, a menos que {encontrar.ps.3.paraque} al otro Damián. || She won't believe us unless we find the other Damián.
+ !pres XIMENA: «A menos que encontramos»… Primero encuentra el subjuntivo. || First find the subjunctive.
+ !is XIMENA: ¿«A menos que encontráramos»? No, no lo dudes tanto. Lo vamos a encontrar. || No, don't doubt it so much. We're going to find him.
+ why: A menos que, unless, is always followed by the subjunctive. In the nosotros form the stem doesn't change: encontremos.
+XIMENA: ¿Y dónde escondes a un abogado? || And where do you hide a lawyer?
+NAR: Arriba, en la azotea de enfrente, el perico grita. || Up above, on the roof across the street, the parakeet is screaming.
+PERICO: ¡Auxilio! ¡Soy licenciado! ¡Auxilio! || Help! I'm a lawyer! Help!
+YO: Doña Lucha, ¿quién le {enseñar.pret.2} eso al perico? || Doña Lucha, who taught the parakeet that?
+ !imp LUCHA: ¿Quién le «enseñaba»? Nadie. Es autodidacta. || Who "used to teach" it? Nobody. It's self-taught.
+ !pres LUCHA: ¿Quién le «enseña»? Yo no. Yo le enseñé el himno. || Who "teaches" it? Not me. I taught it the national anthem.
+ why: At some point somebody taught it: a single completed event, so enseñó.
+LUCHA: Nadie. El perico solo repite lo que oye. || Nobody. The parakeet only repeats what it hears.
+> En la azotea hay cuatro cuartos de lavado. Uno tiene candado nuevo. || On the roof there are four laundry rooms. One has a new padlock.

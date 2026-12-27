@@ -7,7 +7,7 @@ const best=g=>answers(g)[0];
 function judge(raw,g){const s=tidy(raw),A=answers(g);if(A.includes(s))return {r:'ok'};
  const R=readAs(g.v,s),al=R.find(x=>g.alt?.includes(x[0])&&x[1]!=g.p);if(g.alt?.some(t=>forms(g.v,t,g.p).includes(s)))return {r:'alt',t:R.find(x=>g.alt.includes(x[0]))?.[0]};
  if(al)return {r:'person',p:al[1],pt:al[0]};
- if(g.cl&&R.some(x=>x[0]=='cmd'))return {r:'pron'};
+ if(g.cl&&(R.some(x=>x[0]=='cmd')||g.t!='cmd'&&forms(g.v,g.t,g.p).includes(s)))return {r:'pron'};
  if(g.rg&&g.t!='pron'){const o=3-g.p;if(forms(g.v,g.t,o).includes(s))return {r:'reg',t:o==1?'tu':'usted'}}
  if(!R.length&&g.vs&&readAs(g.vs,s).length)return {r:'other',v:g.vs};
  if(R.length){const same=R.find(x=>x[1]==g.p&&x[0]!=g.t)||R.find(x=>x[0]!=g.t),pers=R.find(x=>x[0]==g.t);if(pers&&!same)return {r:'person',p:pers[1]};if(pers&&same&&same[1]!=g.p)return {r:'person',p:pers[1]};if(same)return {r:'tense',t:same[0],p:same[1]}}
@@ -21,12 +21,12 @@ const say=(j,raw,g)=>{const q=`<b>${esc(tidy(raw))}</b>`,tn=t=>`${TN[t][0]} (“
  regular:()=>`Right tense, but ${g.v} is irregular here. ${q} is what a regular verb would do.`,
  reg:()=>`${q} is the ${j.t=='tu'?'tú':'usted'} form. Think about who is listening.`,
  other:()=>`${q} is a form of ${g.vs}. Ser says what something is; estar says where or how it is.`,
- pron:()=>`Good command. Now add the pronouns to the end: ${g.cl}.`,
+ pron:()=>g.t=='cmd'?`Good command. Now add the pronouns to the end: ${g.cl}.`:`Right form. Now put in the pronouns: ${g.cl}.`,
  verb:()=>`${q} comes from ${j.v}. You need ${g.v}.`,
  form:()=>`${q} isn't a form of ${g.v}. Check the stem and the ending.`}[j.r]()};
 /* Where the choice between two verbs is the question, both are shown. */
 const vname=g=>g.vs?[g.v,g.vs].sort().join(' / '):g.v+(g.cl?' + '+g.cl:'');
-const who=g=>g.rg?'tú or usted?':['ger','part'].includes(g.t)?'':PERS[g.p];
+const who=g=>g.rg?'tú or usted?':['ger','part','inf'].includes(g.t)?'':PERS[g.p];
 const cap=(s,at)=>at?s[0].toUpperCase()+s.slice(1):s;
 /* Does the gap begin a sentence? */
 const starts=(line,i)=>{const b=own(line).split(/\{[^}]+\}/).slice(0,i+1).join('x');return /(^|[.?!…]\s+)[«"¡¿]*$/.test(b)||/[¡¿]$/.test(b)&&!/[,;:]\s*[¡¿]$/.test(b)};

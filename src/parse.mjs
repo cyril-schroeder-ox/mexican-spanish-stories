@@ -47,6 +47,8 @@ export function load(){
  let ep;const vocab=[];rd('vocab.txt').forEach((l,n)=>{if(l.startsWith('@ ')){ep=l.slice(2);return}const m=l.match(/^(.+?) \| (.+?) \| (.+?) \|\| (.+?) \| (.+)$/);if(!m||!/\*.+\*/.test(m[3]))die('vocab.txt',n,'cannot read');vocab.push({k:m[1],m:m[2],x:m[3],xe:m[4],n:m[5],ep})});
  const verbs={},words={};for(const l of rd('verbs.txt')){const i=l.indexOf(' ');verbs[l.slice(0,i)]=l.slice(i+1)}
  for(const l of rd('words.txt')){const [k,m]=l.split('|');for(const w of k.split(','))words[w.trim()]=m.trim()}
+/* a word with a card needs no second entry; a verb is found by its forms */
+ for(const v of vocab)if(/^\p{L}+$/u.test(v.k)&&!verbs[v.k]&&!verbs[v.k.replace(/se$/,'')])words[v.k]??=v.m;
  const streets={};rd('streets.txt').forEach((l,n)=>{const [k,...r]=l.split(' | ');if(r.length!=3)die('streets.txt',n,'four parts');(streets[k]??=[]).push(r)});
  const G=new Set(guide.map(g=>g.id));for(const e of [...eps,...gossip])for(const k of [e.sk,...e.L.flatMap(l=>(l.g||[]).map(g=>g.sk))])if(k&&!G.has(k))throw Error(`${e.id}: no guide page for ${k}`);
  for(const e of eps)if(!e.next)throw Error(e.id+': needs a last line that starts with >');

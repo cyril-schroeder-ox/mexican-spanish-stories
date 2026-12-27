@@ -1,0 +1,52 @@
+@@ r8 | Aunque vuele la combi | Aunque es, aunque sea; por más que | aunque
+= La Ventosa, Istmo de Tehuantepec, 3:00 de la tarde
+NAR: Mil turbinas blancas giran hasta el horizonte. Las palmeras saludan todas hacia el mismo lado. || A thousand white turbines turn all the way to the horizon. The palm trees all wave in the same direction.
+TOÑO: ¡No suelten las puertas! || Don't let go of the doors!
+NAR: Una puerta se abre. Entra el viento. Sale la tabla nueva, impresa, en cuarenta y dos hojas. || A door opens. In comes the wind. Out goes the new spreadsheet, printed, all forty-two pages.
+ITZEL: ¡LA TABLA! || THE SPREADSHEET!
+YO: ¡Déjala! ¡Aunque la {alcanzar.ps.1.aunque}, no te va a servir! || Leave it! Even if you catch it, it won't be any use to you!
+ !pres ITZEL: ¡¿Aunque la «alcanzo»?! ¡No la alcanzo! ¡Ese es el problema! || Although I "am catching" it?! I'm not! That's the problem!
+ !is ITZEL: ¡¿«Alcanzara»?! ¡No me quites la esperanza! || Don't take away my hope!
+ why: Aunque + subjunctive: even if, about something open. Aunque + indicative: although, about a fact. French bien que always takes the subjunctive; Spanish lets you choose.
+NAR: Cuarenta y dos hojas vuelan hacia el Pacífico. Itzel las ve irse. Después se ríe. No para de reírse. || Forty-two pages fly towards the Pacific. Itzel watches them go. Then she laughs. She can't stop laughing.
+TOÑO: ¿Está bien? || Is she all right?
+YO: Creo que nunca {estar.plup.2^ser} mejor. || I think she'd never been better.
+ !imp TOÑO: ¿Nunca «estaba»? ¿Cuando la conociste? || She "never was"? When you met her?
+ !perf TOÑO: «Ha estado»… Sí, puede ser. Yo la veo igual de feliz. || Yes, maybe. She looks just as happy to me.
+ why: Creo que nunca había estado mejor: better than at any time before that moment. A state that comes and goes, so estar.
+
+= Juchitán, 6:00 de la tarde
+NAR: Hay fiesta. Aquí se llama «vela» y dura hasta que sale el sol. Las mujeres llevan flores en la cabeza y mandan en todo. || There's a party. Here it is called a "vela" and lasts until the sun comes up. The women wear flowers on their heads and are in charge of everything.
+DALIA: ¿Vienen a la vela o vienen perdidos? || Have you come for the vela or are you lost?
+TOÑO: Las dos cosas. || Both.
+DALIA: Entonces pasen. Mujeres, con flores. Hombres, con un cartón de cerveza. Guajolotes, por la cocina. || Then come in. Women, with flowers. Men, with a crate of beer. Turkeys, through the kitchen.
+TOÑO: ¡No! Es amigo. || No! He's a friend.
+YO: Aunque {parecer.ps.2.aunque/pres} raro, viene con nosotros. || Strange as it may seem, he's with us.
+ !is DALIA: ¿«Pareciera»? No, no, si parece. || No, no, it does seem so.
+ why: Aunque parezca raro: you concede it without stressing it as a fact. Aunque parece raro is correct too.
+DALIA: He visto cosas más raras. Yo me casé con un contador. || I've seen stranger things. I married an accountant.
+NAR: A Itzel le ponen un huipil de terciopelo y una corona de flores. Toño se queda con la boca abierta. Le entra una mosca. || They dress Itzel in a velvet huipil and a crown of flowers. Toño's mouth falls open. A fly goes in.
+? Tú lo viste todo.
+- «Cierra la boca, Toño.» || "Close your mouth, Toño." => boca
+- No dices nada. Le pasas una cerveza. || You say nothing. You hand him a beer. => cerveza
+
+@boca TOÑO: Es que… las flores. Le quedan bien las flores. || It's just… the flowers. The flowers suit her.
+@cerveza NAR: Toño se toma la cerveza sin dejar de ver las flores. No está viendo las flores. || Toño drinks the beer without taking his eyes off the flowers. He isn't looking at the flowers.
+
+= La pista de baile, medianoche
+NAR: Suena «La Sandunga». Itzel baila como si no tuviera tablas en la cabeza. || They are playing "La Sandunga". Itzel dances as if she had no spreadsheets in her head.
+TOÑO: Me duele algo. || Something hurts.
+YO: ¿Qué? || What?
+TOÑO: No sé. Aquí. Será el camarón. || I don't know. Here. It must be the prawns.
+YO: Por más que lo {negar.ps.1.aunque}, se te nota. || However much you deny it, it shows.
+ !pres TOÑO: «Por más que lo niego»… ¡Yo no niego nada! ¿Qué cosa? || I'm not denying anything! What thing?
+ !fut TOÑO: ¿Lo «negaré»? Sí. Hasta la muerte. || I "will deny" it? Yes. To the death.
+ why: Por más que, however much: usually subjunctive. Negar goes e to ie, with gu before e: niegues.
+TOÑO: Somos amigos desde los doce años. || We've been friends since we were twelve.
+YO: ¿Y qué? || So what?
+TOÑO: Que si le digo y sale mal, pierdo a la única persona que revisa mis llantas. || So if I tell her and it goes wrong, I lose the only person who checks my tyres.
+NAR: Al amanecer, Itzel se sienta entre los dos, descalza, con la corona de lado. || At dawn Itzel sits down between the two of you, barefoot, her crown askew.
+ITZEL: ¿De qué hablaban? || What were you talking about?
+YO: De nada. Del camarón. || Nothing. The prawns.
+ITZEL: Aunque no me lo digan, me voy a enterar. || Even if you don't tell me, I'll find out.
+> Hacia el norte, el aire huele a lluvia, a café y a petróleo. Veracruz. || To the north the air smells of rain, coffee and oil. Veracruz.

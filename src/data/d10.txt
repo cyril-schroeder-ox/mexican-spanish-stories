@@ -1,0 +1,65 @@
+@@ d10 | ¿De quién es la música? | El juicio: tú decides quién se queda con el organillo | isp
+= Museo Nacional del Sonido, jueves, 5:00 de la tarde
+NAR: El organillo está en medio de la sala. A la derecha, la doctora Montes. A la izquierda, Mateo. En la puerta, don Lupe, con el sombrero en la mano. Porfirio, encima del letrero que dice «Shh». || The organ stands in the middle of the room. On the right, Dr Montes. On the left, Mateo. At the door, Don Lupe, hat in hand. Porfirio, on top of the sign that says "Shh".
+QUIROGA: Mi asistente tiene la palabra. || My assistant has the floor.
+YO: Buenas tardes. En 1979, este organillo {salir.pret.2} de aquí. || Good afternoon. In 1979, this organ left here.
+ !imp MONTES: ¿«Salía»? ¿A pasear? || It "used to go out"? For walks?
+ !perf MONTES: ¿«Ha salido»? Hace cuarenta y siete años. Yo diría que salió. || It "has left"? Forty-seven years ago. I'd say it left.
+ why: A dated event: salió. With a date, never the perfecto, in Mexico or in Spain.
+MONTES: Robado. || Stolen.
+LUPE: Regalado. || Given.
+MATEO: Prestado. || Lent.
+NAR: Porfirio aplaude. No se sabe a quién. || Porfirio claps. It isn't clear for whom.
+YO: Mateo, si {pedir.isp.1} el organillo, ¿qué habría pasado? || Mateo, if you had asked for the organ, what would have happened?
+ !is MATEO: ¿Si lo «pidiera»? Ahora ya es tarde. || If I "asked"? It's too late now.
+ !plup MATEO: ¿«Si había pedido»? En los museos se cuida todo, menos el subjuntivo. || Museums take care of everything except the subjunctive.
+ !condp MATEO: ¿«Si habría pedido»? Hasta el chango hizo una cara. || Even the monkey made a face.
+ why: He didn't ask, so si hubieras pedido, and the consequence habría pasado.
+MATEO: Nada. Don Lupe me habría dicho que no. Y tendría razón. || Nothing. Don Lupe would have said no. And he'd be right.
+LUPE: Te habría dicho que tocaras. || I'd have told you to play.
+NAR: Mateo no esperaba eso. || Mateo wasn't expecting that.
+
+@papel9 LUPE: Doctora, su mamá me dejó esto. || Doctor, your mother left me this.
+@papel9 NAR: La doctora Montes lee el papel. Se quita los lentes. Reconoce la letra: es la de sus tareas de la primaria. || Dr Montes reads the paper. She takes off her glasses. She recognises the handwriting: it's the one from her primary school homework.
+@papel9 MONTES: Decía que se lo habían robado. Toda la vida. || She said it had been stolen from her. All her life.
+@papel9 YO: Tal vez no {querer.pret.2/is} que usted se enojara. || Perhaps she didn't want you to be angry.
+ !pres MONTES: ¿«No quiere»? Mi mamá murió en el noventa y uno. || My mother died in ninety-one.
+ why: Tal vez + indicative when you think it likely, + subjunctive (quisiera) when you don't know. Both are right here.
+@!papel9 QUIROGA: ¿Se te olvida algo? || Are you forgetting something?
+@!papel9 NAR: El papel. Sigue en tu bolsa. Se lo das a la doctora Montes. || The paper. It's still in your pocket. You give it to Dr Montes.
+@!papel9 YO: Perdón. Si se lo {dar.isp.0} ayer a don Lupe, habríamos terminado antes. || I'm sorry. If I had given it to Don Lupe yesterday, we would have finished sooner.
+ !is LUPE: ¿Si me lo «diera»? Démelo, démelo. || Give it to me, give it to me.
+ !plup LUPE: ¿«Si me lo había dado»? No me dio nada. || You didn't give me anything.
+ !condp LUPE: Ay, ay. «Hubiera», «hubiera». || Oh dear. "Hubiera", "hubiera".
+ why: You kept it to yourself. The road not taken: si se lo hubiera dado, habríamos terminado.
+MONTES: «Conmigo se va a morir de silencio.» || "With me it's going to die of silence."
+NAR: Mira el letrero que dice «Shh». Lo mira mucho rato. || She looks at the sign that says "Shh". She looks at it for a long time.
+
+QUIROGA: Bueno. ¿Quién se queda con el organillo? || Well then. Who gets the organ?
+NAR: No le pregunta a la doctora. Te pregunta a ti. || She isn't asking the doctor. She's asking you.
+? ¿Qué dices?
+- Don Lupe. Es de quien lo toca. || Don Lupe. It belongs to whoever plays it. => lupe
+- El museo. Aquí va a durar otros cien años. || The museum. Here it will last another hundred years. => museo
+- Mateo. Que aprenda con don Lupe. || Mateo. Let him learn from Don Lupe. => mateo
+
+@lupe MONTES: … Con una condición. Los domingos, venga a tocar aquí. Adentro. || … On one condition. On Sundays, come and play here. Inside.
+@lupe LUPE: ¿Y el letrero? || And the sign?
+@lupe NAR: La doctora Montes quita el letrero. Porfirio se lo lleva. || Dr Montes takes down the sign. Porfirio carries it off.
+@museo LUPE: Está bien. Está bien. Ya me duele la espalda. || It's all right. It's all right. My back hurts anyway.
+@museo NAR: Porfirio se sienta en el organillo y no se quiere bajar. Nadie insiste. || Porfirio sits on the organ and won't get down. Nobody insists.
+@museo MONTES: Necesito un guardia de música. Alguien que lo toque a las doce, todos los días. Con chango. || I need a guardian of music. Somebody to play it at twelve, every day. With monkey.
+@mateo MATEO: ¿Yo? Pero si yo me lo robé. || Me? But I'm the one who stole it.
+@mateo LUPE: Mañana a las ocho. Trae zapatos cómodos. Y plátanos. || Tomorrow at eight. Bring comfortable shoes. And bananas.
+@mateo NAR: Porfirio le devuelve el botón. || Porfirio gives him back the button.
+
+= La cantina, de noche
+QUIROGA: Hoy no metimos a nadie a la cárcel. || We didn't put anyone in prison today.
+YO: ¿Y eso {estar.pres.2^ser} mal? || And is that wrong?
+ !ser QUIROGA: ¿«Es mal»? O «es malo», o «está mal». Escoge. || Either es malo or está mal. Choose.
+ why: Mal is an adverb, so estar: está mal. With ser you need the adjective: es malo.
+QUIROGA: No. Es lo que más me gusta y lo que peor me pagan. || No. It's what I like best and what I'm paid worst for.
+@dona NAR: Porfirio te devuelve el reloj. Es el tuyo. También te da otro. || Porfirio gives you back your watch. It's yours. He gives you another one too.
+@silbas NAR: Alguien silba en la calle. Desafinado. Eres famos«o|a» en Coyoacán. || Someone is whistling in the street. Out of tune. You're famous in Coyoacán.
+> @lupe Los domingos, a las doce, el museo más silencioso de México es el más ruidoso. || On Sundays at twelve, the quietest museum in Mexico is the loudest.
+> @museo El organillo toca a mediodía. El chango pasa la gorra. La doctora Montes siempre da diez pesos. || The organ plays at midday. The monkey passes the cap round. Dr Montes always gives ten pesos.
+> @mateo Mateo ya se sabe tres canciones. Don Lupe dice que dos. || Mateo knows three songs now. Don Lupe says two.

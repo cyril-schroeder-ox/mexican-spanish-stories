@@ -1,0 +1,59 @@
+@@ t9 | Quería que me callara | Quería que, me pidió que: el subjuntivo en pasado | queria
+= La azotea, martes, medianoche
+NAR: Un cuarto de lavado. Un candado. Beto trae una pinza, un martillo y miedo. || A laundry room. A padlock. Beto is carrying pliers, a hammer and fear.
+BETO: ¿Y si es un ratero? || And if it's a burglar?
+YO: Tío, los rateros no gritan «soy licenciado». || Uncle, burglars don't shout "I'm a lawyer".
+NAR: ¡Crac! La puerta se abre. Hay un hombre sentado en una cubeta. Barba de dos semanas. Traje azul, arrugadísimo. || Crack! The door opens. There is a man sitting on a bucket. Two weeks' beard. Blue suit, terribly creased.
+DAMIÁN: Por fin. ¿Alguien trae café? Sin cilantro. || At last. Has anyone got coffee? Without coriander.
+YO: ¡Es él! Es el bueno. Bueno… el malo. El de antes. || It's him! It's the good one. Well… the bad one. The one from before.
+DAMIÁN: Mi hermano salió de la cárcel en mayo. Me pidió que le prestara un traje. || My brother came out of prison in May. He asked me to lend him a suit.
+DAMIÁN: Se lo presté. Con el traje se llevó mi cartera, mi oficina y mi prometida. || I lent it to him. With the suit he took my wallet, my office and my fiancée.
+YO: Entonces, ¿usted sí quería que mi tía se {casar.is.2.queria} con usted? || So you did want my aunt to marry you?
+ !ps DAMIÁN: ¿Quería que «se case»? Lo sigo queriendo. Pero lo contaba en pasado. || I still want it. But I was telling it in the past.
+ !cond DAMIÁN: ¿Quería que «se casaría»? Dos semanas en una cubeta, y hasta yo oigo eso. || Two weeks on a bucket, and even I can hear that.
+ !imp DAMIÁN: ¿«Se casaba»? Todavía no se casa. ¿Verdad? ¿VERDAD? || "Was getting married"? She isn't married yet. Is she? IS SHE?
+ why: When the wish is in the past (quería), the subjunctive steps back too: que se casara. In the present: quiero que se case.
+DAMIÁN: Desde que la conocí. Bueno, desde la tercera vez que lavé los platos. || Since I met her. Well, since the third time I washed the dishes.
+@!entra DAMIÁN: En mi casa. Solo. Pensando en su mole. || At home. Alone. Thinking of her mole.
+NAR: Doña Lucha se quita los lentes. Los limpia. Dice que es el polvo. || Doña Lucha takes off her glasses. She wipes them. She says it's the dust.
+
+YO: ¿Y por qué no gritó antes? || And why didn't you shout before?
+DAMIÁN: Grité doce días. La única que me contestaba era el perico. || I shouted for twelve days. The only one who answered was the parakeet.
+DAMIÁN: Fabián me dijo que me callara, o le contaría a Chayo lo de los recibos. || Fabián told me to keep quiet, or he'd tell Chayo about the receipts.
+YO: ¿Cuáles recibos? || What receipts?
+DAMIÁN: Los de mi abuelo. Encontré otros dieciséis. Otras familias, otras cartas. Las estoy devolviendo, una por una. || My grandfather's. I found another sixteen. Other families, other letters. I'm returning them, one by one.
+NAR: Nadie dice nada. Tu tío le da su suéter. || Nobody says anything. Your uncle gives him his jumper.
+BETO: Ten. Es de mi suerte. Nunca me ha funcionado. || Here. It's my lucky one. It has never worked for me.
+
+= La cocina de la abuela, miércoles
+NAR: Damián se come seis huevos. Escondido. Tu tía está en la prueba del vestido. || Damián eats six eggs. In hiding. Your aunt is at her dress fitting.
+XIMENA: La boda es en tres días. ¿Le decimos o no le decimos? || The wedding is in three days. Do we tell her or not?
+BETO: Si se lo decimos, lo mata. || If we tell her, she'll kill him.
+XIMENA: ¿A cuál? || Which one?
+BETO: A los dos. || Both.
+YO: La abuela nos pidió que nunca más {guardar.is.3.queria} secretos en esta familia. || Grandma asked us never to keep secrets in this family again.
+ !ps XIMENA: ¿Nos pidió que «guardemos»? Ay, como si todavía estuviera aquí. … Me gustó. || As if she were still here. … I liked that.
+ !imp XIMENA: ¿Nos pidió que «guardábamos»? Sí guardábamos. Ese era el problema. || We did keep them. That was the problem.
+ !cond XIMENA: ¿Que «guardaríamos»? La abuela no pedía condicionales. || Grandma didn't ask for conditionals.
+ why: Pidió is past, so guardáramos, with an accent in the nosotros form. After pide it would be que no guardemos.
+DAMIÁN: Pero si Fabián se entera, se escapa. Y se lleva los papeles de la casa. || But if Fabián finds out, he'll escape. And take the papers for the house with him.
+
+? Todos esperan a que decidas.
+- Se lo decimos hoy. Es su vida. || We tell her today. It's her life. => antes9
+- En la boda. Delante de todos. || At the wedding. In front of everyone. => altar9
+
+@antes9 NAR: Tu tía llega con el vestido en una bolsa. Mira a Damián. Mira los huevos. Se sienta. || Your aunt arrives with the dress in a bag. She looks at Damián. She looks at the eggs. She sits down.
+@antes9 CHAYO: Ya decía yo que besaba raro. || I thought he kissed oddly.
+@antes9 YO: Tía, no queríamos que te {enterar.is.1.queria} así. || Auntie, we didn't want you to find out like this.
+ !ps CHAYO: ¿«Que te enteres»? Ya me enteré, mi vida. Ya me enteré. || I've found out, darling. I've found out.
+ !imp CHAYO: ¿«Que te enterabas»? No, no me enteraba de nada. Eso sí. || No, I wasn't noticing a thing. That's true.
+ why: No queríamos, in the past, asks for enteraras.
+@antes9 CHAYO: Nadie le diga nada. El sábado hay boda. || Nobody say a word to him. There's a wedding on Saturday.
+@altar9 XIMENA: Como en las telenovelas. || Like in the soaps.
+@altar9 LUCHA: Llevo cuarenta años esperando esto. || I've been waiting forty years for this.
+@altar9 YO: Don Damián, necesitamos que usted se {quedar.ps.2.queria} aquí hasta el sábado. || Don Damián, we need you to stay here until Saturday.
+ !is DAMIÁN: ¿Necesitan que me «quedara»? Me quedaría con gusto. Pero hay baño, ¿verdad? || I'd gladly stay. But there is a bathroom, isn't there?
+ !pres DAMIÁN: ¿Que me «quedo»? Si hay baño, me quedo. || If there's a bathroom, I'll stay.
+ why: The need is now, so the present subjunctive: necesitamos que se quede. Necesitábamos que se quedara would be the past.
+@altar9 DAMIÁN: Con una condición. Una almohada. || On one condition. A pillow.
+> Sábado, doce del día. Dos novios, una novia y un perico. || Saturday, midday. Two grooms, one bride and a parakeet.

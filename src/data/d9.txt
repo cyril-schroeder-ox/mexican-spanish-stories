@@ -1,0 +1,50 @@
+@@ d9 | ¿Qué habrá pasado? | Adivinar el pasado: habrá sido, se le habrá olvidado | guess
+= La cantina, miércoles, 9:00 de la noche
+NAR: La Quiroga pone el papel sobre la mesa. Es un recibo, o media carta, o las dos cosas. || Quiroga puts the paper on the table. It is a receipt, or half a letter, or both.
+QUIROGA: Lee. || Read.
+NAR: «Lupe: llévatelo. Conmigo se va a morir de silencio. Tócalo todos los días. No se lo digas a nadie. E. M.» || "Lupe: take it. With me it's going to die of silence. Play it every day. Don't tell anyone. E. M."
+YO: E. M. ¿Quién {ser.futp.2.guess/fut}? || E. M. Who can that have been?
+ !pres QUIROGA: ¿Quién «es»? Mira la fecha. Era. || Who "is" it? Look at the date. Was.
+ !pret QUIROGA: ¿Quién «fue»? Bien, pero lo preguntas como si yo lo supiera. || Fine, but you're asking as if I knew.
+ why: Habrá sido: a guess about the past, "who can it have been?". ¿Quién será? guesses about now, and is accepted here.
+QUIROGA: M de Montes, digo yo. || M for Montes, I'd say.
+YO: ¿La directora? En 1979 {tener.cond.2} cinco años. || The director? In 1979 she'd have been about five.
+ !fut QUIROGA: ¿«Tendrá» cinco? Pues los lleva muy bien. || She "must be" five? Well, she looks good on it.
+ !imp QUIROGA: ¿«Tenía»? ¿Te consta? Entonces no adivines. || She "was"? Do you know that for a fact? Then don't guess.
+ why: A guess about then takes the conditional: tendría unos cinco años. The stem is tendr-.
+QUIROGA: Su mamá. Eugenia Montes. Fundó el museo. || Her mother. Eugenia Montes. She founded the museum.
+
+= La casa de don Lupe, Tlalpan
+NAR: Un cuarto con una ventana. Cien fotos. En todas, el organillo. En algunas, atrás, borrosa, la misma mujer. || A room with one window. A hundred photos. In all of them, the organ. In some, in the background, blurred, the same woman.
+LUPE: Ya la encontraron. || So you've found her.
+YO: ¿Por qué no nos {decir.pret.2} que el organillo era del museo? || Why didn't you tell us that the organ belonged to the museum?
+ !imp LUPE: ¿Por qué no se los «decía»? ¿Cada cuánto? Me preguntaron una vez. || Why "wasn't I telling" you? How often? You asked me once.
+ !plup LUPE: ¿Por qué no se los «había dicho»? ¿Antes de qué? || Why "hadn't I told" you? Before what?
+ why: On that one occasion: dijo, for usted.
+LUPE: Porque no era del museo. Era de ella. Y ella me lo dio. || Because it didn't belong to the museum. It was hers. And she gave it to me.
+LUPE: Venía cada domingo. Se paraba junto a la fuente. Nunca pidió otra canción. || She used to come every Sunday. She'd stand by the fountain. She never asked for another song.
+YO: ¿Y qué pasó? || And what happened?
+LUPE: Un domingo no vino. Pensé: se habrá enfermado. Luego pensé: se habrá cansado. Luego leí el periódico. || One Sunday she didn't come. I thought: she'll have fallen ill. Then I thought: she'll have got tired of it. Then I read the paper.
+NAR: Porfirio le acomoda la gorra. Es la gorra del repuesto. || Porfirio straightens his cap for him. It is his spare cap.
+
+? Guardas el recibo en la bolsa.
+- Le enseñas el papel. || You show him the paper. => papel9
+- Le preguntas si puede probarlo. || You ask him if he can prove it. => prueba9
+
+@papel9 NAR: Lo lee. Lo lee otra vez. Le tiembla la barba. || He reads it. He reads it again. His beard trembles.
+@papel9 LUPE: Cuarenta y siete años tocando, y nunca lo abrí. ¿Dónde estaba? || Forty-seven years playing, and I never opened it. Where was it?
+@papel9 YO: Adentro. Se le {olvidar.futp.2.guess} decírselo. || Inside. She must have forgotten to tell you.
+ !fut LUPE: ¿Se le «olvidará»? Ya no. Ya no se le olvida nada. || She "must forget"? Not any more. She doesn't forget anything now.
+ !pret LUPE: ¿Se le «olvidó»? A ella no se le olvidaba nada. Tal vez… || She never forgot a thing. Perhaps…
+ why: A guess about something finished: se le habrá olvidado, she must have forgotten. The future of haber + participle.
+@papel9 LUPE: No. Lo dejó ahí para que lo encontrara. Y yo de tonto, tocando. || No. She left it there for me to find. And there was I, like a fool, playing.
+@prueba9 LUPE: ¿Probarlo? Tengo cien fotos y un chango. || Prove it? I've got a hundred photos and a monkey.
+@prueba9 QUIROGA: Un juez va a querer un papel. || A judge will want a piece of paper.
+@prueba9 LUPE: Los papeles son para los que no tienen palabra. || Paper is for those whose word is worth nothing.
+@prueba9 YO: Comandante, ya sabemos de dónde salió ese papel. Ella lo {esconder.futp.2.guess} para él. || Commander, we know where that paper came from. She must have hidden it for him.
+ !fut QUIROGA: ¿Lo «esconderá»? ¿Desde el panteón? || She "will hide" it? From the cemetery?
+ !pret QUIROGA: ¿Lo «escondió»? ¿Estabas ahí? Di que lo supones. || She "hid" it? Were you there? Say that you're supposing.
+ why: A guess about something finished: lo habrá escondido. The future of haber + participle.
+NAR: Suena el teléfono de la Quiroga. Es la doctora Montes. Habla tan fuerte que la oyen todos. || Quiroga's phone rings. It's Dr Montes. She speaks so loudly that everyone hears.
+MONTES: ¡Apareció el organillo en mi sótano! ¡Quiero saber quién fue! ¡Mañana! || The organ has turned up in my basement! I want to know who it was! Tomorrow!
+> Tres personas dicen «es mío». Las tres tienen razón. || Three people say "it's mine". All three are right.

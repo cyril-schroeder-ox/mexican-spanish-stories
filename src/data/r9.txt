@@ -1,0 +1,55 @@
+@@ r9 | Acabo de verlo | Acabar de, volver a, dejar de, ponerse a | volvera
+= Tlacotalpan, Veracruz, martes, 5:00 de la tarde
+NAR: Un pueblo de casas rosas, verdes y azules junto a un río ancho. Llueve con sol. Nadie corre. || A town of pink, green and blue houses beside a wide river. It is raining in the sunshine. Nobody runs.
+ITZEL: ¿Dónde está el guajolote? || Where's the turkey?
+TOÑO: En la combi. || In the van.
+ITZEL: La combi está abierta. || The van is open.
+YO: Yo {acabar.pres.0.volvera} de verlo. Hace un minuto. || I've just seen him. A minute ago.
+ !pret ITZEL: ¿«Acabé de verlo»? ¿Lo terminaste de ver? || You "finished seeing" him?
+ !imp ITZEL: ¿«Acababas» de verlo cuando… qué? Termina la frase. || You "had just" seen him when… what? Finish the sentence.
+ why: Acabar de + infinitive in the present: to have just done something. Acababa de moves it into the past: I had just seen him. French venir de.
+NAR: En la plaza hay una tarima. Sobre la tarima hay ocho músicos con jaranas. Y un guajolote. || In the square there is a wooden platform. On the platform there are eight musicians with jaranas. And a turkey.
+ELOY: ¿Este bailador es suyo? || Is this dancer yours?
+@hielo NAR: Don Hielo zapatea. No hay otra palabra. || Don Hielo is stamping out a dance. There is no other word for it.
+@mole NAR: Mole zapatea. No hay otra palabra. || Mole is stamping out a dance. There is no other word for it.
+NAR: Es un fandango. Uno canta un verso y otro le contesta. El que se queda callado, invita la ronda. || It's a fandango. One person sings a verse and another answers. Whoever falls silent buys the round.
+
+= La tarima
+ELOY: «Dicen que viene de lejos / una combi sin espejos.» || "They say there comes from afar a van without mirrors."
+TOÑO: ¡Sí tiene espejos! || It does have mirrors!
+YO: Contéstale en verso. Tú {dejar.pret.1.volvera} de tocar, no de cantar. || Answer him in verse. You stopped playing, not singing.
+ !imp TOÑO: ¿«Dejaba»? ¿A cada rato? || I "used to stop"? All the time?
+ !pres TOÑO: ¿«Dejo» de tocar? No, ya lo dejé. Hace tres años. || I "stop" playing? No, I already have. Three years ago.
+ why: Dejar de + infinitive: to stop doing. It happened once, three years ago: dejaste. People do say dejastes, but write dejaste.
+NAR: Toño sube. Alguien le presta una jarana. Se queda viendo las cuerdas como quien ve una foto vieja. || Toño climbs up. Someone lends him a jarana. He gazes at the strings like someone looking at an old photo.
+TOÑO: «Traigo llantas de prestado / y el corazón mal guardado.» || "I'm driving on borrowed tyres, with a heart that isn't well hidden."
+NAR: La plaza grita. Itzel deja de comer. || The square cheers. Itzel stops eating.
+ITZEL: ¿Desde cuándo canta? || Since when does he sing?
+YO: Desde que tenía doce años. Hoy {volver.pret.2.volvera} a empezar. || Since he was twelve. Today he's started again.
+ !imp ITZEL: ¿«Volvía» a empezar? ¿Y qué lo interrumpió? || He "was starting" again? And what interrupted him?
+ !perf ITZEL: «Ha vuelto». Hoy. Eso suena a Madrid. || Today. That sounds like Madrid.
+ why: Volver a + infinitive: to do again. Hoy with a finished event takes the pretérito in Mexico: hoy volvió a empezar.
+ELOY: «Pregunta la concurrencia / de quién es esa dolencia.» || "The audience is asking whose ailment that is."
+NAR: Todos se voltean hacia Toño. Toño voltea hacia el guajolote. El guajolote voltea hacia Itzel. || Everyone turns to Toño. Toño turns to the turkey. The turkey turns to Itzel.
+? Toño te mira. Se quedó sin verso.
+- Le soplas: «Tiene lentes y paciencia.» || You whisper: "She has glasses, and patience." => soplas
+- Subes tú, y cambias de tema. || You get up yourself, and change the subject. => subes
+
+@soplas TOÑO: «Tiene lentes, tiene ciencia, / y me tiene… con paciencia.» || "She has glasses, she has learning, and she has… patience with me."
+@soplas NAR: Silencio. La única persona con lentes en la plaza se quita los lentes. Los limpia. Se los vuelve a poner. || Silence. The only person with glasses in the square takes her glasses off. She cleans them. She puts them back on.
+@subes NAR: Cantas algo sobre un queso y un vestido. Rima poco. Te aplauden mucho. || You sing something about a cheese and a dress. It hardly rhymes. They clap a lot.
+@subes TOÑO: Gracias. Te debo una. || Thanks. I owe you one.
+
+= El malecón, de noche
+NAR: Deja de llover. Los tres se sientan frente al río con unas nieves de guanábana. || It stops raining. The three of you sit facing the river with soursop sorbets.
+@soplas ITZEL: Qué bonito verso. ¿De quién era? || What a lovely verse. Whose was it?
+@soplas TOÑO: De nadie. Popular. || Nobody's. Traditional.
+@subes ITZEL: Toño iba a decir algo. Antes de lo del queso. || Toño was going to say something. Before the bit about the cheese.
+@subes TOÑO: Se me olvidó. || I forgot.
+YO: Me {poner.pres.0.volvera} a buscar un hotel. Ustedes platiquen. || I'll start looking for a hotel. You two have a chat.
+ !fut ITZEL: ¿Te «pondrás»? ¿Y ahorita qué? || You "will"? And what about now?
+ !pret ITZEL: ¿Te «pusiste»? ¿Y lo encontraste? || You "started"? And did you find one?
+ why: Ponerse a + infinitive: to set about doing something. The irregular yo: me pongo. The present is fine for what you do on the spot.
+NAR: Te vas despacio, para que no se note que corres. || You walk off slowly, so that it doesn't show that you're running.
+NAR: Desde lejos los ves. No hablan. El guajolote está sentado en medio. || You can see them from a distance. They aren't talking. The turkey is sitting in between.
+> Suena el celular de Itzel. Es un número de Canadá. || Itzel's phone rings. It's a number in Canada.

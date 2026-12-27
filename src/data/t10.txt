@@ -1,0 +1,70 @@
+@@ t10 | Si alguien se opone | La boda: si hubiera, ojalá, que hable ahora | isp
+= El patio de la casa, sábado, 11:50
+NAR: Cien sillas. Bugambilias. Un juez que mira el reloj. Doña Lucha en primera fila, con el perico tapado con una servilleta. || A hundred chairs. Bougainvillea. A registrar looking at his watch. Doña Lucha in the front row, the parakeet covered with a napkin.
+BETO: Estoy sudando. ¿Tú estás sudando? || I'm sweating. Are you sweating?
+YO: Tío, si {traer.isp.1} el otro traje, no estarías sudando. || Uncle, if you had worn the other suit, you wouldn't be sweating.
+ !is BETO: ¿Si «trajera»? Ya no me da tiempo de cambiarme. || There's no time for me to change now.
+ !plup BETO: ¿«Si habías traído»? Los nervios te comen el subjuntivo. || Nerves are eating your subjunctive.
+ !condp BETO: ¿«Si habrías traído»? Ni en mi primera boda oí eso. || I didn't hear that even at my first wedding.
+ why: The suit is no longer a choice: si hubieras traído, you wouldn't be sweating now. The result can be in the present.
+BETO: El otro lo tiene Damián. El de verdad. En la cocina. || Damián has the other one. The real one. In the kitchen.
+
+NAR: Entra tu tía. Hasta el juez deja de ver el reloj. || Your aunt comes in. Even the registrar stops looking at his watch.
+@antes9 NAR: Te guiña un ojo. || She winks at you.
+@!antes9 NAR: Está feliz. Se te hace un nudo en la garganta. || She is happy. You get a lump in your throat.
+YO: Ojalá todo {salir.ps.2} bien. || I hope everything turns out well.
+ !is XIMENA: ¿«Ojalá saliera»? ¿Tan mal lo ves? || Does it look that bad to you?
+ !pres XIMENA: ¿«Ojalá sale»? «Ojalá» y luego subjuntivo. Hasta en crisis. || Ojalá and then the subjunctive. Even in a crisis.
+ !fut XIMENA: ¿«Saldrá»? Ojalá. || It "will"? I hope so.
+ why: Ojalá + present subjunctive for a hope that can come true: ojalá salga. Ojalá saliera sounds as if you no longer believed it.
+JUEZ: Estamos aquí reunidos… Antes de la ceremonia, unos papeles. || We are gathered here… Before the ceremony, some papers.
+FABIÁN: Un detallito. Firmas aquí, mi amor. Y aquí. || Just a detail. You sign here, my love. And here.
+@antes9 CHAYO: Claro, mi vida. ¿Me prestas tu pluma? || Of course, darling. Will you lend me your pen?
+@antes9 NAR: Tu tía firma. Con letra preciosa. El gemelo mira la hoja. Dice: «Pídeselo a tu abuela». || Your aunt signs. In beautiful handwriting. The twin looks at the page. It says: "Go and ask your grandmother".
+JUEZ: Si alguien se opone a esta boda, que hable ahora o calle para siempre. || If anyone objects to this wedding, let them speak now or for ever hold their peace.
+NAR: Silencio. Se oye una mosca. Se oye tu corazón. || Silence. You can hear a fly. You can hear your heart.
+
+? Ahora.
+- ¡Yo me opongo! || I object! => opongo
+- Le quitas la servilleta al perico. || You take the napkin off the parakeet. => perico10
+
+@opongo NAR: Cien cabezas se voltean. Alguien suelta un tamal. || A hundred heads turn. Someone drops a tamal.
+@opongo YO: Este hombre no es quien {decir.pres.2} ser. || This man isn't who he says he is.
+ !ps FABIÁN: ¿«Quien diga ser»? Yo puedo ser quien yo diga. || I can be whoever I say.
+ !pret FABIÁN: ¿Quien «dije» ser? No, no, sigo diciéndolo. || No, no, I'm still saying so.
+ why: A particular claim, made by a particular man: quien dice ser, indicative. Quien diga ser would be "whoever he may claim to be".
+@perico10 PERICO: ¡Auxilio! ¡Soy licenciado! ¡Me robaron el traje! || Help! I'm a lawyer! They stole my suit!
+@perico10 NAR: Cien cabezas se voltean hacia un pájaro. || A hundred heads turn towards a bird.
+NAR: Se abre la puerta de la cocina. Sale Damián, con el traje de tu tío. Le queda corto. || The kitchen door opens. Damián comes out in your uncle's suit. It's too short for him.
+JUEZ: ¿Cuál de los dos…? || Which of the two…?
+DAMIÁN: Yo soy el que odia el cilantro. || I'm the one who hates coriander.
+LUCHA: ¡AHORA SÍ! || NOW WE'RE TALKING!
+
+= El final
+@antes9 CHAYO: Yo ya lo sabía. Me compré el vestido, pagué el pastel, y no pensaba perderme la fiesta. || I already knew. I bought the dress, I paid for the cake, and I wasn't going to miss the party.
+@antes9 CHAYO: Fabián, vete. Damián… tú y yo vamos a empezar por un café. || Fabián, go away. Damián… you and I are going to start with a coffee.
+@antes9 DAMIÁN: Un café. Sí. Un café está muy bien. || A coffee. Yes. A coffee is very good.
+@altar9+trampa8 NAR: Fabián corre. Tropieza con Ximena, que lo espera en el zaguán con la foto, la pluma y dos policías. || Fabián runs. He trips over Ximena, who is waiting for him in the entrance with the photo, the pen and two policemen.
+@altar9+trampa8 FABIÁN: ¡La pluma era un detalle! || The pen was a kind gesture!
+@altar9+trampa8 XIMENA: Tiene sus huellas. Y su firma. Con la izquierda. || It has your fingerprints. And your signature. Left-handed.
+@altar9+trampa8 CHAYO: Damián Ferrer. ¿El de verdad? || Damián Ferrer. The real one?
+@altar9+trampa8 DAMIÁN: El de verdad. Sin casa, sin cartera, con un traje prestado. || The real one. No house, no wallet, in a borrowed suit.
+@altar9+trampa8 CHAYO: Señor juez, ¿todavía tiene tiempo? || Your honour, have you still got time?
+@altar9+frente8 NAR: Fabián sonríe. Lleva cinco días sabiendo que ustedes sabían. En la calle hay un coche con el motor encendido. || Fabián smiles. For five days he has known that you knew. In the street there is a car with its engine running.
+@altar9+frente8 NAR: Corre. Se lleva el pastel. Los tres pisos. || He runs. He takes the cake with him. All three tiers.
+@altar9+frente8 BETO: ¡EL PASTEL! || THE CAKE!
+@altar9+frente8 CHAYO: Que se lo quede. Me quedo con el bueno. || Let him keep it. I'm keeping the good one.
+CHAYO: Y tú. ¿Desde cuándo sabías? || And you. How long have you known?
+@antes9 YO: Tía, si no te lo {decir.isp.0}, no me lo habrías perdonado. || Auntie, if I hadn't told you, you wouldn't have forgiven me.
+ !is CHAYO: ¿Si no me lo «dijeras»? Ya me lo dijiste. Y te lo agradezco. || But you did tell me. And I'm grateful.
+ !plup CHAYO: Casi, mi vida. «Hubieras», «hubiera». Como en mis novelas. || Nearly, darling. As in my soaps.
+ why: You did tell her. The other version of the past needs hubiera + participle: si no te lo hubiera dicho.
+@!antes9 YO: Desde el lunes, tía. Si te lo {decir.isp.0}, no me habrías creído. || Since Monday, Auntie. If I had told you, you wouldn't have believed me.
+ !is CHAYO: ¿Si me lo «dijeras»? Ya para qué, mi vida. || What for now, darling?
+ !plup CHAYO: Casi, mi vida. «Hubieras», «hubiera». Como en mis novelas. || Nearly, darling. As in my soaps.
+ why: You didn't tell her. The other version of the past needs hubiera + participle: si te lo hubiera dicho.
+CHAYO: No. Te habría dado con la chancla. Y luego te habría creído. || No. I'd have hit you with the slipper. And then I'd have believed you.
+NAR: La música empieza. Doña Lucha baila con el juez. El perico canta el himno. || The music starts. Doña Lucha dances with the registrar. The parakeet sings the national anthem.
+> @antes9 No hubo boda. Fue la mejor fiesta de la cuadra. El café ya va en la tercera cita. || There was no wedding. It was the best party on the block. The coffee is now on its third date.
+> @altar9+trampa8 Rosario Olvera y Damián Ferrer se casaron a la una y cuarto. Él lavó los platos. || Rosario Olvera and Damián Ferrer got married at a quarter past one. He washed the dishes.
+> El pastel apareció en Puebla. Faltaba una rebanada. La boda es en octubre, si Dios quiere y nadie más tiene un gemelo. || The cake turned up in Puebla. One slice was missing. The wedding is in October, God willing, and if nobody else has a twin.

@@ -1,0 +1,53 @@
+@@ d7 | El organillo | Anda buscando, va llegando, sigue tocando | peri
+= Jardín Centenario, Coyoacán, martes, 10:00 de la mañana
+NAR: Dos coyotes de bronce en una fuente. Un vendedor de globos. Y un hombre de uniforme café que llora sentado en una banca. || Two bronze coyotes in a fountain. A balloon seller. And a man in a brown uniform crying on a bench.
+QUIROGA: Don Lupe Barrera. Organillero desde 1979. || Don Lupe Barrera. Organ grinder since 1979.
+LUPE: Me lo quitaron todo, comandante. El organillo. La gorra. A Porfirio. || They took everything from me, commander. The organ. The cap. Porfirio.
+YO: ¿Quién es Porfirio? || Who is Porfirio?
+LUPE: El chango. || The monkey.
+QUIROGA: Yo empiezo por los testigos. Tú, por el chango. || I'll start with the witnesses. You start with the monkey.
+YO: Don Lupe, ¿qué {estar.imp.2^ser} haciendo usted cuando se lo robaron? || Don Lupe, what were you doing when it was stolen?
+ !ser LUPE: ¿Que qué «era» haciendo? Era organillero. Y lo sigo siendo, si aparece. || I "was" an organ grinder. And still am, if it turns up.
+ !pret LUPE: ¿Qué «estuve» haciendo? ¿Toda la tarde? Tocar. Pero me pregunta por el momento, ¿no? || What "did I spend my time" doing? The whole afternoon? Playing. But you're asking about that moment, aren't you?
+ why: Estar + gerundio for what was in progress when something else happened: estaba haciendo, se lo robaron.
+LUPE: Comprando un elote. Dos minutos. Con chile, tres. || Buying corn on the cob. Two minutes. With chilli, three.
+
+= Los testigos
+NAR: El señor de los globos no quiere hablar. Los globos hablan por él: uno es un pulpo que se ríe. || The balloon man doesn't want to talk. The balloons talk for him: one is a laughing octopus.
+GLOBERO: Yo no vi nada. Bueno, vi a un joven con un carrito. || I didn't see anything. Well, I saw a young man with a trolley.
+YO: ¿Y hacia dónde {ir.imp.2.peri} caminando? || And which way was he walking?
+ !pret GLOBERO: ¿Hacia dónde «fue»? Ni idea, yo lo vi un segundo. || Where "did he go"? No idea, I saw him for a second.
+ !pres GLOBERO: ¿Hacia dónde «va»? ¿Lo está usted viendo ahorita? || Where "is he going"? Can you see him right now?
+ why: Ir + gerundio: a movement seen as it unfolds. Iba caminando hacia la iglesia. English just says "was walking".
+GLOBERO: Hacia la calle Francisco Sosa. Iba empujando el carrito y el carrito iba cantando. || Towards Francisco Sosa street. He was pushing the trolley and the trolley was singing.
+QUIROGA: ¿Cantando? || Singing?
+GLOBERO: «Las golondrinas». Cada vez que caía en un bache. || "The Swallows". Every time it went into a pothole.
+NAR: La Quiroga escribe: «Ladrón con música». Subraya «música». || Quiroga writes: "Thief with music". She underlines "music".
+YO: ¿Y el chango? || And the monkey?
+GLOBERO: Ese anda suelto. Me robó un globo a las once. || He's on the loose. He stole a balloon from me at eleven.
+
+= Los árboles
+NAR: En lo más alto de un fresno, un chango con chaleco rojo come una dona. No es suya. || At the very top of an ash tree, a monkey in a red waistcoat is eating a doughnut. It isn't his.
+LUPE: ¡Porfirio! ¡Bájate, hijo! || Porfirio! Come down, son!
+YO: ¿Cuánto tiempo {llevar.pres.2.dur} ahí arriba? || How long has he been up there?
+ !pret LUPE: ¿Cuánto «llevó»? No, no, ahí sigue. Mírelo. || How long "did he spend"? No, no, he's still there. Look at him.
+ !imp LUPE: ¿Cuánto «llevaba»? ¿Ya se bajó? ¡Porfirio! || How long "had he been"? Has he come down? Porfirio!
+ why: Still going on, so the present: lleva dos horas ahí. The gerund (llevar + comiendo) is optional.
+LUPE: Desde ayer. No baja ni por plátanos. Solo baja con su canción. || Since yesterday. He won't even come down for bananas. He only comes down for his song.
+QUIROGA: Y la canción se la llevaron con el organillo. || And the song was stolen with the organ.
+? El chango te mira. Tiene algo brillante en la mano.
+- Le silbas «Las golondrinas». || You whistle "The Swallows" to him. => silbas
+- Le ofreces la otra mitad de la dona. || You offer him the other half of the doughnut. => dona
+
+@silbas NAR: Desafinas. Porfirio se tapa los oídos. Pero baja, como quien va a presentar una queja. || You're out of tune. Porfirio covers his ears. But he comes down, like someone who is going to make a complaint.
+@dona NAR: Porfirio baja, toma la dona, te da la mano, y te quita el reloj. || Porfirio comes down, takes the doughnut, shakes your hand, and takes your watch.
+@dona LUPE: Perdón. Es una mala costumbre. Mía no. || I'm sorry. It's a bad habit. Not one of mine.
+NAR: En la otra mano trae un botón dorado, con dos letras: M. N. || In his other hand he has a gold button with two letters: M. N.
+QUIROGA: ¿Qué te dice ese botón? || What does that button tell you?
+YO: Que Porfirio {seguir.pret.2.peri} mordiendo al ladrón hasta que le arrancó un botón. || That Porfirio went on biting the thief until he tore off a button.
+ !imp QUIROGA: ¿«Seguía» mordiéndolo? ¿Y quién lo soltó? Dame el final de la frase. || He "was still" biting him? And who let go? Give me the end of the sentence.
+ !pres QUIROGA: ¿«Sigue» mordiéndolo? El chango está comiéndose tu dona. || He "is still" biting him? The monkey is eating your doughnut.
+ why: Hasta que closes the stretch, so pretérito: siguió mordiendo hasta que… Seguir + gerundio: to go on doing.
+QUIROGA: M. N. ¿María Nieves? ¿Manuel Noriega? || M. N. María Nieves? Manuel Noriega?
+LUPE: Museo Nacional. Así son los sacos de los guardias. || National Museum. That's what the guards' jackets are like.
+> En el sótano del museo, algo está tocando «Las golondrinas». || In the basement of the museum, something is playing "The Swallows".

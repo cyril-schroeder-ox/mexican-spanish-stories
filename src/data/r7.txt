@@ -1,0 +1,59 @@
+@@ r7 | En cuanto salga el sol | En cuanto, hasta que, mientras: conjunciones de tiempo | hastaque
+= Mazunte, lunes, 6:00 de la mañana
+NAR: La boda duró dos días. La combi amaneció con arena, flores secas y un guajolote. || The wedding lasted two days. The van woke up with sand, dried flowers and a turkey.
+ITZEL: ¿Por qué hay un guajolote en mi asiento? || Why is there a turkey in my seat?
+TOÑO: Me lo dieron en el baile. Es una tradición. Bailas con él y luego… || They gave it to me at the dance. It's a tradition. You dance with it and then…
+ITZEL: ¿Y luego qué? || And then what?
+TOÑO: Mole. || Mole.
+NAR: El guajolote mira a Toño. Toño mira al guajolote. Algo se rompe entre ellos, o se arregla. || The turkey looks at Toño. Toño looks at the turkey. Something breaks between them, or mends.
+TOÑO: No puedo. Ya bailamos. || I can't. We've danced.
+YO: Entonces, en cuanto {llegar.ps.3.hastaque} a México, le buscamos una casa. || Then as soon as we get to Mexico City, we'll find it a home.
+ !pres ITZEL: ¿«En cuanto llegamos»? Aún no hemos arrancado. || We haven't even started the engine.
+ !fut ITZEL: ¿«En cuanto llegaremos»? Eso en francés sonaba precioso. || In French that sounded lovely.
+ !pret ITZEL: ¿«Llegamos»? ¿Cuándo? Yo veo el mar. || We "arrived"? When? I can see the sea.
+ why: En cuanto, as soon as, works like cuando: subjunctive for what hasn't happened yet. French uses the future (dès que nous arriverons), Spanish never does.
+? ¿Cómo se va a llamar?
+- Don Hielo. Por Rodrigo. || Don Hielo. After Rodrigo. => hielo
+- Mole. Para que no se confíe. || Mole. So it doesn't get too comfortable. => mole
+
+@hielo TOÑO: Don Hielo. Tiene cara de don. || Don Hielo. He looks like a "don".
+@mole ITZEL: Qué crueldad. Me encanta. || How cruel. I love it.
+
+= La costa, 9:00
+ITZEL: Hice una tabla nueva. || I've made a new spreadsheet.
+TOÑO: Dijiste que la habías borrado. || You said you'd deleted it.
+ITZEL: Esta tiene columna para guajolotes. || This one has a column for turkeys.
+TOÑO: Yo conozco un camino por el Istmo. Es más largo, pero más bonito. || I know a road across the Isthmus. It's longer but prettier.
+YO: No hay prisa. Mientras la combi {aguantar.ps.2.hastaque}, seguimos. || There's no rush. As long as the van holds out, we keep going.
+ !pres TOÑO: «Mientras aguanta»… o sea, ahorita. ¿Y mañana? || "While it's holding out"… I mean, right now. And tomorrow?
+ !fut TOÑO: ¿«Mientras aguantará»? No la presiones. || Don't put pressure on her.
+ why: Mientras + subjunctive: as long as, for as long as it may last. Mientras + indicative simply says two things happen at once: mientras manejo, canto.
+TOÑO: Aguanta. Siempre aguanta. || She'll hold out. She always holds out.
+NAR: La combi hace un ruido nuevo. Toño sube el volumen de la música. || The van makes a new noise. Toño turns up the music.
+
+= Un retén, 11:30
+NAR: Un soldado muy joven levanta la mano. Mira la combi. Mira al guajolote, que lleva puesto el cinturón. || A very young soldier raises his hand. He looks at the van. He looks at the turkey, which is wearing its seat belt.
+SOLDADO: Buenos días. ¿De dónde vienen? || Good morning. Where are you coming from?
+YO: Buenos días. {venir.pres.3} de una boda en Mazunte. || Good morning. We're coming from a wedding in Mazunte.
+ !pret SOLDADO: ¿«Vinimos»? Pero todavía no están aquí. Bueno, sí. A ver, otra vez. || You "came"? But you aren't here yet. Well, you are. Let's start again.
+ !imp SOLDADO: ¿«Veníamos»? ¿Y ya no? || You "were coming"? And now you aren't?
+ why: Where you are travelling from, now: venimos. Venir keeps its regular nosotros form; only vengo is odd.
+SOLDADO: ¿Y él? || And him?
+TOÑO: Es de la familia. || He's family.
+NAR: El soldado va a preguntar. Vuelve con el sargento. El sargento vuelve con su celular. || The soldier goes to ask. He comes back with the sergeant. The sergeant comes back with his phone.
+SARGENTO: De aquí no se mueven hasta que me tome una foto con él. || You're not moving from here until I've had my photo taken with him.
+YO: Claro. No nos vamos hasta que {quedar.ps.2.hastaque} bien. || Of course. We're not leaving until it turns out well.
+ !pres SARGENTO: ¿«Hasta que queda»? Entonces diario lo hacen. || Then you do this every day.
+ !pret SARGENTO: ¿«Hasta que quedó»? Todavía ni sonrío. || I haven't even smiled yet.
+ why: Hasta que + subjunctive while the end is still ahead. Looking back it would be indicative: esperamos hasta que quedó bien.
+NAR: Once fotos. En la mejor, el guajolote cierra los ojos. || Eleven photos. In the best one the turkey has its eyes closed.
+SOLDADO: Tengan cuidado en La Ventosa. Ayer el viento volteó un tráiler. || Be careful in La Ventosa. Yesterday the wind turned a lorry over.
+ITZEL: ¿Un tráiler? || A lorry?
+NAR: Los tres miran la combi. La combi pesa lo que pesa un suspiro. || The three of you look at the van. The van weighs about as much as a sigh.
+? ¿Quién maneja?
+- Yo manejo. || I'll drive. => manejo
+- Que maneje Itzel. || Let Itzel drive. => itzel
+
+@manejo NAR: El volante tiene su propia opinión. A los diez kilómetros, se ponen de acuerdo. || The steering wheel has its own opinion. After ten kilometres you come to an agreement.
+@itzel NAR: Itzel ajusta el asiento, los espejos y a Toño. Nunca había manejado sin tabla. || Itzel adjusts the seat, the mirrors and Toño. She had never driven without a spreadsheet.
+> Un letrero: «La Ventosa. Precaución: vientos fuertes.» El letrero está acostado. || A sign: "La Ventosa. Caution: strong winds." The sign is lying flat.
