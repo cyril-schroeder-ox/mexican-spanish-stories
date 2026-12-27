@@ -23,6 +23,7 @@ const say=(j,raw,g)=>{const q=`<b>${esc(tidy(raw))}</b>`,tn=t=>`${TN[t][0]} (“
  other:()=>`${q} is a form of ${g.vs}. Ser says what something is; estar says where or how it is.`,
  pron:()=>g.t=='cmd'?`Good command. Now add the pronouns to the end: ${g.cl}.`:`Right form. Now put in the pronouns: ${g.cl}.`,
  verb:()=>`${q} comes from ${j.v}. You need ${g.v}.`,
+ tilde:()=>`Only the accent is off: <b>${best(g)}</b>, not ${q}.`,
  form:()=>`${q} isn't a form of ${g.v}. Check the stem and the ending.`}[j.r]()};
 /* Where the choice between two verbs is the question, both are shown. */
 const vname=g=>g.vs?[g.v,g.vs].sort().join(' / '):g.v+(g.cl?' + '+g.cl:'');
