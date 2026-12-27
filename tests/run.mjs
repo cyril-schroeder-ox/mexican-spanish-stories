@@ -76,7 +76,7 @@ async function family({p,shot,state,inView,wide,step,home,cards,episodes}){
    const [per,tn]=g[1].split(' · '),f=V.forms(g[0],Object.keys(V.TN).find(t=>V.TN[t][0]==tn),['yo','tú','él / ella / usted','nosotros','ellos / ustedes'].indexOf(per))[0],T=await p.locator('.hand .dom').evaluateAll(L=>L.map(x=>x.querySelector('b').textContent)),i=T.indexOf(f);ok(i>=0,'the tile for '+g+' is in the hand');if(i<0)break;
    if(k%4==2){const w=p.locator('.hand .dom').nth(i?0:1);await w.click();ok(await p.locator('.say.no').count(),'a wrong tile is explained')}if(!r&&k<9)await shot('51-domino-'+k);await inView('.hand .dom','dominoes');const last=await p.locator('.hand .dom').last().boundingBox();ok(last.y+last.height<=p.viewportSize().height,'the whole hand is on screen');await p.locator('.hand .dom').nth(i).click()}
   ok(k<90,'dominoes end');if(!r)await shot('52-domino-end');await p.locator('[data-b]').last().click();await p.waitForSelector('#main')}
- for(const g of ['trato','albur'])for(let i=0;i<2;i++)await cards(g,1)}
+ for(const g of ['trato','albur'])for(let i=0;i<2;i++)await cards(g,1);for(let i=0;i<4;i++)await cards('modales',1)}
 async function legends({p,shot,inView,episodes}){
  await p.click('[data-g=o]');for(const st of 'lm'){await p.click(`[data-story=${st}]`);await shot('60-'+st);await inView('#main',st);await p.click('[data-ep="0"]');await episodes(st)}}
 /* the newer games, on a small phone with large text */
