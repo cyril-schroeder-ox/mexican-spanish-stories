@@ -1,0 +1,44 @@
+@@ m9 | En el nombre del cielo | Las posadas: ábrannos, no nos dejen, dénsela | cmd
+= Calle de La Espiga, 20 de diciembre, 7:30 de la noche
+NAR: Del 16 al 24 de diciembre hay posada cada noche. Media calle canta afuera, pidiendo un lugar para dormir. La otra media canta adentro, diciendo que no. || From 16 to 24 December there is a posada every night. Half the street sings outside, asking for a place to sleep. The other half sings inside, saying no.
+CUCA: Afuera están José y María. Adentro, el dueño de la casa, que es un pesado. || Outside are Joseph and Mary. Inside is the landlord, who is a pain.
+NACHO: Yo soy el pesado. || I'm the pain.
+NAR: Este año María es Perla, José es Güicho, y tú eres el burro. || This year Mary is Perla, Joseph is Güicho, and you are the donkey.
+GÜICHO: «En el nombre del cielo, os pido posada…» || "In heaven's name I ask you for lodging…"
+YO: ¿«Os»? || "Os"?
+PERLA: Es la única vez en el año que decimos «os». || It's the only time in the year we say "os".
+NACHO: «Aquí no es mesón, sigan adelante. Yo no puedo abrir, no sea algún tunante.» || "This is no inn, keep walking. I can't open up, you might be some rogue."
+NAR: Hace frío. La vela de Perla se apaga. El burro tiene que decir algo. || It's cold. Perla's candle goes out. The donkey has to say something.
+YO: ¡{abrir.cmd.4=ábrannos:nos}, don Nacho, que hace frío! || Open up for us, Don Nacho and everyone, it's cold!
+ why: Command for all those inside, ustedes: abran, with nos joined on: ábrannos. The accent keeps the stress on the a.
+NACHO: ¡Los burros no hablan! || Donkeys don't talk!
+? No abre. ¿Qué haces?
+- Cantas más fuerte. Muy mal. || You sing louder. Very badly. => canta9
+- «Traemos ponche.» || "We've got punch." => ponche
+
+@canta9 NAR: Un perro te acompaña. Dos ventanas se abren. La puerta también, por lástima. || A dog joins in. Two windows open. So does the door, out of pity.
+@ponche NACHO: ¿Con o sin piquete? || With or without a kick?
+@ponche NAR: La puerta se abre antes de que contestes. || The door opens before you can answer.
+NAR: «Entren, santos peregrinos, reciban este rincón…» Todos cantan, los de afuera y los de adentro, y ya no hay afuera. || "Come in, holy pilgrims, receive this corner…" Everyone sings, those outside and those inside, and there is no outside any more.
+
+= El patio
+NAR: La piñata cuelga de un mecate. Es una estrella de siete picos: los siete pecados. Se les pega con los ojos vendados: la fe es ciega. || The piñata hangs from a rope. It's a star with seven points: the seven sins. You hit them blindfolded: faith is blind.
+CUCA: Adentro hay cacahuates, mandarinas, caña y colación. Nada de chocolates, eso es de gringos. || Inside there are peanuts, mandarins, sugar cane and old-fashioned sweets. No chocolates, that's for gringos.
+NIÑO: ¡Dale, dale, dale! ¡No pierdas el tino! || Hit it, hit it, hit it! Don't lose your aim!
+NAR: Es el niño del camión y la tortuga. La tortuga está en su bolsa. Se llama Gasolina. || It's the boy with the lorry and the tortoise. The tortoise is in his pocket. She is called Petrol.
+YO: ¡Más arriba! ¡{pegar.cmd.1=pégale:le} más fuerte! || Higher! Hit it harder!
+ why: Tú command with its pronoun: pégale. Pegarle a algo: to hit something.
+NAR: El niño le pega al aire, a la pared y a Güicho. || The boy hits the air, the wall and Güicho.
+YO: ¡No le {pegar.ps.1.cmd} a Güicho! ¡A la estrella! || Don't hit Güicho! The star!
+ !pres GÜICHO: ¿«No le pegas»? ¡Claro que me pega! || "You aren't hitting" me? Of course he is!
+ why: A negative command takes the subjunctive: no le pegues. With g to gu before e, and the pronoun back in front.
+NAR: ¡Crac! Llueven mandarinas. Todos se tiran al suelo, también doña Inés, que tiene setenta y cuatro años y una técnica excelente. || Crack! It rains mandarins. Everyone dives to the ground, Doña Inés included, who is seventy-four and has excellent technique.
+NAR: Una niña chiquita se queda parada. No alcanzó nada. || A little girl is left standing. She didn't get anything.
+YO: Güicho, tienes seis mandarinas. {dar.cmd.1=dáselas:se, las} a ella. || Güicho, you've got six mandarins. Give them to her.
+ why: Le + las becomes se las, joined to da: dáselas. The accent is there because the word has grown.
+NAR: Güicho le da seis. Ella le devuelve una. Hay gente que nace sabiendo. || Güicho gives her six. She gives one back. Some people are born knowing.
+INÉS: ¡Ponche para todos! Tejocote, guayaba, caña, canela. Cuidado, que quema. || Punch for everyone! Hawthorn, guava, sugar cane, cinnamon. Careful, it's hot.
+NACHO: Oiga, burro. || Hey, donkey.
+YO: ¿Sí, pesado? || Yes, pain?
+NACHO: El 24 cena con nosotros. No es pregunta. || You're having dinner with us on the 24th. That's not a question.
+> Son las dos de la mañana. Alguien sigue cantando. Es don Nacho. || It's two in the morning. Somebody is still singing. It's Don Nacho.

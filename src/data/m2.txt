@@ -1,0 +1,46 @@
+@@ m2 | Los tamales de la Candelaria | 2 de febrero: órdenes de cocina | cmd
+= La Espiga, 1 de febrero, 6:00 de la tarde
+NAR: Te tocó el muñeco. Debes ochenta tamales. Nunca has hecho uno. || You got the doll. You owe eighty tamales. You have never made one.
+CUCA: No vas a comprarlos. En esta casa el que pierde, amasa. || You're not going to buy them. In this house the loser kneads.
+NAR: Sobre la mesa: masa, manteca, hojas de maíz en agua, salsa verde, salsa roja, rajas con queso. Y cuatro personas que opinan. || On the table: dough, lard, corn husks in water, green salsa, red salsa, chilli strips with cheese. And four people with opinions.
+CUCA: Tú mandas. Es tu tamaliza. || You're in charge. It's your tamale party.
+YO: ¿Yo? Bueno. Güicho, {batir.cmd.1} la masa. || Me? All right. Güicho, beat the dough.
+ !pres GÜICHO: «Bates» o «bate»… Bato, bato. || I'm beating, I'm beating.
+ !ps GÜICHO: ¿«Batas»? ¿Que me ponga una bata? || That I should put on a gown?
+ why: The tú command is the él form of the present: él bate, ¡bate!
+GÜICHO: ¿Cuánto tiempo? || How long for?
+CUCA: Hasta que una bolita de masa flote en el agua. Si se hunde, sigues. || Until a little ball of dough floats in water. If it sinks, you carry on.
+YO: Perla, {poner.cmd.1} las hojas a secar. || Perla, put the husks out to dry.
+ !pres PERLA: ¿«Pones»? También se dice así. Pero mándame bien, que me gusta. || People say that too. But order me about properly, I like it.
+ why: One of the short irregular commands: pon, ten, ven, sal, haz, di, ve, sé.
+NACHO: ¿Y yo? || And me?
+YO: Don Nacho, usted {sentar.cmd.2=siéntese:se}, por favor. || Don Nacho, you sit down, please.
+ why: Usted command with its pronoun joined on: siéntese. The accent keeps the stress where it was.
+NACHO: ¿Sentarme? No me he sentado desde 1994. || Sit down? I haven't sat down since 1994.
+
+= Diez de la noche
+NAR: Un tamal es un regalo: se pone la masa, se pone el relleno, se envuelve. Los tuyos parecen paquetes que perdió el correo. || A tamal is a present: you put in the dough, you put in the filling, you wrap it. Yours look like parcels the post has lost.
+CUCA: No lo aprietes. No es tu enemigo. || Don't squeeze it. It's not your enemy.
+GÜICHO: Mi abuela dice que si te enojas, no se cuecen. || My grandmother says that if you get angry, they don't cook.
+CUCA: Es verdad. Hay que bailarle a la olla. || It's true. You have to dance for the pot.
+YO: ¡Pues {bailar.cmd.4=bailen;bailemos}! || Well then, dance, everybody!
+ !pres NACHO: ¿«Bailan»? ¿Quiénes? || Who's dancing?
+ why: The command for ustedes is the present subjunctive: bailen. Vamos a bailar or bailemos would include you.
+NAR: Cuatro panaderos bailan frente a una olla. La olla, después de pensarlo, empieza a oler a tamal. || Four bakers dance in front of a pot. The pot thinks it over and begins to smell of tamales.
+
+= 2 de febrero
+NAR: Llega medio barrio. Una señora trae un Niño Dios vestido de futbolista. || Half the neighbourhood comes. One lady brings a baby Jesus dressed as a footballer.
+INÉS: Hoy se viste al Niño y se lleva a la iglesia. El mío es del Puebla. Le hace falta un milagro al equipo. || Today you dress the baby Jesus and take him to church. Mine supports Puebla. The team needs a miracle.
+? Doña Inés prueba tu tamal. Mastica mucho rato.
+- «Dígame la verdad.» || "Tell me the truth." => verdad2
+- «¡No me diga nada!» || "Don't tell me anything!" => nada2
+
+@verdad2 INÉS: La hoja está muy rica. || The husk is very tasty.
+@verdad2 CUCA: La hoja no se come. || You don't eat the husk.
+@nada2 NAR: No te dice nada. Se come otro. Y otro. Luego se lleva seis «para el perro». No tiene perro. || She says nothing. She eats another. And another. Then she takes six "for the dog". She has no dog.
+YO: ¡Vengan todos! ¡{comer.cmd.4=coman} antes de que se enfríen! || Come on, everybody! Eat before they get cold!
+ !pres CUCA: ¿«Comen»? Comen, sí. Míralos. Pero tú los estabas invitando. || They're eating, yes. Look at them. But you were inviting them.
+ why: Ustedes command: coman. In Spain, among friends, it would be comed.
+NACHO: Mi Lupita hacía los mejores tamales de Puebla. || My Lupita made the best tamales in Puebla.
+NAR: Lo dice bajito, a la olla. Cuca cambia de tema muy rápido. || He says it quietly, to the pot. Cuca changes the subject very quickly.
+> En la pared de la panadería hay una foto con un moño negro. Nadie habla de ella. || On the bakery wall there is a photo with a black ribbon. Nobody talks about it.

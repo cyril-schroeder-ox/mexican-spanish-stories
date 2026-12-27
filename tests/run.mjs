@@ -40,8 +40,8 @@ async function phone(name){const ctx=await b.newContext({viewport:{width:412,hei
  /* one normal opening; the network goes for good later */
  await p.goto(URL_);await p.waitForSelector('#sheet [data-g]');await p.waitForFunction(()=>navigator.serviceWorker.controller,null,{timeout:8000});await p.waitForFunction(async()=>(await Promise.all((await caches.keys()).map(async k=>(await (await caches.open(k)).keys()).length))).some(n=>n>=7));
  return {ctx,p,shot,state,inView,wide,step,home,cards,episodes}}
-const [A,B,C,F]=await Promise.all(['telenovela','detective','road','family'].map(phone));
-for(const x of [A,B,C,F])await x.ctx.setOffline(true);srv.close();srv.closeAllConnections();
+const [A,B,C,F,E]=await Promise.all(['telenovela','detective','road','family','legends'].map(phone));
+for(const x of [A,B,C,F,E])await x.ctx.setOffline(true);srv.close();srv.closeAllConnections();
 async function telenovela({p,shot,state,inView,wide,step,home,cards,episodes}){
  await p.reload();await p.waitForSelector('#sheet [data-g]');ok(await p.evaluate(async()=>(await Promise.all(['20px Title','20px Text','italic 20px Text'].map(f=>document.fonts.load(f)))).every(x=>x.length)),'fonts work offline');ok(await p.evaluate(()=>performance.getEntriesByType('resource').every(r=>r.name.startsWith(location.origin)||r.name.startsWith('data:'))),'nothing comes from another site');
  await shot('00-welcome');await p.click('[data-g=o]');await shot('01-home');await inView('#main','home');await wide('home');
@@ -56,7 +56,7 @@ async function telenovela({p,shot,state,inView,wide,step,home,cards,episodes}){
  await p.evaluate(()=>{const g=JSON.parse(localStorage.mss1);for(const x of [...Object.values(g.cells),...Object.values(g.words)])x.d=0;Object.values(g.words).forEach((w,i)=>w.b=i%4);localStorage.mss1=JSON.stringify(g)});await p.reload();const nd=o=>Object.values(o.words).concat(Object.values(o.cells)).filter(x=>x.d==0).length,before=await state();
  await p.click('#main');let k=0;while(!(await p.locator('[data-b]').count())&&k++<200){await step(()=>false,k%4);if(k==1)await shot('17-revise')}ok(k<200,'revision ends');await shot('18-revise-end');ok(nd(await state())<nd(before),'revision moves words on');
  await p.goto(URL_);for(const t of ['tenses','verbs','words']){await p.click('#book');await p.click(`[data-tab=${t}]`);await shot('19-'+t);await wide(t);if(t=='tenses'){for(const g of D.guide){await p.click(`[data-guide=${g.id}]`);if(g.id=='seme')await shot('20-guide');await p.click('[data-close]')}}if(t=='verbs'){await p.locator('[data-cell]').first().click();await shot('21-verb');await p.click('[data-close]')}await home()}
- await p.click('#set');await shot('22-settings');await p.click('#st [data-k=dark]');await p.click('[data-close]');for(const s of 'tdrf'){await p.click(`[data-story=${s}]`);await shot('23-dark-'+s)}
+ await p.click('#set');await shot('22-settings');await p.click('#st [data-k=dark]');await p.click('[data-close]');for(const s of 'tdrflm'){await p.click(`[data-story=${s}]`);await shot('23-dark-'+s)}
  /* keyboard open on a small phone */
  await p.setViewportSize({width:360,height:400});await p.goto(URL_);await p.click('[data-game=duel]');await inView('#form','small screen');await inView('.keys','small screen');await shot('25-keyboard');await wide('small')}
 async function detective({p,shot,state,inView,wide,step,home,cards,episodes}){
@@ -71,11 +71,13 @@ async function roadtrip({p,shot,state,inView,wide,step,home,cards,episodes}){
  await cards('signs',1);for(let i=0;i<3;i++)await cards('spain',1);ok(Object.keys((await state()).glue).length>=25,'cards are kept for revision');
  await p.click('[data-game=spain]');for(const f of D.decks.spain){await p.click(`[data-fam=${f.id}]`);await inView('#fam','family note');await p.click('[data-close]')}await home()}
 async function family({p,shot,state,inView,wide,step,home,cards,episodes}){
- await p.click('[data-g=a]');await p.click('[data-story=f]');await shot('50-family');await inView('#main','family');await wide('four stories');await p.click('[data-ep="0"]');await episodes('f');await p.click('[data-story=f]');
+ await p.click('[data-g=a]');await p.click('[data-story=f]');await shot('50-family');await inView('#main','family');await wide('six stories');await p.click('[data-ep="0"]');await episodes('f');await p.click('[data-story=f]');
  for(let r=0;r<4;r++){await p.click('[data-game=domino]');let k=0;while(!(await p.locator('[data-b]').count())&&k++<90){const g=await p.evaluate(()=>{const o=document.querySelector('.open');return o&&document.querySelector('.hand button:not([disabled])')?[o.querySelector('b').textContent,o.querySelector('span').textContent]:null});if(!g){await p.waitForTimeout(120);continue}
    const [per,tn]=g[1].split(' · '),f=V.forms(g[0],Object.keys(V.TN).find(t=>V.TN[t][0]==tn),['yo','tú','él / ella / usted','nosotros','ellos / ustedes'].indexOf(per))[0],T=await p.locator('.hand .dom').evaluateAll(L=>L.map(x=>x.querySelector('b').textContent)),i=T.indexOf(f);ok(i>=0,'the tile for '+g+' is in the hand');if(i<0)break;
    if(k%4==2){const w=p.locator('.hand .dom').nth(i?0:1);await w.click();ok(await p.locator('.say.no').count(),'a wrong tile is explained')}if(!r&&k<9)await shot('51-domino-'+k);await inView('.hand .dom','dominoes');const last=await p.locator('.hand .dom').last().boundingBox();ok(last.y+last.height<=p.viewportSize().height,'the whole hand is on screen');await p.locator('.hand .dom').nth(i).click()}
   ok(k<90,'dominoes end');if(!r)await shot('52-domino-end');await p.locator('[data-b]').last().click();await p.waitForSelector('#main')}
  for(const g of ['trato','albur'])for(let i=0;i<2;i++)await cards(g,1)}
-const R=await Promise.allSettled([telenovela(A),detective(B),roadtrip(C),family(F)]);for(const r of R)if(r.status=='rejected')ok(false,r.reason.stack);
+async function legends({p,shot,inView,episodes}){
+ await p.click('[data-g=o]');for(const st of 'lm'){await p.click(`[data-story=${st}]`);await shot('60-'+st);await inView('#main',st);await p.click('[data-ep="0"]');await episodes(st)}}
+const R=await Promise.allSettled([telenovela(A),detective(B),roadtrip(C),family(F),legends(E)]);for(const r of R)if(r.status=='rejected')ok(false,r.reason.stack);
 await b.close();console.log(n,'checks',process.exitCode?'with failures':'passed');

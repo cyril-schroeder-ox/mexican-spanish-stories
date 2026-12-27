@@ -2,6 +2,8 @@
 /* each story has its own colours */
 :root[data-story=d]{--bg:light-dark(#fff,#071b1d);--panel:light-dark(#e3f1ec,#12333a);--line:light-dark(#bcdcd2,#1f4c52);--ink:light-dark(#08282c,#e6f4ee);--soft:light-dark(#43676a,#9dc2bd);--pink:#0b6b62;--pinkt:light-dark(#0a5f57,#6fdcc6);--me:light-dark(#0b6b62,#0b6b62)}
 :root[data-story=r]{--bg:light-dark(#fff,#1f0f0a);--panel:light-dark(#fdeee2,#3a1e13);--line:light-dark(#f2d3bd,#5b3020);--ink:light-dark(#36160b,#fdeee2);--soft:light-dark(#80533f,#dcb09a);--pink:#b5431f;--pinkt:light-dark(#a13a19,#ff9f7a);--me:light-dark(#b5431f,#a03a1a)}
+:root[data-story=l]{--bg:light-dark(#fff,#0d0b1c);--panel:light-dark(#ebe8f6,#211c40);--line:light-dark(#d0c9ea,#3a3266);--ink:light-dark(#1b1538,#efecfb);--soft:light-dark(#5d5680,#b3abd8);--pink:#4b3a9e;--pinkt:light-dark(#46369a,#b9a8ff);--me:light-dark(#4b3a9e,#4b3a9e)}
+:root[data-story=m]{--bg:light-dark(#fff,#1c1206);--panel:light-dark(#fbf0da,#38260f);--line:light-dark(#ecd6ac,#583f1c);--ink:light-dark(#35210a,#fbf1de);--soft:light-dark(#775a33,#d6bb8d);--pink:#8f4f00;--pinkt:light-dark(#874a00,#ffc06b);--me:light-dark(#8f4f00,#8f4f00)}
 :root[data-story=f]{--bg:light-dark(#fff,#0b1330);--panel:light-dark(#e6eefc,#1a2750);--line:light-dark(#c3d4f3,#2c3d75);--ink:light-dark(#0f1c42,#e9effd);--soft:light-dark(#4d5f8c,#a7b6dc);--pink:#1d4fb8;--pinkt:light-dark(#1a47a6,#8fb4ff);--me:light-dark(#1d4fb8,#1d4fb8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -41,7 +43,7 @@ p{margin:0}
 .row>span{flex:1}.row b{font-weight:600;display:block}.row small{display:block;color:var(--soft);font-size:15px;line-height:1.35}
 .row em{font-style:normal;font-weight:600;color:var(--pinkt);flex:none}
 .home h3{font-size:22px;margin-top:8px}
-.pick{display:grid;grid-template-columns:repeat(4,auto);gap:3px;background:var(--panel);border-radius:14px;padding:4px}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:var(--panel);border-radius:14px;padding:4px}
 .pick button{min-height:44px;border-radius:11px;font-weight:600;font-size:clamp(13.5px,3.75vw,16px);padding:0 3px}.pick [aria-pressed=true]{background:var(--bg);color:var(--pinkt);box-shadow:0 1px 4px #0003}
 /* story */
 .log{display:flex;flex-direction:column;gap:8px}

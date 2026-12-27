@@ -1,0 +1,45 @@
+@@ m5 | Los quince de Perla | Se puso roja, se hizo mujer: cambiar en español | cambio
+= Salón Versalles, julio, sábado, 5:00 de la tarde
+NAR: Perla cumple quince años. Hay un vestido del tamaño de un coche. Adentro, en alguna parte, está Perla. || Perla is turning fifteen. There is a dress the size of a car. Somewhere inside it is Perla.
+PERLA: No puedo sentarme. No puedo ir al baño. No puedo pasar por la puerta. || I can't sit down. I can't go to the toilet. I can't get through the door.
+CUCA: Tampoco yo pude, y mírame. || Neither could I, and look at me.
+NAR: Una fiesta de quince años tiene misa, vals, chambelanes, un pastel de siete pisos y una tía que se cae. || A fifteenth birthday party has a mass, a waltz, escorts in uniform, a seven-tier cake and an aunt who falls over.
+YO: ¿Y Güicho? ¿No es chambelán? || What about Güicho? Isn't he one of the escorts?
+PERLA: Es el principal. Está encerrado en el baño desde las cuatro. || He's the main one. He's been locked in the toilet since four.
+
+= El baño
+YO: Güicho, ¿qué tienes? ¿{poner.pret.1.cambio=te pusiste:te} nervioso? || Güicho, what's wrong? Did you get nervous?
+ why: Ponerse + adjective: a passing change of mood or colour. Pretérito of poner: puse, pusiste.
+GÜICHO: Ayer me sabía todos los pasos. Hoy tengo dos pies izquierdos y son de otra persona. || Yesterday I knew all the steps. Today I've got two left feet and they belong to somebody else.
+? ¿Qué le dices?
+- «Baila como cuando entregas pan.» || "Dance the way you deliver bread." => pan5
+- «Nadie va a verte a ti.» || "Nobody's going to look at you." => nadie5
+
+@pan5 GÜICHO: ¿Con bicicleta? || With a bicycle?
+@pan5 YO: Sin bicicleta. Pero igual de contento. || Without the bicycle. But just as happy.
+@nadie5 GÜICHO: … Eso me ayuda muchísimo. || … That helps a lot.
+
+= El vals
+NAR: Se apagan las luces. Sale humo. Empieza el vals. Güicho no pisa a nadie en un minuto entero. || The lights go down. There is smoke. The waltz begins. For one whole minute Güicho doesn't tread on anybody.
+NAR: Después, Perla baila con su abuelo. Don Nacho, de traje, parece una foto de otro año. || Then Perla dances with her grandfather. In a suit, Don Nacho looks like a photo from another year.
+CUCA: Mira a mi hermano. || Look at my brother.
+YO: Se {quedar.pret.2.cambio} mudo. || He's gone speechless.
+ !imp CUCA: ¿Se «quedaba» mudo? Siempre fue mudo. Pero hoy es distinto. || He "used to go" quiet? He was always quiet. But today is different.
+ !pres CUCA: ¿Se «queda» mudo? Con Lupita también se quedaba así. || He "goes" quiet? He used to go like that with Lupita as well.
+ why: Quedarse + adjective: the state somebody is left in after something happens. Quedarse mudo, ciego, solo, helado.
+NAR: La última muñeca: Perla se la regala a su prima chiquita. El cambio de zapatos: entra con tenis y sale con tacones. || The last doll: Perla gives it to her little cousin. The change of shoes: she goes in wearing trainers and comes out in heels.
+NACHO: Ayer vendía pan parada en una caja. || Yesterday she was selling bread standing on a box.
+YO: Ya se {hacer.pret.2.cambio} grande, don Nacho. || She's grown up, Don Nacho.
+ !imp NACHO: ¿Se «hacía» grande? Sí. Todos los días, un poquito, y yo sin ver. || She "was growing up"? Yes. A little every day, and I didn't see it.
+ why: Hacerse: a gradual change that stays: se hizo grande, se hizo médica. Hacer has hizo with a z.
+NACHO: Lupita le estaba cosiendo el vestido. No lo terminó. || Lupita was sewing the dress for her. She didn't finish it.
+NAR: Miras el vestido. Una manga es de encaje viejo, cosida a mano, distinta de la otra. || You look at the dress. One sleeve is of old lace, sewn by hand, different from the other.
+PERLA: La encontré en su costurero, abue. Le dije a la modista que no la tocara. || I found it in her sewing box, Grandpa. I told the dressmaker not to touch it.
+NAR: Don Nacho se pone rojo, luego blanco, luego sale a tomar aire. Luego vuelve y come siete canapés. || Don Nacho goes red, then white, then goes out for some air. Then he comes back and eats seven canapés.
+PERLA: ¿Está bien? || Is he all right?
+YO: Se {poner.pret.2.cambio} triste, y luego contento. Las dos cosas. || He got sad, and then happy. Both.
+ !imp PERLA: ¿Se «ponía»? ¿Cuántas veces salió? || He "kept getting"? How many times did he go out?
+ !pres PERLA: ¿Se «pone»? ¿Sigue triste? || He "gets"? Is he still sad?
+ why: One change, then another: se puso triste. Volverse triste would be a change of character.
+NAR: Se cae una tía. La fiesta es, oficialmente, un éxito. || An aunt falls over. The party is officially a success.
+> A las tres de la mañana quedan los que barren, los que lloran y los que bailan. Tú haces las tres cosas. || At three in the morning only the sweepers, the weepers and the dancers are left. You are all three.

@@ -1,0 +1,59 @@
+@@ l1 | La Llorona | Imperfecto para la noche, pretérito para el susto | past
+= Hotel La Posada del Silencio, Guanajuato, 10:45 de la noche
+NAR: Es tu primera noche como recepcionista. El hotel tiene trece cuartos, doce llaves y un reloj que siempre marca las tres y diez. || It's your first night as receptionist. The hotel has thirteen rooms, twelve keys and a clock that always says ten past three.
+REMIGIA: Hay una sola regla. A las once se va la luz. Mientras vuelve, el recepcionista cuenta una leyenda. || There is only one rule. At eleven the power goes out. Until it comes back, the receptionist tells a legend.
+YO: ¿Se va la luz todas las noches? || The power goes out every night?
+REMIGIA: Desde 1958. La compañía dice que no es ella. || Since 1958. The company says it isn't them.
+NAR: La dueña se va a dormir. En la sala quedan cuatro huéspedes, seis velas y un señor de sombrero que barre sin hacer ruido. || The owner goes to bed. In the lounge there are four guests, six candles and a man in a hat who sweeps without making a sound.
+CHEMA: Soy Chema, el velador. No se preocupe. Usted cuente, y yo le ayudo. || I'm Chema, the night watchman. Don't worry. You tell the story, and I'll help you.
+
+= 11:00
+NAR: Se va la luz. || The lights go out.
+LEO: Yo no tengo miedo. || I'm not scared.
+NAR: Leo tiene ocho años y le está apretando la mano a un desconocido. || Leo is eight, and is squeezing a stranger's hand.
+CHEMA: Empiece por la noche. Siempre por la noche. || Start with the night. Always with the night.
+YO: {ser.imp.2^estar} una noche sin luna, y la ciudad dormía. || It was a moonless night, and the city was asleep.
+ !estar LEO: ¿«Estaba» una noche? ¿Estaba dónde? || It "was" a night where?
+ !pret MAESTRA: ¿«Fue una noche sin luna»? Eso lo dice usted al final. Al principio, pinte. || That's what you say at the end. At the beginning, paint.
+ why: Scenery comes in the imperfecto: era, dormía, hacía frío. Ser, because you're saying what kind of night it was.
+YO: Todos los días, una mujer joven {bajar.imp.2} al río con sus dos hijos. || Every day, a young woman used to go down to the river with her two children.
+ !pret MAESTRA: ¿«Bajó» todos los días? Todos los días es costumbre. || Every day is a habit.
+ !pres LEO: ¿«Baja»? ¿Todavía? ¿Hoy también? || She still "goes down"? Today too?
+ why: Todos los días: a habit, imperfecto.
+CHEMA: Bien. Ahora, el hombre. || Good. Now, the man.
+YO: Un español rico se {enamorar.pret.2} de ella y le prometió una boda. || A rich Spaniard fell in love with her and promised her a wedding.
+ !imp MAESTRA: ¿Se «enamoraba»? ¿Cada martes? || He "used to fall in love"? Every Tuesday?
+ !pres INGENIERO: ¿Se «enamora»? ¿No era una leyenda vieja? || Wasn't this an old legend?
+ why: Enamorarse is the moment the story starts to move: pretérito.
+INGENIERO: Y no se casó. || And he didn't marry her.
+YO: Se casó. Con otra. Con una condesa que {tener.imp.2} apellido y tierras. || He did. With somebody else. A countess who had a family name and land.
+ !pret MAESTRA: ¿«Tuvo» apellido? ¿Se lo dieron ese día? || She "got" a surname? Was it given to her that day?
+ why: What she had all along: tenía. Tuvo would sound like the moment she got it.
+NAR: Una vela se apaga. Nadie la sopló. || A candle goes out. Nobody blew on it.
+
+= Afuera, muy lejos
+NAR: Se oye algo. Puede ser el viento en el callejón. || You can hear something. It may be the wind in the alley.
+MAESTRA: Eso es una tubería. || That's a pipe.
+? Los cuatro te miran.
+- Sigues contando, más bajito. || You go on, more quietly. => bajito1
+- «¿Alguien quiere chocolate?» || "Would anyone like some hot chocolate?" => chocolate
+
+@bajito1 NAR: Los cuatro se acercan. Hasta el ingeniero, que no cree en nada. || The four of them move closer. Even the engineer, who believes in nothing.
+@chocolate NAR: Todos quieren chocolate. Nadie quiere ir por él a la cocina. || Everyone wants hot chocolate. Nobody wants to go to the kitchen for it.
+YO: Aquella noche la mujer se volvió loca de dolor. Cuando {despertar.pret.2}, el río ya se había llevado a sus hijos. || That night the woman went mad with grief. When she came to, the river had already taken her children.
+ !imp LEO: ¿Cuando «despertaba»? ¿Muchas veces? || When she "used to wake up"? Many times?
+ !pres LEO: ¿Cuando «despierta»? ¿Quién? ¿Está dormida aquí? || When "she wakes"? Who? Is she asleep in here?
+ why: One moment that changes everything: despertó. Había llevado had already happened by then.
+LEO: ¿Y qué hizo? || And what did she do?
+YO: Los {buscar.pret.2} en el agua hasta el amanecer. Todavía los busca. || She searched for them in the water until dawn. She is searching for them still.
+ !imp MAESTRA: «Hasta el amanecer» cierra la búsqueda. ¿Y usted la deja abierta? || "Until dawn" closes the search. And you leave it open?
+ why: Hasta el amanecer sets an end, so buscó. And then the present, because the legend says she never stopped.
+CHEMA: Y grita. || And she cries out.
+NAR: Afuera, muy lejos, en el callejón: «Aaay… mis hijos…» || Outside, far away, in the alley: "Ohhh… my children…"
+NAR: Silencio. El ingeniero está debajo de la mesa. || Silence. The engineer is under the table.
+INGENIERO: Se me cayó una pluma. || I dropped a pen.
+NAR: Vuelve la luz. En el reloj son las tres y diez. En tu reloj son las once y media. || The lights come back. By the clock it is ten past three. By your watch it is half past eleven.
+CHEMA: Muy bien contada. || Very well told.
+YO: Don Chema, ¿quién gritó allá afuera? || Don Chema, who was that crying outside?
+CHEMA: ¿Usted también lo oyó? || You heard it too?
+> Don Chema barrió toda la noche. En la mañana, el piso estaba lleno de polvo. || Don Chema swept all night. In the morning the floor was covered in dust.
