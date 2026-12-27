@@ -3,7 +3,7 @@
 /* The choices made so far in this story: in this episode, and in the ones before it. @a+!b asks for a without b. */
 const flagsOf=(ep,S)=>{const old=new Set(epsOf(ep.st).filter(e=>e!=ep).flatMap(e=>G.ep[e.id]?.fl||[]));return c=>c.split('+').every(x=>x[0]=='!'?!(S.fl.includes(x.slice(1))||old.has(x.slice(1))):S.fl.includes(x)||old.has(x))};
 const bubble=(l,o={})=>{if(l.k=='scene')return `<h3 class="scene">${es(l.es)}</h3>`;
- const t=`<button class="en" aria-expanded="false">EN</button><p class="tr" hidden>${esc(own(l.en))}</p>`,s=`data-s="${esc(plain(l.es).replace(/\{[^}]+\}/g,'…'))}"`;
+ const t=enT(l.en),s=`data-s="${esc(plain(l.es).replace(/\{[^}]+\}/g,'…'))}"`;
  if(l.w=='NAR')return `<div class="nar in" ${s}>${es(l.es)}${t}</div>`;
  if(l.w=='YO')return `<div class="mine in ${o.wrong?'wrong':''}" ${s}><div class="bub">${es(l.es,i=>`<mark>${esc(cap((o.fill||[])[i]||'…',starts(l.es,i)))}</mark>`)}</div>${o.wrong?'':t}</div>`;
  return `<div class="msg in ${o.cont?'cont':''}" ${s}>${face(l.w)}<div><p class="who">${WHO[l.w]||''}</p><div class="bub">${es(l.es)}</div></div>${t}</div>`};
@@ -16,7 +16,7 @@ function play(ep,{over,store=true}={}){enter();const S=store?(G.ep[ep.id]&&!G.ep
  const prog=()=>{app.querySelector('.bar i').style.width=S.i/L.length*100+'%';if(store)save()};
  const next=(t='Continue')=>{foot.innerHTML=`<button class="btn" id="go">${t}</button>`;$('go').onclick=step;down()};
  const ro=new ResizeObserver(down);ro.observe(main);
- function ask(l){foot.innerHTML=`<div class="opts">${l.o.map((o,i)=>`<button class="opt" data-i="${i}">${plain(o.es)}<small>${esc(o.en)}</small></button>`).join('')}</div>`;down();
+ function ask(l){foot.innerHTML=`<div class="opts">${l.o.map((o,i)=>`<button class="opt" data-i="${i}">${plain(o.es)}<small hidden>${esc(o.en)}</small></button>`).join('')}</div>${EN}`;down();
   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const o=l.o[b.dataset.i];S.fl.push(o.flag);S.pick[S.i]=+b.dataset.i;put({w:'YO',es:o.es,en:o.en});S.i++;prog();step()})}
  function gap(l){const fill=[],key=S.i;let i=0,miss=0,hinted=false;
   const show=(note='')=>{foot.innerHTML=box(l,i,fill,{note});wire(foot,send,h=>{hinted=true;h.outerHTML=`<span class="mute">${TN[l.g[i].t][0]}</span>`;$('ans').focus({preventScroll:true})});down()};

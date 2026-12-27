@@ -14,9 +14,9 @@ function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;con
    card.insertAdjacentHTML('beforeend',`<p class="big">${es(it.es,k=>k<=i?`<b style="color:var(--${k<i||good?'ok':'bad'})">${cap(fill[k],starts(it.es,k))}</b>`:'…')}</p><p class="mute">${esc(it.en)}</p><div class="say ${good?'ok':'no'}">${good?j.r=='tilde'?`Right, with an accent: <b>${best(g)}</b>.`:j.r=='alt'?`Right. <b>${best(g)}</b> works too.`:'Right.':say(j,raw,g)}${it.why?.[i]?`<p>${esc(it.why[i])}</p>`:''}</div>${good?'':`<div class="tabs"><button data-cell="${cellOf(g)}|${g.p}">All forms of ${g.v}</button>${guide?`<button data-guide="${guide}">${skName[guide]}</button>`:''}</div>`}`);
    foot.innerHTML='<button class="btn" id="go">Continue</button>';$('go').focus({preventScroll:true});$('go').onclick=()=>{if(last)return next();i++;show()}};
   show()}
- function choice(it){const O=shuffle(it.o);card.innerHTML=(o.top?.()||'')+`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}${it.ox?it.html:`<p class="big">${it.html||esc(it.q)}</p>`}`;card.scrollTop=0;foot.innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(own(x))}${it.ox?`<small>${esc(own(it.ox[x].en))}</small>`:''}</button>`).join('')}</div>`;
+ function choice(it){const O=shuffle(it.o);card.innerHTML=(o.top?.()||'')+`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}${it.ox?it.html:`<p class="big">${it.html||esc(it.q)}</p>${it.tr?enT(it.tr):''}`}`;card.scrollTop=0;foot.innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(own(x))}${it.ox?`<small hidden>${esc(own(it.ox[x].en))}</small>`:''}</button>`).join('')}</div>${it.ox?EN:''}`;
   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==it.right;after(it,good);worked();save();foot.querySelectorAll('.opt').forEach((x,i)=>{x.disabled=true;if(O[i]==it.right)x.classList.add('r');else if(x==b)x.classList.add('f')});
-   if(it.full)card.querySelector('.big').innerHTML=it.full;card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.ox?esc(own(it.ox[O[b.dataset.i]].n)):it.note||''}</div>`);if(it.ox){const [w,t,te]=it.ox[O[b.dataset.i]].re;card.lastElementChild.insertAdjacentHTML('beforebegin',said({w,es:t,en:te}))}card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
+   if(it.full)card.querySelector('.big').innerHTML=it.full;foot.querySelector('.en')?.remove();foot.querySelectorAll('small').forEach(x=>x.hidden=false);if(it.tr){const t=card.querySelector('.tr');t.hidden=false;t.previousElementSibling.remove()}card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.ox?esc(own(it.ox[O[b.dataset.i]].n)):it.note||''}</div>`);if(it.ox){const [w,t,te]=it.ox[O[b.dataset.i]].re;card.lastElementChild.insertAdjacentHTML('beforebegin',said({w,es:t,en:te}))}card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
    foot.querySelectorAll('.opt').forEach(x=>{if(!x.classList.contains('r')&&!x.classList.contains('f'))x.hidden=true});$('go').onclick=next})}
  next()}
 const result=(title,big,text,rows,btns)=>{screen(`${head(title)}<main class="card" style="justify-content:${rows?'flex-start':'center'}"><h2 style="font-size:38px">${big}</h2><p>${text}</p>${rows||''}</main><footer class="foot">${btns.map(([t],i)=>`<button class="btn ${i?'sec':''}" data-b="${i}" ${i?'style="margin-top:8px"':''}>${t}</button>`).join('')}</footer>`);app.querySelectorAll('[data-b]').forEach(b=>b.onclick=btns[b.dataset.b][1])};
@@ -37,7 +37,7 @@ const FRAME={strong:['pret',(p,g,x)=>`Ayer ${p} ${g} ${x}.`,'Yesterday…'],stem
 function framed(sk,only){const key=sk=='fut'&&Math.random()<.5?'fut2':sk,[t,mk,en]=FRAME[key];
  const pool=DUEL.filter(([v])=>!only||v==only).flatMap(([v,x,xe,ve])=>(sk=='pres'?[0]:sk=='cmd'?[1]:sk=='stem'?[2,4]:[0,1,2,3,4]).map(p=>({v,x,xe,ve,p}))).filter(c=>{const g={v:c.v,t,p:c.p};return ['isp','cmd','plup'].includes(sk)?odd(c.v,sk=='cmd'?'ps':'part',c.p):sk=='ps'||sk=='is'?odd(c.v,t,c.p):formOf(g)==sk});
  if(!pool.length)return null;const c=pick(pool),g={v:c.v,t,p:c.p,...(sk=='cmd'?{sk:'cmd'}:{})};
- return {es:mk(pick(WHOP[c.p]),'{}',c.x).replace('{}','{x}'),en:`${en} (${c.ve||(DATA.verbs[c.v]||'').split(/[;,(]/)[0].trim()} ${c.xe})`.replace('to to ','to '),g:[g]}}
+ return {es:mk(pick(WHOP[c.p]),'{}',c.x).replace('{}','{x}'),en:`${en} (${c.ve||(DATA.verbs[c.v]||'').split(/[;,(]/)[0].trim()} ${c.xe})`.replace('to to ','to '),g:[g],...(key=='fut2'?{lead:TN.fut[0]}:{})}}
 /* Skills by weight: unknown 1, weak up to 3, solid .4. */
 const weigh=ids=>{const w=ids.map(i=>{const s=skill(i);return s==null?1:.4+2.6*(1-s)});let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<ids.length;i++)if((r-=w[i])<0)return ids[i];return ids[0]};
 const DS=['strong','stem','pres','fut','ps','is','plup','isp','cmd'];
@@ -60,9 +60,9 @@ function deckItem(k){const {f,x}=GL.get(k),o={glue:k,fam:f.id,en:x.en},a=answerO
  if(x.k=='#')return {...o,lead:x.q,html:x.say?said({w:x.say[0],es:x.say[1],en:x.say[2]}):'',o:x.o.map(y=>y.es),right:a,ox:Object.fromEntries(x.o.map(y=>[y.es,y]))};
  if(x.g)return {...o,lead:x.q,es:x.es,g:x.g,why:[...Array(x.g.length-1).fill(''),x.n]};
  if(f.deck=='signs')return {...o,lead:x.en,html:`<span class="sign ${f.id=='signs-road'?'':'door'}">${es(x.es)}</span>`,o:[a,...x.o],right:a,note};
- if(x.k=='?'||x.k=='Q')return {...o,html:`${x.k=='?'?es(x.es):esc(x.es)}<br><span class="mute">${esc(x.en)}</span>`,o:[a,...x.o],right:a,note};
- if(x.k)return {...o,lead:x.k=='ES'?'Heard in Spain. In Mexico it is…':'Heard in Mexico. In Spain it is…',html:`${star(es(x.es))}<br><span class="mute">${esc(x.en)}</span>`,o:[a,...x.o],right:a,note};
- return {...o,lead:x.en,html:star(es(x.es),1),full:star(es(x.es)),o:[a,...x.o],right:a,note}}
+ if(x.k=='?'||x.k=='Q')return {...o,...(x.k=='?'?{html:es(x.es),tr:x.en}:{html:`${esc(x.es)}<br><span class="mute">${esc(x.en)}</span>`}),o:[a,...x.o],right:a,note};
+ if(x.k)return {...o,lead:x.k=='ES'?'Heard in Spain. In Mexico it is…':'Heard in Mexico. In Spain it is…',html:star(es(x.es)),tr:x.en,o:[a,...x.o],right:a,note};
+ return {...o,tr:x.en,html:star(es(x.es),1),full:star(es(x.es)),o:[a,...x.o],right:a,note}}
 const said=l=>`<div class="said">${bubble(l)}</div>`;
 const famPart=f=>f.x.filter(x=>G.glue[x.es]?.b>0).length/f.x.length;
 const deckEach=(it,good)=>{if(it.again)return;const s=G.glue[it.glue];if(!s){G.glue[it.glue]=good?{b:1,d:Date.now()+STEP[1]}:{b:0,d:Date.now()+STEP[0]}}else good?rise(s):lapse(s);if(good&&G.glue[it.glue].b==0)G.glue[it.glue]={b:1,d:Date.now()+STEP[1]}};
@@ -87,7 +87,7 @@ const bank=()=>{for(const k in BANK)delete BANK[k];const add=(es,en,gs,why,top)=
 const FRAMEOF={pret:v=>VX[v]?.strong||VX[VX[v]?.like]?.strong?'strong':'stem',pres:()=>'pres',cond:()=>'fut',fut:()=>'fut',ps:()=>'ps',is:()=>'is',plup:()=>'plup',isp:()=>'isp'};
 function cellItem(k){const [v,t]=k.split('|'),L=BANK[k];if(L&&(Math.random()<.75||!FRAMEOF[t]))return {...pick(L),cell:k};const f=FRAMEOF[t]?.(v);return (f&&framed(f,v))||(L&&{...pick(L),cell:k})||{es:'{x}',en:`${DATA.verbs[v]||v}: ${TN[t][1]}`,g:[{v,t,p:G.cells[k]?.p??0}],lead:TN[t][0],cell:k}}
 function wordItem(k){const w=G.words[k],V=VOC.get(k),x=V?.x||w.x,m=V?.m||w.m,note=`<b>${esc(k)}</b>: ${esc(m)}${V?`<p>${esc(V.n)}</p>`:''}`;
- if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:`${star(esc(x),1)}<br><span class="mute">${esc(V.xe)}</span>`,o:[s,...shuffle(DATA.vocab.filter(v=>v.k!=k)).slice(0,3).map(v=>v.x.match(/\*(.+?)\*/)[1])],right:s,note}}
+ if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:star(esc(x),1),tr:V.xe,o:[s,...shuffle(DATA.vocab.filter(v=>v.k!=k)).slice(0,3).map(v=>v.x.match(/\*(.+?)\*/)[1])],right:s,note}}
  return {word:k,html:star(esc(x)),o:[m,...shuffle(DATA.vocab.filter(v=>v.k!=k&&v.m!=m)).slice(0,3).map(v=>v.m)],right:m,note}}
 const dueGlue=()=>Object.keys(G.glue).filter(k=>GL.has(k)&&due(G.glue[k]));
 const dueN=()=>dueCells().length+dueWords().length+dueGlue().length;
