@@ -1,4 +1,4 @@
-/* ---------- rounds of cards: level check, duel, what if, phrases, daily revision ----------
+/* ---------- rounds of cards: level check, what if, phrases, daily revision ----------
    An item is a sentence with gaps {es,en,g,top}, or a choice {q,o,right,note}. */
 function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;const missed=[];
  screen(`${head(o.title)}<div class="bar"><i></i></div><main class="card" id="card"></main><footer class="foot" id="foot"></footer>`);const card=$('card'),foot=$('foot');
@@ -29,7 +29,7 @@ function levelCheck(){const first=[],second={};for(const c of DATA.check){if(fir
  const done=()=>{G.checked=1;save();const W=SK.filter(s=>lost.has(s));
   result('Level check',W.length?`${N-W.length} of ${N} are solid`:'All solid',W.length?'These are worth your time. The games will ask for them more often.':'You passed every point. The story will still find something.',W.map(s=>`<button class="row" data-guide="${s}"><span><b>${skName[s]}</b><small>${esc(DATA.guide.find(g=>g.id==s).x[0][0])}</small></span><em>${skill(s)>0?'Shaky':'Missed'}</em></button>`).join(''),[[`Play episode ${epNow()+1}`,()=>startEp(epsOf(G.story)[epNow()])]])};
  run()}
-/* ---- verb duel: ten irregular forms, the shaky ones more often ---- */
+/* ---- irregular forms in short sentences, the shaky ones more often: for lucha libre, the race and the revision ---- */
 const DUEL='tener:suerte:luck;hacer:ruido:noise:to make;decir:la verdad:the truth:to tell;traer:el postre:the dessert;poner:la mesa:the table:to set;poder:entrar:to get in;querer:salir:to go out;saber:la respuesta:the answer;venir:a cenar:to dinner;andar:por el centro:around the centre;caber:en el coche:in the car;estar:en casa:at home;ir:al mercado:to the market;dar:las gracias:thanks;ver:el partido:the match;oír:la música:the music;traducir:la carta:the letter;pedir:la cuenta:the bill;dormir:en el sofá:on the sofa;sentir:frío:cold:to feel;seguir:el camino:the path;elegir:el vino:the wine;servir:la cena:dinner;mentir:otra vez:again;leer:el periódico:the paper;huir:de la fiesta:from the party;volver:temprano:early;encontrar:las llaves:the keys;cerrar:la puerta:the door;contar:el secreto:the secret;jugar:dominó:dominoes;empezar:de nuevo:again;pensar:en el viaje:about the trip;conocer:al vecino:the neighbour;proponer:un trato:a deal;mantener:la calma:calm;salir:a tiempo:on time;sonreír:para la foto:for the photo;escribir:la carta:the letter;abrir:el sobre:the envelope;resolver:el problema:the problem;romper:el plato:the plate;descubrir:el secreto:the secret;reconocer:la voz:the voice;proteger:la casa:the house;enviar:el paquete:the parcel;llegar:temprano:early;buscar:las llaves:the keys'.split(';').map(x=>x.split(':'));
 for(const [v,m] of Object.entries({conocer:'to know, to meet',sentir:'to feel',traducir:'to translate',seguir:'to follow',huir:'to flee',empezar:'to start',proponer:'to propose',mantener:'to keep',sonreír:'to smile',resolver:'to solve',descubrir:'to discover',proteger:'to protect',enviar:'to send'}))DATA.verbs[v]??=m;
 const WHOP=[['yo'],['tú'],['ella','él','usted'],['nosotros'],['ellos','ustedes']];
@@ -42,9 +42,6 @@ function framed(sk,only){const key=sk=='fut'&&Math.random()<.5?'fut2':sk,[t,mk,e
 const weigh=ids=>{const w=ids.map(i=>{const s=skill(i);return s==null?1:.4+2.6*(1-s)});let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<ids.length;i++)if((r-=w[i])<0)return ids[i];return ids[0]};
 const DS=['strong','stem','pres','fut','ps','is','plup','isp','cmd'];
 function duelItems(n){const O=[],s=new Set();for(let i=0;i<200&&O.length<n;i++){const x=framed(weigh(DS));if(x&&!s.has(x.g[0].v)){s.add(x.g[0].v);O.push(x)}}return O}
-function duel(){const foe=pick(story().foes);let me=0,her=0;
- drill(duelItems(10),{title:'Verb duel',top:()=>`<div class="duel"><div>${face('YO')}<br>You</div><strong>${me} : ${her}</strong><div>${face(foe)}<br>${WHO[foe]}</div></div>`,each:(it,good)=>good?me++:her++,
-  end:({missed})=>{if(me>her)G.wins++;save();result('Verb duel',me>her?'You win':me==her?'A draw':`${WHO[foe]} wins`,`${me} to ${her}. ${G.wins} ${G.wins==1?'duel':'duels'} won so far.`,missRows(missed),[['Play again',duel],['Done',goHome]])}})}
 /* ---- a sentence on top, and what becomes of it: what if, reported speech ---- */
 const turned=(title,data,n)=>function again(){drill(shuffle(data).slice(0,n).map(w=>({...w,top:w.fact})),{title,hint:1,end:({ok,n,missed})=>result(title,`${ok} of ${n}`,'sentences right the first time.',missRows(missed),[['Play again',again],['Done',goHome]])})};
 const whatIf=turned('What if…?',DATA.whatif,6),heSaid=turned('He said, she said',DATA.said,8);
