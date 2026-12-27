@@ -31,7 +31,7 @@ async function phone(name){const ctx=await b.newContext({viewport:{width:412,hei
  const home=async()=>{await p.goBack();await p.waitForSelector('#main')};
  /* a game of cards from the home screen to its end and back */
  const cards=async(g,deck)=>{await p.click(`[data-game=${g}]`);if(deck){await inView('#go',g+' menu');await shot('g-'+g+'-menu');await p.click('#go')}let k=0;while(!(await p.locator('[data-b]').count())&&k++<160){await step(q=>q%5==4,1);if([1,2,7].includes(k)){await shot(`g-${g}-${k}`);await wide(g)}}ok(k<160,g+' ends, last seen: '+(k<160?'':(await p.locator('#app').textContent()).slice(0,300)));await shot(`g-${g}-end`);await inView('[data-b="0"]',g+' end');await p.locator('[data-b]').last().click();if(deck)await home();await p.waitForSelector('#main')};
- const episodes=async(st,from=0)=>{const N=D.eps.filter(e=>e.st==st).length;for(let e=from;e<N;e++){let k=0;while(k++<400){if(k==9&&e<2||k==40&&e>1)await shot(`${st}${e+1}-story`);
+ const episodes=async(st,from=0)=>{const N=D.eps.filter(e=>e.st==st).length;for(let e=from;e<N;e++){let k=0;while(k++<400){if(k==9&&e<2||k==14&&e>1)await shot(`${st}${e+1}-story`);
    const go=p.locator('#foot #go');if(await go.count()&&(await go.textContent())=='See how it went'){await go.click();break}
    if(e==1&&k==30){await home();await inView('#main small','home');ok(/Continue episode 2/.test(await p.locator('#main').textContent()),'an episode can be continued');await p.click('#main')}
    if(!await step(q=>q%(e+3)==0,(e+st.charCodeAt())%2))await p.waitForTimeout(20)}

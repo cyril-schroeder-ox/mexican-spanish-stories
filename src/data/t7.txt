@@ -1,0 +1,66 @@
+@@ t7 | Se lo dije | Me lo, te lo, se lo: quién le da qué a quién | selo
+= Calle Petén, un domingo, seis meses después
+NAR: La mesa sigue siendo para ocho, pero ya nadie se sienta en la silla de la abuela. El gato, sí. || The table is still for eight, but nobody sits in Grandma's chair any more. The cat does.
+@queda BETO: ¿Y Lyon? ¿Ya no te extraña Lyon? || And Lyon? Doesn't Lyon miss you any more?
+@!queda BETO: ¿Cuándo llegaste? ¿Ya comiste? ¿Quieres comer otra vez? || When did you get here? Have you eaten? Do you want to eat again?
+YO: Tío, ¿y las llaves del vocho? || Uncle, what about the keys to the Beetle?
+BETO: Las traía en la mano hace un segundo. || I had them in my hand a second ago.
+YO: No, tío. Ayer {dar.pret.0=se las di:las llaves, a mi tía}. || No, Uncle. I gave them to my aunt yesterday.
+ why: Le + las can't stand side by side: le becomes se. Se las di: I gave them to her. The person comes first, the thing second.
+BETO: ¿A Chayo? ¿Para qué quiere Chayo el vocho? || To Chayo? What does Chayo want the Beetle for?
+NAR: Buena pregunta. Tu tía se compró un vestido. Se cortó el pelo. Canta. || Good question. Your aunt has bought a dress. She has cut her hair. She sings.
+LUCHA: Tu tía tiene novio. || Your aunt has a boyfriend.
+BETO: ¿QUÉ? || WHAT?
+YO: Doña Lucha, ¿quién {contar.pret.2=se lo contó:eso, a usted}? || Doña Lucha, who told you that?
+ why: To her as usted it is le + lo, so se lo contó. To a friend it would be ¿quién te lo contó?
+LUCHA: Mis binoculares. || My binoculars.
+
+= La puerta
+NAR: Suena el timbre. Es Damián Ferrer, con flores, corbata y una sonrisa enorme. || The doorbell rings. It is Damián Ferrer, with flowers, a tie and an enormous smile.
+@entra XIMENA: Qué raro. Lleva seis meses lavando los platos aquí y nunca lo había visto sonreír. || How odd. He's been washing the dishes here for six months and I'd never seen him smile.
+@!entra XIMENA: Qué raro. La última vez dejó un conejo y se fue llorando. || How odd. Last time he left a rabbit and went away crying.
+FABIÁN: ¡Familia! ¡Mi amor! || Family! My love!
+NAR: Mi amor es tu tía. Tu tío se sienta. || My love is your aunt. Your uncle sits down.
+CHAYO: Se los iba a decir en el postre. || I was going to tell you over dessert.
+YO: ¿Damián? ¿El del conejo? ¿Y por qué no {decir.pret.1=nos lo dijiste:eso, a nosotros}, tía? || Damián? The one with the rabbit? And why didn't you tell us, Auntie?
+ why: Nos for us, lo for the news: nos lo dijiste. Nos and me don't change before lo; only le and les do.
+CHAYO: Porque tu tío iba a poner esa cara. || Because your uncle was going to make that face.
+FABIÁN: Beto, hermano, ¿un tequila? Déjame servírtelo. || Beto, brother, a tequila? Let me pour it for you.
+NAR: Lo sirve con la mano izquierda. Se come los chilaquiles con cilantro. Le habla de tú a doña Lucha. || He pours it with his left hand. He eats the chilaquiles with coriander. He calls Doña Lucha tú.
+LUCHA: El licenciado odia el cilantro. || The lawyer hates coriander.
+YO: Y es derecho. Firmó el recibo del préstamo con la derecha, yo {ver.pret.0=lo vi:a él}. || And he's right-handed. He signed the receipt for the loan with his right hand, I saw him.
+ why: A man as direct object: lo. In Spain you would often hear le vi. Vi has no accent.
+LUCHA: Mm. || Hm.
+
+? Doña Lucha te mira por encima de los lentes.
+- Aquí hay algo raro. || There's something odd here. => sospecha
+- Es el amor. El amor cambia a la gente. || It's love. Love changes people. => amor7
+
+@sospecha LUCHA: Eso me gusta oír. Mañana, a las seis, en mi azotea. Trae pan. || That's what I like to hear. Tomorrow, at six, on my roof. Bring bread.
+@amor7 LUCHA: El amor cambia a la gente. No le cambia la mano. || Love changes people. It doesn't change their hand.
+
+= La cocina
+CHAYO: ¿Estás enojad«o|a» conmigo? || Are you angry with me?
+YO: No, tía. Nada más me hubiera gustado saberlo. || No, Auntie. I'd just have liked to know.
+CHAYO: Me voy a casar. El sábado. || I'm getting married. On Saturday.
+YO: ¿Este sábado? || This Saturday?
+CHAYO: Él tiene prisa. Dice que ya perdimos veinte años. || He's in a hurry. He says we've already lost twenty years.
+CHAYO: ¿Ves este anillo? Era de su mamá. || See this ring? It was his mother's.
+YO: Es precioso. ¿Cuándo {dar.pret.2=te lo dio:el anillo, a ti}? || It's beautiful. When did he give it to you?
+ why: Te lo dio: person first, thing second. With usted it would be ¿cuándo se lo dio?
+CHAYO: Anoche. Se le cayó en la sopa. Estaba nerviosísimo. || Last night. He dropped it in the soup. He was so nervous.
+CHAYO: Oye. No le digas todavía a tu tío que es el sábado. Le va a dar algo. || Listen. Don't tell your uncle yet that it's on Saturday. He'll have a fit.
+? Tu tío entra a la cocina.
+- Tío, siéntate. Se casan el sábado. || Uncle, sit down. They're getting married on Saturday. => dijo7
+- Aquí, platicando. De recetas. || Just chatting. About recipes. => callo7
+
+@dijo7 BETO: ¿ESTE sábado? || THIS Saturday?
+@dijo7 CHAYO: Te pedí una sola cosa. || I asked you for one thing.
+@dijo7 YO: Perdón, tía. Alguien tenía que {decir.inf.2=decírselo:eso, a él}. || Sorry, Auntie. Somebody had to tell him.
+ why: Pronouns can hang on to an infinitive: decírselo. The accent keeps the stress on the i.
+@callo7 BETO: ¿Recetas de qué? || Recipes for what?
+@callo7 CHAYO: De pastel. De tres pisos. || Cake. Three tiers.
+@callo7 NAR: Tu tío se queda pensando quién cumple años. || Your uncle is left wondering whose birthday it is.
+NAR: En la sala, el licenciado habla por teléfono, muy bajito. Alcanzas a oír una frase. || In the living room, the lawyer is on the phone, speaking very quietly. You manage to catch one sentence.
+FABIÁN: El sábado firma ella, y el domingo ya no estoy. || On Saturday she signs, and by Sunday I'm gone.
+> El licenciado tiene zapatos nuevos, mano nueva y muy mala memoria. || The lawyer has new shoes, a new hand and a very bad memory.

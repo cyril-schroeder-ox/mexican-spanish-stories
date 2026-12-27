@@ -1,0 +1,77 @@
+@@ r10 | Yo que tú | Dar consejos: yo que tú, deberías, si fuera… | yoque
+= Una gasolinera, Puebla, miércoles, 1:00 de la tarde
+NAR: Itzel no ha dicho nada desde Veracruz. Ha limpiado los lentes catorce veces. || Itzel hasn't said a thing since Veracruz. She has cleaned her glasses fourteen times.
+ITZEL: Me dieron el trabajo. || I got the job.
+YO: ¿Cuál trabajo? || What job?
+ITZEL: En Vancouver. Trenes. Horarios de trenes. Tres años. || In Vancouver. Trains. Train timetables. Three years.
+NAR: Es el trabajo que ella inventaría si pudiera inventar un trabajo. || It's the job she would invent if she could invent a job.
+YO: ¡Itzel! ¿Y qué les {decir.pret.1}? || Itzel! And what did you tell them?
+ !imp ITZEL: ¿Qué les «decía»? ¿Cuando sueño con esto? «Sí». Siempre digo que sí. || What "did I use to say"? When I dream about it? "Yes". I always say yes.
+ !perf ITZEL: ¿Qué les «he dicho»? Hasta hoy, nada. || What "have I said"? So far, nothing.
+ why: One phone call, over: dijiste. Never dijistes, though you will hear it.
+ITZEL: Que les contesto hoy a las seis. || That I'd give them an answer today at six.
+ITZEL: No se lo digas a Toño. || Don't tell Toño.
+NAR: Toño vuelve del baño cantando el verso de ayer. || Toño comes back from the toilet singing yesterday's verse.
+? Toño arranca. Itzel mira por la ventana.
+- Toño, Itzel tiene algo que contarte. || Toño, Itzel has something to tell you. => cuentas
+- Pones música. || You put some music on. => musica10
+
+@cuentas ITZEL: Te voy a matar. || I'm going to kill you.
+@cuentas NAR: Se lo cuenta. Toño maneja muy derecho, mirando mucho la carretera. || She tells him. Toño drives very straight, looking hard at the road.
+@cuentas TOÑO: Qué padre. Qué padre. Trenes. Qué padre. || That's great. That's great. Trains. That's great.
+@musica10 NAR: Suena una canción de despedida. Cambias. Otra canción de despedida. La apagas. || A farewell song comes on. You switch. Another farewell song. You turn it off.
+
+= Un mirador, los volcanes al fondo
+NAR: La combi se calienta. Hay que esperar una hora. Itzel se va a caminar. Toño se queda contigo. || The van overheats. You have to wait an hour. Itzel goes for a walk. Toño stays with you.
+@musica10 TOÑO: Le pasa algo. Lleva catorce limpiadas de lentes. || Something's the matter with her. She's cleaned her glasses fourteen times.
+@musica10 YO: Pregúntale a ella. || Ask her.
+TOÑO: ¿Tú qué harías? Si fueras yo. || What would you do? If you were me.
+? Yo que tú…
+- Se lo diría hoy. Antes de las seis. || I'd tell her today. Before six. => dile
+- La dejaría irse tranquila. || I'd let her go in peace. => callate
+
+@dile YO: Yo que tú, se lo {decir.cond.0.yoque} hoy. || If I were you, I'd tell her today.
+ !fut TOÑO: ¿Se lo «dirás» tú? ¡Ni se te ocurra! || You "will" tell her? Don't even think of it!
+ !is TOÑO: ¿«Dijera»? Si tú fueras yo. Pero tú eres tú. || If you were me. But you're you.
+ !pres TOÑO: ¿Se lo «dices»? ¿Tú? ¡No! || You're telling her? You? No!
+ why: Yo que tú, if I were you, + conditional. Decir has the short stem dir-: diría.
+@callate YO: Yo que tú, no le {pedir.cond.0.yoque} que se quede. || If I were you, I wouldn't ask her to stay.
+ !fut TOÑO: ¿No le «pedirás»? ¿Tú qué tienes que pedirle? || You "won't ask" her? What would you have to ask her?
+ !is TOÑO: ¿«Pidiera»? Ajá, si tú fueras yo… || Uh-huh, if you were me…
+ !pres TOÑO: ¿Tú no le «pides»? Qué bueno. ¿Y yo? || You're not asking? Good. And me?
+ why: Yo que tú, if I were you, + conditional. The conditional is built on the infinitive: pediría.
+TOÑO: ¿Y si dice que no? || And if she says no?
+YO: No se {morir.pres.2} nadie de eso. || Nobody dies of that.
+ !ps TOÑO: ¿«No se muera nadie»? ¿Es una orden? || "Let nobody die"? Is that an order?
+ !fut TOÑO: ¿Nadie se «morirá»? ¿Lo prometes? || Nobody "will"? Do you promise?
+ why: A general truth, so the present: nadie se muere de eso.
+TOÑO: En las canciones, todos. || In songs, everyone does.
+NAR: Toño se levanta. Se vuelve a sentar. Se levanta. Va hacia los volcanes, donde hay una mujer con lentes. || Toño gets up. He sits down again. He gets up. He walks towards the volcanoes, where there is a woman with glasses.
+@dile NAR: Los ves de lejos. Él mueve mucho las manos. Ella, nada. Luego ella se ríe. Luego él se cae. || You watch them from afar. He's waving his hands a lot. She isn't moving at all. Then she laughs. Then he falls over.
+@callate NAR: Los ves de lejos. Él le enseña el Popocatépetl. Ella le enseña el celular. Se abrazan mucho rato. || You watch them from afar. He shows her Popocatépetl. She shows him her phone. They hug for a long time.
+
+= Coyoacán, 6:00 de la tarde
+NAR: La combi se para exactamente donde empezó todo. No porque alguien la pare. Se para. || The van stops exactly where it all began. Not because anybody stops it. It just stops.
+NAR: Sale humo. Un humo azul, elegante. La combi suspira por última vez. || Smoke comes out. Blue, elegant smoke. The van sighs for the last time.
+TOÑO: Cuarenta y tres años. || Forty-three years.
+YO: Nos {llevar.pret.2} hasta el final. || She took us all the way.
+ !imp TOÑO: ¿Nos «llevaba»? ¿Y a la mitad qué? No, llegó. Nos trajo. || She "was taking" us? And halfway through? No, she made it. She brought us home.
+ !pres TOÑO: ¿Nos «lleva»? Ya no, mírala. || She "takes" us? Not any more, look at her.
+ why: Hasta el final closes the journey: pretérito, llevó.
+NAR: Suena el celular de Itzel. Son las seis. || Itzel's phone rings. It's six o'clock.
+@dile ITZEL: Dile que espere un minuto. || Tell them to wait a minute.
+@dile ITZEL: ¿Hay trenes en Vancouver que lleven guajolotes? || Are there trains in Vancouver that take turkeys?
+@dile TOÑO: Debería haber una tabla. || There ought to be a spreadsheet.
+@callate ITZEL: Sí. Sí, acepto. || Yes. Yes, I accept.
+@callate TOÑO: Alguien tiene que cuidar al guajolote. || Somebody has to look after the turkey.
+YO: Oigan. ¿Y si la {arreglar.pres.3}? || Hey. What if we fix her?
+ !is ITZEL: ¿Y si la «arregláramos»? Qué delicado. Pero sí. || How delicately put. But yes.
+ !fut ITZEL: ¿«Y si la arreglaremos»? Después de «y si», nunca futuro. || After y si, never the future.
+ !ps ITZEL: ¿«Y si la arreglemos»? O «arreglémosla», o «y si la arreglamos». || Either "arreglémosla" or "y si la arreglamos".
+ why: ¿Y si…? makes a suggestion, and takes the present, or arregláramos to sound more tentative.
+ITZEL: Costaría más que comprar otra. || It would cost more than buying another one.
+TOÑO: Don Chuy me debe un favor. || Don Chuy owes me a favour.
+NAR: Se miran los tres. Es una idea terrible. || The three of you look at one another. It's a terrible idea.
+TOÑO: Conozco un atajo. || I know a short cut.
+> @dile Vancouver, enero. Dos mexicanos y un guajolote en un tren. Llegan a tiempo. Ella hizo la tabla; él la canción. || Vancouver, January. Two Mexicans and a turkey on a train. They arrive on time. She made the spreadsheet; he wrote the song.
+> @callate Itzel manda una foto de un tren cada lunes. Toño contesta con un verso. Van cuarenta y dos. || Itzel sends a photo of a train every Monday. Toño replies with a verse. So far there are forty-two.

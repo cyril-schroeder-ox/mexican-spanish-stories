@@ -1,0 +1,53 @@
+@@ d8 | Lo raro del caso | Lo que, lo raro, lo difícil que es | lo
+= Museo Nacional del Sonido, miércoles, 11:00
+NAR: Un museo de la música donde no se permite hacer ruido. En la entrada hay un letrero: «Shh». || A music museum where no noise is allowed. At the entrance there is a sign: "Shh".
+QUIROGA: Lo primero es no decir a qué venimos. || The first thing is not to say why we've come.
+YO: ¿Y qué decimos? || And what do we say?
+QUIROGA: Que nos encanta el sonido. || That we love sound.
+NAR: La directora, la doctora Montes, lleva un saco gris con botones dorados. Los tiene todos. Los cuentas dos veces. || The director, Dr Montes, wears a grey jacket with gold buttons. She has all of them. You count them twice.
+MONTES: Bienvenidos. Aquí guardamos lo que México está dejando de escuchar. || Welcome. Here we keep what Mexico is no longer listening to.
+YO: ¿Y qué es lo más valioso que {tener.pres.2.usted}? || And what is the most valuable thing you have?
+ !tu MONTES: ¿«Tienes»? Soy doctora. Dos veces. || Tú? I'm a doctor. Twice over.
+ why: You have just met, and she has a title: usted. Lo más valioso que tiene: lo + adjective is "the … thing".
+MONTES: Teníamos un organillo alemán de 1889. Se lo prestamos a alguien. No volvió. || We had a German barrel organ from 1889. We lent it to somebody. It never came back.
+QUIROGA: ¿Se lo prestaron a quién? || Lent it to whom?
+MONTES: A un señor Barrera. En 1979. || To a Mr Barrera. In 1979.
+NAR: La Quiroga y tú no se miran. Se nota muchísimo. || Quiroga and you don't look at each other. It's extremely obvious.
+
+= El pasillo
+YO: Comandante, don Lupe no nos {decir.pret.2} la verdad. || Commander, Don Lupe didn't tell us the truth.
+ !imp QUIROGA: ¿No nos la «decía»? Una vez basta. || He "wasn't telling" us? Once is enough.
+ !perf QUIROGA: ¿No nos la «ha dicho»? Todavía puede, entonces. Optimista. || He "hasn't told" us? Then he still may. An optimist.
+ why: One conversation, yesterday, over: dijo. Irregular: dije, dijo, dijeron, without an i.
+QUIROGA: Nos dijo lo que le convenía. No es lo mismo que mentir. Es peor. || He told us what suited him. That isn't the same as lying. It's worse.
+QUIROGA: Lo raro no es que lo robaran. Lo raro es que nadie lo haya pedido en cuarenta y siete años. || The odd thing isn't that it was stolen. The odd thing is that nobody has asked for it in forty-seven years.
+NAR: Al fondo, un guardia joven empuja un carrito. Le falta un botón. Tiene una venda en la mano, con marcas de dientes chiquitos. || At the far end, a young guard is pushing a trolley. He is missing a button. He has a bandage on his hand, with small teeth marks.
+
+? El guardia todavía no los ve.
+- Lo sigues al sótano. || You follow him to the basement. => sotano
+- Le dices: «Bonita venda.» || You say to him: "Nice bandage." => venda8
+
+@sotano NAR: Bajas veinte escalones. Huele a polvo y a madera vieja. El guardia destapa algo grande y le habla en voz baja. || You go down twenty steps. It smells of dust and old wood. The guard uncovers something large and speaks to it in a low voice.
+@sotano MATEO: Ya estás en tu casa, abuelo. || You're home now, Grandpa.
+@venda8 MATEO: Me mordió un perro. || A dog bit me.
+@venda8 YO: ¿Un perro con pulgares? || A dog with thumbs?
+@venda8 NAR: Se pone blanco. Luego se sienta en el carrito. El carrito canta. || He goes white. Then he sits down on the trolley. The trolley sings.
+MATEO: No es lo que piensan. || It isn't what you think.
+QUIROGA: Siempre es lo que pienso. Es lo triste de mi trabajo. || It's always what I think. That's the sad thing about my job.
+
+= El sótano
+NAR: El organillo es de caoba, con ángeles pintados. Uno de los ángeles tiene bigote. || The barrel organ is mahogany, with painted angels. One of the angels has a moustache.
+MATEO: Mi bisabuelo lo construyó en Berlín. Lo dice adentro. Miren. || My great-grandfather built it in Berlin. It says so inside. Look.
+YO: Entonces, ¿tú lo {robar.pret.1.usted}? || So you stole it?
+ !usted MATEO: ¿«Robó»? ¿Quién, mi bisabuelo? || "Did he steal"? Who, my great-grandfather?
+ why: Mateo is about twenty, and you're asking him directly: tú. With robó he thinks you mean somebody else.
+MATEO: Lo traje a su casa. El museo lo prestó y nadie hizo nada. || I brought it home. The museum lent it and nobody did anything.
+YO: Lo que no {entender.pres.0} es por qué dejaste al chango. || What I don't understand is why you left the monkey.
+ !ps MATEO: ¿«Lo que no entienda»? Lo que no entiendas, me lo preguntas. || "Whatever you don't understand"? Then just ask.
+ !pret MATEO: ¿Lo que no «entendiste»? Me mordió, eso fue lo que pasó. || What you "didn't"? He bit me, that's what happened.
+ why: Lo que no entiendo: one particular thing, known to you, so indicative. Lo que no entienda would be whatever it may turn out to be.
+MATEO: ¿Lo dejé? ¡Él no me dejaba a mí! || I left him? He wouldn't leave me!
+QUIROGA: Hay dos dueños, un organillo y un chango. Lo difícil no es encontrar al ladrón. || There are two owners, one organ and one monkey. The hard part isn't finding the thief.
+YO: ¿Entonces qué es lo difícil? || So what is the hard part?
+QUIROGA: Decidir a quién se lo quitaron primero. || Deciding whom it was taken from first.
+> Adentro del organillo hay un papel. Lleva ahí desde 1979. || Inside the organ there is a piece of paper. It has been there since 1979.

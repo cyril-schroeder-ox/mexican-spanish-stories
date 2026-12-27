@@ -190,3 +190,76 @@ The answer to a hubieras is often another: pues me hubieras preguntado.
 * Hubieras visto su cara. || You should have seen his face.
 * No debí decirlo. || I shouldn't have said it.
 * Me hubieras hablado. || You should have rung me.
+selo | Se lo dije: who gets what
+Two pronouns together always stand in the same order: the person, then the thing. Me lo dijo: he told it to me. Te la doy: I'll give it to you.
+Le and les can't stand next to lo, la, los, las. They turn into se: le + lo is se lo. Se lo dije can mean told him, her, you (usted) or them; add a él, a ella if it matters.
+The pair goes in front of a conjugated verb, and is joined to the end of an infinitive, a gerund or a command: quiero decírtelo, dámelo, no me lo des.
+French puts lui and leur after the thing: je le lui ai dit. Spanish never does.
+In Mexico, se los dije is what people say for I told you all (it): the plural of ustedes jumps onto lo. You will hear it everywhere.
+* Se lo di a tu hermana. || I gave it to your sister.
+* ¿Me lo prestas? || Will you lend it to me?
+* Tenía que decírselo. || I had to tell him.
+paraque | Para que, antes de que, sin que
+Some links always bring the subjunctive, because what follows them is a goal, a condition or something still ahead: para que (so that), antes de que (before), sin que (without), a menos que (unless), con tal de que (as long as), en caso de que (in case).
+When both halves have the same subject, drop the que and use the infinitive: lo hago para ayudar, but lo hago para que me ayudes.
+After a past verb the subjunctive goes into the past too: cerré la puerta para que no entrara el gato.
+French: pour que, avant que, sans que and à moins que take the subjunctive as well.
+* Te lo digo para que lo sepas. || I'm telling you so that you know.
+* Vámonos antes de que llueva. || Let's go before it rains.
+* Salió sin que nadie la viera. || She left without anybody seeing her.
+queria | Quería que vinieras
+When the wish, the order or the feeling lies in the past, the subjunctive steps back with it. Quiero que vengas: I want you to come. Quería que vinieras: I wanted you to come.
+The same goes for me pidió que, me dijo que (as an order), esperaba que, me gustaría que, no quería que.
+Build it from the ellos form of the pretérito: vinieron, viniera; dijeron, dijera; pidieron, pidiera. If you know the pretérito, you know this one.
+French has given up its imperfect subjunctive in speech. Mexican Spanish uses it every day.
+* Me pidió que me quedara. || She asked me to stay.
+* No quería que te enteraras así. || I didn't want you to find out like this.
+* Me gustaría que me lo dijeras tú. || I'd like you to be the one who tells me.
+peri | Sigue tocando, va llegando, anda buscando
+A verb of movement plus a gerund shows how an action unfolds. Estar + gerund is the plain version: it is happening now.
+Seguir + gerund: to still be doing, to go on doing. Ir + gerund: bit by bit, on the way. Andar + gerund: going around doing it, often in a scattered way. Llevar + time + gerund: for how long.
+The first verb carries the tense and the person; the gerund never changes. Pronouns can go before it all or on the end of the gerund: lo sigo buscando, sigo buscándolo.
+English -ing often isn't a gerund: after a preposition Spanish uses the infinitive. Sin decir nada: without saying anything.
+* Sigo pensando lo mismo. || I still think the same.
+* Anda buscando trabajo. || He's looking around for work.
+* La gente iba llegando. || People were arriving, a few at a time.
+lo | Lo raro, lo que dijo
+Lo + adjective turns a quality into a thing: lo raro, the odd thing; lo mejor, the best part; lo mío, what is mine or what I'm good at.
+Lo que is what in the middle of a sentence: no entiendo lo que dices. Qué with an accent asks: ¿qué dices? French ce que and qu'est-ce que divide the work the same way.
+Lo que + indicative is something definite: haz lo que dice. Lo que + subjunctive leaves it open: haz lo que quieras, do whatever you like.
+Lo + adjective + que means how: no sabes lo difícil que es. The adjective agrees: lo cansados que estaban.
+* Lo raro es que nadie llamó. || The odd thing is that nobody called.
+* Eso es lo que más me gusta. || That's what I like best.
+* No sabes lo cara que está la luz. || You've no idea how expensive electricity is.
+hastaque | En cuanto llegue, hasta que salga
+En cuanto (as soon as), hasta que (until), después de que (after), mientras (as long as) behave like cuando: subjunctive when the moment is still ahead, indicative when it has happened or happens every day.
+En cuanto llegue, te aviso: I'll tell you as soon as I arrive. En cuanto llegué, te avisé: I told you as soon as I arrived. En cuanto llego, me quito los zapatos: every day.
+Mexicans often say hasta for a starting point: abren hasta las diez can mean they don't open until ten. Ask if it matters.
+Antes de que always takes the subjunctive.
+* Avísame en cuanto sepas algo. || Let me know as soon as you hear anything.
+* No nos vamos hasta que nos paguen. || We're not leaving until they pay us.
+* Mientras no llueva, seguimos. || As long as it doesn't rain, we carry on.
+aunque | Aunque es, aunque sea
+Aunque + indicative states a fact and means although: aunque llueve, salimos. It is raining, and we go out.
+Aunque + subjunctive leaves the fact open, or waves it aside, and means even if: aunque llueva, salimos. Rain or no rain.
+Aunque + past subjunctive makes it unlikely: aunque me pagaran, no iría. Even if they paid me, I wouldn't go.
+Por más que and por mucho que mean however much: por más que lo intentes. French bien que always takes the subjunctive, même si never does; aunque does both jobs.
+* Aunque es caro, vale la pena. || Although it's expensive, it's worth it.
+* Aunque sea caro, lo voy a comprar. || Even if it's expensive, I'm going to buy it.
+* Por más que busco, no lo encuentro. || However much I look, I can't find it.
+volvera | Acabo de llegar, volvió a llover
+Some verbs lend their meaning to an infinitive. The little word between them is fixed and has to be learnt with the verb.
+Acabar de: to have just done. Volver a: to do again. Dejar de: to stop doing. Ponerse a: to set about, to start all of a sudden. No dejar de can also mean be sure to: no dejes de llamarme.
+Acabo de llegar is I've just arrived; acababa de llegar is I had just arrived. In the pretérito, acabé de comer, it means finishing.
+French has venir de for acabar de. Volver a replaces the French re-: volver a leer, relire.
+* Acaba de salir. || He's just left.
+* No lo vuelvas a hacer. || Don't do it again.
+* Dejé de fumar en mayo. || I stopped smoking in May.
+yoque | Yo que tú, deberías
+Yo que tú + conditional: if I were you, I'd… Also yo en tu lugar, or the full si yo fuera tú.
+Deberías + infinitive: you should. Tendrías que: you'd have to, you really ought to. Debes is stronger; debe de + infinitive is a guess: debe de estar dormido.
+Podrías + infinitive, or ¿y si…? + present, puts the advice as an idea: ¿y si le hablas? Te recomiendo que takes the subjunctive.
+The conditional uses the whole infinitive plus -ía, with the same short stems as the future: diría, haría, tendría, saldría.
+* Yo que tú, no iría. || If I were you, I wouldn't go.
+* Deberías descansar. || You should rest.
+* ¿Y si le preguntamos a tu mamá? || What if we ask your mum?

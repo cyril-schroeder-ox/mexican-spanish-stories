@@ -1207,3 +1207,127 @@ prepa|sixth form, high school (Mexico)
 reproche|reproach
 observación|remark
 ninguno|none, neither
+memoria|memory
+binoculares|binoculars
+sonrisa|smile
+cilantro|coriander
+mm|hm
+lentes|glasses (Mexico)
+anillo|ring
+nerviosísimo|terribly nervous
+termo|thermos flask
+perico|parakeet
+inteligencia|intelligence
+fraude|fraud
+secretaria,secretario|secretary
+escritorio|desk
+taza|cup
+bebé|baby
+gorro|woolly hat, bonnet
+imaginación|imagination
+juventud|youth
+blusa|blouse
+autodidacta|self-taught
+himno|anthem
+pinza|pliers, tongs
+ratero|thief, burglar
+crac|crack
+barba|beard
+arrugadísimo|terribly creased
+dieciséis|sixteen
+catorce|fourteen
+funcionado|worked
+delante|in front
+telenovela|soap opera
+condición|condition
+cita|date, appointment
+octubre|October
+nervios|nerves
+nudo|knot
+crisis|crisis
+reunido|gathered
+ceremonia|ceremony
+detallito|little detail
+mosca|fly
+pájaro|bird
+corto|short
+policía|police officer, police
+golondrina|swallow
+jardín|garden
+centenario|centenary
+coyote|coyote
+bronce|bronze
+vendedor|seller
+uniforme|uniform
+organillero|organ grinder
+pulpo|octopus
+carrito|trolley, little cart
+fresno|ash tree
+plátano|banana
+brillante|shiny, brilliant
+queja|complaint
+dorado|golden
+nacional|national
+saco|jacket (Mexico), sack
+sonido|sound
+directora,director|director
+bienvenido|welcome
+alemán|German
+basta|that's enough
+optimista|optimist
+chiquito|tiny
+caoba|mahogany
+ángel|angel
+e|and (before an i sound); the letter e
+fecha|date
+repuesto|spare
+silencioso|silent
+primaria|primary school
+espalda|back
+cómodo|comfortable
+precaución|caution
+seco|dry
+tradición|tradition
+crueldad|cruelty
+soldado|soldier
+suspiro|sigh
+propio|own
+opinión|opinion
+norte|north
+petróleo|oil
+turbina|turbine
+horizonte|horizon
+palmera|palm tree
+impreso|printed
+esperanza|hope
+contador|accountant (Mexico)
+corona|crown
+pista|dance floor; track; clue
+muerte|death
+rosa|pink; rose
+músico|musician
+jarana|small guitar from Veracruz
+bailador|dancer
+fandango|fandango, a gathering with music and dance
+concurrencia|audience, those present
+dolencia|ailment
+tema|subject
+ciencia|science, learning
+malecón|seafront, riverside walk
+popular|popular, traditional
+hotel|hotel
+enero|January
+mexicano|Mexican
+tren|train
+delicado|delicate
+terrible|terrible
+zurdo|left-handed
+mueble|piece of furniture
+vidrio|glass
+docena|dozen
+precio|price
+dolor|pain
+militar|military
+caldo|broth
+sueño|dream; sleep
+vámonos|let's go
