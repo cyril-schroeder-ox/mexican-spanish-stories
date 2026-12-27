@@ -4,7 +4,7 @@ const SRC=path.dirname(fileURLToPath(import.meta.url)),OUT=path.dirname(SRC),rd=
 const D=load(),mods=fs.readdirSync(path.join(SRC,'js')).sort();
 /* every word a player can tap needs a meaning, every marked phrase a card */
 const {lookup}=new Function('DATA',rd('js/01-verbs.js')+rd('js/02-lookup.js')+';return {lookup}')(structuredClone(D)),miss=new Set(),keys=new Set(D.vocab.map(v=>v.k));
-for(const t of [...texts(D),...rd('js/08-drill.js').match(/const DUEL='([^']+)'/)[1].split(';').map(x=>x.split(':')[1]),'Ayer anoche siempre otra vida mañana ojalá si todo sería distinto para entonces ya no estaríamos aquí ¡A ver, otra vez, despacito! Carretera a Oaxaca. Cinco en un vocho.']){for(const m of t.matchAll(/\[([^\]|]+)(?:\|([^\]]+))?\]/g))if(!keys.has(m[2]||m[1].toLowerCase()))miss.add('card: '+(m[2]||m[1]));
+for(const t of [...texts(D),...rd('js/08-drill.js').match(/const DUEL='([^']+)'/)[1].split(';').map(x=>x.split(':')[1]),'Ayer anoche siempre otra vida mañana ojalá si todo sería distinto para entonces ya no estaríamos aquí ¡A ver, otra vez, despacito!']){for(const m of t.matchAll(/\[([^\]|]+)(?:\|([^\]]+))?\]/g))if(!keys.has(m[2]||m[1].toLowerCase()))miss.add('card: '+(m[2]||m[1]));
  for(const i of [1,2])for(const w of t.replace(/«([^«»|]*)\|([^«»]*)»/g,'$'+i).replace(/\[([^\]|]+)(\|[^\]]+)?\]/g,'$1').replace(/\{[^}]+\}/g,' ').match(/\p{L}+/gu)||[])if(!lookup(w))miss.add(w)}
 if(miss.size){console.error('No meaning for:',[...miss].join(', '));process.exit(1)}
 const b64=f=>'data:font/woff2;base64,'+fs.readFileSync(path.join(SRC,'assets',f)).toString('base64');

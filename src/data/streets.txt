@@ -1,0 +1,25 @@
+place | la iglesia | the church | church
+place | la farmacia | the chemist's | cross
+place | el semáforo | the traffic light | light
+place | la fuente | the fountain | fountain
+place | el árbol | the tree | tree
+place | la gasolinera | the petrol station | pump
+place | el mercado | the market | stall
+go | Siga derecho {n}. | Sigue derecho {n}. | Go straight on for {n}.
+go | Camine {n}. | Camina {n}. | Walk {n}.
+go | Váyase todo derecho {n}. | Vete todo derecho {n}. | Go straight ahead for {n}.
+until | Siga derecho hasta {p}. | Sigue derecho hasta {p}. | Go straight on as far as {p}.
+until | Camine hasta llegar a {p}. | Camina hasta llegar a {p}. | Walk until you get to {p}.
+until | No se detenga hasta que vea {p}. | No te detengas hasta que veas {p}. | Don't stop until you see {p}.
+wall | Siga hasta topar con pared. | Sigue hasta topar con pared. | Go on until the road ends.
+wall | Camine hasta donde se acaba la calle. | Camina hasta donde se acaba la calle. | Walk to where the street ends.
+left | Ahí dé vuelta a la izquierda. | Ahí da vuelta a la izquierda. | Turn left there.
+left | Doble a la izquierda. | Dobla a la izquierda. | Turn left.
+left | Agarre a mano izquierda. | Agarra a mano izquierda. | Go left.
+right | Ahí dé vuelta a la derecha. | Ahí da vuelta a la derecha. | Turn right there.
+right | Doble a la derecha. | Dobla a la derecha. | Turn right.
+right | Agarre a mano derecha. | Agarra a mano derecha. | Go right.
+back | Si llega a {p}, ya se pasó: regrésese una cuadra. | Si llegas a {p}, ya te pasaste: regrésate una cuadra. | If you get to {p}, you've gone too far: go back one block.
+end | Ahí es. No tiene pierde. | Ahí es. No tiene pierde. | It's right there. You can't miss it.
+end | Y ya llegó. | Y ya llegaste. | And you're there.
+end | Ahí mero. | Ahí mero. | Right there.

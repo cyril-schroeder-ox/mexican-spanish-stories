@@ -1,0 +1,108 @@
+@ El florero roto || The broken vase
+Llovió toda la noche, desde las ocho hasta las seis. || It rained all night, from eight until six.
+La ventana estaba cerrada por dentro. || The window was locked from the inside.
+El florero se rompió a medianoche. || The vase broke at midnight.
+- Oí un ruido, pero seguí durmiendo. || I heard a noise, but I went on sleeping.
+! A medianoche estaba en la azotea, mirando las estrellas. || At midnight I was on the roof, looking at the stars.
+- Cuando bajé, el florero ya se había roto. || When I came down, the vase had already broken.
+- Nadie pudo entrar por la ventana. || Nobody could have come in through the window.
+= Llovió toda la noche: ten hours of rain. There were no stars to look at.
+@ La torta desaparecida || The missing sandwich
+La torta estaba en el refrigerador a las doce. || The sandwich was in the fridge at twelve.
+A la una ya no estaba. || At one it was no longer there.
+Rubén no come carne desde hace años. || Rubén hasn't eaten meat for years.
+- Soy Rubén. Me comí una ensalada a la una. || I'm Rubén. I ate a salad at one.
+- Soy Lola. Llegué a la una y media. || I'm Lola. I got here at half past one.
+! Soy Pepe. A la una y cuarto vi la torta en el refrigerador. || I'm Pepe. At a quarter past one I saw the sandwich in the fridge.
+- Soy Inés. Abrí el refrigerador a las once y media. || I'm Inés. I opened the fridge at half past eleven.
+= Ya no: no longer. By one the sandwich was gone, so nobody could see it at a quarter past.
+@ El testigo del parque || The witness in the park
+El parque cierra a las diez. || The park closes at ten.
+El robo fue antes de que cerraran. || The robbery was before they closed.
+El guardia acababa de llegar cuando oyó los gritos. || The guard had just arrived when he heard the screams.
+- Los gritos fueron antes de las diez. || The screams were before ten.
+! El guardia llevaba tres horas ahí cuando oyó los gritos. || The guard had been there for three hours when he heard the screams.
+- El parque todavía estaba abierto. || The park was still open.
+- El guardia oyó a alguien. || The guard heard somebody.
+= Acababa de llegar: he had just arrived. Llevaba tres horas: he had been there for three hours. It can't be both.
+@ La vecina sorda || The deaf neighbour
+Doña Pilar no oye nada sin su aparato. || Doña Pilar can't hear anything without her hearing aid.
+El aparato se descompuso el lunes. || The hearing aid broke down on Monday.
+Lo arreglaron el jueves. || They repaired it on Thursday.
+- El lunes en la mañana oí al cartero. || On Monday morning I heard the postman.
+- El viernes oí una discusión en el pasillo. || On Friday I heard an argument in the corridor.
+! El miércoles oí que alguien tocaba el piano. || On Wednesday I heard somebody playing the piano.
+- El martes vi a un hombre con un paraguas. || On Tuesday I saw a man with an umbrella.
+= Between Monday and Thursday she could see, but not hear. The piano was on Wednesday.
+@ El pastel de tres leches || The three-milk cake
+El pastel tarda dos horas en hacerse. || The cake takes two hours to make.
+Se terminó la leche el sábado. || The milk ran out on Saturday.
+La tienda no abrió hasta el lunes. || The shop didn't open until Monday.
+- Hice el pastel el viernes en la tarde. || I made the cake on Friday afternoon.
+- El lunes compré leche. || On Monday I bought milk.
+! El domingo hice otro pastel de tres leches. || On Sunday I made another three-milk cake.
+- El domingo nadie tomó café con leche. || On Sunday nobody had milky coffee.
+= No abrió hasta el lunes: the shop was shut on Sunday, and the milk was gone. Three milks need at least one.
+@ La llave del despacho || The key to the office
+Solo hay una llave. || There is only one key.
+La tenía Marta hasta que se la dio a Raúl. || Marta had it until she gave it to Raúl.
+Raúl la recibió a las cinco. || Raúl received it at five.
+- Marta cerró el despacho a las cuatro. || Marta locked the office at four.
+- Raúl entró a las seis. || Raúl went in at six.
+! Marta abrió el despacho con su llave a las seis y media. || Marta opened the office with her key at half past six.
+- A las cinco y diez, Raúl podía entrar. || At ten past five, Raúl was able to get in.
+= Se la dio a Raúl: she gave it to him. From five o'clock Marta had no key.
+@ El perro que no ladró || The dog that didn't bark
+Canelo le ladra a cualquiera que no conozca. || Canelo barks at anyone he doesn't know.
+Esa noche no ladró. || That night he didn't bark.
+El ladrón entró por la cocina. || The thief came in through the kitchen.
+- El ladrón conocía al perro. || The thief knew the dog.
+- Canelo estaba en la casa y no hizo ruido. || Canelo was in the house and made no noise.
+! El ladrón era un desconocido para Canelo. || The thief was a stranger to Canelo.
+- Alguien de confianza entró por la cocina. || Somebody they trusted came in through the kitchen.
+= Cualquiera que no conozca: anyone at all that he doesn't know. He kept quiet, so he knew the thief.
+@ El vuelo de Mérida || The flight from Mérida
+El vuelo salió de Mérida a las siete. || The flight left Mérida at seven.
+Dura casi dos horas. || It takes almost two hours.
+Si no hubiera salido tarde, habría llegado a las ocho. || If it hadn't left late, it would have landed at eight.
+- El vuelo salió con retraso. || The flight left late.
+- Llegó cerca de las nueve. || It arrived around nine.
+! Llegó a las ocho, como estaba previsto. || It arrived at eight, as planned.
+- Debía salir como a las seis. || It was supposed to leave around six.
+= Si no hubiera salido tarde: it did leave late. Habría llegado: so it didn't land at eight.
+@ El mensaje borrado || The deleted message
+Iván mandó el mensaje y luego lo borró. || Iván sent the message and then deleted it.
+Carla lo leyó antes de que lo borrara. || Carla read it before he deleted it.
+Omar abrió el chat después. || Omar opened the chat afterwards.
+- Carla sabe lo que decía. || Carla knows what it said.
+- Iván se arrepintió. || Iván thought better of it.
+! Omar leyó el mensaje de Iván en el chat. || Omar read Iván's message in the chat.
+- Cuando Omar abrió el chat, ya no había nada. || When Omar opened the chat, there was nothing there any more.
+= Antes de que lo borrara: Carla got there in time. Omar opened it después, when it had already gone.
+@ La herencia || The inheritance
+El abuelo le dejó la casa a su hija menor. || Grandfather left the house to his youngest daughter.
+Tuvo tres hijas: Alba, Berta y Celia. || He had three daughters: Alba, Berta and Celia.
+Celia es mayor que Berta, pero menor que Alba. || Celia is older than Berta, but younger than Alba.
+- Alba es la mayor. || Alba is the eldest.
+- La casa es de Berta. || The house is Berta's.
+! La casa es de Celia. || The house is Celia's.
+- Celia es la de en medio. || Celia is the middle one.
+= Alba, then Celia, then Berta. La menor is Berta, so the house is hers.
+@ La maleta cambiada || The swapped suitcase
+Mi maleta es igual a la de Tomás, salvo por el color. || My suitcase is the same as Tomás's, except for the colour.
+La de Tomás es roja. || Tomás's is red.
+Alguien se llevó una maleta roja. || Somebody went off with a red suitcase.
+- No se llevaron la mía. || They didn't take mine.
+- Tal vez se llevaron la de Tomás. || Perhaps they took Tomás's.
+! Mi maleta también es roja. || My suitcase is red too.
+- Las dos maletas son del mismo tamaño. || The two suitcases are the same size.
+= Salvo: except. Everything is the same but the colour, so mine isn't red.
+@ La cena de los suegros || Dinner with the in-laws
+Nadie probó el pescado. || Nobody tried the fish.
+Todos se enfermaron, menos la suegra. || Everybody fell ill, except the mother-in-law.
+Los que se enfermaron habían comido postre. || Those who fell ill had eaten dessert.
+- El suegro comió postre. || The father-in-law ate dessert.
+- El pescado no tuvo la culpa. || It wasn't the fish's fault.
+- La suegra no se enfermó. || The mother-in-law didn't fall ill.
+! El novio se enfermó por el pescado. || The boyfriend fell ill because of the fish.
+= Nadie probó el pescado, not even the boyfriend. Menos means "except" here.

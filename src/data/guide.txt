@@ -88,3 +88,65 @@ French makes its participle agree (je les avais vues). Spanish doesn't.
 * Ya se habían ido. || They had already left.
 * Nunca había visto el mar. || I had never seen the sea.
 * No habían vuelto. || They had not come back.
+serestar | Ser or estar
+Ser says what something is: identity, profession, origin, character, time. Estar says where it is and what condition it is in, also when the condition lasts: está muerto, está casado.
+The same adjective changes with the verb. Es aburrido: he is a bore. Está aburrido: he is bored. Es listo: clever. Está listo: ready.
+An event takes place with ser: la boda es en la playa. The guests están there.
+French has only être, but Latin helps: esse, to be, and stare, to stand.
+* Es nervioso. Hoy está tranquilo. || He's a nervous person. Today he's calm.
+* La cena es en La Perla. || The dinner is at La Perla.
+* El mole está buenísimo. || The mole is delicious.
+said | Dijo que…
+After dijo que, the quoted verb takes one step back. «Tengo» becomes tenía, «fui» becomes había ido, «iré» becomes iría.
+The pretérito often stays as it is in conversation: dijo que cerró, dijo que había cerrado. Both are right.
+An order becomes imperfecto de subjuntivo: «ven» turns into me dijo que viniera.
+French does the same: il a dit qu'il viendrait.
+* Dijo que estaba cansado. || He said he was tired.
+* Dijo que me pagaría. || He said he would pay me.
+* Me dijo que viniera. || He told me to come.
+guess | Serán las once
+The future is also a guess about now: serán las once, it must be around eleven. ¿Quién será? I wonder who that is.
+The conditional is a guess about then: serían las once cuando llegó, it must have been around eleven when he came.
+For a guess about something finished: habrá salido, he must have gone out.
+French does it less: il sera en retard is possible, but devoir is commoner.
+* Tendrá unos cuarenta años. || He must be about forty.
+* Estaría dormido. || He was probably asleep.
+* ¿Dónde estarán mis llaves? || I wonder where my keys are.
+seme | Se me olvidó
+Things happen to you: se me cayó el vaso, "the glass fell itself on me". Nobody is to blame, which is the point.
+Se, then the person who suffers it (me, te, le, nos, les), then the verb, which agrees with the thing: se me perdió la llave, se me perdieron las llaves.
+Common ones: se me olvidó, se me perdió, se me acabó, se me rompió, se me cayó, se me hizo tarde, se me ocurrió.
+* Se me olvidaron los boletos. || I forgot the tickets.
+* Se nos acabó el gas. || We've run out of gas.
+* ¿Se te ocurre algo? || Can you think of anything?
+doubt | No creo que sea
+Creo que states something: indicative. No creo que, dudo que, es posible que, puede que don't: subjunctive.
+If the doubt is about something already finished, use haya + participle: no creo que haya sido él.
+Es verdad que, está claro que and seguro que state facts, so indicative. No es verdad que denies one, so subjunctive.
+French: je ne crois pas que ce soit lui.
+* Creo que está en casa. No creo que esté dormido. || I think he's at home. I don't think he's asleep.
+* Puede que haya salido. || He may have gone out.
+* No es que no quiera. || It's not that I don't want to.
+rel | Alguien que sepa
+If you know the person or thing, indicative: busco al señor que arregla combis. You have one in mind.
+If you are still looking, or it doesn't exist, subjunctive: busco a alguien que arregle combis; no hay nadie que sepa.
+French: je cherche quelqu'un qui sache.
+Lo que quieras, donde quieras, como quieras: whatever, wherever, however you like. The speaker leaves it open.
+* Conozco a alguien que sabe. || I know someone who knows how.
+* ¿Hay alguien que hable español? || Is there anyone who speaks Spanish?
+* Pide lo que quieras. || Order whatever you like.
+gus | Me gusta, me falta, me duele
+The thing is the subject and the person is the object: me gustan los tacos, tacos are pleasing to me. The verb agrees with the thing.
+The same pattern: faltar (to be missing), quedar (to be left, to suit), doler (to hurt), encantar (to love), antojarse (to fancy), caer bien (to get on with), tocar (to be somebody's turn), importar (to matter).
+French: il me faut, il me manque, il me plaît.
+* Me faltan dos pesos. || I'm two pesos short.
+* A Itzel no le cae bien el gallo. || Itzel doesn't like the rooster.
+* Te toca manejar. || It's your turn to drive.
+dur | Llevo tres años aquí
+Something that began earlier and still goes on takes the present: llevo tres años aquí, hace tres años que vivo aquí, vivo aquí desde hace tres años.
+With a verb after it, llevar takes the gerundio: llevamos una hora esperando. With a negative, sin: llevo tres años sin fumar.
+Seguir + gerundio is "still": sigue lloviendo. Acabar de + infinitive is "just": acabo de llegar.
+French: ça fait trois ans que j'habite ici, je viens d'arriver.
+* ¿Cuánto llevas esperando? || How long have you been waiting?
+* Hace años que no lo veo. || I haven't seen him for years.
+* Sigo buscando trabajo. || I'm still looking for work.

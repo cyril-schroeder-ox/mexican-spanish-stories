@@ -1,0 +1,77 @@
+@@ r2 | Siga derecho | Pedir y dar indicaciones: siga, dé vuelta, no se meta | cmd
+= Algún lugar de Puebla
+NAR: El atajo termina en un campo de maíz. || The short cut ends in a maize field.
+ITZEL: Según el mapa, estamos en una laguna. || According to the map, we're in a lagoon.
+TOÑO: Los mapas exageran. || Maps exaggerate.
+NAR: Un señor con sombrero y un burro los mira como si fueran una película. || A man with a hat and a donkey is looking at you as if you were a film.
+YO: Buenos días. {disculpar.cmd.2}, ¿para ir a Puebla? || Good morning. Excuse me, how do we get to Puebla?
+ !pres SEÑOR: ¿Quién «disculpa»? ¿Yo? Yo a todos los disculpo. || Who "excuses"? Me? I excuse everybody.
+ why: To a stranger, usted: disculpe. That is the subjunctive form. The tú command would be disculpa.
+SEÑOR: Uy. ¿A Puebla? || Oh. To Puebla?
+NAR: Ese «uy» dura cuatro segundos. || That "oh" lasts four seconds.
+SEÑOR: Siga derecho hasta la capilla. Ahí dé vuelta a la izquierda. Luego luego va a ver un árbol. || Go straight on as far as the chapel. Turn left there. Right away you'll see a tree.
+SEÑOR: En el árbol no dé vuelta. || Don't turn at the tree.
+TOÑO: ¿Entonces para qué el árbol? || Then what is the tree for?
+SEÑOR: Para que sepan que van bien. || So that you know you're going the right way.
+
+NAR: Toño arranca. No escuchó nada. Te toca repetirlo. || Toño sets off. He didn't listen to a word. It's up to you to repeat it.
+YO: {seguir.cmd.1} derecho, Toño. Derecho. No a la derecha. || Go straight on, Toño. Straight on. Not to the right.
+ !ps TOÑO: Que siga, dice. ¿Ahora me hablas de usted? || "Go on, sir"? Are you calling me usted now?
+ !pres TOÑO: ¿Que si «sigo»? Sigo, sigo. || Whether I "go on"? I'm going, I'm going.
+ why: To a friend: sigue. Derecho is "straight on", a la derecha is "to the right". Mix them up and you are in Veracruz.
+ITZEL: ¡La capilla! || The chapel!
+YO: Aquí {dar.cmd.1} vuelta a la izquierda. || Turn left here.
+ !ps TOÑO: ¿«Dé»? Muy formal para una combi. || "Dé"? Very formal for a van.
+ !pres TOÑO: ¿Que si doy vuelta? ¿Me lo preguntas o me lo dices? || Whether I turn? Are you asking me or telling me?
+ why: Dar vuelta is "to turn" in Mexico. To tú: da vuelta. In Spain you would hear gira.
+TOÑO: ¿Y el árbol? || And the tree?
+NAR: Hay cuarenta árboles. || There are forty trees.
+
+? La combi llega a una bifurcación.
+- A la izquierda. || Left. => izq
+- A la derecha. || Right. => der
+
+@izq NAR: Una vaca bloquea el camino. Los mira. No piensa moverse. || A cow is blocking the road. It looks at you. It has no intention of moving.
+@der NAR: El camino baja, sube, y llega a la misma capilla. || The road goes down, goes up, and comes to the same chapel.
+@der TOÑO: Bonita capilla. || Nice chapel.
+@izq TOÑO: Con permiso, señora. || Excuse me, ma'am.
+@izq NAR: La vaca se mueve. || The cow moves.
+
+= Un pueblo sin letrero
+NAR: Una niña de ocho años vende gelatinas en la plaza. || An eight-year-old girl is selling jellies in the square.
+NIÑA: ¿Están perdidos? || Are you lost?
+TOÑO: No. || No.
+ITZEL: Sí. || Yes.
+YO: {decir.cmd.1=dinos:nos}, ¿por dónde se sale a la carretera? || Tell us, which way is it to the main road?
+ !pres NIÑA: ¿Que qué les «digo»? No sé, ustedes sabrán. || What do I "tell" you? I don't know, you tell me.
+ why: She is a child, so tú: di + nos. No written accent is needed here: dinos.
+NIÑA: Primero cómprenme una gelatina. || First buy a jelly from me.
+NAR: Compran tres. || You buy three.
+NIÑA: Van a ver un taller, una tienda y otro taller. En el segundo taller, no se metan. || You'll see a garage, a shop and another garage. At the second garage, don't go in.
+YO: ¿Por qué no? || Why not?
+NIÑA: Porque ahí vive un [guajolote] muy enojón. || Because a very bad-tempered turkey lives there.
+NAR: Toño se mete en el segundo taller. || Toño goes into the second garage.
+ITZEL: ¡Toño! || Toño!
+YO: ¡No te {bajar.ps.1.cmd}! || Don't get out!
+ !pres TOÑO: ¿Que no me «bajo»? ¿Por qué no me bajo? || I'm not "getting out"? Why am I not getting out?
+ !cmd TOÑO: ¿«No te baja»? ¿Quién no me baja? || Who doesn't get me out?
+ why: Negative command to tú: no te bajes. Bajarse is to get out of a car or off a bus.
+NAR: Toño se baja. || Toño gets out.
+NAR: El guajolote también. || So does the turkey.
+YO: ¡{correr.cmd.1}! || Run!
+ !pres TOÑO: ¡Ya «corro»! ¡Ya corro! || I'm already running!
+ !ps TOÑO: ¡No me hables de usted AHORA! || Don't call me usted NOW!
+ why: Affirmative command to tú: corre, the same as the "he/she" form.
+NAR: Dan tres vueltas a la combi. Gana el guajolote. || They go round the van three times. The turkey wins.
+
+= Autopista Puebla-Oaxaca, 1:40 de la tarde
+NAR: Por fin, la autopista. Itzel cierra los ojos y respira. || At last, the motorway. Itzel closes her eyes and breathes.
+ITZEL: Según mi tabla, vamos cinco horas tarde. || According to my spreadsheet, we're five hours late.
+TOÑO: Pero ahora tenemos gelatina. || But now we have jelly.
+YO: Itzel, no te {preocupar.ps.1.cmd}. Vamos a llegar. || Itzel, don't worry. We'll get there.
+ !pres ITZEL: ¿Que no me «preocupo»? Es lo único que hago. || I "don't worry"? It's the only thing I do.
+ !cmd ITZEL: «No te preocupa»… Sí me preocupa. Mucho. || "It doesn't worry you"… It does. A lot.
+ why: No + subjunctive: no te preocupes. You will say this sentence more often in Mexico than any other.
+NAR: En ese momento, algo explota debajo de la combi. || At that moment, something explodes under the van.
+TOÑO: Eso no fui yo. || That wasn't me.
+> La combi se inclina hacia la izquierda. Como el Popo, pero con humo. || The van leans to the left. Like the volcano, but smokier.

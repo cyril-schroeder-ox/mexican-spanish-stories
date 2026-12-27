@@ -1,0 +1,111 @@
+@@ t6 | La misma mesa | Todos los tiempos | past
+= Calle Petén, domingo, 1:00 de la tarde
+NAR: La noticia salió hoy, en la página tres: «Notaría ocultó cartas de amor durante cincuenta años». || The news came out today, on page three: "Notary's office hid love letters for fifty years".
+NAR: Se la leyó a la cuadra entera doña Lucha, desde su ventana, dos veces. || Doña Lucha read it out to the whole block, from her window, twice.
+CHAYO: ¡Pongan la mesa! ¡Somos ocho! || Set the table! There are eight of us!
+YO: ¿Ocho? Yo {contar.pret.0} siete. || Eight? I counted seven.
+ !imp CHAYO: ¿«Contabas»? ¿Y ya no cuentas? || You "used to count"? And you don't any more?
+ !pres CHAYO: ¿Siete? Cuenta otra vez, mi cielo. || Seven? Count again, sweetheart.
+ why: You did it once and got a result: conté. Only the present changes its stem: cuento, but conté.
+CHAYO: Contaste a los vivos. Falta el plato de mi mamá. || You counted the living. My mum's plate is missing.
+
+NAR: Tocan. Es Damián. Esta vez su traje es gris. || A knock. It's Damián. This time his suit is grey.
+DAMIÁN: Vengo a devolver esto. || I've come to give this back.
+NAR: Es el contrato de Beto. También trae el conejo cuadrado. || It is Beto's contract. He has also brought the square rabbit.
+DAMIÁN: Las galletas ya no están. || The biscuits are gone.
+BETO: ¿Y los doscientos mil? || And the two hundred thousand?
+DAMIÁN: El contrato dice «préstamo sin intereses». Nunca lo leíste, ¿verdad? || The contract says "interest-free loan". You never read it, did you?
+BETO: Nunca leo nada. || I never read anything.
+YO: Yo creía que usted {querer.imp.2} la casa. || I thought you wanted the house.
+ !pret DAMIÁN: ¿Que la «quise»? Lo intenté, sí. No salió. || That I "tried to get" it? I did try, yes. It didn't work out.
+ !pres DAMIÁN: No la «quiero». Ya no. || I "don't want" it. Not any more.
+ why: What he wanted all that time: quería. Quise would mean that he tried.
+DAMIÁN: Quería que nadie supiera lo que hizo mi abuelo. Yo lo quería mucho. || I wanted nobody to know what my grandfather did. I loved him very much.
+NAR: Por primera vez, Damián no parece un licenciado. Parece un nieto. || For the first time Damián doesn't look like a lawyer. He looks like a grandson.
+
+? Damián se queda en la puerta.
+- Pásele. Donde comen ocho, comen nueve. || Come in. Where eight can eat, nine can eat. => entra
+- Gracias por el contrato. Adiós, licenciado. || Thank you for the contract. Goodbye, sir. => adios
+
+@entra CHAYO: Pero usted lava los platos. || But you're doing the washing-up.
+@entra DAMIÁN: Sí, señora. || Yes, ma'am.
+@adios NAR: Damián asiente. Deja el conejo en el zaguán, con cuidado, y se va caminando. || Damián nods. He leaves the rabbit in the entrance, carefully, and walks away.
+@adios LUCHA: Dejó las flores también. Ahora sí. || He left the flowers too. That's more like it.
+
+= El zaguán
+NAR: Se detiene un taxi del aeropuerto. Baja un hombre con sombrero y una maleta más vieja que tú. || An airport taxi stops. A man gets out, with a hat and a suitcase older than you.
+RAMIRO: ¿Esta es la casa de Remedios? || Is this Remedios's house?
+YO: Sí. Pase, don Ramiro. Lo estábamos {esperar.ger.0}. || Yes. Come in, Don Ramiro. We were waiting for you.
+ why: Estar + gerundio for what is going on: estábamos esperando. The gerundio never changes.
+NAR: Julián sale con el mandil puesto y una cuchara en la mano. || Julián comes out with his apron on and a spoon in his hand.
+RAMIRO: Tienes la nariz de ella. || You have her nose.
+JULIÁN: Todos dicen que es la de Beto. || Everyone says it's Beto's.
+NAR: No se dicen nada más. No hace falta. || They say nothing else. There is no need.
+LUCHA: Yo me voy a regar las plantas. || I'm off to water the plants.
+YO: Doña Lucha, usted no se {ir.pres.2}. Usted es de la familia. || Doña Lucha, you're not going anywhere. You're family.
+ !ps LUCHA: ¿Que no me «vaya»? ¿Es orden o cariño? || "Don't go"? Is that an order or affection?
+ why: The present can say what is going to happen, firmly: usted no se va. No se vaya would be a request.
+NAR: Doña Lucha llora sin pañuelo y sin disimular. || Doña Lucha cries without a handkerchief and without hiding it.
+
+= La mesa
+NAR: Mole, arroz, tortillas, gelatina. Nueve sillas que no combinan. || Mole, rice, tortillas, jelly. Nine chairs that don't match.
+XIMENA: Toda la familia, sentada a la misma mesa. El testamento se cumplió. || The whole family, sitting at the same table. The will has been fulfilled.
+BETO: Entonces ya podemos vender la casa. || So now we can sell the house.
+NAR: Silencio. || Silence.
+BETO: ¡Es broma! ¡Es broma! || I'm joking! I'm joking!
+YO: Tío, si la {vender.is.1}, te perseguiría la abuela. || Uncle, if you sold it, Grandma would come after you.
+ !cond BETO: «Si venderías»… ¿Seis episodios y todavía? || "Si venderías"… Six episodes, and still?
+ !imp BETO: ¿Si la «vendías»? No la vendía, la iba a vender. || If I "was selling" it? I wasn't selling it, I was going to.
+ !pres BETO: ¿Si la «vendo»? Que no la voy a vender, ya dije. || If I "sell" it? I'm not going to sell it, I've said so.
+ why: Unreal condition: si la vendieras, te perseguiría. Vendieron, minus -ron, plus -ras.
+CHAYO: Con la chancla. || With the slipper.
+
+NAR: Ximena saca el último sobre. Dice: «Para cuando estén todos». || Ximena takes out the last envelope. It says: "For when you are all here".
+XIMENA: Léela tú. Ella quería que la leyeras tú. || You read it. She wanted you to read it.
+YO: «Mis amores: si están leyendo esto, es que por fin se {sentar.pret.4} juntos.» || "My loves: if you are reading this, you have finally sat down together."
+ !imp CHAYO: ¿«Se sentaban»? Antes, sí. En Navidad. || We "used to sit" down? In the old days, yes. At Christmas.
+ !ps CHAYO: ¿«Se sienten»? ¡Pero si ya estamos sentados! || "Sit down"? But we're already sitting!
+ why: The event has happened: se sentaron. Mexico has no vosotros, so "you all" is ustedes.
+YO: «Les {mentir.pret.0}, y les pido perdón.» || "I lied to you, and I ask your forgiveness."
+ !imp CHAYO: ¿«Mentía»? También, mi vida. También. || She "used to lie"? That too, darling. That too.
+ why: Mentí keeps its e: only the third person changes, mintió, mintieron.
+YO: «Tuve miedo de que ustedes me {juzgar.is.4}.» || "I was afraid that you would judge me."
+ !ps BETO: ¿«Que nos juzguen»? ¿Quién nos va a juzgar? || Who is going to judge us?
+ !cond XIMENA: La abuela nunca escribió «que me juzgarían». Tenía mejor letra que eso. || Grandma never wrote "que me juzgarían". She was better than that.
+ !imp BETO: Nadie la «juzgaba». Nadie sabía. || Nobody "was judging" her. Nobody knew.
+ why: Fear in the past, tuve miedo de que, so the past subjunctive: juzgaran.
+YO: «Ojalá {tener.isp.0} el valor de contárselo yo.» || "I wish I had had the courage to tell you myself."
+ !is RAMIRO: ¿Ojalá lo «tuviera»? Lo tuvo. Lo escribió. || She wishes she "had" it? She did have it. She wrote it down.
+ !ps RAMIRO: Ojalá lo «tenga». Donde esté. || I hope she "has" it. Wherever she is.
+ why: Regret about a past that can't be changed: ojalá hubiera tenido.
+YO: «No vendan la casa. Pero si un día la venden, que sea porque {querer.pres.4}, y no porque deben.» || "Don't sell the house. But if you sell it one day, let it be because you want to and not because you owe."
+ !ps BETO: ¿«Porque quieran»? Mi mamá sí sabía escribir. || "Porque quieran"? My mum could write.
+ why: Porque gives a real reason, so the indicative: porque quieren.
+YO: «Cuando me {extrañar.ps.4.cuando}, hagan mole.» || "When you miss me, make mole."
+ !pres CHAYO: ¿«Cuando me extrañan»? Eso es siempre. || "When you miss me"? That's always.
+ !fut CHAYO: ¿«Cuando me extrañarán»? No, mi amor. Mi mamá era de Oaxaca, no de Lyon. || "Cuando me extrañarán"? No, my love. My mum was from Oaxaca, not from Lyon.
+ why: Cuando pointing to the future: subjunctive. Cuando me extrañen.
+YO: «Y si les sale malo, no se preocupen. A mí también me {salir.imp.2} malo.» || "And if it turns out badly, don't worry. Mine used to turn out badly too."
+ !pret XIMENA: ¿Le «salió» malo una vez? Una vez salió BUENO. || Hers "turned out" badly once? Once it turned out GOOD.
+ why: Time after time: me salía malo. Salirle algo a alguien: how something turns out for you.
+YO: «Se lo compraba a doña Lucha.» || "I used to buy it from Doña Lucha."
+NAR: Todos voltean a ver a doña Lucha. || Everybody turns to look at Doña Lucha.
+LUCHA: Treinta años guardé ese secreto. ¡Treinta! || Thirty years I kept that secret. Thirty!
+
+= La azotea, de noche
+NAR: Ramiro y Julián juegan dominó. Tu tía les hace trampa a los dos. || Ramiro and Julián are playing dominoes. Your aunt is cheating both of them.
+XIMENA: ¿Cuándo regresas a Lyon? || When do you go back to Lyon?
+YO: El vuelo {salir.pres.2} mañana. || The flight leaves tomorrow.
+ !fut XIMENA: ¿«Saldrá»? ¿O sea que no estás segur«o|a»? || "Saldrá"? So you're not sure?
+ !ps XIMENA: ¿Que «salga»? ¿Eso quieres? || "Let it leave"? Is that what you want?
+ why: A timetable takes the present, as in English: sale mañana.
+XIMENA: ¿Y tú? || And you?
+? Miras las luces de la Narvarte.
+- Yo no salgo mañana. || I'm not leaving tomorrow. => queda
+- Vuelvo en Navidad. Y esta vez, de verdad. || I'll be back at Christmas. And this time I mean it. => vuelve
+
+@queda XIMENA: Ya sabía. Te deshice la maleta. || I knew it. I've unpacked your suitcase.
+@vuelve XIMENA: Más te vale. Ya somos ocho. || You'd better. There are eight of us now.
+NAR: En la ventana de enfrente se apaga una luz. Luego se abre la cortina. || In the window opposite a light goes out. Then the curtain opens.
+LUCHA: ¡Yo no oí nada! || I didn't hear a thing!
+> Fin. || The end.

@@ -124,3 +124,4 @@ YO: Es mejor que nos {ver.ps.3}. Voy para allá. || It's better if we see each o
  why: "Es mejor que" passes a judgement, so it takes the subjunctive. The e of veo stays: vea, veas, vea, veamos, vean.
 XIMENA: Sí. [Vente|venirse] a Oaxaca. Y que no te siga nadie. || Yes. Come to Oaxaca. And don't let anyone follow you.
 NAR: Cuelga. En la azotea de enfrente se apaga una luz. || She hangs up. On the roof terrace across the street, a light goes out.
+> La carretera a Oaxaca. Son cinco en un vocho. || The road to Oaxaca. Five people in one Beetle.

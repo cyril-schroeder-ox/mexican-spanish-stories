@@ -8,6 +8,7 @@ function judge(raw,g){const s=tidy(raw),A=answers(g);if(A.includes(s))return {r:
  const R=readAs(g.v,s),al=R.find(x=>g.alt?.includes(x[0])&&x[1]!=g.p);if(g.alt?.some(t=>forms(g.v,t,g.p).includes(s)))return {r:'alt',t:R.find(x=>g.alt.includes(x[0]))?.[0]};
  if(al)return {r:'person',p:al[1],pt:al[0]};
  if(g.cl&&R.some(x=>x[0]=='cmd'))return {r:'pron'};
+ if(!R.length&&g.vs&&readAs(g.vs,s).length)return {r:'other',v:g.vs};
  if(R.length){const same=R.find(x=>x[1]==g.p&&x[0]!=g.t)||R.find(x=>x[0]!=g.t),pers=R.find(x=>x[0]==g.t);if(pers&&!same)return {r:'person',p:pers[1]};if(pers&&same&&same[1]!=g.p)return {r:'person',p:pers[1]};if(same)return {r:'tense',t:same[0],p:same[1]}}
  if(A.some(a=>flat(a)==flat(s)))return {r:'tilde'};
  if(!g.ans&&(asRegular(g.v,g.t,g.p).includes(s)||g.t=='pret'&&/^(trají|traió|dijieron|trajieron|condujieron|tradujieron)$/.test(s)))return {r:'regular'};
@@ -17,17 +18,20 @@ const say=(j,raw,g)=>{const q=`<b>${esc(tidy(raw))}</b>`,tn=t=>`${TN[t][0]} (“
  tense:()=>`${q} is the ${tn(j.t)}. Another tense fits here.`,
  person:()=>`Right tense, but ${q} goes with ${PERS.filter((n,i)=>forms(g.v,j.pt||g.t,i).includes(tidy(raw))).join(' or ')||PERS[j.p]}. Here it is ${PERS[g.p]}.`,
  regular:()=>`Right tense, but ${g.v} is irregular here. ${q} is what a regular verb would do.`,
+ other:()=>`${q} is a form of ${g.vs}. Ser says what something is; estar says where or how it is.`,
  pron:()=>`Good command. Now add the pronouns to the end: ${g.cl}.`,
  verb:()=>`${q} comes from ${j.v}. You need ${g.v}.`,
  form:()=>`${q} isn't a form of ${g.v}. Check the stem and the ending.`}[j.r]()};
+/* Where the choice between two verbs is the question, both are shown. */
+const vname=g=>g.vs?[g.v,g.vs].sort().join(' / '):g.v+(g.cl?' + '+g.cl:'');
 const cap=(s,at)=>at?s[0].toUpperCase()+s.slice(1):s;
 /* Does the gap begin a sentence? */
 const starts=(line,i)=>{const b=own(line).split(/\{[^}]+\}/).slice(0,i+1).join('x');return /(^|[.?!…]\s+)[«"¡¿]*$/.test(b)||/[¡¿]$/.test(b)&&!/[,;:]\s*[¡¿]$/.test(b)};
 const LET='áéíóúñü';
 /* The answer box: the sentence with its gap, what it should mean, the verb, and the field. */
 const line=(it,i,done)=>`<p class="sent" data-s="">${es(it.es,k=>k<i?`<b>${cap(done[k],starts(it.es,k))}</b>`:k==i?`<span class="gap" id="live">&nbsp;</span>`:`<span class="gap later">&nbsp;</span>`)}</p><p class="want">${esc(it.en)}</p>`;
-const box=(it,i,done,o={})=>{const g=it.g[i];return `${o.note||''}${o.split?'':line(it,i,done)}<div class="verb"><span class="chip">${g.v}${g.cl?' + '+g.cl:''}</span><span class="mute">${PERS[g.p]}</span>${o.hint===false?'':'<button id="hint">Hint</button>'}</div>
- <form class="type" id="form"><input id="ans" lang="es" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="${g.v}, ${PERS[g.p]}"><button aria-label="Send">${ico('send')}</button></form>
+const box=(it,i,done,o={})=>{const g=it.g[i];return `${o.note||''}${o.split?'':line(it,i,done)}<div class="verb"><span class="chip">${vname(g)}</span><span class="mute">${PERS[g.p]}</span>${o.hint===false?'':'<button id="hint">Hint</button>'}</div>
+ <form class="type" id="form"><input id="ans" lang="es" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="${vname(g)}, ${PERS[g.p]}"><button aria-label="Send">${ico('send')}</button></form>
  <div class="keys">${[...LET].map(c=>`<button type="button" data-l="${c}">${c}</button>`).join('')}</div>`};
 function wire(el,send,hint){const f=el.querySelector('#ans'),live=$('live');
  const show=()=>{live.textContent=f.value||'\u00a0'};f.oninput=show;

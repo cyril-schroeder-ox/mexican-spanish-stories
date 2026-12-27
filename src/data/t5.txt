@@ -1,0 +1,103 @@
+@@ t5 | Dámela | Mandatos con pronombres | cmd
+= El taller, a oscuras
+NAR: Tocan la puerta. Tres golpes educados. || There is a knock at the door. Three polite knocks.
+DAMIÁN: Buenas noches. Sé que están ahí. El vocho está mal estacionado. || Good evening. I know you're in there. The Beetle is badly parked.
+LUCHA: ¡Está perfectamente estacionado! || It is perfectly parked!
+NAR: Silencio. || Silence.
+XIMENA: Muy bien, doña Lucha. || Well done, Doña Lucha.
+
+YO: Rápido, Xime. La caja. ¡{esconder.cmd.1=escóndela:la}! || Quick, Xime. The tin. Hide it!
+ !pres XIMENA: ¿Que si la «escondo»? ¿Es pregunta? || Whether I hide it? Is that a question?
+ why: To tú: esconde, the "he/she" form, plus la. The accent keeps the stress on the same syllable: escóndela.
+XIMENA: ¿Dónde? ¡Todo el taller es de madera pintada! || Where? The whole workshop is painted wood!
+JULIÁN: Dénmela a mí. || Give it to me.
+NAR: Julián mete la caja entre los alebrijes sin terminar. Le pone dos orejas. Parece un conejo cuadrado. || Julián puts the tin among the unfinished creatures. He gives it two ears. It looks like a square rabbit.
+JULIÁN: Ahora sí. Que pase. || Now then. Let him in.
+
+= Damián
+NAR: Damián entra con dos hombres grandes. Uno estornuda. El polvo de madera le da alergia. || Damián comes in with two large men. One of them sneezes. Wood dust gives him an allergy.
+DAMIÁN: Familia Olvera. Qué gusto verlos a todos juntos. || The Olvera family. How nice to see you all together.
+YO: No nos {decir.ps.2.cmd} «qué gusto», licenciado. ¿Qué quiere? || Don't give us "how nice", sir. What do you want?
+ !cmd DAMIÁN: ¿Que no les «di» qué? Yo no les di nada. || I didn't "give" you what? I gave you nothing.
+ !pres DAMIÁN: ¿Que no les «digo»? Pero si se los acabo de decir. || I "don't tell" you? But I just told you.
+ why: A negative command, to usted: no diga. Affirmative it would be díganos, with the pronoun on the end.
+DAMIÁN: Una caja de galletas. Danesas. Con valor sentimental. || A biscuit tin. Danish. With sentimental value.
+BETO: ¿Sentimental para quién? || Sentimental for whom?
+DAMIÁN: Beto, tú y yo tenemos un contrato. || Beto, you and I have a contract.
+BETO: Tú y yo teníamos una amistad. || You and I had a friendship.
+DAMIÁN: No, Beto. Teníamos un contrato. || No, Beto. We had a contract.
+
+YO: Muy bien. ¿Quiere la caja? {pedir.cmd.2=pídasela:se + la} a don Julián. || Very well. You want the tin? Ask Don Julián for it.
+ !pres DAMIÁN: ¿Que si se la «pido»? ¿Me está dando ideas? || Whether I "ask" him? Are you giving me ideas?
+ why: Pida, to usted, plus se (him) plus la (it). Le turns into se before lo or la: not «pídalela».
+JULIÁN: ¿Cuál caja? Yo hago conejos. || What tin? I make rabbits.
+NAR: Damián mira el conejo cuadrado. El conejo cuadrado mira a Damián. || Damián looks at the square rabbit. The square rabbit looks at Damián.
+DAMIÁN: Ese está horrible. || That one is horrible.
+JULIÁN: Es arte moderno. Ese no se vende. || It's modern art. That one isn't for sale.
+DAMIÁN: Todo se vende. ¿Cuánto? || Everything is for sale. How much?
+
+? Damián no quita los ojos del conejo.
+- Véndaselo, don Julián. Pero caro. || Sell it to him, Don Julián. But make it expensive. => vende
+- Ese conejo es de mi abuela. || That rabbit is my grandmother's. => abuela
+
+@vende JULIÁN: Ocho mil. || Eight thousand.
+@vende DAMIÁN: ¡Por esa cosa! || For that thing!
+@vende JULIÁN: Con IVA. || Plus VAT.
+@abuela DAMIÁN: Con más razón. Envuélvamelo. || All the more reason. Wrap it up for me.
+@abuela JULIÁN: Ocho mil. Y no hago envoltura. || Eight thousand. And I don't do wrapping.
+NAR: Damián paga. Tu tía abre la boca. Doña Lucha se la cierra. || Damián pays. Your aunt opens her mouth. Doña Lucha closes it for her.
+YO: Tía, no te {poner.ps.1.cmd} nerviosa. || Auntie, don't get nervous.
+ !cmd CHAYO: ¿Que no me «pon» nerviosa? ¡Esa frase me pone nerviosa! || That sentence makes me nervous!
+ !pres CHAYO: ¿Que no me «pongo»? ¡Claro que me pongo! || I "don't get" nervous? Of course I do!
+ why: Negative command to tú, so the subjunctive: no te pongas. The affirmative is irregular: ponte.
+NAR: Los tres hombres salen con el conejo cuadrado debajo del brazo. Uno sigue estornudando. || The three men leave with the square rabbit under one arm. One of them is still sneezing.
+
+BETO: ¡Se llevó la caja! ¡Le vendimos la caja! || He took the tin! We sold him the tin!
+XIMENA: ¡Don Julián! || Don Julián!
+JULIÁN: Denme un minuto. || Give me a minute.
+NAR: Julián va a la cocina. Regresa con una caja de galletas danesas. || Julián goes to the kitchen. He comes back with a Danish biscuit tin.
+JULIÁN: Hay una en cada casa de México. La de ustedes es esta. || There's one in every house in Mexico. Yours is this one.
+YO: ¿Y qué hay en la que {llevar.pret.2} Damián? || And what is in the one Damián took?
+ !imp XIMENA: ¿En la que «se llevaba»? Se la llevó hace un minuto, despierta. || The one he "was taking away"? He took it a minute ago, wake up.
+ why: One finished action, a minute ago: llevó. In Mexico the pretérito covers that as well.
+JULIÁN: Galletas. || Biscuits.
+NAR: Es la primera vez en la historia de México que una de esas cajas tiene galletas. || It is the first time in the history of Mexico that one of those tins has had biscuits in it.
+
+= El mercado, 7:00 de la mañana
+NAR: Tienen una hora antes de que Damián abra el conejo. || You have an hour before Damián opens the rabbit.
+XIMENA: Necesitamos copias de todo. Y alguien que las publique. || We need copies of everything. And somebody to publish them.
+LUCHA: Mi sobrino trabaja en un periódico. Bueno, los reparte. || My nephew works at a newspaper. Well, he delivers them.
+YO: Hay una papelería en la esquina. Tío, {traer.cmd.1=tráeme:me} las cartas. || There's a stationer's on the corner. Uncle, bring me the letters.
+ !pres BETO: ¿«Me traes»? Tú a mí no me traes, yo te traigo a ti. || You "bring me"? You don't bring me, I bring you.
+ !ps BETO: ¿«Tráigame»? ¿Ya no somos familia? || "Tráigame"? Aren't we family any more?
+ why: Trae + me. The accent shows that the stress hasn't moved: tráeme, tráemelo.
+BETO: ¿Y si se me caen? ¿Y si las pierdo? ¿Y si firmo algo en el camino? || And if I drop them? And if I lose them? And if I sign something on the way?
+YO: No {firmar.ps.1.cmd} nada, tío. Nada de nada. || Don't sign anything, uncle. Nothing at all.
+ !pres BETO: ¿«No firmo»? Lo juro. Ya no firmo ni las tarjetas de Navidad. || I "don't sign"? I swear. I don't even sign Christmas cards any more.
+ !cmd BETO: ¿Que no «firma»? ¿Quién no firma? || Who doesn't sign?
+ why: No + subjunctive: no firmes. Firma alone would be the affirmative order, the last thing Beto needs.
+NAR: La señora de la papelería lee la primera carta mientras saca las copias. Luego la segunda. Luego cierra la puerta con llave. || The lady at the stationer's reads the first letter while she makes the copies. Then the second. Then she locks the door.
+PAPELERA: De aquí no sale nadie hasta que yo sepa qué pasó con Ramiro. || Nobody leaves here until I know what happened to Ramiro.
+YO: Nadie sabe. Si {saber.is.3} dónde está, ya le habríamos hablado. || Nobody knows. If we knew where he was, we would have called him.
+ !cond PAPELERA: «Si sabríamos»… Yo aquí corrijo tareas también, ¿eh? || "Si sabríamos"… I also mark homework here, you know.
+ !imp PAPELERA: ¿Si «sabíamos»? ¿Sabían o no sabían? || If you "knew"? Did you know or not?
+ why: Unreal now, so si supiéramos. The form comes from supieron.
+PAPELERA: Veracruz, 1974, Ramiro Zamudio… ¿Ya buscaron en internet? || Veracruz, 1974, Ramiro Zamudio… Have you tried the internet?
+NAR: Se miran. Nadie había pensado en eso. || You look at each other. Nobody had thought of that.
+
+= La videollamada
+NAR: Club de Dominó del Puerto de Veracruz. Foto de grupo. Tercera fila, a la izquierda: un hombre con sombrero. || Port of Veracruz Dominoes Club. Group photo. Third row, on the left: a man in a hat.
+YO: Don Julián, {marcar.cmd.2} usted. Es su papá. || Don Julián, you dial. He's your father.
+ !pres JULIÁN: ¿Que si «marco»? Me tiemblan los dedos. || Whether I "dial"? My fingers are shaking.
+ why: Command to usted: marque, which is the subjunctive form. C becomes qu before e.
+NAR: Suena una vez. Dos. Diez. || It rings once. Twice. Ten times.
+RAMIRO: ¿Bueno? Si es del banco, ya me morí. || Hello? If it's the bank, I'm dead.
+JULIÁN: No es del banco. || It isn't the bank.
+NAR: Julián no puede seguir. Te pasa el teléfono. || Julián can't go on. He hands you the phone.
+YO: Don Ramiro, no {colgar.ps.2.cmd}, por favor. Le hablo de parte de Remedios Olvera. || Don Ramiro, please don't hang up. I'm calling on behalf of Remedios Olvera.
+ !cmd RAMIRO: ¿Que no «cuelga»? ¿Quién no cuelga? || Who doesn't hang up?
+ !pres RAMIRO: No, no «cuelgo». Pero hable más fuerte. || No, I'm not hanging up. But speak louder.
+ why: Negative command to usted: no cuelgue. With tú it was no cuelgues.
+NAR: Al otro lado se oye una ficha de dominó que cae al suelo. || At the other end you hear a domino falling to the floor.
+RAMIRO: ¿Remedios? ¿Remedios la que nunca me contestó? || Remedios? The Remedios who never wrote back?
+> La última carta de la abuela espera en la casa de Narvarte. || Grandma's last letter is waiting in the house in Narvarte.

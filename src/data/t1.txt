@@ -139,3 +139,4 @@ YO: Tantos años… La abuela nos {mentir.pret.2/imp}. || All those years… Gra
 
 NAR: Suena tu celular. Es un número desconocido. || Your phone rings. It is an unknown number.
 X: Deja de buscarme. Y [no te fíes|fiarse] del licenciado. || Stop looking for me. And don't trust the lawyer.
+> Alguien estuvo en la casa antes que tú. || Somebody was in the house before you.

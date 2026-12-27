@@ -1,0 +1,97 @@
+@ ser | Ser or estar | Two verbs for "to be"
+Ser says what something is: identity, profession, origin, material, character, the time, the date. From Latin esse.
+Estar says how or where it is: position, state, mood, the result of something. From Latin stare, to stand.
+An event "is" somewhere with ser: la fiesta es en casa de Beto. A person or a thing is there with estar.
+Dead is a state in Spanish: está muerto. Casado takes both, mostly estar.
+La fiesta *es* en casa de mi tía. || The party is at my aunt's. | está, hay, son | An event takes place: ser. The guests están in the house, the party es there.
+La sopa *está* fría. || The soup is cold. | es, son, hay | Its condition right now. El gazpacho es frío: cold by nature.
+Mi vecino *es* aburrido; siempre habla de su coche. || My neighbour is boring; he always talks about his car. | está, hay, están | Ser aburrido: to be boring. Estar aburrido: to be bored.
+*Estoy* aburrido, ¿vamos al cine? || I'm bored, shall we go to the cinema? | Soy, Hay, Tengo | A mood: estar. Soy aburrido would be a confession.
+¿Ya *estás* listo? El taxi llegó. || Are you ready? The taxi is here. | eres, hay, tienes | Estar listo: ready. Ser listo: clever.
+Itzel *es* muy lista. || Itzel is very clever. | está, hay, tiene | Ser listo: clever. Estar listo: ready.
+El café *está* muy rico. || The coffee is delicious. | es, hay, son | The cup you are tasting: estar. El café es rico is about coffee in general, or a coffee millionaire.
+Mi abuelo *está* muerto desde hace diez años. || My grandfather has been dead for ten years. | es, hay, fue | Death is the result of dying, so estar. It lasts, and it is estar all the same.
+*Son* las tres y media. || It's half past three. | Están, Hay, Es | Hours are counted, so ser in the plural. Only es la una is singular.
+Las llaves *están* encima del refrigerador. || The keys are on top of the fridge. | son, hay, es | Position: estar, for things as for people.
+Ese cuadro *es* de mi mamá. || That painting is my mum's. | está, hay, tiene | Belonging, origin and material: ser de.
+@ por | Por or para | "For" twice over
+Para looks forward: purpose, recipient, destination, deadline. Para ti, para mañana, para aprender. French pour.
+Por looks back or through: cause, exchange, duration, means, passing along. Por ti, por cien pesos, por la calle. French par, and sometimes pour.
+Test: "in order to" is para. "Because of", "in exchange for" and "through" are por.
+Este regalo es *para* mi suegra. || This present is for my mother-in-law. | por, de, a | The recipient: para.
+Lo hice *por* mi suegra. Yo no quería. || I did it for my mother-in-law. I didn't want to. | para, de, a | Because of her, for her sake: por.
+Pagué cien pesos *por* este sombrero. || I paid a hundred pesos for this hat. | para, de, a | An exchange: por.
+Necesito el informe *para* el lunes. || I need the report by Monday. | por, hasta, en | A deadline: para.
+Caminamos *por* la playa toda la tarde. || We walked along the beach all afternoon. | para, a, de | Moving along or through: por.
+Estudio *para* no olvidar. || I study so as not to forget. | por, de, sin | Purpose + infinitive: para.
+Gracias *por* venir. || Thank you for coming. | para, de, a | Thanks are for something that has been done, a cause: por.
+*Para* mí, está loco. || If you ask me, he's crazy. | Por, De, A | In my opinion: para mí. Por mí, que venga means "he can come for all I care".
+*Por* mí, que se vaya. || He can go, for all I care. | Para, De, A | Por mí: as far as I'm concerned.
+Voy *por* tortillas. || I'm going to get tortillas. | para, a, de | Ir por: to go and fetch. In Spain, a por.
+Es muy alto *para* su edad. || He's very tall for his age. | por, de, en | A comparison with what you would expect: para.
+Me regañaron *por* llegar tarde. || I got told off for being late. | para, de, al | The cause: por + infinitive.
+@ ask | Pedir or preguntar | Two ways of asking
+Preguntar wants an answer. Pedir wants a thing, or wants somebody to do something.
+French separates them too: demander un café is pedir, but demander l'heure is preguntar.
+Pedir que takes the subjunctive: te pido que vengas. Preguntar si takes the indicative.
+Le *pedí* un favor a mi vecina. || I asked my neighbour for a favour. | pregunté, dije, hice | You want something: pedir.
+Me *preguntó* si tenía hambre. || She asked me if I was hungry. | pidió, dijo, hizo | She wants an answer: preguntar si.
+*Pregúntale* a qué hora sale. || Ask him what time it leaves. | Pídele, Dile, Hazle | A question with a question word inside.
+¿Ya *pidieron*? || Have you ordered yet? | preguntaron, dijeron, contestaron | In a restaurant, pedir is to order.
+Te *pido* que no le digas nada. || I'm asking you not to tell him anything. | pregunto, digo, quiero | A request: pedir que + subjunctive.
+Quiero *hacerte* una pregunta. || I want to ask you a question. | pedirte, preguntarte, decirte | A question is made: hacer una pregunta.
+@ know | Saber or conocer | Knowing facts, knowing people
+Saber is for facts, answers and skills: sé nadar, sé dónde vive. Conocer is for people, places and things you have met: conozco Puebla.
+French savoir and connaître divide in the same way.
+In the pretérito they change: supe, I found out; conocí, I met.
+¿*Conoces* a mi hermana? || Do you know my sister? | Sabes, Puedes, Dices | A person: conocer, with a before the person.
+No *sé* nadar. || I can't swim. | conozco, puedo, tengo | A skill you learned: saber. No puedo nadar: something is stopping me.
+*Conozco* un lugar donde hacen buen pozole. || I know a place where they make good pozole. | Sé, Supe, Digo | A place you have been to: conocer.
+¿*Sabes* dónde está el baño? || Do you know where the toilet is? | Conoces, Puedes, Dices | A fact, with a question word: saber.
+Nos *conocimos* en una boda. || We met at a wedding. | supimos, conocíamos, sabíamos | The pretérito of conocer is the first meeting.
+Ayer *supe* que se casaron. || Yesterday I found out that they got married. | conocí, sabía, conocía | The pretérito of saber is the moment you find out.
+@ carry | Llevar, traer, ir, venir | It depends where the speaker stands
+Ir and llevar move away from the speaker. Venir and traer move towards the speaker.
+So on the phone: ya voy, I'm coming. Ya vengo would mean I'll be right back.
+Traer is also what you have on you: ¿traes dinero? And llevar is time spent: llevo dos horas aquí.
+¡Ya *voy*! No toques tanto. || I'm coming! Stop ringing. | vengo, llego, traigo | You leave where you are to get to the other person: ir. English and French change the point of view here.
+¿Me *traes* un vaso de agua? || Will you bring me a glass of water? | llevas, vas, quitas | Towards the speaker: traer.
+Mañana te *llevo* el libro a tu casa. || Tomorrow I'll bring the book to your house. | traigo, vengo, voy | Away from where I am now: llevar, even though English says bring.
+¿*Traes* cambio de quinientos? || Have you got change for five hundred? | Vienes, Quedas, Haces | What you have on you: traer, in Mexico. Spain says llevar.
+*Llevo* tres años en México. || I've been in Mexico for three years. | Traigo, Estoy, Tengo | Time spent so far: llevar + time.
+¿*Vienes* a mi casa mañana? Yo cocino. || Are you coming to my house tomorrow? I'll cook. | Vas, Llevas, Traes | Towards the speaker's own place: venir.
+¿Nos *vamos*? Ya es tarde. || Shall we go? It's late. | venimos, llevamos, llegamos | Irse: to leave the place where you are.
+@ stay | Volver, regresar, devolver, quedar | Going back, giving back, staying
+Volver and regresar both mean to come back. In Mexico regresar can also mean to give back, where Spain only says devolver.
+Volver a + infinitive is "again": volvió a llamar.
+Quedar is where something is, what is left, or how it fits. Quedarse is to stay, or to keep: quédate con el cambio.
+¿Me *regresas* mi pluma? || Can you give me back my pen? | vuelves, quedas, llevas | In Mexico regresar takes an object: to give back. Spain: devolver.
+*Volvió* a llover. || It rained again. | Regresó, Devolvió, Quedó | Volver a + infinitive: to do again.
+*Quédate* con el cambio. || Keep the change. | Queda, Vuélvete, Regrésate | Quedarse con: to keep.
+Ya no *queda* pan. || There's no bread left. | se queda, vuelve, regresa | Quedar: to be left over.
+¿Dónde *queda* la estación? || Where is the station? | se queda, vuelve, hay | Quedar for the place of buildings and towns, as with estar.
+Me *quedé* en casa. || I stayed at home. | devolví, volví, regresé | Quedarse: to stay.
+Esa camisa te *queda* muy bien. || That shirt suits you very well. | cabe, se queda, vuelve | Quedar: to fit or suit. Caber is to fit inside something.
+@ there | Hay or está | "There is" and "is there"
+Hay introduces something new: hay un perro, hay dos, hay gente, hay que. It never changes: hay un problema, hay mil problemas.
+Estar places something already known: el perro está afuera.
+Look at the article: un, dos, mucho, or nothing: hay. El, mi, este or a name: estar.
+*Hay* un señor en la puerta. || There is a man at the door. | Está, Es, Son | Un señor is new to the listener: hay.
+El señor de ayer *está* en la puerta. || The man from yesterday is at the door. | hay, es, son | He is already known: estar.
+¿*Hay* leche? || Is there any milk? | Está, Es, Son | Without an article: hay.
+¿*Está* Beto? Soy Lucha. || Is Beto there? It's Lucha. | Hay, Es, Son | A name is always known: estar.
+Ayer *hubo* un temblor. || There was an earthquake yesterday. | hubieron, estuvo, fue | The pretérito of hay is hubo, always singular.
+*Había* mucha gente en el metro. || There were a lot of people on the underground. | Habían, Estaba, Era | The imperfecto of hay is había. Habían is heard often, but it isn't standard.
+*Hay* que llegar temprano. || You have to arrive early. | Es, Está, Tiene | Hay que + infinitive: one has to. French il faut.
+@ small | Little words that look alike | También, tampoco, muy, mucho, ya, todavía
+Tampoco is "neither": a yo tampoco. También agrees with a yes, tampoco with a no.
+Ya no is "no longer". Todavía no is "not yet".
+Muy goes with adjectives and adverbs, mucho with nouns and verbs. Before mejor, peor, mayor and menor: mucho.
+Nadie me escribió, y ella *tampoco*. || Nobody wrote to me, and neither did she. | también, además, siquiera | Agreeing with a no: tampoco. French non plus.
+*Ya no* vivo ahí. Me mudé. || I don't live there any more. I moved. | Todavía no, Aún, Tampoco | Ya no: no longer. French ne plus.
+*Todavía no* llega. Dale cinco minutos. || He isn't here yet. Give him five minutes. | Ya no, Ya, Tampoco | Not yet: todavía no. Mexico likes the present here: todavía no llega.
+Esta salsa es *mucho* mejor. || This salsa is much better. | muy, más, tan | Before a comparative: mucho. Muy mejor doesn't exist.
+Estoy *muy* cansado. || I'm very tired. | mucho, tanto, más | Before an adjective: muy.
+No me dio *ni* las gracias. || He didn't even thank me. | sino, pero, aunque | Ni, or ni siquiera: not even.
+*Cada vez que* llueve, se va la luz. || Every time it rains, the power goes. | A la vez que, De vez en cuando, Tal vez | Cada vez que: every time. A la vez: at the same time. Tal vez: maybe.
+*Tal vez* llueva. || It may rain. | Cada vez, A la vez, Una vez | Tal vez, with the subjunctive when you really don't know.

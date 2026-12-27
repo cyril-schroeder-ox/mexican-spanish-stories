@@ -1,0 +1,70 @@
+@@ r1 | La combi | Planes: voy a, iré, cabrá | fut
+= Coyoacán, jueves, 6:15 de la mañana
+NAR: La hermana de Toño se casa el sábado en Mazunte, frente al mar. Son setecientos kilómetros. || Toño's sister is getting married on Saturday in Mazunte, by the sea. It is seven hundred kilometres.
+NAR: Toño, Itzel y tú llevan el vestido. || Toño, Itzel and you are taking the dress.
+ITZEL: Hice una tabla. Salimos a las seis y media, desayunamos en Puebla a las nueve y llegamos a Oaxaca a las dos. || I made a spreadsheet. We leave at six thirty, have breakfast in Puebla at nine and get to Oaxaca at two.
+TOÑO: O sea, como a las ocho de la noche. || So, around eight in the evening.
+YO: ¿Y la combi? ¿{llegar.fut.2/near} hasta Mazunte? || And the van? Will it get as far as Mazunte?
+ !pres TOÑO: ¿Que si «llega»? Con fe, llega. || Whether it "gets" there? With faith, it does.
+ !ps TOÑO: Que llegue, que llegue. Eso mismo le pido yo a la Virgen. || May it get there. That's just what I'm asking the Virgin for.
+ why: Llegará: the future as a question about what you doubt. Va a llegar is what most Mexicans would say for a plan, and it is accepted too.
+TOÑO: Mi tío la compró en 1983. Nunca lo ha dejado tirado. || My uncle bought it in 1983. It has never left him stranded.
+NAR: La combi hace un ruido como de señor enojado. || The van makes a noise like an angry gentleman.
+
+ITZEL: El vestido va colgado. No se dobla, no se arruga y no se toca. || The dress stays on a hanger. It is not to be folded, creased or touched.
+YO: ¿Y las maletas? No creo que {caber.ps.4} con el vestido colgado. || And the suitcases? I don't think they'll fit with the dress hanging there.
+ !pres TOÑO: ¿No crees que «caben»? Hombre, si caben hasta mis tíos. || You don't think they "fit"? Come on, even my uncles fit.
+ !fut ITZEL: «No creo que cabrán»… Hasta mi tabla tiene un error menos. || Even my spreadsheet has fewer mistakes.
+ why: No creo que + subjunctive: quepan. It is one of the oddest verbs in Spanish, and one of the most useful on a road trip.
+TOÑO: Las maletas van en el techo. || The suitcases go on the roof.
+ITZEL: ¿Con qué las vas a amarrar? || What are you going to tie them down with?
+TOÑO: Con cariño. || With love.
+NAR: Las amarra con un [mecate] y dos corbatas. || He ties them down with a rope and two neckties.
+
+? ¿Dónde te sientas?
+- Adelante. Yo pongo la música. || In front. I'll do the music. => musica
+- Atrás, con el vestido. || In the back, with the dress. => vestido
+
+@musica TOÑO: Regla de la combi: el que pone la música, paga las casetas. || Van rule: whoever does the music pays the tolls.
+@vestido ITZEL: Si se cae, lo agarras tú. Si te caes tú, agarras el vestido. || If it falls, you catch it. If you fall, you catch the dress.
+
+= Calzada Zaragoza, dos horas después
+NAR: Han avanzado nueve kilómetros. || You have covered nine kilometres.
+ITZEL: Mi tabla está llorando. || My spreadsheet is crying.
+YO: Si seguimos así, {perder.fut.3/near} la boda. || If we go on like this, we'll miss the wedding.
+ !cond TOÑO: ¿La «perderíamos»? ¿O la vamos a perder? No me asustes a medias. || We "would miss" it? Or are we going to? Don't half scare me.
+ !ps TOÑO: ¿Que la «perdamos»? ¡No lo digas ni de broma! || "Let's miss" it? Don't even joke!
+ why: A real possibility: si + present, then the future. Si seguimos, perderemos, or vamos a perder.
+TOÑO: Tranquilos. Conozco un [atajo]. || Relax. I know a short cut.
+ITZEL: No. || No.
+TOÑO: Ni siquiera lo he dicho. || I haven't even said it.
+ITZEL: La última vez, tu atajo pasaba por Querétaro. || Last time, your short cut went through Querétaro.
+YO: ¿Y si {preguntar.pres.3}? || What if we ask someone?
+ !is TOÑO: ¿Y si «preguntáramos»? Bonito, pero yo no necesito preguntar. || What if we "were to ask"? Nice, but I don't need to ask.
+ !ps ITZEL: Después de «si», ese no. Nunca. || Not that one after "si". Never.
+ why: ¿Y si + present…? makes a suggestion: "what if we…?". With preguntáramos it is more timid, and just as correct.
+TOÑO: Los Hernández no preguntan. Los Hernández sienten el camino. || We Hernándezes don't ask. We Hernándezes feel the way.
+
+= Una gasolinera
+NAR: Los Hernández se acaban de perder. || The Hernándezes have just got lost.
+ITZEL: ¿Cuánta gasolina hay? || How much petrol is there?
+TOÑO: La aguja no sirve. Hay que calcular por el olor. || The needle doesn't work. You have to go by the smell.
+YO: ¿Cuánto {costar.fut.2} llenar el tanque? || I wonder how much it costs to fill the tank.
+ !pres DESPACHADOR: ¿Cuánto «cuesta»? Mil doscientos. ¿Lleno? || How much "does it cost"? Twelve hundred. Fill it up?
+ why: Wondering about the present takes the future: ¿cuánto costará? The stem of the future never changes to ue.
+NAR: Itzel paga. Lo apunta en su tabla, en una columna que se llama «Toño». || Itzel pays. She writes it down in her spreadsheet, in a column called "Toño".
+MARISOL: ¿Ya mero llegan? || Are you nearly there?
+NAR: Es un mensaje de Marisol, la novia. Toño te pasa el celular. || It is a message from Marisol, the bride. Toño hands you his phone.
+TOÑO: Contéstale tú. A ti te cree. || You answer her. She believes you.
+? ¿Qué le escribes?
+- Ya vamos en camino. || We're on our way. => verdad
+- Casi llegamos a Puebla. || We're almost in Puebla. => mentira
+
+@verdad MARISOL: Eso dijo mi hermano ayer. Y ayer no habían salido. || That's what my brother said yesterday. And yesterday you hadn't left.
+@mentira MARISOL: ¿De verdad? Porque Toño comparte su ubicación. || Really? Because Toño shares his location.
+YO: El vestido {estar.pres.2^ser} perfecto. Te lo prometo. || The dress is perfect. I promise you.
+ !ser MARISOL: Ya sé que «es» perfecto, lo escogí yo. Pregunto cómo viene. || I know it "is" perfect, I chose it. I'm asking how it's doing.
+ why: Es perfecto: a perfect dress. Está perfecto: it is in perfect condition right now. She wants to know the second.
+MARISOL: Los quiero. Pero al vestido más. || I love you. But I love the dress more.
+NAR: Toño pone primera. La combi tose. El volcán Popocatépetl, al fondo, también. || Toño puts it in first gear. The van coughs. In the background, so does the volcano Popocatépetl.
+> El atajo de Toño empieza en una calle sin nombre. || Toño's short cut begins on a street with no name.

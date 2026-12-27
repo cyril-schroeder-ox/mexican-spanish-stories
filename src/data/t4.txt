@@ -1,0 +1,107 @@
+@@ t4 | La nariz de Julián | Antes del pasado: había dicho | plup
+= Oaxaca, 11:20 de la mañana
+NAR: Seis horas, dos casetas y una discusión sobre tortas después, el vocho entra a Oaxaca. || Six hours, two toll booths and one argument about sandwiches later, the Beetle drives into Oaxaca.
+NAR: Ximena los espera en la puerta de un taller de [alebrijes|alebrije]. || Ximena is waiting for you at the door of a workshop that makes painted wooden creatures.
+XIMENA: Te dije que vinieras sol«o|a». || I told you to come alone.
+YO: Ya sé. Cuando bajé con la maleta, ellos ya se {subir.plup.4} al coche. || I know. When I came down with the suitcase, they had already got into the car.
+ !pret XIMENA: ¿Bajaste y entonces «se subieron»? ¿Y no los pudiste detener? || You came down and then they got in? And you couldn't stop them?
+ !imp XIMENA: ¿«Se subían»? ¿Una y otra vez? Bueno, de mi tía lo creo. || They kept getting in? Over and over? Well, of my aunt I believe it.
+ why: They were in the car before you came down, so one step further back: se habían subido. With "se subieron" they get in after you appear.
+
+XIMENA: ¿Y doña Lucha? || And Doña Lucha?
+LUCHA: Yo manejo, corazón. || I'm the driver, dear.
+BETO: Mija… || My girl…
+NAR: Ximena abraza a su papá. Después le pega en el brazo. Después lo abraza otra vez. || Ximena hugs her dad. Then she hits him on the arm. Then she hugs him again.
+XIMENA: ¡Tres noches leyendo los contratos de ese tipo! || Three nights reading that man's contracts!
+YO: Xime, ¿por qué no {avisar.pret.1}? || Xime, why didn't you let us know?
+ !imp XIMENA: ¿Que por qué no «avisaba»? ¿Querías un boletín cada mañana? || Why didn't I "use to let you know"? Did you want a bulletin every morning?
+ !perf XIMENA: ¿«Has avisado»? Ya, ya, primo de Madrid. || "Has avisado"? All right, all right, cousin from Madrid.
+ why: One thing she didn't do in a time that is over: no avisaste. French would say tu n'as pas prévenu; Mexico keeps the pretérito.
+XIMENA: Porque Damián lee los mensajes de mi papá. Él mismo le puso la contraseña. || Because Damián reads my dad's messages. He set up the password for him himself.
+NAR: Todos miran a Beto. || Everyone looks at Beto.
+BETO: Me dijo que «Beto123» era muy segura. || He told me that "Beto123" was very secure.
+
+= El taller
+NAR: Adentro huele a [copal]. Un hombre de pelo blanco pinta un jaguar con alas. No levanta la vista. || Inside it smells of copal incense. A white-haired man is painting a jaguar with wings. He doesn't look up.
+JULIÁN: Llegaron con hambre o con preguntas. || You've come hungry or with questions.
+CHAYO: Con las dos cosas. || With both.
+NAR: El hombre voltea. Tiene la nariz de Beto. Es como ver a Beto disfrazado de sabio. || The man turns round. He has Beto's nose. It's like seeing Beto dressed up as a wise man.
+JULIÁN: Entonces ustedes son mis hermanos. || So you are my brother and sister.
+NAR: Nadie sabe qué hacer con las manos. || Nobody knows what to do with their hands.
+YO: Don Julián, ¿usted {saber.imp.2} de nosotros? || Don Julián, did you know about us?
+ !pret JULIÁN: ¿Que cuándo lo «supe»? A los once años. Pero saber, lo sé desde siempre. || When did I "find out"? At eleven. But as for knowing, I've known for ever.
+ why: Sabía is the state, "did you know". Supo is the moment of finding out, and he answers with a date.
+JULIÁN: Remedios venía cada Día de Muertos. Decía que era una prima lejana. || Remedios used to come every Day of the Dead. She said she was a distant cousin.
+JULIÁN: Una prima lejana que lloraba en el camión de regreso. || A distant cousin who cried on the bus back.
+YO: Mi abuela nos decía que en noviembre {ir.imp.2} a un balneario. || My grandmother used to tell us that in November she went to a spa.
+ !pret JULIÁN: ¿«Fue» una vez? No, muchach«o|a». Vino treinta y ocho veces. || She "went" once? No, my dear. She came thirty-eight times.
+ !cond JULIÁN: ¿Que «iría»? Eso decía antes de salir. Yo hablo de cada año. || That she "would go"? That's what she said before leaving. I mean every year.
+ why: What she said again and again, about something she did again and again: decía que iba. In reported speech the present "voy" becomes the imperfecto "iba".
+
+? Julián te ofrece un pincel.
+- Yo no sé pintar, don Julián. || I can't paint, Don Julián. => torpe
+- ¿Qué color le falta? || What colour is it missing? => pinta
+
+@torpe JULIÁN: Tu abuela tampoco sabía. Mira ese conejo. || Neither could your grandmother. Look at that rabbit.
+@torpe NAR: El conejo parece una papa con miedo. Tiene una etiqueta: «Remedios, 1998». || The rabbit looks like a frightened potato. It has a label: "Remedios, 1998".
+@pinta JULIÁN: Valor. Pero ponle amarillo. || Courage. But give it some yellow.
+@pinta NAR: Pintas una pluma del ala. Te queda chueca. Julián la deja así. || You paint one feather of the wing. It comes out crooked. Julián leaves it like that.
+
+= La caja
+NAR: Ximena pone la caja de galletas danesas sobre la mesa. || Ximena puts the Danish biscuit tin on the table.
+XIMENA: Hilos. Botones. Un dedal. Y abajo, un fondo falso. || Thread. Buttons. A thimble. And underneath, a false bottom.
+YO: ¿Cómo la {abrir.pret.1}? || How did you open it?
+ !imp XIMENA: ¿Que cómo la «abría»? La abrí una vez, genio. || How did I "use to open" it? I opened it once, genius.
+ why: One completed action. Only the participle of abrir is irregular, abierto; the pretérito is regular: abriste.
+XIMENA: Con la llave. La abuela la había cosido en el forro de mi mochila. || With the key. Grandma had sewn it into the lining of my backpack.
+YO: ¿Y qué había en el fondo? ¿Dinero? || And what was at the bottom? Money?
+XIMENA: Mejor. Cartas. || Better. Letters.
+NAR: Son diecinueve cartas de Ramiro, el papá de Julián. Todas están cerradas. || They are nineteen letters from Ramiro, Julián's father. All of them are sealed.
+YO: Un momento. ¿La abuela nunca las {leer.pret.2/plup}? || Wait a moment. Grandma never read them?
+ !imp XIMENA: ¿Que si las «leía»? Si están cerradas, no las leía ni las leyó. || Whether she "used to read" them? If they're sealed, she neither used to nor did.
+ why: The fact as a whole: nunca las leyó. Between vowels the i becomes y: leyó, leyeron. Nunca las había leído, "had never read them", is just as good.
+
+JULIÁN: No se atrevió. Se las entregaron el año pasado, cincuenta años tarde. || She didn't dare. They were handed to her last year, fifty years late.
+JULIÁN: Ramiro le escribía cada semana desde Veracruz. Las cartas llegaban a la notaría Ferrer. || Ramiro wrote to her every week from Veracruz. The letters arrived at the Ferrer notary's office.
+CHAYO: ¿Ferrer? ¿Como Damián Ferrer? || Ferrer? As in Damián Ferrer?
+JULIÁN: Como su abuelo. Tu bisabuelo le pagó para que las escondiera. || As in his grandfather. Your great-grandfather paid him to hide them.
+YO: O sea que Ramiro pensó que ella lo {olvidar.plup.2}. || So Ramiro thought she had forgotten him.
+ !pret JULIÁN: No, muchach«o|a». Ella no lo olvidó nunca. Eso fue lo que él creyó. || No, my dear. She never forgot him. That was what he believed.
+ !imp JULIÁN: ¿Que lo «olvidaba»? ¿A ratos? No. De golpe y para siempre, creyó él. || That she "kept forgetting" him? Now and then? No. All at once and for good, he believed.
+ why: He thought it then; the forgetting would have come before. Past before past: había olvidado.
+JULIÁN: Y ella pensó que él nunca le había escrito. || And she thought he had never written to her.
+NAR: Doña Lucha saca un [pañuelo]. Es la primera vez que la ves callada. || Doña Lucha takes out a handkerchief. It's the first time you have seen her silent.
+
+XIMENA: Falta lo mejor. O lo peor. Miren esta hoja. || The best is still to come. Or the worst. Look at this sheet.
+NAR: Es un recibo. «Recibí la cantidad de tres mil pesos por retener la correspondencia de la señorita R. Olvera. Lic. A. Ferrer, 1974». || It is a receipt. "Received the sum of three thousand pesos for withholding the correspondence of Miss R. Olvera. A. Ferrer, 1974."
+BETO: ¿Quién firma un recibo de un delito? || Who signs a receipt for a crime?
+LUCHA: Un abogado con principios. || A lawyer with principles.
+YO: Por eso la {buscar.imp.2} Damián. || So that's why Damián was looking for it.
+ !pret XIMENA: ¿La «buscó»? La sigue buscando. Eso no se ha acabado. || He "looked for" it? He is still looking. This isn't over.
+ why: An activity that was going on all that time, in the background: la buscaba.
+XIMENA: Si esto sale en el periódico, la notaría Ferrer se cierra. || If this gets into the paper, the Ferrer office closes.
+YO: Cuando mi tío firmó, Damián ya {encontrar.plup.2} una manera de entrar a la casa. || By the time my uncle signed, Damián had already found a way into the house.
+ !pret BETO: ¿Yo firmé y luego él «encontró» la manera? No, sobrin«o|a». Yo ERA la manera. || I signed and then he "found" the way? No. I WAS the way.
+ why: "Ya" and an earlier moment: había encontrado. First his plan, then the signature.
+BETO: Me dijo que era un trámite. Que en una semana estaría todo resuelto. || He told me it was a formality. That in a week everything would be sorted out.
+CHAYO: Humberto, a ti te dicen que la luna está en oferta y preguntas a cuántos meses. || Humberto, people tell you the moon is on sale and you ask how many instalments.
+
+= El patio del taller, de noche
+NAR: Julián calienta chocolate. Tu tía y él hablan bajito. A veces se ríen con la misma risa. || Julián is heating chocolate. Your aunt and he are talking quietly. Sometimes they laugh the same laugh.
+XIMENA: ¿Sabes qué me dijo la abuela el último día? || Do you know what Grandma said to me on the last day?
+YO: ¿Qué te dijo? || What did she say to you?
+XIMENA: Que la [perdonara|perdonar]. Que había esperado demasiado. || To forgive her. That she had waited too long.
+YO: A mí me escribió que me {esperar.imp.2} en Navidad. || She wrote to me that she was expecting me at Christmas.
+ !pret XIMENA: ¿Que te «esperó»? ¿Y no llegaste? || That she "waited" for you? And you didn't come?
+ !ps XIMENA: ¿Que me «espere»? ¿Que quién espere? Me perdiste. || "Me espere"? Who should wait? You've lost me.
+ why: Her words were "te espero en Navidad". Told from the past, the present turns into the imperfecto: me esperaba.
+YO: Y yo le contesté que no {poder.imp.0} viajar. Por el trabajo. || And I answered that I couldn't travel. Because of work.
+ !pret XIMENA: ¿Que no «pudiste»? ¿Lo intentaste? || That you "didn't manage to"? Did you try?
+ why: You wrote "no puedo". In the past it becomes no podía. No pude would mean you tried and failed.
+XIMENA: Ella guardó esa carta también. No estaba enojada. || She kept that letter too. She wasn't angry.
+NAR: Se quedan callad«os|as» un rato. El jaguar los mira con un ojo sin pintar. || You both stay silent for a while. The jaguar watches you with one unpainted eye.
+
+LUCHA: ¡Apaguen la luz! ¡Apáguenla ya! || Turn off the light! Turn it off now!
+XIMENA: ¿Qué pasa? || What is it?
+LUCHA: Hay un traje demasiado azul en la esquina. || There's a suit that's too blue on the corner.
+> Damián llegó a Oaxaca. Y no viene solo. || Damián has reached Oaxaca. And he isn't alone.
