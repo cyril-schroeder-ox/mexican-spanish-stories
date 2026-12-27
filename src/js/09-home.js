@@ -12,10 +12,11 @@ const GAMES={gossip:['Gossip round','Retell what happened: pretérito or imperfe
  tabu:['Tabú','Guess the word from what it does',tabu],cross:['Crossword','Clues in Spanish, irregular verbs among them',crossword],
  pinatas:['Subjunctive piñatas','Against the clock: ojalá, para que, creo que',pinatas],race:['Combi race','Against the clock: steer into the right form',race],
  lucha:['Lucha libre','Every correct verb is a hold. Mix the tenses for a combo',lucha],taqueria:['Taquería','Against the clock: con todo, sin cebolla, para llevar',taqueria],
+ radio:['Radio novela','You write the next line. The tense decides the plot',radio],
  phrases:['What do you say?','Ni modo, me da pena, ¿a poco?',phrases],
  modales:['Manners and customs','Eight chapters, from the first kiss to the long goodbye',()=>deckMenu('modales')],
  mundo:['World tour','How they talk in Havana, Bogotá and Buenos Aires',world]};
-const OWN={t:['gossip','whatif'],d:['lies','said'],r:['streets','signs'],f:['trato','albur'],l:['tabu','refran'],m:['loteria','market']},ALL=['lucha','taqueria','mundo','modales','pinatas','race','fix','cross','spain','glue','pairs','domino','phrases'];
+const OWN={t:['gossip','whatif'],d:['lies','said'],r:['streets','signs'],f:['trato','albur'],l:['tabu','refran'],m:['loteria','market']},ALL=['lucha','radio','taqueria','mundo','modales','pinatas','race','fix','cross','spain','glue','pairs','domino','phrases'];
 function home(){leaveScreen?.();leaveScreen=null;if(!STORIES[G.story])G.story='t';const S=story(),E=epsOf(G.story),i=epNow(E),e=E[i],allDone=E.every(x=>G.ep[x.id]?.done),st=G.ep[e.id],n=dueN(),s=streak(),fresh=!G.checked&&!Object.keys(G.ep).length;
  document.documentElement.dataset.story=G.story;document.querySelector('meta[name=theme-color]')?.setAttribute('content',S.bar);
  const main=fresh?['Start with the level check','Five minutes: which tenses need work','check']:allDone?[n?`Revise ${n}`:'Daily revision',n?'':'A short round on what is shaky','rev']:[st&&!st.end&&st.i?`Continue episode ${i+1}`:`Play episode ${i+1}`,`${own(e.es)} · ${e.en}`,'ep'];
