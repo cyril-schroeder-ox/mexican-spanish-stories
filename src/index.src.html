@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mexican Spanish Stories</title>
+<meta name="claude:search" content="A story game for intermediate learners of Mexican Spanish. You play a telenovela set in Mexico City by typing the verbs in your own lines, and characters react when the tense is wrong. Includes a level check, short verb games, a grammar guide, word cards and daily revision. Bright pink soap opera look.">
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<style>
+@font-face{font-family:Title;src:url(__TITLE__) format("woff2");font-display:block}
+@font-face{font-family:Text;src:url(__TEXT__) format("woff2");font-weight:400 700;font-display:block}
+@font-face{font-family:Text;src:url(__ITALIC__) format("woff2");font-weight:400 700;font-style:italic;font-display:block}
+@@include style.css
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="veil" hidden><section id="sheet" role="dialog" aria-modal="true" tabindex="-1"></section></div>
+<div id="toast" role="status"></div>
+<script>
+{
+const DATA=__DATA__;
+@@js
+}
+</script>
+</body>
+</html>

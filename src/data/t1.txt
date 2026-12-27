@@ -1,0 +1,141 @@
+@@ t1 | La llave que falta | Pretérito e imperfecto | past
+= Aeropuerto, 6:40 de la mañana
+NAR: Llevas seis años viviendo en Lyon. Tu abuela Remedios murió hace tres semanas y la familia te espera en la colonia Narvarte. || You have been living in Lyon for six years. Your grandmother Remedios died three weeks ago and the family is waiting for you in the Narvarte neighbourhood.
+NAR: Al prender el celular, te caen cuarenta y tres mensajes. || When you turn your phone on, forty-three messages land at once.
+
+CHAYO: ¡Mi vida! ¿Ya llegaste? || Darling! Have you arrived?
+CHAYO: Tu tío Beto dice que va por ti, pero ya sabes cómo es. || Your uncle Beto says he's picking you up, but you know what he's like.
+YO: Sí, tía. El avión {aterrizar.pret.2} hace diez minutos. || Yes, auntie. The plane landed ten minutes ago.
+ !imp CHAYO: ¿Cómo que «aterrizaba»? ¿Y luego qué pasó? ¿Se cayó? ¡No me asustes! || What do you mean, "was landing"? And then what happened? Did it crash? Don't scare me!
+ why: A single finished event takes the pretérito. With the imperfecto you open a scene, "the plane was landing when…", and your aunt waits for the disaster.
+
+CHAYO: ¡Bendito sea Dios! ¿Y pudiste dormir? || Thank God! And did you manage to sleep?
+YO: No mucho. Cada vez que me {quedar.imp.0} dormid«o|a», el señor de al lado roncaba. || Not much. Every time I fell asleep, the man next to me snored.
+ !pret CHAYO: ¿Cada vez que te «quedaste»? ¿Fue una vez o fueron muchas, mi cielo? || Every time you "fell" asleep? Was it once or many times, sweetheart?
+ why: "Cada vez que" means it kept happening, and repetition in the past is imperfecto. English hides this, because "fell" covers both.
+
+BETO: Sobrin«o|a», ya estoy afuera. Bueno, casi. Hay un tráfico horrible. || I'm outside already. Well, almost. The traffic is horrible.
+BETO: [Ahorita] llego. || I'll be there "right now".
+NAR: Con tu tío Beto, «ahorita» puede significar cinco minutos o dos horas. || With your uncle Beto, "ahorita" can mean five minutes or two hours.
+? ¿Qué le contestas?
+- [Órale], aquí te espero. || Okay, I'll wait here. => espera
+- Mejor pido un taxi, tío. || I'd rather get a taxi, uncle. => taxi
+
+= En el coche de Beto
+@espera NAR: Una hora y diez minutos después aparece un vocho amarillo. || An hour and ten minutes later a yellow Beetle appears.
+@taxi NAR: Cuando el taxi ya está llegando, un vocho amarillo se le atraviesa. Es tu tío. || Just as the taxi pulls in, a yellow Beetle cuts in front of it. It's your uncle.
+BETO: ¿Traes mucho equipaje? La cajuela está llena de… cosas. || Have you got much luggage? The boot is full of… things.
+YO: Nada más esta maleta. Traté de meter mis libros, pero no {caber.pret.4/imp}. || Just this suitcase. I tried to put my books in, but they didn't fit.
+ why: Caber has a strong pretérito, cup-: cupe, cupiste, cupo, cupimos, cupieron. It is Latin capere, the same family as "capacity".
+
+BETO: Oye, antes de llegar… ¿no te ha escrito mi Xime? || Listen, before we get there… my Xime hasn't written to you, has she?
+YO: No. ¿Por qué? ¿No está en la casa? || No. Why? Isn't she at the house?
+BETO: No, no, todo bien. Se fue a… a un retiro. De yoga. || No, no, all good. She went to… to a retreat. A yoga one.
+NAR: Tu tío aprieta el volante y le sube al radio. || Your uncle grips the steering wheel and turns up the radio.
+YO: ¿De yoga? Pero si de niña Ximena {odiar.imp.2} hacer ejercicio. || Yoga? But as a girl Ximena used to hate exercise.
+ !pret BETO: ¿«Odió»? ¿Un solo día? Entonces ya se le pasó. Asunto arreglado. || "Hated"? Just one day? Then she got over it. Matter settled.
+ why: "De niña" sets a long stretch of the past with no end in view, so the feeling is imperfecto. "Odió" would be a burst of hatred that began and ended.
+BETO: La gente cambia, sobrin«o|a». La gente cambia. || People change. People change.
+
+= Calle Petén
+NAR: La casa sigue igual: la bugambilia, el [zaguán] verde y doña Lucha, la vecina, regando una [banqueta] que ya está mojada. || The house is the same as ever: the bougainvillea, the green front gate, and Doña Lucha, the neighbour, watering a pavement that is already wet.
+LUCHA: ¡[Dichosos los ojos]! ¡Mira nomás qué gusto! || What a sight for sore eyes! Just look, what a joy!
+LUCHA: Oye, vi que el licenciado Ferrer te saludó desde la puerta. ¿De dónde lo conoces? || Say, I saw Mr Ferrer, the lawyer, wave to you from the door. Where do you know him from?
+YO: Lo {conocer.pret.0.mean} en Navidad, cuando vine de visita. || I met him at Christmas, when I came to visit.
+ !imp LUCHA: ¿Lo «conocías»? ¡Ah, con razón! Ya eran amigos desde antes. Eso lo explica todo. || You "knew" him? Ah, no wonder! You were friends already. That explains everything. #amigos
+ why: Conocí is the moment of meeting: "I met him". Conocía is the state: "I already knew him". Doña Lucha builds a whole theory on that one ending.
+
+LUCHA: Pues fíjate que ese muchacho viene mucho. Muchísimo. Yo [no me meto|meterse], pero tengo ojos. || Well, you know, that young man comes here a lot. A whole lot. I don't interfere, but I have eyes.
+@amigos LUCHA: Y no te preocupes. Lo de su amistad con el licenciado no se lo digo a nadie. || And don't worry. I won't tell anyone about your friendship with the lawyer.
+@amigos NAR: Para la hora de la comida lo va a saber toda la cuadra. || By lunchtime the whole block will know.
+YO: ¿Y Ximena? ¿Cuándo la {ver.pret.2} usted por última vez? || And Ximena? When did you last see her?
+ !imp LUCHA: ¿Que cuándo la «veía»? Pues los lunes, los martes… Yo veo todo, corazón. || When did I "use to see" her? Well, Mondays, Tuesdays… I see everything, dear.
+ why: "Por última vez" points at one moment, so vio. Words of one syllable carry no accent: vio, dio, fue.
+
+LUCHA: El viernes en la noche. Como a las once oí gritos. || On Friday night. Around eleven I heard shouting.
+LUCHA: Se abrió la puerta y salió la niña con una mochila y una caja de galletas. || The door opened and out came the girl with a backpack and a biscuit tin.
+YO: ¿Y qué {hacer.imp.2} usted despierta a esa hora? || And what were you doing awake at that hour?
+ !pret LUCHA: ¿Que qué «hice»? ¡Nada! ¡Yo no hice nada! ¿Quién te dijo que hice algo? || What did I "do"? Nothing! I didn't do anything! Who told you I did something?
+ why: "What were you doing" is an action in progress around another event: hacía, or estaba haciendo. "¿Qué hizo?" is what you ask a suspect.
+LUCHA: Regando, ya te dije. De noche no se queman las plantas. || Watering, I told you. Plants don't burn at night.
+NAR: La caja de galletas danesas de tu abuela nunca tuvo galletas. Tenía hilos, botones y, según la leyenda familiar, secretos. || Your grandmother's Danish biscuit tin never had biscuits in it. It held thread, buttons and, according to family legend, secrets.
+
+= La cocina
+CHAYO: ¡Mi cielo! Ven, siéntate. ¿Ya desayunaste? || Sweetheart! Come, sit down. Have you had breakfast?
+YO: Sí, tía. Ya {desayunar.pret.0.perf} en el avión. || Yes, auntie. I already had breakfast on the plane.
+ !perf CHAYO: ¿«Ya he desayunado»? ¡Uy! ¿Te mandamos a Lyon o a Madrid? || "Ya he desayunado"? Ooh! Did we send you to Lyon or to Madrid?
+ why: Here French misleads you. "J'ai déjà mangé" is "ya comí" in Mexico: a finished action takes the pretérito, even if it was five minutes ago.
+
+CHAYO: Lo del avión no es desayuno. Te hice chilaquiles. ¿[Se te antojan|antojarse] verdes o rojos? || Plane food isn't breakfast. I made you chilaquiles. Do you fancy green or red?
+? ¿Qué se te antoja?
+- Verdes, por favor. || Green, please. => verdes
+- Rojos, tía. Extrañaba el picante. || Red, auntie. I missed the heat. => rojos
+- De los dos. Divorciados. || Both. "Divorced". => divor
+
+@verdes CHAYO: Como tu abuela. Ella decía que los rojos eran para la visita. || Like your grandmother. She used to say the red ones were for guests.
+@rojos CHAYO: Pican tantito. || They're just a little spicy.
+@rojos NAR: Pican muchísimo. || They are extremely spicy.
+@divor CHAYO: Divorciados, como media familia. || Divorced, like half the family.
+YO: Tía, ¿qué {pasar.pret.2} el viernes? || Auntie, what happened on Friday?
+ !imp CHAYO: ¿Que qué «pasaba»? Pues lo de siempre: comíamos, nos peleábamos, veíamos la tele… || What "used to happen"? The usual: we ate, we fought, we watched telly…
+ why: You are asking for the event, so pasó. "¿Qué pasaba?" asks what was going on in the background.
+
+CHAYO: Nada. Cenamos. Todos muy contentos. || Nothing. We had dinner. Everyone very happy.
+YO: Doña Lucha {oír.pret.2} gritos como a las once. || Doña Lucha heard shouting around eleven.
+ !imp CHAYO: ¿«Oía» gritos? Esa mujer lleva treinta años oyendo gritos. || She "used to hear" shouting? That woman has been hearing shouting for thirty years.
+ why: One event at one time: oyó. Between two vowels the i turns into y: oyó, leyó, cayó, creyó.
+CHAYO: Esa mujer oye hasta lo que uno piensa. || That woman even hears what you think.
+
+CHAYO: Está bien, te cuento. Estábamos cenando [a gusto] cuando Ximena puso la caja de galletas en la mesa. || All right, I'll tell you. We were having a nice dinner when Ximena put the biscuit tin on the table.
+CHAYO: Dijo que la abuela le había dejado una llave y que nadie iba a vender esta casa. || She said Grandma had left her a key and that nobody was going to sell this house.
+YO: ¿Y mi tío qué {decir.pret.2}? || And what did my uncle say?
+ !imp CHAYO: ¿Que qué «decía»? Tonterías, como siempre. Pero ¿ese día? || What did he "use to say"? Nonsense, as always. But that day?
+ why: The next event in the story, so pretérito: dijo. Decir has the strong stem dij-, with dijeron, never dijieron.
+CHAYO: Primero se puso blanco. Luego se puso rojo. Y luego se puso a gritar. || First he turned white. Then he turned red. And then he started shouting.
+YO: ¿Y tú dónde {estar.imp.1} cuando ella se fue? || And where were you when she left?
+ !pret CHAYO: ¿Que dónde «estuve»? ¿Es un interrogatorio? Estuve aquí, luego en el patio, luego en el baño. ¡Pregúntale a quien quieras! || Where "was I"? Is this an interrogation? I was here, then in the courtyard, then in the bathroom. Ask anyone! #coartada
+ why: The place where you were when something else happened is background: estabas. "¿Dónde estuviste?" asks for the whole evening, stop by stop, like an alibi.
+CHAYO: Aquí, sirviendo el café. Ella agarró su mochila y la caja, y se fue. Y desde entonces, ni un mensaje. || Here, serving the coffee. She grabbed her backpack and the tin, and left. And since then, not a single message.
+
+= El patio
+NAR: Un hombre joven, con traje demasiado azul, espera junto a la bugambilia. || A young man in a suit that is too blue is waiting by the bougainvillea.
+DAMIÁN: Damián Ferrer, para servirle. Mi más sentido pésame. || Damián Ferrer, at your service. My deepest condolences.
+@amigos DAMIÁN: Doña Lucha anda diciendo que somos viejos amigos. Qué curioso. || Doña Lucha is going round saying we're old friends. How curious.
+@coartada DAMIÁN: Su tía está allá adentro escribiendo su coartada en una servilleta. ¿Todo bien? || Your aunt is in there writing out her alibi on a napkin. Is everything all right?
+DAMIÁN: El viernes le pedí a Ximena la llave, de la manera más atenta. || On Friday I asked Ximena for the key, in the politest way.
+YO: ¿Y se la {dar.pret.2}? || And did she give it to you?
+ !imp DAMIÁN: ¿Que si me la «daba»? Ni que fuera un abono mensual. || Whether she "used to give" it to me? It's not a monthly payment.
+ why: Did it happen or not? One event: dio. No accent on a word of one syllable.
+
+DAMIÁN: Digamos que se puso difícil. || Let's say she became difficult.
+YO: O sea que no {querer.pret.2.mean}. || So she refused.
+ !imp DAMIÁN: No, no «quería», pero dudaba. Con cinco minutos más, la convenzo. || No, she "didn't want to", but she was hesitating. Five more minutes and I'd have convinced her.
+ why: "No quiso" is a refusal: she didn't want to, and she didn't. "No quería" only describes her mood and leaves the ending open.
+
+YO: Doña Lucha dice que el viernes usted {andar.pret.2} por aquí hasta la una de la mañana. || Doña Lucha says that on Friday you were hanging around here until one in the morning.
+ !imp DAMIÁN: ¿«Andaba» hasta la una? ¿Todos los viernes? No, no. || I "used to hang around" until one? Every Friday? No, no.
+ why: "Hasta la una" closes the stretch of time, and a closed stretch is pretérito. Andar borrows the ending of tener: anduve, anduvo, anduvieron.
+DAMIÁN: Doña Lucha debería escribir novelas. || Doña Lucha should write novels.
+YO: ¿Y los papeles de la casa? ¿Los {traer.pret.2} usted? || And the papers for the house? Did you bring them?
+ !imp DAMIÁN: ¿Que si los «traía»? Los traía, sí. En la mano. Hasta hace rato. || Whether I "had them on me"? I did, yes. In my hand. Until a while ago.
+ why: One completed action: trajo. Traer goes with decir: traje, trajiste, trajo, trajimos, trajeron, with no i before -eron.
+DAMIÁN: Mañana a las diez, en la notaría. Se lee el [testamento]. || Tomorrow at ten, at the notary's. The will is being read.
+
+= El cuarto de Ximena, medianoche
+NAR: El cargador de Ximena sigue conectado. Nadie se va a un retiro de yoga sin cargador. || Ximena's charger is still plugged in. Nobody goes to a yoga retreat without a charger.
+NAR: Le escribes. || You write to her.
+YO: Xime, soy yo. Hoy {llegar.pret.0.perf} a la casa. || Xime, it's me. I got to the house today.
+ !perf NAR: Lo lees otra vez. «Hoy he llegado» suena a doblaje de película española. Lo borras. || You read it again. "Hoy he llegado" sounds like a Spanish film dub. You delete it.
+ why: Even with "hoy", Mexico uses the pretérito for something that is over: hoy llegué. Before é, g needs a u: llegué, pagué, jugué.
+YO: ¿Te acuerdas de que de niñ«os|as» siempre {esconder.imp.3} cosas detrás del ropero? || Do you remember how as kids we always used to hide things behind the wardrobe?
+ !pret NAR: Lo lees otra vez. «Escondimos» suena a que lo hicieron un solo día. || You read it again. "Escondimos" sounds as if you did it on a single day.
+ why: A habit in the past, "we used to", is imperfecto. "Siempre" and "de niños" are the clues.
+
+NAR: Dejas de escribir. Miras el [ropero]. || You stop writing. You look at the wardrobe.
+NAR: Detrás hay un [sobre]. Tiene tu nombre. || Behind it there is an envelope. It has your name on it.
+NAR: Adentro, una foto: tu abuela de joven, abrazada a un hombre que no es tu abuelo. Atrás, con su letra: «Oaxaca, 1974. Él nunca supo». || Inside, a photo: your grandmother as a young woman, in the arms of a man who is not your grandfather. On the back, in her handwriting: "Oaxaca, 1974. He never found out."
+YO: Tantos años… La abuela nos {mentir.pret.2/imp}. || All those years… Grandma lied to us.
+ why: Mentir changes e to i in the third person of the pretérito: mintió, mintieron. The same happens in pidió, sintió and siguió.
+
+NAR: Suena tu celular. Es un número desconocido. || Your phone rings. It is an unknown number.
+X: Deja de buscarme. Y [no te fíes|fiarse] del licenciado. || Stop looking for me. And don't trust the lawyer.

@@ -1,0 +1,522 @@
+a|to, at
+abogado|lawyer
+abono|instalment, payment; season ticket
+abrazo|hug
+abuela|grandmother
+abuelo|grandfather
+adelante|in front, ahead
+adentro|inside
+adónde|where (to)
+aeropuerto|airport
+afuera|outside
+aguas|watch out! (literally "waters")
+ah,ay,uy,ey|exclamation
+ahí|there
+ahora|now
+ahorita|in a bit, soon (or later…)
+al|to the, at the (a + el); al + infinitive: on doing
+algo|something
+alguien|somebody
+alguna|some, any
+allá|there, over there
+amarillo|yellow
+amigo|friend
+amistad|friendship
+amor|love
+ándale|go on, come on
+anoche|last night
+antes|before
+antojo|craving
+año|year
+apenas|barely, only just
+aquí|here
+así|like this, so
+asiento|seat; tomar asiento: to take a seat
+asunto|matter, affair
+atento|polite, attentive
+atrás|behind, in the back
+autobús|coach, bus
+avión|plane
+ayer|yesterday
+azotea|flat roof, roof terrace
+azul|blue
+banqueta|pavement, sidewalk
+baño|bathroom
+barato|cheap
+barco|boat
+bendito|blessed
+bici|bike
+bien|well; very, quite
+blanco|white
+boca|mouth
+boda|wedding
+boleto|ticket
+bolsa|bag, handbag
+bonito|pretty, nice
+botón|button
+bueno|good; well; on the phone: hello?
+buen|good
+bugambilia|bougainvillea
+cabeza|head
+cada|each, every
+café|coffee
+caja|box, tin
+cajuela|car boot, trunk
+caliente|hot (of a person: aroused)
+calle|street
+calma|calm; con calma: take your time
+calor|heat; hace calor: it is hot
+camarero|waiter (Spain; in Mexico: mesero)
+cambio|change
+camión|bus (Mexico); lorry
+cargador|charger
+carta|letter
+casa|house, home
+caseta|toll booth
+casi|almost
+celular|mobile phone
+cena|dinner
+cerca|near
+cerveza|beer
+chancla|flip-flop, slipper
+chilaquiles|fried tortilla pieces in salsa, a classic breakfast
+chismoso|gossipy; a gossip
+churro|fried dough stick
+cielo|sky, heaven; mi cielo: sweetheart
+cien|a hundred
+cigarro|cigarette
+cinco|five
+claro|of course; clear
+coartada|alibi
+cobija|blanket
+coche|car
+cocina|kitchen
+colonia|neighbourhood (Mexico)
+color|colour
+comadre|close female friend; godmother of one's child
+comida|food; lunch, the main meal around 3 pm
+como|like, as; about
+cómo|how
+completo|full, complete
+con|with
+concha|sweet bread with a shell pattern; shell
+contento|happy
+contrario|opposite
+contrato|contract
+coraje|anger; courage
+corazón|heart; dear
+cosa|thing
+cuadra|block (of a street)
+cuando|when
+cuándo|when?
+cuanto|en cuanto: as soon as
+cuánto|how much
+cuarenta|forty
+cuarto|room; fourth
+cuatro|four
+cuchara|spoon
+cuenta|bill; darse cuenta: to realise
+cuestión|matter, question
+curioso|curious, odd
+danés,danesa,danesas|Danish
+de|of, from
+del|of the, from the (de + el)
+demasiado|too, too much
+desayuno|breakfast
+desconocido|unknown; stranger
+desde|since, from
+despertador|alarm clock
+despierto,despierta|awake
+después|afterwards, then
+detalle|detail; kind gesture
+detrás|behind
+día|day
+diario|every day; daily
+dichoso|happy, blessed
+diez|ten
+difícil|difficult
+dinero|money
+dios|God
+disculpe|excuse me
+divorciado|divorced (chilaquiles: half red, half green)
+doblaje|dubbing
+doce|twelve
+domingo|Sunday
+don|Don, courtesy title for a man
+doña|Doña, courtesy title for a woman
+donde|where
+dónde|where?
+dos|two
+doscientos|two hundred
+duda|doubt; por si las dudas: just in case
+edificio|building
+ejercicio|exercise
+el,la,los,las|the; also: it, him, her, them
+él|he, him
+elevador|lift
+ella|she, her
+elote|corn on the cob
+embarazado|embarazada: pregnant
+en|in, on, at
+encima|on top
+enfrente|opposite, across the street
+entonces|then, so
+equipaje|luggage
+escalón|step
+escándalo|racket, scandal
+escoba|broom
+escondidas|a escondidas: secretly
+ese,esa|that
+eso|that
+español|Spanish
+esposa|wife
+esquina|corner (of a street)
+este,esta|this; the coming
+esto|this
+exactamente|exactly
+exacto|exactly
+extraño,extraña|stranger; strange
+facultades|faculties; en pleno uso de mis facultades: of sound mind
+falta|lack, absence
+familia|family
+familiar|of the family
+favor|favour; por favor: please
+fe|faith
+felicidades|congratulations
+fila|queue
+fin|end; por fin: at last
+final|end; al final: in the end
+firma|signature
+flor|flower
+fortuna|fortune
+foto|photo
+francés|French
+galleta|biscuit, cookie
+gana|tener ganas de: to feel like
+garabato|scribble
+gelatina|jelly
+gente|people
+gordo|fat; caer gordo: to get on one's nerves
+gracias|thank you
+grito|shout
+guácala|yuck
+guantera|glove compartment
+gusto|pleasure; a gusto: comfortable
+harto|fed up
+hasta|until; even
+hermano|brother
+hielera|cool box
+híjole|wow, oh dear
+hijo|son, child
+hilo|thread
+hocico|snout, mouth of an animal
+hoja|sheet of paper; leaf
+hola|hello
+hombre|man
+hora|hour, time
+horrible|horrible
+hospital|hospital
+hoy|today
+iglesia|church
+igual|the same; me da igual: I don't mind
+igualito|exactly the same
+interrogatorio|interrogation
+invitación|invitation
+jamás|never
+joven|young; young person
+junto|next to; together
+justo|fair; just, right
+lado|side; de al lado: next to you, next door
+lápiz|pencil
+lástima|pity
+le,les|to him, to her, to you, to them
+leche|milk
+lejos|far
+letra|handwriting; letter
+leyenda|legend
+libro|book
+licenciado|lawyer, graduate (a title of respect)
+linterna|torch, flashlight
+lleno|full
+lo|it, him; lo que: what; lo de: the business about
+locura|madness
+luego|then, later
+lugar|place
+lunes|Monday
+luz|light
+madre|mother
+mal|badly; bad
+maleta|suitcase
+mamá|mum
+mande|pardon?, yes? (polite, Mexico)
+manera|way, manner
+mano|hand; a la mano: within reach
+mañana|tomorrow; morning
+maquillaje|make-up
+mar|sea
+martes|Tuesday
+más|more, most
+me|me, to me, myself
+media,medio|half
+medianoche|midnight
+mejor|better, best
+menos|less; a menos que: unless
+mensaje|message
+mensual|monthly
+mes|month
+mesa|table
+mi|my
+mí|me
+mija,mijo|my dear, literally "my daughter / son"
+mil|thousand
+minuto|minute
+mío|mine
+mismo|same; ahorita mismo: right now
+mochila|backpack
+modo|way; ni modo: oh well
+mole|thick sauce of chillies, nuts and spices, often with chocolate
+mucho|a lot, much, many
+muchísimo|a great deal
+muchacho|young man, boy
+mudanza|removal, moving house
+mujer|woman, wife
+muy|very
+nada|nothing
+nadie|nobody
+nariz|nose
+navidad|Christmas
+negocio|business
+ni|nor, not even
+nieto|grandson
+ningún,ninguna|no, not any
+niño|child, boy
+no|no, not
+noche|night
+nomás|just, only (Mexico); mira nomás: just look
+nombre|name
+nos|us, to us, ourselves
+nota|note
+notaría|notary's office
+novela|novel; soap opera
+novio|boyfriend, groom
+nuestro|our
+número|number
+nunca|never
+o|or
+ocho|eight
+oído|hearing, ear
+ojalá|I hope, if only
+ojo|eye
+once|eleven
+órale|okay, come on, wow
+orden|order
+orégano|oregano
+oso|bear; ¡qué oso!: how embarrassing!
+otro|other, another
+padre|father; ¡qué padre!: how cool! (Mexico)
+pan|bread
+panadería|bakery
+panadero|baker
+papá|dad
+papel|paper
+para|for, in order to
+paraguas|umbrella
+pared|wall
+pastel|cake
+patio|courtyard
+paz|peace
+pedazo|piece
+película|film
+peligro|danger
+pena|embarrassment (Mexico); sorrow
+perfecto|perfect
+permiso|permission; con permiso: excuse me
+pero|but
+perro|dog
+pésame|condolences
+peso|peso; weight
+picante|spice, heat
+pie|foot; a pie: on foot
+pijama|pyjamas
+piso|floor, storey
+planta|plant
+plantado|dejar plantado: to stand somebody up
+plato|plate
+pleno|full
+pluma|pen; feather
+pobre|poor
+poco|little; ¿a poco?: really?
+poquito|a little bit
+por|for, by, through, because of
+porque|because
+portero|caretaker, doorman
+pozole|hearty soup of hominy corn and meat
+primero|first
+primo|cousin
+principio|beginning
+propósito|purpose; a propósito: on purpose
+provecho|enjoy your meal
+psst|psst
+público|public
+puerta|door
+pues|well, then
+punto|dot, point; en punto: on the dot
+que|that, which, who; than
+qué|what, how
+quien|who, whoever
+quién|who?
+radio|radio
+ramo|bunch of flowers, bouquet
+raro|strange, rare
+rato|while; hace rato: a while ago
+razón|reason; tener razón: to be right
+reconciliación|reconciliation
+refresco|soft drink
+regalo|present
+remedio|remedy
+reparación|repair
+repente|de repente: suddenly
+respeto|respect
+retiro|retreat
+rico|delicious; rich
+rímel|mascara
+rincón|corner (inside a room)
+rojo|red
+ropa|clothes
+ropero|wardrobe
+roto|broken
+ruido|noise
+sábado|Saturday
+sal|salt; also the command "go out!"
+salado|salty; unlucky (Mexico)
+sale|deal, okay (Mexico); also from salir, to go out
+salud|health; cheers; bless you
+se|himself, herself, themselves; one
+secreto|secret
+según|according to
+segundo|second
+seguro|sure, safe
+seis|six
+semana|week
+sentido|sense
+señor|gentleman, Mr
+señora|lady, Mrs
+serio|serious; en serio: seriously
+servilleta|napkin
+si|if, whether
+sí|yes; sí que: indeed
+siempre|always
+silencio|silence
+silla|chair
+sillón|armchair
+sin|without
+sobre|envelope; on, about
+sobrino|nephew
+solo|alone; only
+solito|all alone
+sombrero|hat
+sopa|soup
+su,sus|his, her, your, their
+suyo|his, hers, yours, theirs
+subrayado|underlined
+tal|such
+tamal,tamales|steamed corn dough with a filling
+también|also, too
+tantito|a little (Mexico)
+tanto|so much, so many
+tarde|late; afternoon
+tardísimo|very late
+tarea|homework, task
+taxi|taxi
+te|you, to you, yourself
+techo|ceiling, roof
+tele|telly
+teléfono|telephone
+temprano|early
+testamento|will
+ti|you
+tía|aunt
+tiempo|time; weather
+tienda|shop
+timbre|doorbell
+tío|uncle
+todavía|still, yet
+todo|all, every, everything
+tomate|tomato (red ones: jitomate)
+tontería|nonsense
+torta|sandwich in a roll (Mexico)
+tos|cough
+tráfico|traffic
+traje|suit; also from traer: I brought
+tranquilo|calm, at ease
+tres|three
+treinta|thirty
+triste|sad
+tu|your
+tú|you
+tuyo|yours
+último|last
+un,una,uno|a, one
+unos|some
+único|only, unique
+usted|you (polite)
+ustedes|you (plural)
+vainilla|vanilla
+vacío|empty
+vecino|neighbour
+veinte|twenty; me cayó el veinte: the penny dropped
+ver|to see; a ver: let's see
+verbo|verb
+verdad|truth; ¿verdad?: right?
+verde|green
+vergüenza|shame, embarrassment
+vez,veces|time (one time, many times)
+viaducto|the Viaducto, a big road through Mexico City
+vida|life; mi vida: darling
+viejo|old
+viernes|Friday
+visita|visit; guests
+vocho|VW Beetle (Mexico)
+volante|steering wheel
+y|and
+ya|already, now; ya no: no longer
+yo|I
+yoga|yoga
+zaguán|entrance gate or hallway
+zapato|shoe
+va|okay (also: goes)
+vamos|let's go; we go
+salgo|I go out, I leave (from salir)
+modo|way
+abierto|open
+cerrado|closed
+sentado|sitting
+español,española|Spanish
+encendido|switched on
+prohibido|forbidden
+llevar|to take, to carry
+hay|there is, there are
+llave|key
+común|common
+postre|dessert
+partido|match; political party
+música|music
+centro|centre
+mercado|market
+respuesta|answer
+sofá|sofa
+frío|cold
+vino|wine; also from venir: he, she came
+periódico|newspaper
+fiesta|party
+trato|deal; also from tratar
+dominó|dominoes
+viaje|trip
+voz,voces|voice
+paquete|parcel
+problema|problem
+nuevo|new; de nuevo: again
+distinto|different
+despacito|nice and slowly
+carretera|road, highway
+suerte|luck

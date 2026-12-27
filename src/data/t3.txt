@@ -1,0 +1,124 @@
+@@ t3 | Si me lo hubieras dicho | Hipótesis: si tuviera, si hubiera | is
+= Sábado, 8:15 de la noche
+XIMENA: ¿Cuándo vienes? || When are you coming?
+YO: Si {poder.is.0}, me iría ahorita mismo. || If I could, I'd leave right now.
+ !cond XIMENA: ¿«Si podría»? Por eso la abuela tenía siempre la chancla a la mano. || "Si podría"? That's why Grandma always kept her slipper within reach.
+ !imp XIMENA: «Si podía»… Eso es francés con sombrero. || "Si podía"… That's French in a sombrero.
+ why: An unreal "if" about now: si + imperfecto de subjuntivo, then the conditional. French uses the plain imperfect, si je pouvais, and that is the trap. Never put the conditional right after si.
+
+XIMENA: Primero averigua qué firmó mi papá. || First find out what my dad signed.
+YO: ¿Y cómo? ¿Tú qué {hacer.cond.1} en mi lugar? || And how? What would you do in my place?
+ !fut XIMENA: ¿Que qué «haré»? Desayunar mole. La que está en Lyon ya no eres tú. || What "will I do"? Have mole for breakfast. We were talking about you.
+ why: "What would you do" is the conditional. Hacer shortens to har-: haré, haría.
+XIMENA: Preguntaría con la boca llena. Así nadie se ofende. || I'd ask with my mouth full. That way nobody gets offended.
+
+= La cena
+NAR: Tu tía organizó una «cena de reconciliación». Hay pozole para veinte. Son cuatro. || Your aunt has organised a "reconciliation dinner". There is pozole for twenty. There are four of you.
+NAR: El cuarto es Damián. Trae flores. || The fourth is Damián. He has brought flowers.
+CHAYO: ¡Licenciado! [No se hubiera molestado]. || Mr Ferrer! You shouldn't have.
+DAMIÁN: No es nada, señora. Son del mismo color que sus ojos. || It's nothing, ma'am. They're the same colour as your eyes.
+NAR: Las flores son amarillas. || The flowers are yellow.
+BETO: Yo sigo pensando lo mismo. Con el dinero de la casa, todos estaríamos más tranquilos. || I still think the same. With the money from the house, we'd all be more at ease.
+YO: Y si la {vender.is.3}, tío, ¿adónde se iría mi tía? || And if we sold it, uncle, where would my aunt go?
+ !cond BETO: «Venderíamos», sí. Claro que venderíamos. Eso mismo digo yo. || "We would sell", yes. Of course we would. That's just what I'm saying.
+ !pres BETO: ¿Si la «vendemos»? ¡Eso! Ya estamos hablando en serio. || If we "sell" it? That's it! Now we're talking.
+ !imp BETO: ¿Si la «vendíamos»? No, si apenas la vamos a vender. || If we "were selling" it? No, we're only about to.
+ why: Si + imperfecto de subjuntivo keeps the sale imaginary. With "si la vendemos" it becomes a real plan, and Beto reaches for his pen.
+CHAYO: Eso. ¿Adónde me iría yo? || Exactly. Where would I go?
+YO: ¿Y qué {decir.cond.2} la abuela? || And what would Grandma say?
+ !fut BETO: ¿Que qué «dirá»? Pues ya nada, mij«o|a». || What "will she say"? Well, nothing any more.
+ why: "Would say" is the conditional, on the short stem dir-: diría. The future diré has the same stem.
+CHAYO: Diría que al pozole le falta orégano. || She'd say the pozole needs oregano.
+BETO: Mi mamá quería mucho esta casa. || My mum loved this house very much.
+YO: Por eso. Ella quería que la casa se {quedar.is.2} en la familia. || That's the point. She wanted the house to stay in the family.
+ !ps CHAYO: ¿«Quería que se quede»? Suena raro, mi cielo. Ella ya no está. || "Quería que se quede"? It sounds odd, sweetheart. She's gone.
+ !pret BETO: ¿Que se «quedó»? Pues sí, ahí sigue. No se ha movido. || That it "stayed"? Well yes, it's still there. It hasn't moved.
+ why: When the wish is in the past, the subjunctive moves to the past as well: quiero que se quede, quería que se quedara. It is the Latin sequence of tenses.
+
+DAMIÁN: Con todo respeto, a esta casa le urgen reparaciones. Yo tiraría esa pared. || With all due respect, this house urgently needs repairs. I'd knock down that wall.
+YO: Habla usted como si la casa {ser.is.2} suya. || You talk as if the house were yours.
+ !pres DAMIÁN: ¿Que «es» mía? Todavía no. Digo… no. || That it "is" mine? Not yet. I mean… no.
+ !imp DAMIÁN: ¿Que «era» mía? No, no. Todo lo contrario. || That it "was" mine? No, no. Quite the opposite.
+ why: Como si always takes the imperfecto de subjuntivo, or hubiera… for something earlier. Ser and ir share fuera, as they share fui.
+NAR: Tocan el [timbre]. Es doña Lucha, con una gelatina. || The doorbell rings. It's Doña Lucha, with a jelly.
+LUCHA: ¿Interrumpo? || Am I interrupting?
+NAR: Sabes que lleva veinte minutos detrás de la puerta. || You know she's been behind the door for twenty minutes.
+? ¿Qué haces?
+- Pásele, doña Lucha. Justo hablábamos del viernes. || Come in, Doña Lucha. We were just talking about Friday. => directo
+- ¡Qué rica gelatina! Siéntese aquí, junto al licenciado. || What a lovely jelly! Sit here, next to the lawyer. => sutil
+
+@directo NAR: Damián deja la cuchara en el plato. || Damián puts his spoon down on the plate.
+@sutil LUCHA: ¡Qué bien huele, licenciado! Igualito que el viernes. || How nice you smell, sir! Exactly like on Friday.
+YO: Doña Lucha, me gustaría que nos {contar.is.2} qué vio esa noche. || Doña Lucha, I'd like you to tell us what you saw that night.
+ !ps LUCHA: Que les «cuente»… Bueno, con ese modo no sé si es orden o invitación. || That I "tell" you… Well, said like that I can't tell if it's an order or an invitation.
+ !cond LUCHA: ¿Que les «contaría»? Contaría, sí, pero me lo tienen que pedir. || That I "would tell" you? I would, yes, but you have to ask me.
+ why: After a conditional, the subjunctive is the past one: me gustaría que contara. It is how you ask politely.
+LUCHA: Ay, yo no soy [chismosa|chismoso]. Pero si insisten. || Oh, I'm no gossip. But if you insist.
+LUCHA: El viernes, antes de los gritos, el licenciado ya había estado aquí. Solo. Con Beto. Con la puerta cerrada. || On Friday, before the shouting, the lawyer had already been here. Alone. With Beto. With the door closed.
+
+YO: Tío, me dijiste que no {firmar.plup.1} nada. || Uncle, you told me you hadn't signed anything.
+ !perf BETO: ¿Que no «he firmado»? Exacto. Hoy no he firmado nada. || That I "haven't signed"? Exactly. I haven't signed anything today.
+ !pret BETO: ¿Que no «firmé»? Bueno, pues si tú lo dices… || That I "didn't sign"? Well, if you say so…
+ why: Earlier than another past moment: había + participle. First he signed, then he told you he hadn't.
+BETO: Es que… no era exactamente una firma. Era un [garabato]. || The thing is… it wasn't exactly a signature. It was a scribble.
+CHAYO: ¿Qué firmaste, Humberto? || What did you sign, Humberto?
+NAR: Cuando Chayo usa el nombre completo, hasta los vecinos se esconden. || When Chayo uses the full name, even the neighbours hide.
+BETO: Damián me prestó dinero. Y yo… le prometí la casa. || Damián lent me money. And I… promised him the house.
+YO: Si me lo {decir.isp.1}, te habría ayudado. || If you had told me, I would have helped you.
+ !plup BETO: ¿«Si me lo habías dicho»? Ya no sé ni quién le dijo qué a quién. || "Si me lo habías dicho"? I no longer know who said what to whom.
+ !condp BETO: «Si me lo habrías dicho»… A mí la vergüenza no me quita el oído. || "Si me lo habrías dicho"… Shame hasn't made me deaf.
+ !is BETO: ¿Si te lo «dijera»? Pero si te lo estoy diciendo. || If I "told" you? But I am telling you.
+ why: An unreal past: si + hubiera + participle. French says si tu me l'avais dit, with the plain pluperfect. Spanish needs hubieras. The participle of decir is dicho.
+BETO: [Me dio pena|dar pena]. Mucha. || I was embarrassed. Very.
+
+YO: ¿Y si Ximena no {encontrar.isp.2} ese papel? || And if Ximena hadn't found that paper?
+ !plup CHAYO: ¿Si no lo «había encontrado»? Pero sí lo encontró. || If she "hadn't found" it? But she did find it.
+ !is CHAYO: ¿Si no lo «encontrara»? Pero si ya lo encontró, mi vida. || If she "didn't find" it? But she already found it, darling.
+ why: She did find it, so the "if" goes against a past fact: no hubiera encontrado.
+CHAYO: Estaríamos todos en la calle. Con veinte platos de pozole. || We'd all be out on the street. With twenty plates of pozole.
+YO: Yo {hacer.condp.0} lo mismo que ella. || I would have done the same as she did.
+ !cond BETO: ¿Lo «harías»? Por favor, tú no te me vayas también. || You "would do" it? Please, don't you leave me too.
+ why: "Would have done": habría hecho. In Mexico you will hear hubiera hecho just as often, and both are right. The participle of hacer is hecho.
+DAMIÁN: Un contrato es un contrato. Buenas noches. || A contract is a contract. Good night.
+NAR: Se levanta. Toma sus flores. Se va. || He gets up. He takes his flowers. He leaves.
+LUCHA: ¿Se llevó las flores? Eso no tiene nombre. || He took the flowers? There are no words for that.
+YO: Y se fue como si no {pasar.isp.2/is} nada. || And he left as if nothing had happened.
+ why: Como si + hubiera + participle for something earlier: "as if nothing had happened". You will also hear como si nada, for short.
+
+= La cocina, medianoche
+NAR: Pones la foto sobre la mesa. Tu tía la mira mucho tiempo. || You put the photo on the table. Your aunt looks at it for a long time.
+CHAYO: Se llamaba Ramiro. Mi mamá tuvo un hijo con él antes de casarse. || His name was Ramiro. My mum had a son with him before she got married.
+CHAYO: Julián. Se quedó en Oaxaca, con una tía. Ramiro nunca supo. || Julián. He stayed in Oaxaca, with an aunt. Ramiro never found out.
+YO: Ojalá lo {saber.isp.3} antes. || I wish we had known sooner.
+ !is CHAYO: ¿Ojalá lo «supiéramos»? Ya lo sabemos, mi cielo. Por fin. || I wish we "knew"? We do know now, sweetheart. At last.
+ !psp CHAYO: Ojalá lo «hayamos sabido»… No, mi vida. Eso no tiene remedio. || I hope we "have known"… No, darling. There's no fixing that.
+ why: Regret about the past: ojalá + hubiera + participle. The three steps are ojalá sepa (I hope), ojalá supiera (I wish I knew) and ojalá hubiera sabido (I wish I had known).
+CHAYO: Me lo contó en el hospital. Me pidió que no dijera nada. || She told me in the hospital. She asked me not to say anything.
+YO: Me habría gustado hablar con ella antes de que {morir.is.2}. || I would have liked to talk to her before she died.
+ !pret CHAYO: Sí. Murió un martes. Llovía. || Yes. She died on a Tuesday. It was raining.
+ !ps CHAYO: Ay, mi amor. Ya murió. || Oh, my love. She has already died.
+ why: Antes de que always takes the subjunctive, and in a story about the past it is the past one: muriera. The o turns into u, as in murió.
+CHAYO: Ella preguntaba por ti todos los domingos. || She used to ask after you every Sunday.
+YO: Si {vivir.is.2}, le daría un abrazo. || If she were alive, I'd give her a hug.
+ !imp CHAYO: Cuando vivía, sí te los daba. A escondidas. || When she was alive, she did give you hugs. On the sly.
+ !cond CHAYO: «Si viviría»… Ay, cómo te regañaría. || "Si viviría"… Oh, how she'd tell you off.
+ why: She is not alive, so the "if" is unreal: si viviera. The result stands in the conditional: daría.
+CHAYO: Y ella te diría: come algo, mi vida. [Ándale], ve por tu prima. Y por mi hermano. || And she'd tell you: eat something, my love. Go on, go and get your cousin. And my brother.
+YO: Le prometí a Ximena que {ir.cond.0=iría;iba a ir} sol«o|a». || I promised Ximena I would go alone.
+ !fut CHAYO: ¿Que «irás» solit«o|a»? Eso está por verse. || That you "will go" all alone? We'll see about that.
+ !is CHAYO: ¿Que «fueras»? ¿Tú le prometiste o ella te lo pidió? || "Fueras"? Did you promise her or did she ask you?
+ why: A promise about the future, told from the past: iría. It is "I will go" shifted back, as in French je lui ai promis que j'irais.
+CHAYO: ¿Ah, sí? || Oh, really?
+
+= Calle Petén, 5:00 de la mañana
+NAR: El vocho está encendido. Doña Lucha va al volante. Tu tía lleva una [hielera] con tortas. Tu tío va atrás, abrazado a la maleta. || The Beetle's engine is running. Doña Lucha is at the wheel. Your aunt has a cool box with sandwiches. Your uncle is in the back, hugging the suitcase.
+LUCHA: ¡Súbete! Si salimos ahorita, llegamos a desayunar. || Get in! If we leave now, we'll be there for breakfast.
+YO: Si {tener.is.0} [sentido común], me bajaría ahorita mismo. || If I had any common sense, I'd get out right now.
+ !cond LUCHA: «Si tendría»… ¿Y así quieres manejar mi coche? || "Si tendría"… And you want to drive my car talking like that?
+ !imp LUCHA: ¿Si «tenías» sentido común? De niñ«o|a», muy poquito. || If you "used to have" common sense? As a child, very little.
+ !pres LUCHA: Si «tienes», no se nota. Súbete. || If you "have" any, it doesn't show. Get in.
+ why: Unreal condition: si tuviera, and the result in the conditional, me bajaría. The form comes from tuvieron: take off -ron and add -ra.
+NAR: Te subes. || You get in.
+
+NAR: En la caseta de Puebla te llega una foto de Ximena. Un señor con la nariz de tu tío Beto. La caja de galletas, abierta. || At the Puebla toll booth a photo from Ximena arrives. A man with your uncle Beto's nose. The biscuit tin, open.
+XIMENA: Ya abrí la caja. Ahora entiendo por qué Damián la quiere. Apúrense. || I've opened the tin. Now I understand why Damián wants it. Hurry up.

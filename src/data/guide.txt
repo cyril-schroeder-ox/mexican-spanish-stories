@@ -1,0 +1,90 @@
+past | Pretérito or imperfecto
+The pretérito moves the story forward: something happened and was over. The imperfecto paints what was already there: scenery, habits, states, things in progress.
+A length or an end point closes the stretch and calls for the pretérito, however long it lasted: vivió ahí veinte años.
+French: passé composé and imparfait divide the past in nearly the same way, so your instinct from there is good. English "was" and "had" won't help you.
+* Llovía cuando salí. || It was raining when I went out.
+* Cada domingo comíamos en casa de mi abuela. || Every Sunday we used to eat at my grandmother's.
+* Esperé dos horas. || I waited for two hours.
+mean | Verbs that change meaning
+With some verbs the pretérito marks the instant when a state begins, and English reaches for another verb.
+Conocí: I met. Supe: I found out. Quise: I tried. No quise: I refused. Pude: I managed. Tuve: I got, or I had to and did. The imperfecto keeps the plain sense: knew, wanted, could, had.
+French: j'ai su and je savais work the same way.
+* Conocí a tu mamá en una boda. || I met your mum at a wedding.
+* No quiso abrirme. || He refused to open the door to me.
+* No quería abrirme, pero abrió. || He didn't want to, but he opened.
+perf | Hoy comí, not hoy he comido
+In Mexico a finished action takes the pretérito, however recent: ya comí, hoy fui al banco.
+The perfecto, he comido, is for what is still open: experience up to now, or something that keeps going. No he comido implies that you still may.
+French: j'ai mangé is nearly always comí.
+* ¿Ya llegaste? || Have you arrived?
+* Nunca he ido a Mérida. || I've never been to Mérida.
+* Este año ha llovido mucho. || It has rained a lot this year. (And it may go on.)
+strong | Irregular pretéritos
+One new stem and one set of endings, with no accents: -e, -iste, -o, -imos, -ieron.
+u: tuve, estuve, anduve, pude, puse, supe, cupe, hube. i: vine, hice, quise. j: dije, traje, conduje, and these take -eron: dijeron, trajeron.
+Latin: they are its old perfects. Dixi gave dije, and traxi gave traje.
+* No cupimos todos. || We didn't all fit.
+* Anduvieron toda la noche. || They were out and about all night.
+* ¿Quién trajo esto? || Who brought this?
+stem | Pidió, durmió
+Verbs in -ir that change their stem in the present also change it in the pretérito, but only in the third person: e to i, o to u.
+Pedí, pediste, pidió, pedimos, pidieron. The same goes for sentir, mentir, seguir, servir, preferir, dormir and morir. Verbs in -ar and -er never do it.
+* Me mintió. || He lied to me.
+* Durmieron en el coche. || They slept in the car.
+* Siguió caminando. || She kept walking.
+pres | Irregular yo in the present
+Many verbs are odd only in the first person: quepo, traigo, salgo, valgo, caigo, conozco, conduzco, sé, doy.
+Learn this form well. The whole present subjunctive is built on it.
+* No quepo. || I don't fit.
+* Yo te traigo uno. || I'll bring you one.
+* Lo reconozco. || I admit it.
+fut | Short stems: future and conditional
+Twelve verbs shorten or change their stem, in the same way in both tenses: tendr-, vendr-, pondr-, saldr-, valdr-, podr-, sabr-, cabr-, habr-, querr-, dir-, har-.
+In speech, Mexicans prefer voy a + infinitive for plans. The future often expresses a guess: ¿dónde estará?
+* ¿Cabrá en el coche? || Will it fit in the car? I wonder.
+* ¿Quién será? || Who could it be?
+* Valdría la pena. || It would be worth it.
+ps | The present subjunctive
+Take the yo form, drop the -o, and swap the vowels: -ar verbs take e, -er and -ir verbs take a. Tengo, tenga. Quepo, quepa.
+Six don't follow it: sea, esté, dé, vaya, sepa, haya.
+You need it when one person wants, doubts, fears or judges what somebody else does, and always after ojalá, para que, sin que and a menos que.
+French has the same mood but uses it less: j'espère qu'il vient, but espero que venga.
+* Quiero que vengas. || I want you to come.
+* Ojalá quepa. || I hope it fits.
+* No creo que sepa. || I don't think he knows.
+cuando | Cuando llegues
+After cuando, hasta que, en cuanto, mientras and después de que, anything still to come takes the subjunctive. Antes de que always takes it.
+French: quand tu arriveras is cuando llegues. Never the future.
+If it is a habit or a fact, keep the indicative: cuando llego, siempre ceno.
+* Avísame cuando llegues. || Let me know when you arrive.
+* En cuanto pueda, te hablo. || As soon as I can, I'll call you.
+* Cierra antes de que llueva. || Close it before it rains.
+cmd | Commands and their pronouns
+To tú: the "he/she" form, ¡come!, ¡espera!, with eight short ones: di, haz, ve, pon, sal, sé, ten, ven. To usted and ustedes: the subjunctive.
+Negative commands always use the subjunctive: no digas, no hagas, no te vayas.
+Pronouns follow an affirmative command and join it, dímelo. They go before a negative one: no me lo digas.
+* Tráemelo. || Bring it to me.
+* No se lo digas a nadie. || Don't tell anyone.
+* Váyanse ya. || Go now, all of you.
+is | Si tuviera
+Take the ellos form of the pretérito, drop -ron and add -ra: tuvieron, tuviera. Dijeron, dijera. It works for every verb.
+Use it after si for something unreal now, always after como si, and wherever the main verb is past or conditional: quería que vinieras.
+French: si j'avais is si tuviera. Neither tenía nor tendría can follow si here.
+You will also read tuviese. It means the same, but it is rare in Mexican speech.
+* Si pudiera, iría. || If I could, I'd go.
+* Me gustaría que vinieras. || I'd like you to come.
+* Habla como si supiera. || He talks as if he knew.
+isp | Si hubiera sabido
+For a past that didn't happen: si hubiera + participle, then habría + participle.
+In Mexico the second half very often takes hubiera as well: si hubiera sabido, no hubiera venido. Both are accepted here.
+French: si j'avais su, je ne serais pas venu. Spanish needs hubiera after si, and haber for every verb: ir takes haber too.
+* Me hubieras dicho. || You should have told me.
+* Si hubiéramos salido antes… || If we had left earlier…
+* Ojalá hubiera estado ahí. || I wish I had been there.
+plup | Había dicho, and participles
+Había + participle is the past before the past.
+The participle never changes after haber: las había visto. The irregular ones: dicho, hecho, visto, puesto, escrito, abierto, cubierto, roto, vuelto, muerto, resuelto.
+French makes its participle agree (je les avais vues). Spanish doesn't.
+* Ya se habían ido. || They had already left.
+* Nunca había visto el mar. || I had never seen the sea.
+* No habían vuelto. || They had not come back.

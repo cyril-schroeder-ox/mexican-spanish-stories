@@ -1,0 +1,73 @@
+/* ---------- rounds of cards: level check, duel, what if, phrases, daily revision ----------
+   An item is a sentence with gaps {es,en,g,top}, or a choice {q,o,right,note}. */
+function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;const missed=[];
+ screen(`${head(o.title)}<div class="bar"><i></i></div><main class="card" id="card"></main><footer class="foot" id="foot"></footer>`);const card=$('card'),foot=$('foot');
+ const next=()=>{app.querySelector('.bar i').style.width=(o.endless?n/(n+Q.length||1):n/all)*100+'%';if(!Q.length||o.stop?.())return o.end({ok,n,missed});const it=Q.shift();it.o?choice(it):typed(it)};
+ const after=(it,good)=>{n++;if(good)ok++;else{missed.push(it);if(o.again){Q.splice(Math.min(3,Q.length),0,{...it,again:1})}}o.each?.(it,good)};
+ function typed(it){let i=0,bad=false;const fill=[];
+  const top=()=>card.innerHTML=(o.top?.()||'')+(it.top?`<p class="big">${es(it.top)}</p>`:it.lead?`<p class="mute">${esc(it.lead)}</p>`:'');
+  const show=()=>{top();card.insertAdjacentHTML('beforeend',line(it,i,fill));foot.innerHTML=box(it,i,fill,{hint:!!o.hint,split:1});wire(foot,send,h=>{bad=true;h.outerHTML=`<span class="mute">${TN[it.g[i].t][0]}</span>`;$('ans').focus({preventScroll:true})})};
+  const send=raw=>{const g=it.g[i],j=judge(raw,g),good=['ok','alt','tilde'].includes(j.r);if(!it.again)grade(g,good&&!bad,bad?'hint':j.r);else if(good){worked();save()}fill[i]=good&&j.r!='tilde'?tidy(raw):best(g);if(!good)bad=true;const last=i==it.g.length-1;
+   if(good&&!last){i++;return show()}
+   const guide=j.r=='tense'?choiceOf(g):formOf(g)||choiceOf(g);
+   if(last)after(it,!bad);top();
+   card.insertAdjacentHTML('beforeend',`<p class="big">${es(it.es,k=>k<=i?`<b style="color:var(--${k<i||good?'ok':'bad'})">${cap(fill[k],starts(it.es,k))}</b>`:'…')}</p><p class="mute">${esc(it.en)}</p><div class="say ${good?'ok':'no'}">${good?j.r=='tilde'?`Right, with an accent: <b>${best(g)}</b>.`:j.r=='alt'?`Right. <b>${best(g)}</b> works too.`:'Right.':say(j,raw,g)}${it.why?.[i]?`<p>${esc(it.why[i])}</p>`:''}</div>${good?'':`<div class="tabs"><button data-cell="${cellOf(g)}|${g.p}">All forms of ${g.v}</button>${guide?`<button data-guide="${guide}">${skName[guide]}</button>`:''}</div>`}`);
+   foot.innerHTML='<button class="btn" id="go">Continue</button>';$('go').focus({preventScroll:true});$('go').onclick=()=>{if(last)return next();i++;show()}};
+  show()}
+ function choice(it){const O=shuffle(it.o);card.innerHTML=(o.top?.()||'')+`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}<p class="big">${it.html||esc(it.q)}</p>`;foot.innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(x)}</button>`).join('')}</div>`;
+  foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==it.right;after(it,good);worked();save();foot.querySelectorAll('.opt').forEach((x,i)=>{x.disabled=true;if(O[i]==it.right)x.classList.add('r');else if(x==b)x.classList.add('f')});
+   card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.note||''}</div>`);card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
+   foot.querySelectorAll('.opt').forEach(x=>{if(!x.classList.contains('r')&&!x.classList.contains('f'))x.hidden=true});$('go').onclick=next})}
+ next()}
+const result=(title,big,text,rows,btns)=>{screen(`${head(title)}<main class="card" style="justify-content:${rows?'flex-start':'center'}"><h2 style="font-size:38px">${big}</h2><p>${text}</p>${rows||''}</main><footer class="foot">${btns.map(([t],i)=>`<button class="btn ${i?'sec':''}" data-b="${i}" ${i?'style="margin-top:8px"':''}>${t}</button>`).join('')}</footer>`);app.querySelectorAll('[data-b]').forEach(b=>b.onclick=btns[b.dataset.b][1])};
+const missRows=M=>{const s=new Set();return M.filter(x=>x.g).flatMap(x=>x.g.map(g=>[g,x])).filter(([g])=>G.cells[cellOf(g)]?.b===0&&!s.has(cellOf(g))&&s.add(cellOf(g))).map(([g,x])=>`<button class="row" data-cell="${cellOf(g)}|${g.p}"><span><b>${best(g)}</b><small>${esc(x.en)}</small></span><em>${g.v}</em></button>`).join('')};
+/* ---- level check: the harder question first; the second one only after a miss ---- */
+function levelCheck(){const first=[],second={};for(const c of DATA.check){if(first.some(f=>f.sk==c.sk))second[c.sk]=c;else first.push(c)}
+ const items=[...first],D={again:0};G.sk={};
+ const lost=new Set();enter();
+ const run=()=>{const Q=items;drill(Q,{title:'Level check',each:(it,good)=>{if(!good){if(second[it.sk]){extra.push(second[it.sk]);delete second[it.sk]}lost.add(it.sk)}},end:()=>{if(extra.length){const x=extra.splice(0);return drill(x,{title:'Level check',end:done})}done()}})},extra=[];
+ const done=()=>{G.checked=1;save();const W=SK.filter(s=>lost.has(s));
+  result('Level check',W.length?`${SK.length-W.length} of ${SK.length} are solid`:'All solid',W.length?'These are worth your time. The games will ask for them more often.':'You passed every point. The story will still find something.',W.map(s=>`<button class="row" data-guide="${s}"><span><b>${skName[s]}</b><small>${esc(DATA.guide.find(g=>g.id==s).x[0][0])}</small></span><em>${skill(s)>0?'Shaky':'Missed'}</em></button>`).join(''),[[`Play episode ${epNow()+1}`,()=>startEp(DATA.eps[epNow()])]])};
+ run()}
+/* ---- verb duel: ten irregular forms, the shaky ones more often ---- */
+const DUEL='tener:suerte:luck;hacer:ruido:noise:to make;decir:la verdad:the truth:to tell;traer:el postre:the dessert;poner:la mesa:the table:to set;poder:entrar:to get in;querer:salir:to go out;saber:la respuesta:the answer;venir:a cenar:to dinner;andar:por el centro:around the centre;caber:en el coche:in the car;estar:en casa:at home;ir:al mercado:to the market;dar:las gracias:thanks;ver:el partido:the match;oír:la música:the music;traducir:la carta:the letter;pedir:la cuenta:the bill;dormir:en el sofá:on the sofa;sentir:frío:cold:to feel;seguir:el camino:the path;elegir:el vino:the wine;servir:la cena:dinner;mentir:otra vez:again;leer:el periódico:the paper;huir:de la fiesta:from the party;volver:temprano:early;encontrar:las llaves:the keys;cerrar:la puerta:the door;contar:el secreto:the secret;jugar:dominó:dominoes;empezar:de nuevo:again;pensar:en el viaje:about the trip;conocer:al vecino:the neighbour;proponer:un trato:a deal;mantener:la calma:calm;salir:a tiempo:on time;sonreír:para la foto:for the photo;escribir:la carta:the letter;abrir:el sobre:the envelope;resolver:el problema:the problem;romper:el plato:the plate;descubrir:el secreto:the secret;reconocer:la voz:the voice;proteger:la casa:the house;enviar:el paquete:the parcel;llegar:temprano:early;buscar:las llaves:the keys'.split(';').map(x=>x.split(':'));
+for(const [v,m] of Object.entries({conocer:'to know, to meet',sentir:'to feel',traducir:'to translate',seguir:'to follow',huir:'to flee',empezar:'to start',proponer:'to propose',mantener:'to keep',sonreír:'to smile',resolver:'to solve',descubrir:'to discover',proteger:'to protect',enviar:'to send'}))DATA.verbs[v]??=m;
+const WHOP=[['yo'],['tú'],['ella','él','usted'],['nosotros'],['ellos','ustedes']];
+const FRAME={strong:['pret',(p,g,x)=>`Ayer ${p} ${g} ${x}.`,'Yesterday…'],stem:['pret',(p,g,x)=>`Anoche ${p} ${g} ${x}.`,'Last night…'],pres:['pres',(p,g,x)=>`Yo siempre ${g} ${x}.`,'I always…'],fut:['cond',(p,g,x)=>`En otra vida, ${p} ${g} ${x}.`,'In another life, … would'],fut2:['fut',(p,g,x)=>`Mañana ${p} ${g} ${x}.`,'Tomorrow, … will, in one word'],ps:['ps',(p,g,x)=>`Ojalá que ${p} ${g} ${x}.`,'I hope…'],is:['is',(p,g,x)=>`Si ${p} ${g} ${x}, todo sería distinto.`,'If…, everything would be different'],plup:['plup',(p,g,x)=>`Para entonces ${p} ya ${g} ${x}.`,'By then, … had already'],isp:['isp',(p,g,x)=>`Si ${p} ${g} ${x}, no estaríamos aquí.`,'If … had, we wouldn\'t be here'],cmd:['ps',(p,g,x)=>`¡No ${g} ${x}!`,'Don\'t…']};
+function framed(sk,only){const key=sk=='fut'&&Math.random()<.5?'fut2':sk,[t,mk,en]=FRAME[key];
+ const pool=DUEL.filter(([v])=>!only||v==only).flatMap(([v,x,xe,ve])=>(sk=='pres'?[0]:sk=='cmd'?[1]:sk=='stem'?[2,4]:[0,1,2,3,4]).map(p=>({v,x,xe,ve,p}))).filter(c=>{const g={v:c.v,t,p:c.p};return ['isp','cmd','plup'].includes(sk)?odd(c.v,sk=='cmd'?'ps':'part',c.p):sk=='ps'||sk=='is'?odd(c.v,t,c.p):formOf(g)==sk});
+ if(!pool.length)return null;const c=pick(pool),g={v:c.v,t,p:c.p,...(sk=='cmd'?{sk:'cmd'}:{})};
+ return {es:mk(pick(WHOP[c.p]),'{}',c.x).replace('{}','{x}'),en:`${en} (${c.ve||(DATA.verbs[c.v]||'').split(/[;,(]/)[0].trim()} ${c.xe})`,g:[g]}}
+/* Skills by weight: unknown 1, weak up to 3, solid .4. */
+const weigh=ids=>{const w=ids.map(i=>{const s=skill(i);return s==null?1:.4+2.6*(1-s)});let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<ids.length;i++)if((r-=w[i])<0)return ids[i];return ids[0]};
+const DS=['strong','stem','pres','fut','ps','is','plup','isp','cmd'];
+function duelItems(n){const O=[],s=new Set();for(let i=0;i<200&&O.length<n;i++){const x=framed(weigh(DS));if(x&&!s.has(x.g[0].v)){s.add(x.g[0].v);O.push(x)}}return O}
+function duel(){const foe=pick(['CHAYO','LUCHA','BETO','DAMIÁN']);let me=0,her=0;
+ drill(duelItems(10),{title:'Verb duel',top:()=>`<div class="duel"><div>${face('YO')}<br>You</div><strong>${me} : ${her}</strong><div>${face(foe)}<br>${WHO[foe]}</div></div>`,each:(it,good)=>good?me++:her++,
+  end:({missed})=>{if(me>her)G.wins++;save();result('Verb duel',me>her?'You win':me==her?'A draw':`${WHO[foe]} wins`,`${me} to ${her}. ${G.wins} ${G.wins==1?'duel':'duels'} won so far.`,missRows(missed),[['Play again',duel],['Done',goHome]])}})}
+/* ---- what if ---- */
+function whatIf(){const it=shuffle(DATA.whatif).slice(0,6).map(w=>({...w,top:w.fact}));drill(it,{title:'What if…?',hint:1,end:({ok,n,missed})=>result('What if…?',`${ok} of ${n}`,'sentences right the first time.',missRows(missed),[['Play again',whatIf],['Done',goHome]])})}
+/* ---- phrases: the ones never got right come first ---- */
+const phrItem=(p,i)=>({q:p.q,o:p.o,right:p.o[0],note:`<b>${esc(p.o[0])}</b><p>${esc(p.n)}</p>`,phr:i,lead:'What do you say?'});
+function phrases(){const L=shuffle(DATA.phrases.map(phrItem)).sort((a,b)=>(G.phr[a.phr]||0)-(G.phr[b.phr]||0)).slice(0,8);drill(L,{title:'What do you say?',each:(it,g)=>{G.phr[it.phr]=g?(G.phr[it.phr]||0)+1:0},end:({ok,n})=>result('What do you say?',`${ok} of ${n}`,'right the first time.','',[['Play again',phrases],['Done',goHome]])})}
+/* ---- gossip: a story in the past, told to Doña Lucha ---- */
+function gossipMenu(){enter();screen(`${head('Gossip round')}<main class="scroll"><p class="mute">Tell Doña Lucha what happened. She notices every tense.</p>${DATA.gossip.map((g,i)=>`<button class="row" data-g="${i}"><span><b>${g.es}</b><small>${esc(g.en)}</small></span><em>${G.gos?.[g.id]||'New'}</em></button>`).join('')}</main>`);
+ app.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>gossip(DATA.gossip[b.dataset.g]))}
+const gossip=ep=>play(ep,{store:false,over:(S,ok,all)=>{(G.gos=G.gos||{})[ep.id]=`${ok}/${all}`;save();const e=ok==all?['¡No me digas! Mañana lo sabe toda la cuadra.','No way! By tomorrow the whole block will know.']:ok>=all*.6?['Mmm. Te creo casi todo.','Hmm. I believe almost all of it.']:['Ay, corazón. Me perdí en los tiempos.','Oh, dear. You lost me in the tenses.'];
+ result('Gossip round',`${ok} of ${all}`,'verbs right the first time.',`<div class="msg" style="margin-top:10px">${face('LUCHA')}<div><p class="who">Doña Lucha</p><div class="bub">${es(e[0])}</div></div><p class="tr">${e[1]}</p></div>`,[['More gossip',gossipMenu],['Done',goHome]])}});
+/* ---- daily revision: what is due, then what is shaky ---- */
+const BANK={};
+const bank=()=>{for(const k in BANK)delete BANK[k];const add=(es,en,gs,why,top)=>gs.forEach(g=>(BANK[cellOf(g)]??=[]).push({es,en,g:gs,why,top}));
+ for(const e of [...DATA.eps.filter(e=>G.ep[e.id]),...DATA.gossip])e.L.forEach((l,i)=>{if(l.g&&(G.ep[e.id]?.done||e.id[0]=='g'||G.ep[e.id].i>i))add(l.es,own(l.en),l.g,l.why)});
+ for(const c of DATA.check)add(c.es,c.en,c.g);for(const w of DATA.whatif)add(w.es,w.en,w.g,null,w.fact)};
+const FRAMEOF={pret:v=>VX[v]?.strong||VX[VX[v]?.like]?.strong?'strong':'stem',pres:()=>'pres',cond:()=>'fut',fut:()=>'fut',ps:()=>'ps',is:()=>'is',plup:()=>'plup',isp:()=>'isp'};
+function cellItem(k){const [v,t]=k.split('|'),L=BANK[k];if(L&&(Math.random()<.75||!FRAMEOF[t]))return {...pick(L),cell:k};const f=FRAMEOF[t]?.(v);return (f&&framed(f,v))||(L&&{...pick(L),cell:k})||{es:'{x}',en:`${DATA.verbs[v]||v}: ${TN[t][1]}`,g:[{v,t,p:G.cells[k]?.p??0}],lead:TN[t][0],cell:k}}
+function wordItem(k){const w=G.words[k],V=VOC.get(k),x=V?.x||w.x,m=V?.m||w.m,note=`<b>${esc(k)}</b>: ${esc(m)}${V?`<p>${esc(V.n)}</p>`:''}`;
+ if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:`${star(esc(x),1)}<br><span class="mute">${esc(V.xe)}</span>`,o:[s,...shuffle(DATA.vocab.filter(v=>v.k!=k)).slice(0,3).map(v=>v.x.match(/\*(.+?)\*/)[1])],right:s,note}}
+ return {word:k,html:star(esc(x)),o:[m,...shuffle(DATA.vocab.filter(v=>v.k!=k&&v.m!=m)).slice(0,3).map(v=>v.m)],right:m,note}}
+const dueN=()=>dueCells().length+dueWords().length;
+function revise(n=12){bank();const c=shuffle(dueCells()).map(cellItem),w=shuffle(dueWords()).map(wordItem);let L=shuffle([...c,...w]).slice(0,n);
+ if(L.length<Math.min(8,n)){const more=duelItems(Math.min(8,n)-L.length);L=[...L,...more]}
+ drill(L,{title:'Daily revision',again:1,endless:1,each:(it,good)=>{if(it.word&&!it.again){const x=G.words[it.word];good?rise(x):lapse(x);save()}},
+  end:({missed})=>{G.rev=today();save();const left=dueN(),bad=missed.filter(x=>!x.again).length,s=streak();result('Daily revision',s>1?`${s} days in a row`:'Done for today',`${L.length-bad} of ${L.length} right the first time.`,missRows(missed),left>3?[[`${left} more are due`,()=>revise(n)],['Done',goHome]]:[['Done',goHome]])}})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-guide]');if(b)guideSheet(b.dataset.guide)});
