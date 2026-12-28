@@ -149,7 +149,6 @@ prometer to promise
 quemar to burn
 quitar to take away
 recibir to receive
-reconciliar to reconcile
 reconocer to recognise, to admit
 regalar to give (as a present)
 regañar to tell off
@@ -307,7 +306,6 @@ rentar to rent
 circular to drive, to circulate
 desear to wish
 cometer to commit
-sustituir to replace
 lavar to wash
 estudiar to study
 ensuciar to get dirty
@@ -378,8 +376,6 @@ inundar to flood
 bordar to embroider
 descansar to rest
 oponer to oppose
-convencer to convince
-patear to kick
 volar to fly
 notar to notice
 sentir to feel
@@ -403,7 +399,6 @@ hundir to sink
 secar to dry
 cocer to cook, to boil
 masticar to chew
-aventar to throw (Mexico)
 desperdiciar to waste
 aclarar to clear up, to clarify
 cojear to limp

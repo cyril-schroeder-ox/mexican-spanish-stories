@@ -14,6 +14,7 @@ A story game for intermediate learners of Mexican Spanish. There are six stories
 
       node src/build.mjs     # writes the repository root (GitHub Pages) and dist/claude/ (Claude artifact)
       node src/icons.mjs     # redraws the icons; needs playwright
+      python3 src/shrink-icons.py  # then makes them small; needs pillow and numpy
       npm install --no-save playwright && node tests/run.mjs
 
 Do not edit the built files (`index.html`, `sw.js`, `manifest.webmanifest`, icons in the root) by hand.
