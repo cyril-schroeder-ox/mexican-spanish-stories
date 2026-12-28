@@ -74,5 +74,5 @@ function market(){enter();const N=3,seen=G.mkt=G.mkt||{},Q=shuffle(DATA.market).
    foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==ch;if(good)coins++;paid+=p;seen[S.id]=(seen[S.id]||0)+1;rows.push([S,p]);worked();save();
     foot.innerHTML=`<div class="say ${good?'ok':'no'}"><b>${note} − ${p} = ${ch}</b>: ${words(ch)}.</div><button class="btn" id="go">${q+1<N?'Next stall':'Continue'}</button>`;$('go').onclick=()=>{q++;stall()};down()})};
   round()};
- const end=()=>result('At the market',`${paid} pesos`,`${paid<=fair*1.05?'You paid what the locals pay.':`Somebody from round the corner would have paid ${fair}.`} Change right ${coins} of ${N} times.`,rows.map(([S,p])=>`<div class="row"><span><b>${S.es}</b><small>${S.en}</small></span><em>${p}${p>S.fair?` <small>locals ${S.fair}</small>`:''}</em></div>`).join(''),[['Shop again',market],['Done',goHome]]);
+ const end=()=>result('At the market',`${paid} pesos`,`${paid<=fair?'You paid what the locals pay.':`Somebody from round the corner would have paid ${fair}.`} Change right ${coins} of ${N} times.`,rows.map(([S,p])=>`<div class="row"><span><b>${S.es}</b><small>${S.en}</small></span><em>${p}${p>S.fair?` <small>locals ${S.fair}</small>`:''}</em></div>`).join(''),[['Shop again',market],['Done',goHome]]);
  stall()}

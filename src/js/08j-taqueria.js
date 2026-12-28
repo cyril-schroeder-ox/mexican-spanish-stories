@@ -43,5 +43,5 @@ function taqueria(){enter();let n=0,served=0,tips=0,lives=3,wait=1,last=null,gon
  const after=()=>{last=O;n++;save()};
  const lose=D=>{busy=true;L.pause();lives--;missed.push(O);after();hud();$('order').innerHTML=`${bubble({w:O.who,es:O.es,en:O.en})}`;foot.innerHTML=`<div class="say no"><p><b>${D?cap(D.join(', '),1)+'.':'Too slow. The customer has gone next door.'}</b></p><p>${(D?O.notes.filter(f=>D.k.has(ABOUT[f.k]||'top')||f.k=='same'):[]).map(f=>esc(f.n)).join(' ')}</p></div><button class="btn" id="go">${lives?'Next, please':'See how it went'}</button>`;$('go').onclick=lives?next:end};
  const end=()=>{L.stop();const h=hiscore('taq',tips);result('Taquería',`${tips} pesos`,`${served} ${served==1?'customer':'customers'} served. ${h}`,missed.map(o=>`<div class="row"><span><b>${esc(o.es)}</b><small>${esc(o.en)}</small></span></div>`).join(''),[['Open again',taqueria],['Done',goHome]])};
- const step=dt=>{if(busy)return;wait-=dt/Math.max(34,50-n);$('guard').style.width=Math.max(0,wait)*100+'%';if(wait<=0)lose()};
+ const step=dt=>{if(busy)return;wait-=dt/Math.max(26,50-n*1.200);$('guard').style.width=Math.max(0,wait)*100+'%';if(wait<=0)lose()};
  const L=loop(dt=>document.hidden||!$('veil').hidden||step(dt));L.pause();next()}

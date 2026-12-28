@@ -4,8 +4,8 @@ function loop(step){let last=0,id=0,run=true;const tick=t=>{if(!run)return;const
  return {pause(){run=false;cancelAnimationFrame(id)},go(){if(run)return;run=true;last=0;id=requestAnimationFrame(tick)},stop(){run=false;cancelAnimationFrame(id)}}}
 const hearts=n=>`<span class="lives" aria-label="${n} lives left">${[0,1,2].map(i=>`<svg viewBox="0 0 48 48" class="${i<n?'':'off'}"><path d="M24 43Q4 28 5 16 7 6 16 7q6 1 8 7 2-6 8-7 9-1 11 9 1 12-19 27z"/></svg>`).join('')}</span>`;
 const hiscore=(k,s)=>{const H=G.hi=G.hi||{},old=H[k]||0;if(s>old)H[k]=s;save();return s>old&&old?`Your best so far. Before it was ${old}.`:s>old?'Your first score to beat.':`Your best is ${old}.`};
-/* Both get faster with every right answer and ease off after a mistake, so that they settle at the speed somebody can read. */
-const easier=n=>Math.max(0,n-10);
+/* Both get faster with every right answer and ease off after a mistake, but the end always comes: at full speed nobody reads in peace. */
+const easier=n=>Math.max(0,n-5);
 /* ---- piñatas: hit the ones whose words call for the subjunctive, let the others come down ---- */
 const PINC=['#ff5fa8','#ffc21a','#27b4a4','#ff7a3c','#9b6be0','#2f9bd0'];
 const pinSVG=()=>`<svg viewBox="-60 -60 120 108" aria-hidden="true">${[0,1,2,3,4,5,6].map(i=>`<g transform="rotate(${i*360/7})"><path d="M-12-18L0-50 12-18z" fill="${PINC[i%6]}"/><path d="M0-50l-5-8M0-50l5-8" stroke="${PINC[(i+2)%6]}" stroke-width="2.500"/></g>`).join('')}<circle r="25" fill="#fff"/><circle r="21" fill="#ffc21a"/></svg>`;
@@ -22,7 +22,7 @@ function pinatas(){enter();let score=0,combo=0,lives=3,wait=.4,n=0,bag=[];const 
  let over=false;
  const wrong=o=>{lives--;combo=0;n=easier(n);missed.push(o.d);mark('ps',0);L.pause();over=true;o.el.classList.add('f');hud();foot.innerHTML=`<div class="say no"><p><b>${esc(o.d.es)}</b> ${esc(o.d.en)}</p><p>${o.d.s?'This one called for the subjunctive.':'This one takes the indicative.'} ${esc(o.d.n)}</p></div><button class="btn" id="go">${lives?'Go on':'See how it went'}</button>`;
   $('go').onclick=()=>{drop(o);if(!lives)return end();over=false;foot.innerHTML=rule;L.go()}};
- const step=dt=>{const speed=(field.clientHeight+120)/Math.max(6,13-n*.12);wait-=dt;if(wait<=0&&F.length<5){add();wait=Math.max(1.500,3.600-n*.035)}
+ const step=dt=>{const speed=(field.clientHeight+120)/Math.max(4.800,13-n*.15);wait-=dt;if(wait<=0&&F.length<5){add();wait=Math.max(1.100,3.600-n*.045)}
   for(const o of [...F]){o.t+=dt;o.y+=speed*dt;draw(o);if(o.y>field.clientHeight-105){if(o.d.s)return wrong(o);score+=5;n++;hud();o.el.classList.add('safe');F.splice(F.indexOf(o),1);setTimeout(()=>o.el.remove(),350)}}};
  const end=()=>{L.stop();if(score>50)mark('ps',1);const best_=hiscore('pin',score);result('Subjunctive piñatas',`${score} points`,best_,[...new Set(missed)].map(d=>`<div class="row"><span><b>${esc(d.es)}</b><small>${esc(d.n)}</small></span></div>`).join(''),[['Play again',pinatas],['Done',goHome]])};
  const L=loop(dt=>document.hidden||!$('veil').hidden||step(dt))}
@@ -36,7 +36,7 @@ function race(){enter();let lane=1,score=0,combo=0,lives=3,n=0,y=0,gate=null,roa
   const o=new Set(),reg=asRegular(g.v,g.t,g.p)[0],add=f=>{if(f&&!A.includes(f))o.add(f)};if(reg?.length>2&&flat(reg)!=flat(right)&&Math.random()<.6)add(reg);for(const f of shuffle([...[0,1,2,3,4].filter(p=>p!=g.p).map(p=>form(g.v,g.t,p).split('|')[0]),...['pres','pret','imp','ps','is','cond'].filter(t=>t!=g.t).map(t=>form(g.v,t,g.p).split('|')[0])]))if(o.size<2)add(f);
   const O=shuffle([right,...o]),el=document.createElement('div');el.className='gate';el.innerHTML=O.map(f=>`<span data-r="${f==right?1:0}">${f}</span>`).join('');field.append(el);y=-70;gate={g,O,right,el,it};
   $('ask').innerHTML=`<b>${g.v}</b>${EN}<em class="tr" hidden>${esc((DATA.verbs[g.v]||'').split(/[;(]/)[0])}</em><span>${PERS[g.p].split(' / usted')[0]} · ${TN[g.t][0].replace(/^(presente|imperfecto|pluscuamperfecto|perfecto) de subjuntivo$/,'subjuntivo, $1')}</span>`};
- const step=dt=>{const H=field.clientHeight,secs=Math.max(5,9.500-n*.1),v=(H-60)/secs;road=(road+v*1.6*dt)%80;field.style.setProperty('--y',road+'px');y+=v*dt;gate.el.style.transform=`translateY(${y}px)`;if(y>H-150)pass()};
+ const step=dt=>{const H=field.clientHeight,secs=Math.max(3.400,9.500-n*.2),v=(H-60)/secs;road=(road+v*1.6*dt)%80;field.style.setProperty('--y',road+'px');y+=v*dt;gate.el.style.transform=`translateY(${y}px)`;if(y>H-150)pass()};
  const pass=()=>{const G_=gate,f=G_.O[lane],ok=f==G_.right;grade(G_.g,ok,ok?'':readAs(G_.g.v,f).some(r=>r[0]!=G_.g.t)?'tense':'form');if(ok){n++;combo++;score+=5+Math.min(10,combo);hud();const el=G_.el;el.children[lane].classList.add('r');setTimeout(()=>el.remove(),900);return next()}
   lives--;combo=0;n=easier(n);missed.push({g:[G_.g],en:G_.it.en});hud();L.pause();stopd=true;van.classList.add('bump');G_.el.children[lane].classList.add('f');G_.el.children[G_.O.indexOf(G_.right)].classList.add('r');
   foot.hidden=false;foot.innerHTML=`<div class="say no"><p>${say(judge(f,G_.g),f,G_.g)}</p><p>It is <b>${G_.right}</b>.</p></div><button class="btn" id="go">${lives?'Drive on':'See how it went'}</button>`;
