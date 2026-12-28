@@ -73,7 +73,7 @@ export function load(){
  const fix=parts('fix.txt',2,([a,n],i)=>{const ok=a.startsWith('= '),[t,en]=two(ok?a.slice(2):a,'fix.txt',i);if(ok)return {es:t,en,n};const m=t.match(/\*(.+?)>(\{.+?\})\*/);if(!m)die('fix.txt',i,'needs *wrong>{right}*');const g=gaps(m[2],'fix.txt',i);return {es:t.replace(m[0],m[2]),bad:m[1],en,n,g}});
  const tabu=parts('tabu.txt',5,(c,n)=>({a:c[0],m:c[1],c:c.slice(2).map(x=>two(x,'tabu.txt',n))}));
  const triggers=parts('triggers.txt',3,(c,n)=>{const [es,en]=two(c[0],'triggers.txt',n);return {es,en,s:c[1]=='s'?1:0,n:c[2]}});
- let ep;const vocab=[];rd('vocab.txt').forEach((l,n)=>{if(l.startsWith('@ ')){ep=l.slice(2);return}const m=l.match(/^(.+?) \| (.+?) \| (.+?) \|\| (.+?) \| (.+)$/);if(!m||!/\*.+\*/.test(m[3]))die('vocab.txt',n,'cannot read');vocab.push({k:m[1],m:m[2],x:m[3],xe:m[4],n:m[5],ep})});
+ let ep;const vocab=[];rd('vocab.txt').forEach((l,n)=>{if(l.startsWith('@ ')){ep=l.slice(2);return}const m=l.match(/^(.+?) \| (.+?) \| (.+?) \|\| (.+?) \| (.+)$/);if(!m||!/\*.+\*/.test(m[3]))die('vocab.txt',n,'cannot read');if(vocab.some(v=>v.k==m[1]))die('vocab.txt',n,'twice');vocab.push({k:m[1],m:m[2],x:m[3],xe:m[4],n:m[5],ep})});
  const verbs={},words={};for(const l of rd('verbs.txt')){const i=l.indexOf(' ');verbs[l.slice(0,i)]=l.slice(i+1)}
  for(const l of rd('words.txt')){const [k,m]=l.split('|');for(const w of k.split(','))words[w.trim()]=m.trim()}
 /* a word with a card needs no second entry; a verb is found by its forms */

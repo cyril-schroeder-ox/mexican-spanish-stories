@@ -31,12 +31,15 @@ function makeSync(o){const API='https://api.github.com',SK=o.name+'sync',copy=x=
  try{st=JSON.parse(localStorage.getItem(SK)||'{}')}catch{}
  const keep=()=>{try{localStorage.setItem(SK,JSON.stringify(st));return true}catch{return false}},key=()=>{try{return localStorage.getItem(SYNCKEY)||''}catch{return ''}};
  const can=!window.claude&&/^http/.test(location.protocol),on=()=>can&&!!key()&&!st.off;
+ if(st.seen&&!st.first){st.first=Date.now();keep()}
  if(!st.dev){st.dev=[...crypto.getRandomValues(new Uint8Array(6))].map(x=>x.toString(36)).join('');keep()}
  const call=async(path,opt={})=>{const r=await fetch(API+path,{cache:'no-store',...opt,headers:{Authorization:'Bearer '+key(),Accept:'application/vnd.github+json',...(opt.body?{'Content-Type':'application/json'}:{})}});if(!r.ok)throw {status:r.status};return r.json()};
  /* the oldest gist with this file, so that two devices that both made one end up in the same place */
  const find=async()=>{let F=[];for(let p=1;p<=10;p++){const a=await call(`/gists?per_page=100&page=${p}`);F.push(...a.filter(g=>g.files&&g.files[o.file]));if(a.length<100)break}return F.sort((a,b)=>a.created_at<b.created_at?-1:1)[0]?.id};
  const pack=(s,v)=>JSON.stringify({app:o.name,v,at:st.at||Date.now(),s});
- async function run(){if(!on())return;if(navigator.onLine===false)return done('offline');if(busy){again=true;return}busy=true;clearTimeout(timer);timer=0;let changed=false,res='ok';
+ /* one window at a time; what another window of this browser has shared since is read first */
+ const run=()=>navigator.locks?navigator.locks.request(SK,once):once();
+ async function once(){if(!on())return;if(navigator.onLine===false)return done('offline');if(busy){again=true;return}busy=true;try{st={...JSON.parse(localStorage.getItem(SK)||JSON.stringify(st)),at:st.at}}catch{}clearTimeout(timer);timer=0;let changed=false,res='ok';
   try{if(!st.gist)st.gist=await find();
    if(!st.gist){await call('/gists',{method:'POST',body:JSON.stringify({description:o.title,public:false,files:{[o.file]:{content:JSON.stringify({app:o.name,v:{},at:0,s:null})}}})});st.gist=await find();if(!st.gist)throw {status:0}}
    let g;try{g=await call('/gists/'+st.gist)}catch(e){if(e.status==404){delete st.gist;keep();if(!run.retry){run.retry=true;again=true}}throw e}run.retry=false;
@@ -47,7 +50,7 @@ function makeSync(o){const API='https://api.github.com',SK=o.name+'sync',copy=x=
    let out=here;
    if(there){const merged=mergeState(here,there,base,{rules:o.rules,newer:base&&(st.at||0)>(R.at||0)?'here':'there'});if(o.fix)o.fix(merged);changed=!same(here,merged);
     if(changed){if(o.busy?.()){const only=base&&same(base,there);if(!only){changed=false;st.wait=1;throw {status:-1}}changed=false}
-     else{if(!st.seen){try{localStorage.setItem(o.name+'before',JSON.stringify(here))}catch{throw {status:-2}}}o.set(copy(merged));out=merged}}}
+     else{if(!st.seen){st.first=Date.now();try{localStorage.setItem(o.name+'before',JSON.stringify(here))}catch{throw {status:-2}}}o.set(copy(merged));out=merged}}}
    st.seen=1;delete st.wait;
    if(!there||!same(there,out)){const n=(st.n||0)>mine?st.n+1:mine+1;v[st.dev]=n;st.pend={n,s:out};keep();await call('/gists/'+st.gist,{method:'PATCH',body:JSON.stringify({files:{[o.file]:{content:pack(out,v)}}})});st.n=n;delete st.pend}else st.n=mine;
    st.base=out;st.t=Date.now();delete st.bad}
@@ -61,6 +64,7 @@ function makeSync(o){const API='https://api.github.com',SK=o.name+'sync',copy=x=
   turn(x){if(x)delete st.off;else st.off=1;keep();return x?run():undefined},
   /* progress was replaced by hand: compare with nothing, so that no other device loses anything */
   forget(){delete st.base;delete st.pend;keep()},
-  before(){try{return JSON.parse(localStorage.getItem(o.name+'before')||'null')}catch{return null}},
+  /* the copy from before the first merge, for a week: later it would only throw away what came since */
+  before(){try{if(!(Date.now()-st.first<6048e5))return null;return JSON.parse(localStorage.getItem(o.name+'before')||'null')}catch{return null}},
   start(){if(!can)return;addEventListener('online',run);document.addEventListener('visibilitychange',()=>run());setInterval(run,3e5);run()}};
  return api}
