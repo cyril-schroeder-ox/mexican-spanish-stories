@@ -1,0 +1,19 @@
+sopa | sopa de fideo | noodle soup | 10 | Jitomate, ajo y fideo dorado. La de todas las casas. || Tomato, garlic and toasted noodles. The one every home makes. | caliente suave barato sincarne
+sopa | caldo tlalpeño | chicken broth with chipotle | 18 | Pollo, garbanzo y chipotle. Hace sudar. || Chicken, chickpeas and chipotle. Makes you sweat. | caliente picoso carne
+sopa | crema de elote | sweetcorn soup | 15 | Dulce y espesa. A los niños les encanta. || Sweet and thick. Children love it. | caliente suave sincarne fiesta
+sopa | sopa de lentejas | lentil soup | 12 | Lenteja, plátano macho y zanahoria. Con un plato ya comiste. || Lentils, plantain and carrot. One bowl and you've eaten. | caliente llena sincarne suave
+sopa | sopa fría de coditos | cold macaroni salad | 12 | Coditos con crema y piña, recién salidos del refrigerador. || Macaroni with cream and pineapple, straight from the fridge. | fresco suave sincarne ligero
+sopa | aguachile de pepino | cucumber and chilli soup | 14 | Pepino, limón y chile serrano. Frío, pero quema. || Cucumber, lime and serrano chilli. Cold, but it burns. | fresco picoso ligero sincarne
+guisado | mole poblano con pollo | chicken in mole sauce | 40 | Veinte ingredientes y dos días de trabajo. No se hace un día cualquiera. || Twenty ingredients and two days' work. Not for any old day. | fiesta llena carne
+guisado | tinga de res | shredded beef in chipotle | 28 | Carne deshebrada con cebolla y mucho chipotle. || Shredded beef with onion and plenty of chipotle. | picoso carne
+guisado | chicharrón en salsa verde | pork crackling in green sauce | 24 | Chicharrón remojado en salsa de chile serrano. Para valientes con hambre. || Pork crackling soaked in serrano chilli sauce. For the brave and hungry. | picoso carne llena barato
+guisado | milanesa con papas | breaded cutlet and potatoes | 32 | Bistec empanizado, más grande que el plato. || Breaded steak, bigger than the plate. | carne llena suave
+guisado | calabacitas con queso | courgettes with cheese | 16 | Calabacita, elote y queso fresco. Te levantas de la mesa sin sueño. || Courgettes, sweetcorn and fresh cheese. You get up from the table wide awake. | sincarne ligero suave barato
+guisado | chiles rellenos | stuffed peppers | 30 | Chile poblano capeado, relleno de queso. Uno de cada diez pica. || Poblano pepper in batter, stuffed with cheese. One in ten is hot. | sincarne picoso llena fiesta
+guisado | tortitas de papa | potato cakes | 15 | Papa y queso, doradas por fuera. Llenan y cuestan poco. || Potato and cheese, golden outside. Filling, and they cost little. | sincarne barato suave llena
+guisado | pescado empapelado | fish baked in foil | 36 | Con jitomate y epazote, sin una gota de grasa. || With tomato and epazote, without a drop of fat. | sincarne ligero suave
+agua | agua de jamaica | hibiscus water | 5 | Roja, ácida y con mucho hielo. || Red, tart and with plenty of ice. | fresco barato ligero
+agua | horchata | rice and cinnamon drink | 9 | Arroz, canela y leche. Apaga cualquier incendio. || Rice, cinnamon and milk. Puts out any fire. | fresco suave
+agua | café de olla | spiced coffee | 6 | Con canela y piloncillo, en jarro de barro. || With cinnamon and raw sugar, in a clay mug. | caliente barato
+agua | atole de vainilla | hot vanilla maize drink | 9 | Maíz, leche y vainilla. Llena casi como un plato. || Maize, milk and vanilla. Nearly as filling as a dish. | caliente suave llena
+agua | agua de tuna | prickly pear water | 13 | Rosa, dulce y difícil de pelar. Se sirve en bautizos. || Pink, sweet and hard to peel. Served at christenings. | fresco fiesta

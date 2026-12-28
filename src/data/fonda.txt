@@ -1,0 +1,636 @@
+@@ o1 | Seis mesas | Lo que habrá, lo que haremos | fut
+= Puebla, barrio de Analco, lunes 13, 7:00 de la mañana
+NAR: Dejaste la oficina. Con tus ahorros rentaste una [fonda]: seis mesas, una estufa y doña Ofelia, que ya venía con el local. || You've left the office. With your savings you've rented a fonda: six tables, a cooker and Doña Ofelia, who came with the premises.
+OFELIA: Yo no vengo con el local. El local viene conmigo. || I don't come with the premises. The premises come with me.
+NAR: Arriba de la puerta hay un letrero en blanco. || Above the door there's a blank sign.
+
+? ¿Cómo se llama tu fonda?
+- La Cuchara Chueca || The Crooked Spoon => cuchara
+- Aquí Me Quedo || I'm Staying Here => quedo
+- Provecho || Enjoy Your Meal => provecho
+
+@cuchara OFELIA: Chueca estará la suya. Las mías están derechas. || Yours may be crooked. Mine are straight.
+@quedo OFELIA: Eso dijeron los tres anteriores. || That's what the last three said.
+@provecho OFELIA: Cortito. Cabe en el letrero. || Nice and short. It fits on the sign.
+OFELIA: Aquí se vende [comida corrida]: sopa, guisado y agua. Un solo precio. || What we sell here is comida corrida: soup, main dish and drink. One price.
+YO: O sea que hoy {haber.fut.2/near/pres} sopa, guisado y agua. || So today there will be soup, a main dish and a drink.
+ why: Haber stays singular, even with three things: habrá, hay, va a haber.
+OFELIA: Sí, pero ¿cuáles? Oiga a la gente. Lo que dice la gente es el menú. || Yes, but which ones? Listen to people. What people say is the menu.
+RADIO: … y llegó el frente frío número nueve. Hoy no pasaremos de los once grados. || … and cold front number nine has arrived. Today we won't get above eleven degrees.
+ *caliente+2 | A cold day calls for something hot.
+OFELIA: Y es día trece. Falta para la [quincena]. El que venga va a contar sus monedas. || And it's the thirteenth. Payday isn't here yet. Whoever comes will be counting their coins.
+ *barato+2 | Before payday, cheap dishes sell.
+YO: ¿Y cuánta gente {venir.fut.2/near}? || And how many people will come?
+ !cond OFELIA: ¿«Vendría»? ¿Si qué? ¿Si regalamos la comida? || How many "would come"? If what? If we give the food away?
+ why: A question about later today: vendrá, with the stem vendr-, or va a venir.
+OFELIA: Un día normal, unos veinte. Haga de menos y se enojan. Haga de más y cenamos lo mismo hasta el jueves. || On a normal day, about twenty. Make too few and they get angry. Make too many and we'll be eating the same thing until Thursday.
+
+== menu
+= La una de la tarde
+== servicio
+@lleno1 OFELIA: Se acabó la comida. Hay gente en la puerta con cara de hambre. Mañana, un poquito más. || We've run out of food. There are people at the door with hungry faces. A little more tomorrow.
+@sobra1 OFELIA: ¿Le gusta lo que sobró? Qué bueno. Es su cena. || Do you like what's left over? Good. It's your dinner.
+@acierto1 OFELIA: Le atinó. No se acostumbre. || You got it right. Don't get used to it.
+@fallo1 OFELIA: ¿Oyó el radio? ¿O nomás lo prendió? || Did you listen to the radio? Or did you just turn it on?
+
+= Mesa seis
+NAR: Queda una señora con la bolsa en las rodillas. Solo pidió sopa. || One lady is left, with her handbag on her knees. She only ordered soup.
+QUETA: Le falta sal. || It needs salt.
+YO: Ahorita le {traer.pres.0/fut/near} el salero. || I'll bring you the salt cellar right away.
+ why: Ahorita + presente is the usual promise in Mexico: traigo, irregular in yo.
+QUETA: No quiero un salero. Quiero una sopa con sal. || I don't want a salt cellar. I want a soup with salt in it.
+OFELIA: ¡A mi sopa no le falta nada! || There's nothing missing from my soup!
+
+? La señora saca un monedero muy chiquito.
+- «Nomás le cobro la sopa.» || "I'll only charge you for the soup." => cobro caja+20
+- «Hoy la casa invita.» || "It's on the house today." => invita fama+2
+
+@cobro QUETA: Veinte pesos. Justos. Cuéntelos. || Twenty pesos. Exactly. Count them.
+@invita QUETA: Yo no pido limosna, «joven|señorita». Pero gracias. || I'm not asking for charity, dear. But thank you.
+QUETA: Mañana vengo. A ver si ya compraron sal. || I'll be back tomorrow. Let's see if you've bought any salt.
+
+= Seis de la tarde
+NAR: Llega tu primera reseña. || Your first review comes in.
+@acierto1 OPINA: ★★★★★ «Afuera, once grados. Adentro, sopa caliente y nadie me apuró. Volveré.» || ★★★★★ "Eleven degrees outside. Inside, hot soup and nobody rushed me. I'll be back."
+@!acierto1 OPINA: ★★★ «El lugar es bonito. El menú lo escogió alguien que hoy no salió a la calle.» || ★★★ "It's a nice place. The menu was chosen by someone who didn't go outside today."
+YO: «Gracias por venir. Mañana {hacer.fut.3/near} algo todavía mejor.» || "Thank you for coming. Tomorrow we'll make something even better."
+ !cond OFELIA: ¿«Haríamos»? ¿Si quién nos deja? || We "would make"? If who lets us?
+ !pres OFELIA: ¿Mañana «hacemos»? Bueno, también se dice. Pero está prometiendo: póngale más ganas. || People say that too. But you're making a promise: put more into it.
+ why: A promise for tomorrow: haremos, with the short stem har-, or vamos a hacer.
+> «Mañana consiga a alguien que cargue las charolas», dice doña Ofelia. «Yo tengo dos manos, y una es para regañar.» || "Tomorrow, find somebody to carry the trays," says Doña Ofelia. "I've got two hands, and one of them is for telling people off."
+
+@@ o2 | Se solicita mesero | Si pasara, ¿qué haría? | is
+= Martes, 9:00 de la mañana
+NAR: Pusiste un letrero en la puerta: «Se solicita mesero o mesera». Llegan dos personas. Bueno, llega una. || You put a sign on the door: "Waiter wanted". Two people come. Well, one comes.
+IRENE: Irene Sandoval. Quince años en un banco. Traigo tres cartas y mi propio delantal. || Irene Sandoval. Fifteen years in a bank. I've brought three references and my own apron.
+NAR: Veinte minutos después entra un muchacho corriendo. || Twenty minutes later a lad runs in.
+MEMO: ¡Perdón! Soy Memo. El camión. Bueno, no: me dormí. || Sorry! I'm Memo. The bus. Well, no: I overslept.
+YO: A ver. Si un cliente {encontrar.is.2.is} un pelo en la sopa, ¿qué harían? || Let's see. If a customer found a hair in their soup, what would you do?
+ !pres MEMO: ¿Si «encuentra» uno? ¿Ya pasó? ¿De quién era? || If he "finds" one? Has it happened? Whose was it?
+ !cond IRENE: Después de «si», «encontraría» no se usa. Perdón. Es la costumbre del banco. || You don't use encontraría after si. Sorry. It's a habit from the bank.
+ why: An imagined case: si + imperfecto de subjuntivo, encontrara, and the condicional in the other half.
+IRENE: Le cambiaría el plato, le pediría una disculpa y buscaría al dueño del pelo. || I'd change the plate, apologise and look for the owner of the hair.
+MEMO: Le diría que es pelo de ángel. || I'd say it was angel hair.
+OFELIA: Este me cae bien. || I like this one.
+YO: Y si se acabara la comida, ¿usted qué {hacer.cond.2.is}, Irene? || And if the food ran out, what would you do, Irene?
+ !pres IRENE: ¿Qué «hago»? ¿Ya se acabó? Son las nueve. || What "do I do"? Has it run out already? It's nine o'clock.
+ !fut IRENE: ¿Qué «haré»? Todavía no me contrata. || What "will I do"? You haven't hired me yet.
+ !is IRENE: Una de las dos lleva condicional. Esta. || One of the two halves takes the condicional. This one.
+ why: Si se acabara, ¿qué haría? The half without si takes the condicional, with the stem har-.
+IRENE: Nunca se acabaría. Yo llevaría la cuenta. || It would never run out. I'd keep count.
+MEMO: Yo cantaría. || I'd sing.
+YO: Si les {poder.is.0.is} pagar a los dos, los contrataría a los dos. || If I could pay you both, I'd hire you both.
+ !pres MEMO: ¿Si «puede»? ¡Entonces sí! ¿A qué hora empiezo? || If you "can"? Then yes! What time do I start?
+ why: You can't, so it is imagined: pudiera. Built on pudieron.
+
+? Solo alcanza para un sueldo.
+- Memo: doscientos al día. Los clientes lo van a querer. || Memo: two hundred a day. The customers will love him. => memo fama+3
+- Irene: trescientos al día. Las cuentas van a cuadrar. || Irene: three hundred a day. The accounts will add up. => irene
+
+@memo MEMO: ¡No se va a arrepentir! ¿Dónde están las charolas? Ah, ya las encontré. Perdón. || You won't regret it! Where are the trays? Oh, I've found them. Sorry.
+@irene IRENE: Empiezo ahora. Esa mesa cojea. || I'll start now. That table wobbles.
+NAR: Se oye un martillo en la esquina. || You hear hammering on the corner.
+@memo MEMO: Es una obra. Son doce, y comen como veinte. || It's a building site. There are twelve of them, and they eat like twenty.
+@irene IRENE: Es una obra. Conté doce trabajadores. Comen a la una y media. || It's a building site. I counted twelve workers. They eat at half past one.
+ *gente+12 | Twelve builders on the corner.
+OBRERO: ¡Buenas! ¿Qué va a haber hoy? Que llene, ¿eh? Desde las seis estamos cargando piedra. || Morning! What's on today? Something filling, eh? We've been carrying stone since six.
+ *llena+2 | They asked for something filling.
+OFELIA: Y ni les ofrezca [calabacitas|calabacita]. A un albañil se le da carne. || And don't even offer them courgettes. You give a builder meat.
+ *carne+1 | Doña Ofelia: builders want meat.
+NAR: A mediodía ya hace calor. El frente frío se fue sin despedirse. || By midday it's hot. The cold front has left without saying goodbye.
+ *fresco+1 | It has turned hot, so something cool goes down well.
+
+== menu
+= La una y media
+== servicio
+@acierto2 OBRERO: Así sí. Mañana traigo a los de la otra obra. || That's more like it. Tomorrow I'll bring the lads from the other site.
+@fallo2 OBRERO: Estuvo rico. ¿Y ahora qué comemos? || That was nice. And now what do we eat?
+@lleno2 OFELIA: Se acabó. Un albañil se está comiendo el limón de la mesa. || It's all gone. One of the builders is eating the lime off the table.
+@sobra2 OFELIA: Sobró. Mi gato le manda las gracias. || There's some left over. My cat sends you his thanks.
+OBRERO: Oiga, ¿y [fía|fiar]? Nos pagan el viernes. || Say, do you give credit? We get paid on Friday.
+
+? Son trescientos pesos.
+- «El viernes me pagan. Aquí los apunto.» || "You can pay me on Friday. I'll write it down here." => fio caja-300
+- «Hoy no se fía. Mañana sí.» || "No credit today. Tomorrow, yes." => nofio
+
+@fio OBRERO: Palabra de albañil. || Builder's honour.
+@nofio OBRERO: Ese letrero lo conozco. Mañana va a decir lo mismo. || I know that sign. Tomorrow it'll say the same thing.
+
+= Mesa seis
+QUETA: Le falta sal. || It needs salt.
+@memo MEMO: ¡Le traigo la mía, señora! La sal, digo. || I'll bring you mine, madam! Salt, I mean.
+@irene IRENE: Dos gramos más. Lo anoto. || Two more grams. I'll make a note of it.
+YO: ¿Y si le {poner.is.3.is} un poquito más mañana, vendría otra vez? || And if we put in a little more tomorrow, would you come again?
+ !pres QUETA: ¿Si le «ponemos»? ¿Usted y yo? Yo no cocino en casa ajena. || If "we put" it in? You and I? I don't cook in other people's houses.
+ !cond QUETA: Con «si», ese no. Hasta yo lo sé, y nomás vengo por la sopa. || Not that one, after si. Even I know that, and I'm only here for the soup.
+ why: Si + imperfecto de subjuntivo: pusiéramos, from pusieron. The accent marks the nosotros form.
+QUETA: Voy a venir de todos modos. Me queda cerca. || I'm going to come anyway. It's close by.
+
+= Seis de la tarde
+@acierto2 OPINA: ★★★★ «Porciones para gente que trabaja. Si tuvieran más mesas, vendría diario.» || ★★★★ "Portions for people who work. If they had more tables, I'd come every day."
+@!acierto2 OPINA: ★★ «Muy limpio. Salí con hambre y con una servilleta doblada en forma de cisne.» || ★★ "Very clean. I left hungry, with a napkin folded in the shape of a swan."
+YO: «Si {volver.is.2.is} mañana, lo recibiríamos con gusto.» || "If you came back tomorrow, we'd be delighted to have you."
+ !pres OFELIA: «Si vuelve, lo recibimos.» También está bien. Pero ya empezó con «recibiríamos». || "If you come back, we'll have you." That's fine too. But you've already gone for recibiríamos.
+ why: Recibiríamos in one half asks for the subjuntivo in the other: volviera. Si vuelve would go with recibimos or recibiremos.
+> En la noche alguien pasa un papel por debajo de la puerta: «Su jitomate está caro. Yo se lo vendo mejor. Goyo.» || At night somebody slips a piece of paper under the door: "Your tomatoes are too dear. I can sell you better ones. Goyo."
+
+@@ o3 | Dos proveedores | Encargar: mándeme, no me mande | cmd
+= Miércoles de Ceniza, 6:30 de la mañana
+NAR: Suena el teléfono. Atrás de la voz hay gallos, un tractor y una señora que grita precios. || The phone rings. Behind the voice there are cockerels, a tractor and a woman shouting prices.
+GOYO: Soy Goyo, de Cholula. Jitomate de mi parcela: veintiocho el kilo. Está tan rojo que da pena. || This is Goyo, from Cholula. Tomatoes from my own plot: twenty-eight a kilo. So red they're blushing.
+YO: Don Goyo, {mandar.cmd.2=mándeme:me} diez kilos para probar. || Don Goyo, send me ten kilos to try.
+ !pres GOYO: ¿Que si me «manda»? No, yo se los mando a usted. || Whether "you send" me? No, I send them to you.
+ !pret GOYO: ¿«Mandó»? Yo todavía no mando nada. || "Sent"? I haven't sent anything yet.
+ why: Usted command with me joined on: mándeme. Manda is for tú.
+YO: Pero no me los {mandar.ps.2.cmd} verdes, por favor. || But don't send me green ones, please.
+ !pres GOYO: Verdes no los «mando» nunca. ¿O me está pidiendo que no? || I never "send" green ones. Or are you asking me not to?
+ why: Negative command: no + subjuntivo, with the pronouns in front: no me los mande.
+GOYO: ¿Verdes? Me ofende. Bueno, espéreme, que se está saliendo una vaca. || Green ones? I'm offended. Hold on a moment, a cow is getting out.
+NAR: Mientras esperas, te llega un mensaje. || While you wait, a message arrives.
+ABI: ¡Hola! 😊 Soy Abi, asistente de Abastos Exprés. Jitomate a 19. ¿Quieres 1 kilo o 1 tonelada? || Hi! 😊 I'm Abi, the assistant at Abastos Exprés. Tomatoes at 19. Would you like 1 kilo or 1 tonne?
+YO: Diez kilos, Abi. Y {escribir.cmd.1} bien la dirección, por favor. || Ten kilos, Abi. And write the address down properly, please.
+ why: Abi uses tú, so tú command: escribe.
+ABI: ¡Listo! 😊 Diez toneladas de papaya. ¿Confirmas? || Done! 😊 Ten tonnes of papaya. Do you confirm?
+YO: ¡No! No {confirmar.ps.1.cmd} nada. ¡Diez kilos! ¡De jitomate! || No! Don't confirm anything. Ten kilos! Of tomatoes!
+ !cmd ABI: ¡Perfecto! 😊 «Confirma» recibido. || Perfect! 😊 "Confirm" received.
+ why: Tú, negative: no confirmes. The form changes completely with no.
+ABI: Entendido. 😊 Casi siempre entiendo. || Understood. 😊 I nearly always understand.
+
+? ¿Con quién te quedas?
+- Don Goyo: más caro, y él contesta. || Don Goyo: dearer, and he answers in person. => goyo
+- Abastos Exprés: la compra sale veinte por ciento más barata. || Abastos Exprés: your shopping costs twenty per cent less. => expres
+
+@goyo GOYO: Ya agarré a la vaca. ¿Sale, entonces? || I've caught the cow. So, is it a deal?
+@expres ABI: ¡Bienvenid«o|a» a la familia! 😊 Tu cliente número es 1. || Welcome to the family! 😊 You are customer number 1.
+
+= Diez de la mañana
+NAR: Pasa gente con una cruz gris en la frente. || People walk past with a grey cross on their foreheads.
+OFELIA: Es Miércoles de Ceniza. Hoy nadie toca la carne. El pescado sí se vale. || It's Ash Wednesday. Nobody touches meat today. Fish is allowed.
+ *sincarne+3 | Ash Wednesday: no meat.
+@memo MEMO: Saliendo de misa vienen para acá. Unos diez, me dijo el padre. || They're coming here after mass. About ten, the priest told me.
+@irene IRENE: La misa termina a la una. El padre calcula diez personas más. || Mass ends at one. The priest reckons ten more people.
+ *gente+10 | Ten more people after mass.
+VECINA: Y ya es quincena, ¿eh? Hoy no me dé de lo barato. || And it's payday now, you know. Don't give me the cheap stuff today.
+ *barato-1 | It's payday. People can treat themselves.
+
+== menu
+= A la salida de misa
+== servicio
+@acierto3 OFELIA: El padre pidió doble. Eso no se lo cuente a nadie. || The priest had seconds. Don't tell anyone.
+@fallo3 OFELIA: ¿Carne? ¿En Miércoles de Ceniza? La señora del fondo está rezando por usted. || Meat? On Ash Wednesday? The lady at the back is praying for you.
+@lleno3 OFELIA: Se acabó. Un señor dice que ayunar tampoco le hace daño. || It's all gone. One gentleman says that fasting won't hurt him either.
+@sobra3 OFELIA: Sobró comida. Ofrézcala como penitencia. || There's food left. Offer it up as penance.
+QUETA: Le falta sal. || It needs salt.
+YO: Señora Queta, {decir.cmd.2=dígame:me} la verdad. ¿No le gusta mi sopa? || Señora Queta, tell me the truth. Don't you like my soup?
+ !pres QUETA: ¿Que si «dice»? ¿Quién dice? || Whether "she says"? Who says?
+ why: Usted command of decir: diga, and with me: dígame.
+QUETA: Vengo diario, ¿no? Cóbreme. || I come every day, don't I? Let me have the bill.
+
+= Seis de la tarde
+@acierto3 OPINA: ★★★★★ «Cumplí con la vigilia y comí mejor que en domingo.» || ★★★★★ "I kept the fast and ate better than on a Sunday."
+@!acierto3 OPINA: ★★ «Pregunten qué día es antes de prender la estufa.» || ★★ "Ask what day it is before you light the cooker."
+YO: «{perdonar.cmd.2=perdónenos:nos} si algo falló. {regresar.cmd.2} cuando guste.» || "Forgive us if something wasn't right. Come back whenever you like."
+ !pres OFELIA: Así suena a que ya perdonó. Pídaselo. || That sounds as if they've already forgiven us. Ask them to.
+ why: Usted command with nos joined on: perdónenos.
+ why: Usted command: regrese. Cuando guste is the polite "whenever you like".
+> El periódico de mañana trae un rumor: la columna «Con la cuchara en la mano» anda comiendo en Analco. Nadie conoce la cara de quien la escribe. || Tomorrow's paper has a rumour: the column "Spoon in Hand" is eating its way round Analco. Nobody knows the writer's face.
+
+@@ o4 | El señor de la libreta | Le gusta, le falta, le parece | gus
+= Jueves, 11:40 de la mañana
+OFELIA: ¿Ya leyó? Esa columna le cerró el changarro a mi primo. || Have you read it? That column shut down my cousin's place.
+@memo MEMO: ¿Y cómo es el crítico? || And what does the critic look like?
+@irene IRENE: ¿Hay descripción física? || Is there a physical description?
+OFELIA: Nadie sabe. Come solo y no dice nada. Lo escribe. || Nobody knows. Eats alone and says nothing. Writes it down.
+NAR: Se abre la puerta. Entra un señor de traje gris. Se sienta solo. Saca una libreta. || The door opens. A man in a grey suit comes in. He sits down on his own. He takes out a notebook.
+NAR: En la cocina se cae una olla. || In the kitchen somebody drops a pot.
+YO: Buenas tardes. ¿Le {gustar.pres.2.gus/cond} la mesa, o prefiere la ventana? || Good afternoon. Do you like this table, or would you rather have the window?
+ why: One table pleases him: le gusta. The table is the subject.
+LIBRETA: Esta está bien. Se ve la cocina. || This one is fine. You can see the kitchen.
+NAR: Escribe algo. Mide la mesa con la mano. Escribe otra cosa. || He writes something. He measures the table with his hand. He writes something else.
+OFELIA: ¡A ese le damos doble! || We're giving that one a double portion!
+
+? ¿Qué le sirves?
+- Lo mismo que a todos. || The same as everyone. => igual4 fama+1
+- Un postre que no está en el menú. || A dessert that isn't on the menu. => postre4 caja-60
+
+@igual4 LIBRETA: Muy bien. || Very good.
+@igual4 NAR: Lo escribe. || He writes it down.
+@postre4 LIBRETA: No puedo aceptarlo. || I can't accept it.
+@postre4 NAR: Se lo come y lo escribe. || He eats it and writes it down.
+MAESTRA: ¡Buenas tardes! ¿Caben diez niños de seis años? Nada que pique, por favor. La última vez tuvimos que llamar a los papás. || Good afternoon! Have you got room for ten six-year-olds? Nothing spicy, please. Last time we had to call the parents.
+ *gente+10 | A teacher with ten children.
+ *suave+3 | Children: nothing hot.
+OFELIA: Los niños toman todo lo que sea dulce y frío. Es ciencia. || Children will drink anything sweet and cold. It's science.
+ *fresco+1 | Doña Ofelia: children like a cold drink.
+YO: No hay problema. Pero nos {faltar.pres.4.gus} tres sillas. || No problem. But we're three chairs short.
+ !pret MAESTRA: ¿Les «faltaron»? ¿Y ya no? Qué rápido. || You "were" three short? And now you aren't? That was quick.
+ why: Tres sillas is the subject, so plural: nos faltan. Like gustar.
+MAESTRA: Se sientan de dos en dos. Son delgaditos. || They'll sit two to a chair. They're skinny.
+
+== menu
+= La una, con diez niños
+== servicio
+@acierto4 MAESTRA: ¡Se lo acabaron! Uno pidió la receta. Tiene seis años. || They finished it all! One of them asked for the recipe. He's six.
+@fallo4 MAESTRA: Dos están llorando. Uno está tomando agua del florero. || Two of them are crying. One is drinking the water from the vase.
+@lleno4 OFELIA: No alcanzó. La maestra partió un plato en diez. Con regla. || There wasn't enough. The teacher divided one plate into ten. With a ruler.
+@sobra4 OFELIA: Sobró. Esos niños comen como pájaros, pero hacen ruido de elefante. || There's some left. Those children eat like birds, but they make the noise of elephants.
+NAR: El señor de la libreta deja el dinero exacto y se va sin despedirse. || The man with the notebook leaves the exact money and goes without saying goodbye.
+
+= Mesa seis
+QUETA: Le falta sal. || It needs salt.
+YO: ¿Y qué le {parecer.pret.4.gus} los niños, señora Queta? || And what did you think of the children, Señora Queta?
+ !pres QUETA: ¿Qué me «parecen»? Ya se fueron, gracias a Dios. || What "do I think" of them? They've gone, thank God.
+ why: They have left: pretérito, and los niños is the subject, so parecieron.
+QUETA: Ruidosos. Me recordaron a mis alumnos. Treinta y un años di clases. Ortografía. || Noisy. They reminded me of my pupils. I taught for thirty-one years. Spelling.
+
+? Doña Queta mira hacia la cocina.
+- «¿Quiere pasar y decirle usted a doña Ofelia cuánta sal?» || "Would you like to come through and tell Doña Ofelia yourself how much salt?" => cocina fama+1
+- «Mañana le ponemos más sal, se lo prometo.» || "Tomorrow we'll put more salt in, I promise." => promesa4
+
+@cocina NAR: Se quedan veinte minutos ahí adentro. Se oyen gritos. Luego se oyen risas. Luego nada, que es peor. || They stay in there for twenty minutes. You hear shouting. Then laughter. Then nothing, which is worse.
+@cocina QUETA: Es una mujer imposible. Mañana regreso. || She's an impossible woman. I'll be back tomorrow.
+@promesa4 QUETA: No me prometa. Sírvame. || Don't promise me. Serve me.
+
+= Seis de la tarde
+@acierto4 OPINA: ★★★★★ «Fui con mi hija. Dice que quiere vivir ahí.» || ★★★★★ "I went with my daughter. She says she wants to live there."
+@!acierto4 OPINA: ★★ «Mi hijo solo comió tortillas. Doce.» || ★★ "My son only ate tortillas. Twelve of them."
+YO: «A nosotros también nos {encantar.pret.2.gus} su visita.» || "We loved your visit too."
+ !pres OFELIA: ¿Nos «encanta»? Ya se acabó la visita. || We "love" it? The visit's over.
+ !imp OFELIA: ¿Nos «encantaba»? ¿Y qué pasó? || We "used to love" it? What happened?
+ why: Su visita is the subject, and it is over: encantó.
+> En la noche empieza a llover. A las tres de la mañana, algo hace «ploc». || At night it starts to rain. At three in the morning, something goes "plop".
+
+@@ o5 | La gotera | Contar un desastre: qué pasó y cómo estaba todo | past
+= Viernes de Cuaresma, 7:15 de la mañana
+NAR: «Ploc». Hay una [gotera] encima de la mesa tres. Debajo de la gotera hay un charco. En el charco está doña Ofelia, con botas. || "Plop." There's a leak above table three. Under the leak there's a puddle. In the puddle stands Doña Ofelia, in boots.
+OFELIA: Háblele al licenciado Bermúdez. Es el dueño. Contesta cuando le conviene. || Ring Señor Bermúdez. He's the owner. He answers when it suits him.
+BERMÚDEZ: Bueno. ¿Ya me va a depositar la renta? || Hello. Are you about to pay me the rent?
+YO: Anoche {llover.pret.2} seis horas, licenciado, y el techo no aguantó. || It rained for six hours last night, licenciado, and the roof didn't hold.
+ !imp BERMÚDEZ: ¿«Llovía»? ¿Y qué más? Lo escucho. Hasta ahorita solo me da el paisaje. || "It was raining"? And what else? I'm listening. So far you've only given me the scenery.
+ why: Six hours, counted and finished: llovió, like aguantó.
+BERMÚDEZ: Ese techo estaba perfecto. || That roof was perfect.
+YO: Cuando llegamos, el agua {caer.imp.2} sobre la mesa tres. || When we arrived, water was falling on table three.
+ !pret BERMÚDEZ: ¿Cuando llegaron, «cayó»? O sea, ustedes la tiraron. || When you arrived it "fell"? So you knocked it over.
+ why: It was already going on when you came in: caía.
+BERMÚDEZ: ¿Y no será que alguien dejó una llave abierta? || And couldn't it be that somebody left a tap on?
+YO: ¿En el techo? Cuando firmé, usted me {decir.pret.2} que todo servía. || On the roof? When I signed, you told me that everything worked.
+ !imp BERMÚDEZ: ¿Le «decía»? ¿Varias veces? Una, y rapidito. || I "used to tell" you? Several times? Once, and very quickly.
+ why: One moment, when you signed: dijo. What he claimed goes in the imperfecto: que todo servía.
+
+? El plomero cobra seiscientos. Bermúdez cuelga.
+- Pago el arreglo yo. Hoy mismo. || I'll pay for the repair myself. This very day. => arreglo caja-600
+- Pongo una cubeta y luego vemos. || I'll put a bucket under it and see. => cubeta
+- Lo arreglo y se lo descuento de la renta. Por escrito. || I'll repair it and take it off the rent. In writing. => descuento caja-600
+
+@arreglo NAR: El plomero tarda una hora. La mesa tres vuelve a ser mesa. || The plumber takes an hour. Table three is a table again.
+@cubeta NAR: La cubeta dice «ploc» en do mayor. || The bucket goes "plop" in C major.
+@descuento NAR: Le mandas la factura con una carta muy educada. Doña Ofelia la lee y dice que da miedo. || You send him the invoice with a very polite letter. Doña Ofelia reads it and says it's frightening.
+@expres NAR: Llega el camión de Abastos Exprés. Trae cuarenta kilos de papaya. Nadie pidió papaya. || The Abastos Exprés lorry arrives. It has forty kilos of papaya on board. Nobody ordered papaya.
+ $caja-250
+@expres ABI: ¡Tu pedido llegó completo! 😊 || Your order has arrived in full! 😊
+@goyo NAR: Llega don Goyo con el jitomate. Trae también una caja de aguacates. «Se me maduraron. No se los voy a cobrar.» || Don Goyo arrives with the tomatoes. He's also brought a box of avocados. "They've gone ripe on me. I'm not going to charge you."
+ $caja+150
+@fio OBRERO: Buenos días. Aquí están los trescientos. Y otros cien, por la espera. Palabra de albañil. || Good morning. Here are the three hundred. And another hundred, for waiting. Builder's honour.
+ $caja+400
+
+= Nueve de la mañana
+RADIO: … lluvia todo el día y doce grados. Si no tiene que salir, no salga. || … rain all day and twelve degrees. If you don't have to go out, don't.
+ *gente-6 | Rain all day: fewer people go out.
+ *caliente+2 | Twelve degrees and rain: something hot.
+VECINA: Es viernes de vigilia, ¿se acuerda? || It's a Friday in Lent, remember?
+ *sincarne+2 | Fridays in Lent: no meat.
+OFELIA: Y con la lluvia se antoja que pique. Tantito. || And when it rains you fancy something spicy. Just a little.
+ *picoso+1 | A little chilli suits the rain.
+
+== menu
+= La una, con paraguas
+== servicio
+@acierto5 OFELIA: Entraron mojados y salieron contentos. Eso es una fonda. || They came in wet and left happy. That's what a fonda is.
+@fallo5 OFELIA: Hoy hasta la gotera se quejó. || Today even the leak complained.
+@lleno5 OFELIA: Se acabó. ¿No que iba a venir poca gente? || It's all gone. Weren't we going to have fewer people?
+@sobra5 OFELIA: Le dije que llovía. || I told you it was raining.
+QUETA: Le falta sal. || It needs salt.
+@cubeta QUETA: Y a la mesa tres le sobra agua. || And table three has too much water.
+YO: ¿Y así vino, con esta lluvia? ¿Por qué no {tomar.pret.2} un taxi? || And you came like this, in this rain? Why didn't you take a taxi?
+ !imp QUETA: ¿Por qué no «tomaba»? Antes sí tomaba. Hoy caminé. || Why "didn't I use to"? I used to. Today I walked.
+ why: Today, one occasion: tomó.
+QUETA: Porque tenía hambre, no prisa. || Because I was hungry, not in a hurry.
+
+= Seis de la tarde
+@acierto5 OPINA: ★★★★ «Llovía a cántaros y no quería salir. Salí. Hice bien.» || ★★★★ "It was pouring and I didn't want to go out. I went out. I did the right thing."
+@!acierto5 OPINA: ★★ «Afuera llovía. Adentro también, un poco.» || ★★ "It was raining outside. Inside too, a little."
+YO: «Mientras usted comía, nosotros {arreglar.imp.3/pret} el día.» || "While you were eating, we were putting the day right."
+ why: Two things going on side by side after mientras: comía, arreglábamos.
+> A las nueve de la noche, enfrente, unos hombres inflan una hamburguesa de cuatro metros. || At nine in the evening, across the street, some men inflate a four-metre hamburger.
+
+@@ o6 | La hamburguesa de enfrente | Aunque bajen los precios: hechos y suposiciones | aunque
+= Sábado, 10:00 de la mañana
+NAR: La hamburguesa inflable saluda con la mano. Tiene mano. Atrás hay un letrero: «COMIDA YA. Todo a 59». || The inflatable hamburger waves its hand. It has a hand. Behind it there's a sign: "COMIDA YA. Everything 59".
+ *gente-8 | The new place opposite takes some of your customers.
+FER: ¡Vecin«o|a»! Fer, gerente regional. ¿Cuántas sucursales tienen ustedes? || Neighbour! Fer, regional manager. How many branches have you got?
+YO: Una. Pero aunque {ser.pres.2.aunque} chica, está llena. || One. But although it's small, it's full.
+ !ps FER: ¿Aunque «sea»? ¿No sabe usted de qué tamaño es su fonda? || "Even if" it's small? Don't you know what size your fonda is?
+ why: A fact you both can see: aunque + indicativo, es.
+FER: Qué ternura. En dos meses van a estar vendiendo nuestras papas. || How sweet. In two months you'll be selling our chips.
+OFELIA: Sobre mi cadáver. Y mi cadáver pesa. || Over my dead body. And my body is heavy.
+YO: Aunque nos {ofrecer.ps.2.aunque} un millón, doña Ofelia no cocina papas congeladas. || Even if you offered us a million, Doña Ofelia doesn't cook frozen chips.
+ !pres FER: ¿Que les «ofrezco»? Yo no he ofrecido nada. Todavía. || That "I'm offering"? I haven't offered anything. Yet.
+ !fut FER: Aunque no lleva futuro ahí. Pero la idea me gusta. || Aunque doesn't take the future there. But I like the idea.
+ why: Something that may never happen: aunque + subjuntivo, ofrezca. English says "even if".
+FER: Todo el mundo tiene un precio. El nuestro es 59. || Everybody has a price. Ours is 59.
+
+? ¿Qué hacen con el Comida Ya?
+- La segunda sopa va por la casa. || The second soup is on the house. => segunda caja-150 fama+3
+- Nada. Cocinar mejor. || Nothing. Cook better. => mejor
+- Doña Ofelia se para enfrente con una olla abierta. || Doña Ofelia goes and stands outside their door with an open pot. => olla fama+1
+
+@olla NAR: El olor cruza la calle. Tres personas salen del Comida Ya con la charola en la mano, siguiéndolo. || The smell crosses the street. Three people come out of Comida Ya, tray in hand, following it.
+@segunda NAR: Escribes el letrero dos veces, porque la primera pusiste «sopa segunda». || You write the sign twice, because the first time you put "second-hand soup".
+@mejor OFELIA: Eso. Una hamburguesa que saluda no sabe hacer caldo. || That's right. A hamburger that waves can't make broth.
+CORREO: Hola. Somos ocho de la oficina de turismo. Hoy tenemos junta a las tres: algo ligero, por favor, o nos dormimos. || Hello. There are eight of us from the tourist office. We've got a meeting at three today: something light, please, or we'll fall asleep.
+ *gente+8 | Eight people from the tourist office.
+ *ligero+3 | They have a meeting: nothing heavy.
+RADIO: … por fin, sol. Veintiocho grados en Puebla. || … sunshine at last. Twenty-eight degrees in Puebla.
+ *fresco+2 | Twenty-eight degrees: something cool.
+
+== menu
+= Las dos de la tarde
+== servicio
+@acierto6 CORREO: Nadie se durmió. El jefe sí, pero él se duerme siempre. || Nobody fell asleep. The boss did, but he always falls asleep.
+@fallo6 CORREO: Se durmieron cinco. Uno roncó durante el presupuesto. || Five of us fell asleep. One of us snored during the budget.
+@lleno6 OFELIA: Se acabó. Una señora cruzó a la hamburguesa. Me miró con culpa. || It's all gone. One lady crossed over to the hamburger. She looked at me guiltily.
+@sobra6 OFELIA: Sobró. No me hable de la hamburguesa. || There's some left. Don't talk to me about the hamburger.
+QUETA: Le falta sal. || It needs salt.
+YO: Enfrente le ponen mucha, señora Queta. Aunque usted {ir.is.2.aunque/ps}, aquí la esperamos mañana. || They put plenty in across the street, Señora Queta. Even if you went, we'd expect you here tomorrow.
+ !pres QUETA: ¿Que «voy»? Yo no voy a donde me saluda la comida. || That "I go" there? I don't go to places where the food waves at me.
+ !pret QUETA: ¿Aunque «fui»? ¿Quién me vio? || Even though I "went"? Who saw me?
+ why: Only a possibility: subjuntivo. Fuera sounds less likely than vaya, and both work.
+QUETA: Ya fui, en la mañana. Por curiosidad. Le sobra sal. || I've already been, this morning. Out of curiosity. Theirs has too much salt.
+NAR: Es lo más parecido a un piropo que le han dicho a doña Ofelia en años. || It's the closest thing to a compliment Doña Ofelia has had in years.
+
+= Seis de la tarde
+@acierto6 OPINA: ★★★★★ «Enfrente me dieron un juguete. Aquí me dieron de comer.» || ★★★★★ "Across the street they gave me a toy. Here they fed me."
+@!acierto6 OPINA: ★★★ «Aunque la comida estuvo pesada, el trato es otra cosa.» || ★★★ "Although the food was heavy, the way they treat you is something else."
+YO: «Aunque {tener.pres.3.aunque} pocas mesas, siempre hay lugar para usted.» || "Although we have few tables, there's always room for you."
+ !ps OFELIA: ¿Aunque «tengamos»? Cuéntelas. Son seis. || "Even if we have" few? Count them. There are six.
+ why: You know how many tables you have: indicativo, tenemos.
+> Esa noche oyes un plato que se rompe en la cocina. Luego otro. Luego una puerta. || That night you hear a plate break in the kitchen. Then another. Then a door.
+
+@@ o7 | El pleito | Quería que, le pedí que: lo que cada quien quiso | queria
+= Domingo, 9:00 de la mañana
+NAR: Hoy nadie se habla en la cocina. Se habla contigo. || Nobody is speaking to each other in the kitchen today. They're speaking to you.
+@memo OFELIA: Dígale a Memo que las cucharas no cantan. || Tell Memo that spoons don't sing.
+@memo MEMO: Dígale a doña Ofelia que es percusión. || Tell Doña Ofelia it's percussion.
+@irene OFELIA: Dígale a Irene que el chile no se ordena por alfabeto. || Tell Irene that you don't put chillies in alphabetical order.
+@irene IRENE: Dígale a doña Ofelia que ancho, guajillo y pasilla estaban mezclados. || Tell Doña Ofelia that ancho, guajillo and pasilla were all mixed up.
+OFELIA: Yo pedí ayuda. ¿Qué le pedí yo a usted? || I asked for help. What did I ask you for?
+YO: Usted me pidió que {conseguir.is.0.queria} a alguien para las charolas. || You asked me to find somebody for the trays.
+ !ps OFELIA: «Me pidió que consiga» lo dice mi nieta. En esta cocina se dice «consiguiera». || My granddaughter says me pidió que consiga. In this kitchen we say consiguiera.
+ !pret OFELIA: ¿Que «conseguí»? Sí, consiguió. Y mire. || That "you found"? Yes, you did. And look.
+ why: Pidió is past, so the wish moves back too: imperfecto de subjuntivo, consiguiera.
+OFELIA: Para las charolas. No para mi cocina. || For the trays. Not for my kitchen.
+@memo MEMO: Yo nomás quería que hubiera ambiente. || I just wanted there to be a bit of atmosphere.
+@irene IRENE: Yo solo quería que las cosas se encontraran. || I just wanted things to be findable.
+YO: Y yo quería que ustedes se {llevar.is.4.queria} bien. || And I wanted you two to get along.
+ !pres OFELIA: ¿Quería que nos «llevamos»? Así ni usted se lleva bien con la frase. || You're not getting along with that sentence yourself.
+ why: You want it of other people: querer que + subjuntivo. In the past, se llevaran.
+
+? Los dos te miran.
+- «La cocina es de doña Ofelia. Punto.» || "The kitchen is Doña Ofelia's. Full stop." => conofelia
+- «Una idea nueva no le hace daño a nadie.» || "A new idea never hurt anyone." => connuevo
+- «Hoy cocinan juntos. El mismo plato, cuatro manos.» || "Today you cook together. One dish, four hands." => juntos fama+3
+
+@conofelia OFELIA: Gracias. Ahora sí, a trabajar. || Thank you. Right, to work.
+@connuevo OFELIA: Ajá. || Is that so.
+@connuevo NAR: Ese «ajá» se queda flotando en la cocina todo el día. || That "is that so" hangs in the kitchen air all day.
+@juntos NAR: Discuten por el comino. Discuten por el orden. A la media hora, alguien se ríe. || They argue about the cumin. They argue about the order. After half an hour somebody laughs.
+HIJA: Buenos días. ¿Reciben grupos? Mi mamá cumple ochenta y somos quince. || Good morning. Do you take groups? My mum is turning eighty and there are fifteen of us.
+ *gente+15 | A birthday party of fifteen.
+HIJA: Ella quería que fuera algo de fiesta, de lo que se hacía en su pueblo. || She wanted it to be something festive, the kind they used to make in her village.
+ *fiesta+3 | A birthday dish for an eighty-year-old from Puebla.
+HIJA: Ah, y vienen los bisnietos. Uno de cada edad. || Oh, and the great-grandchildren are coming. One of every age.
+ *suave+1 | Small children at the party.
+OFELIA: Domingo y cumpleaños. Hoy nadie cuenta sus monedas. || A Sunday and a birthday. Nobody's counting their coins today.
+ *llena+1 | A Sunday family meal should fill you up.
+
+== menu
+= Las dos, con mariachi
+== servicio
+@acierto7 HIJA: Mi mamá probó el plato y se quedó callada. Eso nunca pasa. || My mum tasted the food and went quiet. That never happens.
+@fallo7 HIJA: Mi mamá dice que estuvo muy rico, «para ser martes». Hoy es domingo. || My mum says it was very nice, "for a Tuesday". It's Sunday.
+@lleno7 OFELIA: No alcanzó. El mariachi está comiendo tortilla con sal. || There wasn't enough. The mariachi are eating tortilla with salt.
+@sobra7 OFELIA: Sobró. Que se lleven [itacate]. || There's some left. Let them take a doggy bag.
+QUETA: Le falta sal. Pero al mariachi no. || It needs salt. The mariachi doesn't, though.
+YO: Señora Queta, la cumpleañera quería que usted {probar.is.2.queria} el pastel. || Señora Queta, the birthday lady wanted you to try the cake.
+ !pret QUETA: ¿Que lo «probé»? ¿Quién le dijo? || That I "tried" it? Who told you?
+ !ps QUETA: Quería, en pasado. Que «probara». Treinta y un años di clases. || Quería, in the past. So probara. I taught for thirty-one years.
+ why: Quería que probara: past wish, imperfecto de subjuntivo.
+NAR: Doña Queta come pastel con la familia. A la segunda rebanada ya está corrigiendo la ortografía de la tarjeta. || Doña Queta has cake with the family. By the second slice she's correcting the spelling on the card.
+
+= Seis de la tarde
+@acierto7 OPINA: ★★★★★ «Ochenta años y me trataron como si fuera la dueña.» || ★★★★★ "Eighty years old and they treated me as if I owned the place."
+@!acierto7 OPINA: ★★★ «Esperaba fiesta. Hubo mariachi, eso sí.» || ★★★ "I was expecting a feast. There was a mariachi, I'll say that."
+YO: «Queríamos que se {sentir.is.2.queria} en su casa.» || "We wanted you to feel at home."
+ !ps OFELIA: «Queríamos» pide otra cosa. Que se sintiera. || Queríamos asks for something else. Que se sintiera.
+ why: From sintieron: sintiera. In the pretérito and here, sentir changes e to i.
+> Al cerrar encuentras algo debajo de la mesa uno: la libreta del señor de gris. En la portada dice «Actas». || When you close up you find something under table one: the notebook of the man in grey. On the cover it says "Official records".
+
+@@ o8 | La libreta | Se lava, hay que, ya está hecho | hayque
+= Lunes, 8:30 de la mañana
+@memo MEMO: ¡Es el crítico! ¡Léala! || It's the critic! Read it!
+@irene IRENE: Leerla no sería correcto. Está en la página cuatro, si le interesa. || Reading it wouldn't be right. It's on page four, if you're interested.
+NAR: Página cuatro: «Mesa a 60 cm de la salida. Señora de botas. Postre: muy bueno. No anotar.» || Page four: "Table 60 cm from the exit. Lady in boots. Dessert: very good. Do not record."
+NAR: Tocan. Es él. En la solapa trae una credencial: Salubridad. || There's a knock. It's him. On his lapel there's a badge: Health Department.
+LIBRETA: Creo que dejé mi libreta. Ya que estoy aquí, hago la visita. ¿Dónde se lavan las verduras? || I think I left my notebook. Since I'm here, I'll do the inspection. Where are the vegetables washed?
+YO: Aquí. Se {lavar.pres.4.hayque} tres veces, con agua limpia. || Here. They're washed three times, in clean water.
+ why: Se + verb, agreeing with what is washed: las verduras se lavan. Nobody has to be named.
+LIBRETA: ¿Y qué hay que hacer antes de tocar la comida? || And what do you have to do before touching the food?
+OFELIA: Pedirme permiso. || Ask my permission.
+YO: Y {haber.pres.2.hayque} que lavarse las manos. Está escrito ahí, arriba del lavabo. || And you have to wash your hands. It's written there, above the basin.
+ why: Hay que + infinitivo: a rule for everybody. It has only this one form.
+LIBRETA: ¿El refrigerador? || The fridge?
+YO: Todo {estar.pres.2^ser} fechado, mire. Lo de ayer, a la izquierda. || Everything is dated, look. Yesterday's is on the left.
+ !ser LIBRETA: ¿«Es» fechado? ¿Por quién? Yo busco el resultado. || It "is" being dated? By whom? I'm looking for the result.
+ why: Estar + participle: the result, already done. Ser + participle would be the action.
+@cubeta LIBRETA: ¿Y esa cubeta? || And that bucket?
+@cubeta NAR: «Ploc», contesta la cubeta. || "Plop," answers the bucket.
+@cubeta LIBRETA: Techo dañado sobre área de comensales. Son ochocientos pesos. || Damaged roof above the dining area. That's eight hundred pesos.
+ $caja-800
+@!cubeta LIBRETA: El techo se ve recién arreglado. Muy bien. || The roof looks as if it has just been repaired. Very good.
+
+? Falta un sello. El inspector mira el reloj. Doña Ofelia te mira a ti.
+- «Haga su trabajo con calma. Aquí lo esperamos.» || "Take your time and do your job. We'll be right here." => derecho8 fama+2
+- «¿No habrá manera de arreglarnos?» || "Couldn't we come to some arrangement?" => mordida8
+
+@derecho8 LIBRETA: Gracias. No me lo dicen seguido. || Thank you. I don't hear that often.
+@derecho8 NAR: Sella el papel. Pide la cuenta de lo que comió el jueves. Ya la había pagado. La paga otra vez. || He stamps the paper. He asks for the bill for what he ate on Thursday. He had already paid it. He pays it again.
+@mordida8 LIBRETA: Voy a hacer como que no oí. Y usted va a hacer como que paga una multa. Con recibo. || I'm going to pretend I didn't hear that. And you're going to pretend to be paying a fine. With a receipt.
+ $caja-500
+YO: Entonces… ¿usted no escribe en el periódico? || So… you don't write for the newspaper?
+LIBRETA: ¿Yo? Yo tengo [faltas de ortografía|falta de ortografía]. || Me? I can't spell.
+@memo MEMO: Entonces, ¿quién es el crítico? || Then who is the critic?
+@irene IRENE: Entonces la incógnita sigue abierta. || Then the question remains open.
+CORREO: Hola otra vez. En la oficina apostamos a ver quién aguanta más chile. Somos seis. No nos tengan compasión. || Hello again. At the office we've got a bet on who can take the most chilli. There are six of us. Show us no mercy.
+ *gente+6 | Six people from the office, with a bet on.
+ *picoso+3 | They want it as hot as it gets.
+OFELIA: Que coman carne, para que aguanten. Y el que pierda va a querer algo frío. || Let them eat meat, to keep their strength up. And whoever loses will want something cold.
+ *carne+1 | Doña Ofelia: with meat, so that they last.
+ *fresco+1 | Whoever loses the bet needs a cold drink.
+
+== menu
+= Las dos y cuarto
+== servicio
+@acierto8 CORREO: Ganó Contabilidad. Todavía no puede hablar, pero ganó. || Accounts won. She still can't speak, but she won.
+@fallo8 CORREO: Empatamos todos. Mi abuela lo hace más picoso, y es para el desayuno. || It was a draw. My grandma makes it hotter than that, and that's for breakfast.
+@lleno8 OFELIA: Se acabó. Y la jarra de agua también, y la del florero. || It's all gone. And so is the jug of water, and the one in the vase.
+@sobra8 OFELIA: Sobró. En esta oficina hay más apuesta que hambre. || There's some left. At that office they've got more bets than appetite.
+QUETA: Le falta sal. || It needs salt.
+YO: Ya se le {echar.pret.2.hayque} más hoy, señora. || More has been put in today, madam.
+ !pres QUETA: ¿Se le «echa»? ¿Cuándo? Yo ya me la comí. || It "is put" in? When? I've already eaten it.
+ why: Se + verb, once and done today: se le echó. La sal, or más, is what was put in.
+QUETA: Se nota. Hoy casi no le falta. || I can tell. Today it hardly needs any.
+NAR: Doña Ofelia se tiene que sentar. || Doña Ofelia has to sit down.
+
+= Seis de la tarde
+@acierto8 OPINA: ★★★★★ «Lloré. De felicidad y de chile serrano.» || ★★★★★ "I cried. With happiness and with serrano chilli."
+@!acierto8 OPINA: ★★★ «Todo muy limpio. Demasiado limpio, el sabor también.» || ★★★ "Everything very clean. Too clean, the flavour included."
+YO: «Aquí se {cocinar.pres.2.hayque} con gusto. Gracias.» || "Here we cook with pleasure. Thank you."
+ why: Se cocina: how things are done here, by nobody in particular.
+> En la noche, doña Ofelia recibe una llamada, se quita el delantal y se lo queda mirando. || At night Doña Ofelia gets a phone call, takes off her apron and stands there looking at it.
+
+@@ o9 | Sin doña Ofelia | En cuanto hierva, hasta que espese | hastaque
+= Martes, 7:00 de la mañana
+NAR: La cocina está en silencio. En la mesa hay un cuaderno viejo y una nota. || The kitchen is silent. On the table there's an old notebook and a note.
+OFELIA: «Nació mi bisnieta en Atlixco. Regreso mañana. Ahí está el cuaderno. No lo manche. Ya está manchado, pero de lo mío.» || "My great-granddaughter has been born in Atlixco. I'll be back tomorrow. There's the notebook. Don't stain it. It's already stained, but by me."
+NAR: La receta del caldo no tiene cantidades. Dice «lo de siempre» y «hasta que sepa». || The recipe for the broth has no amounts. It says "the usual" and "until it tastes right".
+@memo MEMO: ¿Cuándo le ponemos el chile? || When do we put the chilli in?
+@irene IRENE: ¿En qué momento va el chile? No dice minuto. || At what point does the chilli go in? It doesn't give a minute.
+YO: En cuanto {hervir.ps.2.hastaque} el agua. || As soon as the water boils.
+ !pres OFELIA: En cuanto «hierve», siempre. Pero hoy todavía no hierve. || As soon as it "boils", every time. But today it hasn't boiled yet.
+ !fut OFELIA: ¿En cuanto «hervirá»? Ay, mi caldo. || Oh, my poor broth.
+ why: Still to come: en cuanto + subjuntivo, hierva. No future after these words.
+NAR: Por un momento juras que oíste a doña Ofelia. Es el cuaderno. Tiene notas en los márgenes para todo. || For a moment you'd swear you heard Doña Ofelia. It's the notebook. It has notes in the margins for everything.
+QUETA: Buenos días. Está cerrado, ya sé. Olía raro desde la esquina. || Good morning. I know you're closed. It smelt odd from the corner.
+YO: No se siente todavía, señora. Hay que mover el mole hasta que {espesar.ps.2.hastaque}. || Don't sit down yet, madam. We have to stir the mole until it thickens.
+ !pres QUETA: ¿Hasta que «espesa»? Pues no espesa. Mírelo. Es agua. || Until it "thickens"? Well, it isn't thickening. Look at it. It's water.
+ why: Hasta que + something that hasn't happened yet: subjuntivo, espese.
+QUETA: Si quiere, yo muevo y usted pica. || If you like, I'll stir and you chop.
+
+? Nadie que no sea doña Ofelia ha tocado esa cuchara.
+- «Pase. El delantal está atrás de la puerta.» || "Come in. The apron is behind the door." => conqueta fama+2
+- «Gracias, señora. Pero esto me toca a mí.» || "Thank you. But this one is up to me." => yo9
+
+@conqueta+cocina QUETA: Ya sé dónde está. || I know where it is.
+@conqueta NAR: Prueba el caldo con los ojos cerrados. Toma una [pizca] de sal, la mira y la regresa al frasco. || She tastes the broth with her eyes closed. She takes a pinch of salt, looks at it and puts it back in the jar.
+@conqueta QUETA: No le falta nada. || There's nothing missing.
+@conqueta NAR: Lo dice muy bajito. Crees que oíste mal. || She says it very quietly. You think you misheard.
+@yo9 QUETA: Así se empieza. Muévalo en forma de ocho. || That's how you start. Stir it in a figure of eight.
+RADIO: … regresa el frío, y con él la gripa. Media ciudad está estornudando. || … the cold is back, and the flu with it. Half the city is sneezing.
+ *caliente+3 | Cold weather and flu: broth, soup, something hot.
+VECINA: Mi marido está malo de la garganta. Nada de chile, por favor. || My husband has a bad throat. No chilli, please.
+ *suave+2 | Sore throats: nothing spicy.
+@memo MEMO: Cancelaron los cuatro de la mesa dos. ¿O los dos de la cuatro? No, cuatro. || The four from table two have cancelled. Or the two from table four? No, four.
+@irene IRENE: Cuatro cancelaciones por enfermedad. || Four cancellations due to illness.
+ *gente-4 | Four people are ill at home.
+
+== menu
+= La una. Nadie grita en la cocina
+== servicio
+@acierto9 VECINA: Mi marido ya habla. Se me había olvidado lo que era eso. || My husband can talk again. I'd forgotten what that was like.
+@fallo9 VECINA: Mi marido se tomó dos cucharadas y me pidió un doctor. || My husband had two spoonfuls and asked me for a doctor.
+@lleno9 NAR: Se acaba la comida. Nadie te regaña. Es peor. || The food runs out. Nobody tells you off. It's worse.
+@sobra9 NAR: Sobra comida. Le guardas un plato a doña Ofelia, tapado con otro plato. || There's food left. You keep a plate for Doña Ofelia, covered with another plate.
+YO: Antes de que se {ir.ps.2.hastaque}, señora Queta, dígame: ¿hoy qué le faltó? || Before you go, Señora Queta, tell me: what did it need today?
+ !pres QUETA: ¿Antes de que me «voy»? Le faltó un subjuntivo. || It needed a subjunctive.
+ !is QUETA: ¿Antes de que me «fuera»? Todavía no me voy. || Before I "went"? I haven't gone yet.
+ why: Antes de que always takes the subjuntivo: antes de que se vaya.
+QUETA: Doña Ofelia. || Doña Ofelia.
+
+= Seis de la tarde
+@acierto9 OPINA: ★★★★★ «El caldo me curó. Bueno, casi.» || ★★★★★ "The broth cured me. Well, nearly."
+@!acierto9 OPINA: ★★ «Hoy se notó que faltaba alguien.» || ★★ "You could tell that somebody was missing today."
+YO: «Cuando {volver.ps.2.hastaque} doña Ofelia, le enseñamos su reseña.» || "When Doña Ofelia gets back, we'll show her your review."
+ !pres OFELIA: Cuando «vuelvo», siempre. Pero mañana es una vez. || When I "come back", every time. But tomorrow is just the once.
+ !fut OFELIA: ¿Cuando «volverá»? Eso no está en mi cuaderno. || That isn't in my notebook.
+ why: Cuando + something still to come: subjuntivo, vuelva.
+> A las seis de la mañana del miércoles suena el teléfono. Luego la puerta. Luego otra vez el teléfono. || At six on Wednesday morning the phone rings. Then the door. Then the phone again.
+
+@@ o10 | Con la cuchara en la mano | Si no hubiera sido por la sal | isp
+= Miércoles, 6:10 de la mañana
+NAR: En la calle hay una fila que da la vuelta a la esquina. Todos traen el periódico. || In the street there's a queue that goes round the corner. Everybody has the newspaper.
+ *gente+22 | The queue goes round the corner: far more people than usual.
+OFELIA: ¿Qué hicieron? Me voy un día. ¡Un día! || What have you done? I go away for one day. One day!
+@memo MEMO: ¡Salió la columna! ¡Salimos en la columna! || The column's out! We're in the column!
+@irene IRENE: Página catorce. Se la leo sin emoción. || Page fourteen. I'll read it to you without emotion.
+NAR: «Con la cuchara en la mano. Por E. Robles.» || "Spoon in Hand. By E. Robles."
+NAR: «Durante ocho días dije en esta fonda que a la sopa le faltaba sal.» || "For eight days I said in this fonda that the soup needed salt."
+NAR: Nadie respira. || Nobody breathes.
+NAR: «No le faltaba. Quería saber qué hace una cocina cuando le dicen que no.» || "It didn't. I wanted to know what a kitchen does when it's told no."
+@invita NAR: «El primer día no quisieron cobrarme. Creyeron que no me alcanzaba. Fue el insulto más amable de mi vida.» || "On the first day they wouldn't let me pay. They thought I couldn't afford it. It was the kindest insult of my life."
+@cobro NAR: «El primer día me cobraron una sopa, ni un peso más. Eso se llama respeto.» || "On the first day they charged me for one soup, and not a peso more. That's called respect."
+@cocina NAR: «Me dejaron entrar. La cocinera me gritó veinte minutos. Hacía años que nadie me hablaba con tanta verdad.» || "They let me in. The cook shouted at me for twenty minutes. It was years since anyone had spoken to me so honestly."
+@promesa4 NAR: «Me prometieron más sal y le pusieron más sal. Fue un error, y lo cometieron por mí.» || "They promised me more salt and they put in more salt. It was a mistake, and they made it for me."
+@conqueta NAR: «Un día faltó la cocinera, y me prestaron su cuchara.» || "One day the cook was away, and they lent me her spoon."
+@buena10 NAR: «Vayan temprano. Hay seis mesas. La seis es mía.» || "Go early. There are six tables. Number six is mine."
+@!buena10 NAR: «No siempre le atinan al menú. Vayan de todos modos. Hay lugares que aprenden.» || "They don't always get the menu right. Go anyway. Some places learn."
+OFELIA: Enriqueta Robles. Mesa seis. ¡Y yo diciéndole de todo! || Enriqueta Robles. Table six. And me calling her all sorts!
+YO: Si lo {saber.isp.3.isp}, le habríamos dado otra mesa. || If we had known, we'd have given her a different table.
+ !plup OFELIA: ¿Si lo «habíamos sabido»? Ni así me consuela. Es «hubiéramos». || That doesn't console me either. It's hubiéramos.
+ !condp OFELIA: Después de «si», no. Hasta la señora Queta se lo diría. || Not after si. Even Señora Queta would tell you that.
+ !is OFELIA: ¿Si lo «supiéramos»? Ya lo sabemos. Lo sabe toda la calle. || If we "knew"? We do know. The whole street knows.
+ why: You didn't know, and it's too late: si + hubiéramos sabido.
+OFELIA: Si lo hubiéramos sabido, habríamos cocinado con miedo. Mejor así. || If we'd known, we'd have cooked in fear. It's better this way.
+
+= Ocho de la mañana
+HIJA: ¿Se acuerda de nosotros? Mi mamá quiere festejar otra vez. Dice que a los ochenta se festeja cada semana. || Remember us? My mum wants to celebrate again. She says that at eighty you celebrate every week.
+ *fiesta+3 | Today is a day for celebrating.
+OBRERO: ¡Y nosotros! Hoy terminamos la obra. || And us! We're finishing the building today.
+ *llena+2 | The builders again: something filling.
+OFELIA: Con esta fila, el que no quepa sentado come parado. Nadie se va. || With this queue, whoever can't sit down eats standing up. Nobody's leaving.
+
+== menu
+= Mediodía
+== servicio
+@acierto10 OFELIA: Mire esos platos. Limpios. Ni los tengo que lavar. || Look at those plates. Clean. I don't even have to wash them.
+@fallo10 OFELIA: Hoy vinieron por el periódico. Mañana tienen que venir por la comida. || Today they came because of the paper. Tomorrow they have to come because of the food.
+@lleno10 OFELIA: Se acabó todo. Vendí hasta mi almuerzo. || Everything's gone. I even sold my own lunch.
+@sobra10 OFELIA: Sobró, pero hoy no me enojo. || There's some left, but I'm not getting angry today.
+
+= Mesa seis
+NAR: A las cuatro, cuando ya no queda nadie, entra doña Queta. Doña Ofelia sale de la cocina con un plato de sopa y lo pone enfrente de ella. || At four, when there's nobody left, Doña Queta comes in. Doña Ofelia comes out of the kitchen with a bowl of soup and puts it in front of her.
+NAR: Doña Queta la prueba. || Doña Queta tastes it.
+QUETA: … Le falta sal. || … It needs salt.
+OFELIA: Tenga. || Here.
+NAR: Le pone el salero en la mano. Es el salero de la cocina. Nadie más lo ha tocado en treinta años. || She puts the salt cellar in her hand. It's the kitchen salt cellar. Nobody else has touched it for thirty years.
+YO: Señora Queta, sin usted nadie nos {descubrir.condp.2/isp}. || Señora Queta, without you nobody would have discovered us.
+ !cond QUETA: ¿Nadie los «descubriría»? Ya los descubrieron. Vea su piso. || Nobody "would discover" you? They already have. Look at your floor.
+ why: Looking back at what didn't happen: habría descubierto. In Mexico hubiera descubierto is just as common.
+QUETA: Los albañiles los descubrieron. Yo nomás puse las comas. || The builders discovered you. I only put in the commas.
+
+= Cinco de la tarde
+BERMÚDEZ: ¡Felicidades! Leí la columna. Sobre la renta… Mire, tengo una oferta de los de enfrente. O firma dos años conmigo, o les vendo el contrato a ellos y usted se lleva cuarenta mil. || Congratulations! I read the column. About the rent… Look, I've had an offer from the people opposite. Either you sign with me for two years, or I sell them the lease and you walk away with forty thousand.
+@descuento BERMÚDEZ: Y esta vez el techo lo pongo yo. Su carta la tiene mi abogado en un marco. || And this time I'll see to the roof. My lawyer has had your letter framed.
+FER: La hamburguesa necesita terraza. Sin resentimientos. || The hamburger needs a terrace. No hard feelings.
+OFELIA: Yo no digo nada. || I'm not saying anything.
+NAR: Es la primera vez. || It's the first time ever.
+YO: Hace diez días, yo {aceptar.isp.0.isp/condp} ese dinero sin pensarlo. || Ten days ago I would have taken that money without a second thought.
+ !cond BERMÚDEZ: ¿Lo «aceptaría»? ¡Trato hecho! || You "would take" it? Done!
+ !pret BERMÚDEZ: ¿Lo «aceptó»? ¿De quién? || You "took" it? Who from?
+ why: It never came to that, back then: hubiera aceptado, or habría aceptado.
+
+? ¿Qué firmas?
+- Los dos años. || The two years. => firma
+- Los dos años, con dos nombres: el tuyo y el de Ofelia Méndez. || The two years, with two names: yours and Ofelia Méndez's. => socia
+- La venta. Cuarenta mil pesos son cuarenta mil pesos. || The sale. Forty thousand pesos are forty thousand pesos. => vende caja+40000
+
+@socia OFELIA: ¿Socia? ¿Yo? ¿Con sueldo? || Partner? Me? With a wage?
+@socia YO: Con la mitad. || With half.
+@socia NAR: Se quita los lentes, los limpia con el delantal y se los vuelve a poner. Firma. Tiene letra de doctor. || She takes off her glasses, cleans them on her apron and puts them back on. She signs. She has a doctor's handwriting.
+@firma OFELIA: Dos años. Entonces hay que comprar otra olla. || Two years. Then we need to buy another pot.
+@vende OFELIA: Es su dinero. Yo ya he visto cerrar tres. || It's your money. I've seen three close before.
+@vende NAR: Dobla su delantal en cuatro. Se lleva el cuaderno, la cuchara y el salero. || She folds her apron in four. She takes the notebook, the spoon and the salt cellar.
+> @vende Un mes después, a dos calles, abre una fonda de cuatro mesas. Se llama «Le Falta Sal». El primer día haces fila, como todos. || A month later, two streets away, a fonda with four tables opens. It's called "It Needs Salt". On the first day you queue up like everyone else.
+> @socia+buena10 El letrero nuevo lleva dos nombres. La hamburguesa se desinfló en mayo. Compraron su terraza. || The new sign has two names on it. The hamburger deflated in May. You bought its terrace.
+> @socia El letrero nuevo lleva dos nombres. El menú lo discuten a gritos todas las mañanas, y por eso cada vez le atinan más. || The new sign has two names on it. You shout about the menu every morning, and that's why you get it right more and more often.
+> @buena10 Ponen una séptima mesa. Doña Ofelia dice que estorba. El sábado pide la octava. || You put in a seventh table. Doña Ofelia says it's in the way. On Saturday she asks for an eighth.
+> Dos años son setecientos treinta menús. Mañana amanece nublado. Doña Ofelia ya está oyendo el radio. || Two years is seven hundred and thirty menus. Tomorrow will be cloudy. Doña Ofelia is already listening to the radio.

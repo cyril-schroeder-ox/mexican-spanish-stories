@@ -1,7 +1,7 @@
 /* ---------- home, notebook, settings ---------- */
 const epNow=(E=epsOf(G.story))=>{const i=E.findIndex(e=>!G.ep[e.id]?.done);return i<0?E.length-1:i};
 /* Two games stand first in each story; those in ALL are there in every one. */
-const GAMES={gossip:['Gossip round','Retell what happened: pretérito or imperfecto',gossipMenu],whatif:['What if…?','Si hubiera sabido, no habría venido',whatIf],
+const GAMES={fonda:['Your own fonda',()=>G.fonda?.h.length&&G.fonda.d<DATA.fonda.length?`Day ${G.fonda.d+1} of ${DATA.fonda.length}`:'Ten days in Puebla: menu, staff, suppliers, reviews',fonda],gossip:['Gossip round','Retell what happened: pretérito or imperfecto',gossipMenu],whatif:['What if…?','Si hubiera sabido, no habría venido',whatIf],
  lies:['Contradictions','Four statements, one of them impossible',lies],said:['He said, she said','Dijo que tenía, que había ido, que vendría',heSaid],
  streets:['Ask the way','Follow the directions across town',streets],signs:['Read the signs','Tope, cuota, retorno, se renta',()=>deckMenu('signs')],
  spain:['Mexico against Spain','Vosotros, vale, coger: who says what',()=>deckMenu('spain')],glue:['Glue words','Aunque, sino, pues, o sea, por lo tanto',()=>deckMenu('glue')],pairs:['Easily confused','Ser or estar, por or para, saber or conocer',()=>deckMenu('pairs')],
@@ -16,11 +16,11 @@ const GAMES={gossip:['Gossip round','Retell what happened: pretérito or imperfe
  phrases:['What do you say?','Ni modo, me da pena, ¿a poco?',phrases],
  modales:['Manners and customs','Eight chapters, from the first kiss to the long goodbye',()=>deckMenu('modales')],
  mundo:['World tour','How they talk in Havana, Bogotá and Buenos Aires',world]};
-const OWN={t:['gossip','whatif'],d:['lies','said'],r:['streets','signs'],f:['trato','albur'],l:['tabu','refran'],m:['loteria','market'],s:['fix','phrases']},ALL=['lucha','radio','taqueria','mundo','modales','pinatas','race','fix','cross','spain','glue','pairs','domino','phrases'];
+const OWN={t:['gossip','whatif'],d:['lies','said'],r:['streets','signs'],f:['trato','albur'],l:['tabu','refran'],m:['loteria','market'],s:['fix','phrases']},ALL=['fonda','lucha','radio','taqueria','mundo','modales','pinatas','race','fix','cross','spain','glue','pairs','domino','phrases'];
 function home(){leaveScreen?.();leaveScreen=null;TURN=null;pull();cover();if(!STORIES[G.story])G.story='t';const S=story(),E=epsOf(G.story),i=epNow(E),e=E[i],allDone=E.every(x=>G.ep[x.id]?.done),st=G.ep[e.id],n=dueN(),s=streak(),fresh=!G.checked&&!Object.keys(G.ep).length;
  document.documentElement.dataset.story=G.story;document.querySelector('meta[name=theme-color]')?.setAttribute('content',S.bar);
  const main=fresh?['Start with the level check','Five minutes: which tenses need work','check']:!dayDone()?[G.day?.d==today()&&G.day.i?'Continue today':'Today',(c=>[c?c.serial!=null?`Part ${c.serial+1} of ${TALE}`:own(c.ep.es):'A few reviews and a game',s>1?`${s} days in a row`:''].filter(Boolean).join(' · '))(chapter()),'day']:allDone?[n?`Revise ${n}`:'Daily revision',n?'':'A short round on what is shaky','rev']:[st&&!st.end&&st.i?`Continue episode ${i+1}`:`Play episode ${i+1}`,`${own(e.es)} · ${e.en}`,'ep'];
- const row=k=>`<button class="row" data-game="${k}"><span><b>${GAMES[k][0]}</b><small>${GAMES[k][1]}</small></span></button>`;
+ const row=k=>`<button class="row" data-game="${k}"><span><b>${GAMES[k][0]}</b><small>${GAMES[k][1].call?.()??GAMES[k][1]}</small></span></button>`;
  screen(`<main class="home"><section class="poster">${S.art()}<p class="brand"><b>Chisme</b><small>Mexican Spanish stories</small></p><button class="ic set" id="set" aria-label="Settings">${ico('gear')}</button><div class="cap"><h1>${S.es}</h1><p>${S.en}</p></div></section>
  <div class="pick" role="group" aria-label="Story">${Object.entries(STORIES).map(([k,x])=>`<button data-story="${k}" aria-pressed="${k==G.story}">${x.kind}</button>`).join('')}</div><button class="btn" id="main">${main[0]}${main[1]?`<small>${main[1]}</small>`:''}</button>
  ${(S.whole?[E]:[E.slice(0,6),E.slice(6)]).map((L,n)=>L.length?`${n||E.length>6&&!S.whole?`<h3>Season ${n+1}</h3>`:''}<div class="eps">${L.map(x=>{const k=E.indexOf(x),d=G.ep[x.id]?.done,ends=G.ends?.[x.id];return `<button class="ep ${d?'done':''} ${k==i&&!d?'now':''}" data-ep="${k}"><b>${k+1}. ${own(x.es)}</b><span>${d?ends&&x.next.length>1?`${ends.length} of ${x.next.length} endings`:'Played':x.en}</span></button>`}).join('')}</div>`:'').reduce((a,h,n)=>i>5&&n==1?h+a:a+h,'')}
