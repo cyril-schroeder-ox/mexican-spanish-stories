@@ -6,6 +6,10 @@ const head=(t,extra='')=>`<header class="top"><button class="ic" data-home aria-
 let toastT;const toast=t=>{$('toast').textContent=t;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),2200)};
 /* English is there for the asking, never before: a button that shows what follows it, or the small print of the answers before it. */
 const EN='<button class="en" aria-expanded="false">EN</button>',enT=(s,cls='')=>`${EN}<p class="tr ${cls}" hidden>${esc(own(s))}</p>`;
+/* where two things to tap overlap, the one nearest to the finger gets the tap: first the one whose own box is nearer (the EN button answers a little outside of its box), then the one whose middle is */
+const nearest=(x,y,L)=>L.map(e=>{const d=[...e.getClientRects()].map(r=>[Math.hypot(Math.max(r.left-x,0,x-r.right),Math.max(r.top-y,0,y-r.bottom)),Math.hypot(e.matches('g')?r.left+r.width/2-x:0,r.top+r.height/2-y)]).sort((a,b)=>a[0]-b[0]||a[1]-b[1])[0];return [e,...d]}).sort((a,b)=>a[1]-b[1]||a[2]-b[2])[0]?.[0];
+document.addEventListener('click',e=>{if(!e.isTrusted||!e.detail)return;const hit=e.target.closest?.('button,w,g[role=button]');if(!hit)return;const L=[...new Set(document.elementsFromPoint(e.clientX,e.clientY).map(x=>x.closest('button,w,g[role=button]')).filter(x=>x&&!x.disabled))].filter(x=>x==hit||!x.contains(hit)&&!hit.contains(x)&&x.closest('#sheet')==hit.closest('#sheet')),n=nearest(e.clientX,e.clientY,L);
+ if(n&&n!=hit){e.stopImmediatePropagation();e.preventDefault();n.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true,clientX:e.clientX,clientY:e.clientY}))}},true);
 document.addEventListener('pointerdown',e=>{if(e.target.closest?.('.en')&&document.activeElement?.id=='ans')e.preventDefault()});
 /* «o|a»: the player's own endings. */
 const own=s=>s.replace(/«([^«»|]*)\|([^«»]*)»/g,(m,o,a)=>G.g=='a'?a:o);
