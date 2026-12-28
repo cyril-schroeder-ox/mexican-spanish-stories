@@ -7,7 +7,7 @@ const bubble=(l,o={})=>{if(l.k=='scene')return `<h3 class="scene">${es(l.es)}</h
  if(l.w=='NAR')return `<div class="nar in" ${s}>${es(l.es)}${t}</div>`;
  if(l.w=='YO')return `<div class="mine in ${o.wrong?'wrong':''}" ${s}><div class="bub">${es(l.es,i=>`<mark>${esc(cap((o.fill||[])[i]||'…',starts(l.es,i)))}</mark>`)}</div>${o.wrong?'':t}</div>`;
  return `<div class="msg in ${o.cont?'cont':''}" ${s}>${face(l.w)}<div><p class="who">${WHO[l.w]||''}</p><div class="bub">${es(l.es)}</div></div>${t}</div>`};
-function play(ep,{over,store=true,part=0}={}){enter();const S=store?(G.ep[ep.id]&&!G.ep[ep.id].end?G.ep[ep.id]:G.ep[ep.id]={i:0,fl:[],res:{},pick:{},done:G.ep[ep.id]?.done}):{i:0,fl:[],res:{},pick:{}};
+function play(ep,{over,store=true,part=0}={}){enter();const old=G.ep[ep.id];/* a choice that no longer exists: from the start */if(store&&old&&!old.end&&(old.i>ep.L.length||Object.entries(old.pick||{}).some(([k,p])=>!ep.L[k]?.o?.[p])))old.end=1;const S=store?(G.ep[ep.id]&&!G.ep[ep.id].end?G.ep[ep.id]:G.ep[ep.id]={i:0,fl:[],res:{},pick:{},done:G.ep[ep.id]?.done}):{i:0,fl:[],res:{},pick:{}};
  screen(`${head(ep.es)}<div class="bar"><i></i></div><main class="scroll"><div class="log" id="log"></div></main><footer class="foot" id="foot"></footer>`);
  const L=ep.L,log=$('log'),foot=$('foot'),main=app.querySelector('.scroll'),has=flagsOf(ep,S),seen=l=>!l.if||has(l.if);let lastW='',peer={h:'TEO',z:'LUCHA'}[ep.st]||(STORIES[ep.st]||STORIES.t).peer,from=0;
  const down=()=>requestAnimationFrame(()=>main.scrollTo({top:main.scrollHeight,behavior:'instant'}));
@@ -43,7 +43,7 @@ function play(ep,{over,store=true,part=0}={}){enter();const S=store?(G.ep[ep.id]
  for(let k=0;k<S.i;k++){const l=L[k];if(!seen(l))continue;if(l.k=='ask')put({w:'YO',...(({es,en})=>({es,en}))(l.o[S.pick[k]||0])});else put(l,{fill:l.g?.map(best)})}
  log.querySelectorAll('.in').forEach(x=>x.classList.remove('in'));prog();step()}
 /* After an episode: the verbs that went wrong, then the words worth keeping. */
-function epEnd(ep,S,ok,all){const bad=Object.entries(S.res).filter(x=>!x[1]).map(([k])=>{const [a,b]=k.split(':');return {l:ep.L[a],g:ep.L[a].g[b]}}),E=epsOf(ep.st),i=E.indexOf(ep),nx=E[i+1],other=!nx&&Object.keys(STORIES).find(k=>k!=ep.st&&!epsOf(k).every(e=>G.ep[e.id]?.done));
+function epEnd(ep,S,ok,all){const bad=Object.entries(S.res).filter(x=>!x[1]).map(([k])=>{const [a,b]=k.split(':');return {l:ep.L[a],g:ep.L[a]?.g?.[b]}}).filter(x=>x.g),E=epsOf(ep.st),i=E.indexOf(ep),nx=E[i+1],other=!nx&&Object.keys(STORIES).find(k=>k!=ep.st&&!epsOf(k).every(e=>G.ep[e.id]?.done));
  screen(`${head(ep.es)}<main class="scroll"><h2 style="font-size:32px">${ok} of ${all}</h2><p>verbs right the first time.</p>${bad.length?`<p class="mute" style="margin-top:14px">These come back in your revision.</p>${bad.map(({l,g})=>`<button class="row" data-cell="${cellOf(g)}|${g.p}"><span><b>${best(g)}</b><small>${esc(own(l.en))}</small></span><em>${g.v}</em></button>`).join('')}`:''}</main><footer class="foot"><button class="btn" id="go">Words from this episode</button></footer>`);
  $('go').onclick=()=>{const W=DATA.vocab.filter(v=>v.ep==ep.id&&!G.words[v.k]),on=new Set(W.map(v=>v.k));if(!W.length)return after();
   screen(`${head('Words from this episode')}<main class="scroll"><p class="mute">Tap the ones you already know.</p>${W.map(v=>`<button class="row" data-w="${esc(v.k)}" aria-pressed="true"><span><b>${v.k}</b><small>${esc(v.m)}</small></span><em>Learn</em></button>`).join('')}</main><footer class="foot"><button class="btn" id="go"></button></footer>`);

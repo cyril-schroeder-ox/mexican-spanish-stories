@@ -7,7 +7,7 @@ function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;con
  function typed(it){let i=0,bad=false;const fill=[];
   const top=()=>card.innerHTML=(o.top?.()||'')+(it.top?`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}<p class="big">${es(it.top)}</p>`:it.lead?`<p class="mute">${esc(it.lead)}</p>`:'');
   const show=()=>{top();card.insertAdjacentHTML('beforeend',line(it,i,fill));foot.innerHTML=box(it,i,fill,{hint:!!o.hint,split:1});wire(foot,send,h=>{bad=true;h.outerHTML=`<span class="mute">${TN[it.g[i].t][0]}</span>`;$('ans').focus({preventScroll:true})})};
-  const send=raw=>{const g=it.g[i],j=judge(raw,g),good=['ok','alt','tilde'].includes(j.r);if(!it.again)grade(g,good&&!bad,bad?'hint':j.r);else if(good){worked();save()}fill[i]=good&&j.r!='tilde'?tidy(raw):best(g);if(!good)bad=true;const last=i==it.g.length-1;
+  const send=raw=>{const g=it.g[i],j=judge(raw,g),good=['ok','alt','tilde'].includes(j.r);if(!it.again&&!i)o.first?.(it);if(!it.again)grade(g,good&&!bad,bad?'hint':j.r);else if(good){worked();save()}fill[i]=good&&j.r!='tilde'?tidy(raw):best(g);if(!good)bad=true;const last=i==it.g.length-1;
    if(good&&!last){i++;return show()}
    const guide=g.sk=='vos'?'vos':j.r=='reg'?'usted':['tense','other'].includes(j.r)?choiceOf(g):formOf(g)||choiceOf(g);
    if(last)after(it,!bad);top();
@@ -23,12 +23,11 @@ const result=(title,big,text,rows,btns)=>{if(TURN)btns=[["Continue",TURN]];scree
 const missRows=M=>{const s=new Set();return M.filter(x=>x.g).flatMap(x=>x.g.map(g=>[g,x])).filter(([g])=>G.cells[cellOf(g)]?.b===0&&!s.has(cellOf(g))&&s.add(cellOf(g))).map(([g,x])=>`<button class="row" data-cell="${cellOf(g)}|${g.p}"><span><b>${best(g)}</b><small>${esc(x.en)}</small></span><em>${g.v}</em></button>`).join('')};
 /* ---- level check: the harder question first; the second one only after a miss ---- */
 function levelCheck(){const first=[],second={};for(const c of DATA.check){if(first.some(f=>f.sk==c.sk))second[c.sk]=c;else first.push(c)}
- const items=[...first],D={again:0};for(const c of DATA.check)delete G.sk[c.sk];const N=first.length;
- const lost=new Set();enter();
- const run=()=>{const Q=items;drill(Q,{title:'Level check',each:(it,good)=>{if(!good){if(second[it.sk]){extra.push(second[it.sk]);delete second[it.sk]}lost.add(it.sk)}},end:()=>{if(extra.length){const x=extra.splice(0);return drill(x,{title:'Level check',end:done})}done()}})},extra=[];
+ /* a skill starts afresh when its question is answered, so that leaving halfway loses nothing */
+ const N=first.length,lost=new Set(),extra=[];
+ drill(first,{title:'Level check',first:it=>delete G.sk[it.sk],each:(it,good)=>{if(!good){if(second[it.sk]){extra.push(second[it.sk]);delete second[it.sk]}lost.add(it.sk)}},end:()=>{if(extra.length){const x=extra.splice(0);return drill(x,{title:'Level check',end:done})}done()}});
  const done=()=>{G.checked=1;save();const W=SK.filter(s=>lost.has(s));
-  result('Level check',W.length?`${N-W.length} of ${N} are solid`:'All solid',W.length?'These are worth your time. The games will ask for them more often.':'You passed every point. The story will still find something.',W.map(s=>`<button class="row" data-guide="${s}"><span><b>${skName[s]}</b><small>${esc(DATA.guide.find(g=>g.id==s).x[0][0])}</small></span><em>${skill(s)>0?'Shaky':'Missed'}</em></button>`).join(''),[[`Play episode ${epNow()+1}`,()=>startEp(epsOf(G.story)[epNow()])]])};
- run()}
+  result('Level check',W.length?`${N-W.length} of ${N} are solid`:'All solid',W.length?'These are worth your time. The games will ask for them more often.':'You passed every point. The story will still find something.',W.map(s=>`<button class="row" data-guide="${s}"><span><b>${skName[s]}</b><small>${esc(DATA.guide.find(g=>g.id==s).x[0][0])}</small></span><em>${skill(s)>0?'Shaky':'Missed'}</em></button>`).join(''),[[`Play episode ${epNow()+1}`,()=>startEp(epsOf(G.story)[epNow()])]])}}
 /* ---- irregular forms in short sentences, the shaky ones more often: for lucha libre, the race and the revision ---- */
 const DUEL='tener:suerte:luck;hacer:ruido:noise:to make;decir:la verdad:the truth:to tell;traer:el postre:the dessert;poner:la mesa:the table:to set;poder:entrar:to get in;querer:salir:to go out;saber:la respuesta:the answer;venir:a cenar:to dinner;andar:por el centro:around the centre;caber:en el coche:in the car;estar:en casa:at home;ir:al mercado:to the market;dar:las gracias:thanks;ver:el partido:the match;oír:la música:the music;traducir:la carta:the letter;pedir:la cuenta:the bill;dormir:en el sofá:on the sofa;sentir:frío:cold:to feel;seguir:el camino:the path;elegir:el vino:the wine;servir:la cena:dinner;mentir:otra vez:again;leer:el periódico:the paper;huir:de la fiesta:from the party;volver:temprano:early;encontrar:las llaves:the keys;cerrar:la puerta:the door;contar:el secreto:the secret;jugar:dominó:dominoes;empezar:de nuevo:again;pensar:en el viaje:about the trip;conocer:al vecino:the neighbour;proponer:un trato:a deal;mantener:la calma:calm;salir:a tiempo:on time;sonreír:para la foto:for the photo;escribir:la carta:the letter;abrir:el sobre:the envelope;resolver:el problema:the problem;romper:el plato:the plate;descubrir:el secreto:the secret;reconocer:la voz:the voice;proteger:la casa:the house;enviar:el paquete:the parcel;llegar:temprano:early;buscar:las llaves:the keys'.split(';').map(x=>x.split(':'));
 for(const [v,m] of Object.entries({conocer:'to know, to meet',sentir:'to feel',traducir:'to translate',seguir:'to follow',huir:'to flee',empezar:'to start',proponer:'to propose',mantener:'to keep',sonreír:'to smile',resolver:'to solve',descubrir:'to discover',proteger:'to protect',enviar:'to send'}))DATA.verbs[v]??=m;
@@ -82,10 +81,12 @@ const bank=()=>{for(const k in BANK)delete BANK[k];const add=(es,en,gs,why,top)=
  for(const e of [...[...DATA.eps,...DATA.hoy,...DATA.gato].filter(e=>G.ep[e.id]),...DATA.gossip])e.L.forEach((l,i)=>{if(l.g&&(G.ep[e.id]?.done||e.id[0]=='g'||G.ep[e.id].i>i))add(l.es,own(l.en),l.g,l.why)});
  for(const c of DATA.check)add(c.es,c.en,c.g);for(const w of [...DATA.whatif,...DATA.said])add(w.es,w.en,w.g,null,w.fact)};
 const FRAMEOF={pret:v=>VX[v]?.strong||VX[VX[v]?.like]?.strong?'strong':'stem',pres:()=>'pres',cond:()=>'fut',fut:()=>'fut',ps:()=>'ps',is:()=>'is',plup:()=>'plup',isp:()=>'isp'};
-function cellItem(k){const [v,t]=k.split('|'),L=BANK[k];if(L&&(Math.random()<.75||!FRAMEOF[t]))return {...pick(L),cell:k};const f=FRAMEOF[t]?.(v);return (f&&framed(f,v))||(L&&{...pick(L),cell:k})||{es:'{x}',en:`${DATA.verbs[v]||v}: ${TN[t][1]}`,g:[{v,t,p:G.cells[k]?.p??0}],lead:TN[t][0],cell:k}}
+function cellItem(k){const [v,t]=k.split('|'),L=BANK[k];if(L&&(Math.random()<.75||!FRAMEOF[t]))return {...pick(L),cell:k};const f=FRAMEOF[t]?.(v);return (f&&framed(f,v))||(L&&{...pick(L),cell:k})||{es:'{x}',en:`${DATA.verbs[v]||v}: ${TN[t][1]}`,g:[{v,t,p:forms(v,t,G.cells[k]?.p??0)[0]?G.cells[k].p??0:1}],lead:TN[t][0],cell:k}}
+/* wrong options: words already met, in the revision or in an episode; others only while there are too few */
+const others=(k,a,f)=>{const met=v=>G.words[v.k]||G.ep[v.ep]?1:0;return [...new Set([a,...shuffle(DATA.vocab.filter(v=>v.k!=k)).sort((x,y)=>met(y)-met(x)).slice(0,30).map(f)])].slice(0,4)};
 function wordItem(k){const w=G.words[k],V=VOC.get(k),x=V?.x||w.x,m=V?.m||w.m,note=`<b>${esc(k)}</b>: ${esc(m)}${V?`<p>${esc(V.n)}</p>`:''}`;
- if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:star(esc(x),1),tr:V.xe,o:[s,...shuffle(DATA.vocab.filter(v=>v.k!=k)).slice(0,3).map(v=>v.x.match(/\*(.+?)\*/)[1])],right:s,note}}
- return {word:k,html:star(esc(x)),o:[m,...shuffle(DATA.vocab.filter(v=>v.k!=k&&v.m!=m)).slice(0,3).map(v=>v.m)],right:m,note}}
+ if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:star(esc(x),1),tr:V.xe,o:others(k,s,v=>v.x.match(/\*(.+?)\*/)[1]),right:s,note}}
+ return {word:k,html:star(esc(x)),o:others(k,m,v=>v.m),right:m,note}}
 const dueGlue=()=>Object.keys(G.glue).filter(k=>GL.has(k)&&due(G.glue[k]));
 const dueN=()=>dueCells().length+dueWords().length+dueGlue().length;
 function revise(n=12){bank();const c=shuffle(dueCells()).map(cellItem),w=shuffle(dueWords()).map(wordItem),gl=shuffle(dueGlue()).map(deckItem);let L=shuffle([...c,...w,...gl]).slice(0,n);

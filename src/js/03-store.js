@@ -1,9 +1,18 @@
 /* ---------- what is kept between visits ---------- */
 const KEY='mss1',MIN=6e4,DAY=864e5,STEP=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
 const fresh=()=>({v:1,sk:{},cells:{},words:{},ep:{},days:{},phr:{},glue:{},wins:0,story:'t'});
-let G;try{G={...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{G=fresh()}
-let afterSave=null;
-function save(){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}afterSave?.()}
+/* anything that is not in the expected shape is left out, so that a damaged copy never keeps the app from opening */
+const fit=x=>{const f=fresh(),o={...f,...(x&&typeof x=='object'&&!Array.isArray(x)?x:{})};for(const k in f)if(typeof o[k]!=typeof f[k]||o[k]===null)o[k]=f[k];return o};
+const stored=()=>{try{return localStorage.getItem(KEY)}catch{return null}};
+/* mine: the progress as this window last read or wrote it. When something else is stored, another window (a tab beside the installed app) has saved
+   in between, and both are merged. While a game is open it holds parts of G, so G itself takes over the merged state on the home screen. */
+let G,mine=stored(),afterSave=null,noRoom=false;try{G=fit(JSON.parse(mine||'{}'))}catch{G=fit();try{localStorage.setItem(KEY+'broken',mine)}catch{}}
+function save(){let t=JSON.stringify(G),x=stored(),out=t;if(x&&x!=mine)try{const y=mergeState(G,JSON.parse(x),JSON.parse(mine||'null'),{rules:RULES,newer:'here'});out=JSON.stringify(y);if(!deep){G=fit(y);t=out}}catch{}
+ try{localStorage.setItem(KEY,out);mine=t;noRoom=false}catch{if(!noRoom){noRoom=true;toast('This device is out of storage, so progress is not being saved')}}afterSave?.()}
+/* on the home screen: take over what another window saved */
+const pull=()=>{const x=stored();if(x&&x!=mine)save()};
+/* other progress takes the place of this one, unmerged */
+const replaceG=x=>{G=fit(x);try{localStorage.setItem(KEY,mine=JSON.stringify(G))}catch{}};
 const today=(off=0)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const streak=()=>{let n=0,o=G.days[today()]?0:1;for(;;o++){if(G.days[today(o)])n++;else if(!G.cov?.[today(o)])return n}};
 /* one or two missed days are covered when there is something left to cover them with; every full week adds one, two at most */
@@ -39,4 +48,4 @@ function grade(g,ok,how){worked();tally(ok);const c=cellOf(g),ch=choiceOf(g),fo=
  else{if(how=='tense'||how=='hint'||how=='other'||how=='reg')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
  save()}
 const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,t:Date.now(),d:Date.now()+STEP[0],...o};(G.fresh=G.fresh||[]).push('w:'+k);save()}};
-const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])),dueWords=()=>Object.keys(G.words).filter(k=>due(G.words[k]));
+const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])),knownWords=()=>Object.keys(G.words).filter(k=>VOC.has(k)||G.words[k].m),dueWords=()=>knownWords().filter(k=>due(G.words[k]));

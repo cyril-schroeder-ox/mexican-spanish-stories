@@ -3,7 +3,7 @@
 const RECAP=12,metN=()=>Object.keys(G.met||{}).length,sum2=()=>{const w=Object.keys(G.words).length,f=metN();return `${w} ${w==1?'word':'words'} and ${f} verb ${f==1?'form':'forms'}`};
 const showNew=k=>{const [,t,r]=k.match(/^(.):(.+)$/);if(t=='w')return r;const [v,x,p]=r.split('|');return forms(v,x,+p)[0]};
 const recapDue=()=>(G.fresh||[]).length>=RECAP;
-const newItem=k=>{const [,t,r]=k.match(/^(.):(.+)$/);if(t=='w')return G.words[r]?{...wordItem(r),word:null}:null;
+const newItem=k=>{const [,t,r]=k.match(/^(.):(.+)$/);if(t=='w')return VOC.has(r)||G.words[r]?.m?{...wordItem(r),word:null}:null;
  const [v,x,p]=r.split('|'),a=forms(v,x,+p)[0],O=[...new Set([asRegular(v,x,+p)[0],...[0,1,2,3,4].map(q=>forms(v,x,q)[0]),...['pres','pret','imp','ps'].map(y=>forms(v,y,+p)[0])])].filter(f=>f&&!answers({v,t:x,p:+p}).includes(f)).slice(0,12);
  return {lead:`${v}, ${TN[x][0]}`,q:PERS[+p],o:[a,...shuffle(O).slice(0,3)],right:a,note:`<b>${a}</b>`}};
 function recap(then=home){const K=G.fresh||[],n=K.length;G.fresh=[];save();

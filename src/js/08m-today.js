@@ -9,7 +9,9 @@ const dayDone=()=>G.day?.d==today()&&G.day.i>2;
 /* the day's chapter: the serial first, then the next piece of a story not finished yet */
 const chapter=()=>{const n=G.tale||0;if(n<DATA.hoy.length)return {ep:DATA.hoy[n],serial:n};for(const k of [G.story,...Object.keys(STORIES)]){const ep=epsOf(k).find(e=>!G.ep[e.id]?.done);if(ep)return {ep}}return null};
 function dayGo(){if(G.day?.d!=today()){G.day={d:today(),i:0,g:DG[(G.dayn=(G.dayn??Math.random()*DG.length|0)+1)%DG.length]};save()}
- const on=i=>{G.day.i=i;save();dayGo()};
+ dayStep()}
+/* a round begun before midnight is played to its end */
+function dayStep(){const on=i=>{G.day.i=i;save();dayStep()};
  if(G.day.i==0){TURN=()=>on(1);return revise(6)}
  if(G.day.i==1){TURN=()=>on(2);return DGAMES[G.day.g]()}
  TURN=null;const c=chapter();if(!c)return dayEnd(null);

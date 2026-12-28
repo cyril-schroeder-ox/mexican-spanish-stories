@@ -1,4 +1,4 @@
-const V='mss-880fd78f49',CORE=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","mask-192.png","mask-512.png"];
+const V='mss-d4cf27fcd4',CORE=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","mask-192.png","mask-512.png"];
 const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));
 self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('mss-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));

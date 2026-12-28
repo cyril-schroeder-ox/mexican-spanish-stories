@@ -1,7 +1,7 @@
 /* ---- radio novela: you write the next line of a play. Several tenses are right, and each one sends the plot another way ----
    A play is a list of steps: {k:'line'} spoken, {k:'turn'} with its branches b:[{t,fl,en,n,L}]. Endings are picked by the flags collected. */
 function radio(){enter();const D=DATA.radio,E=G.radio=G.radio||{};
- screen(`${head('Radio novela')}<main class="scroll">${D.map((d,i)=>`<button class="row" data-r="${i}"><span><b>${d.es}</b><small hidden>${esc(d.en)}</small></span><em>${(E[d.id]||[]).length} / ${d.ends.length}</em></button>`).join('')}${EN}</main><footer class="foot"><button class="btn" id="go">On air</button></footer>`);
+ screen(`${head('Radio novela')}<main class="scroll"><div class="rows">${D.map((d,i)=>`<button class="row" data-r="${i}"><span><b>${d.es}</b><small hidden>${esc(d.en)}</small></span><em>${(E[d.id]||[]).length} / ${d.ends.length}</em></button>`).join('')}</div>${EN}</main><footer class="foot"><button class="btn" id="go">On air</button></footer>`);
  const next=D.reduce((a,d,i)=>(E[d.id]||[]).length<(E[D[a].id]||[]).length?i:a,0);$('go').onclick=()=>onAir(D[next]);app.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>onAir(D[b.dataset.r]))}
 function onAir(d){enter();const fl=[],E=G.radio[d.id]=G.radio[d.id]||[];let i=0,last='';
  screen(`${head(d.es)}<div class="bar"><i></i></div><main class="scroll"><div class="log" id="log"></div></main><footer class="foot" id="foot"></footer>`);
