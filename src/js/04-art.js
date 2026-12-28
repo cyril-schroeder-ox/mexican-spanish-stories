@@ -1,6 +1,6 @@
 /* ---------- drawings ---------- */
 const rnd=seed=>()=>(seed=(seed*16807)%2147483647)/2147483647;
-const I={back:'<path d="M15 5l-7 7 7 7"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',send:'<path d="M4 12h15M13 6l6 6-6 6"/>',close:'<path d="M6 6l12 12M18 6L6 18"/>'};
+const I={back:'<path d="M15 5l-7 7 7 7"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M10.3 5.2L10.5 2.5L13.5 2.5L13.7 5.2L15.6 6.0L17.6 4.2L19.8 6.4L18.0 8.4L18.8 10.3L21.5 10.5L21.5 13.5L18.8 13.7L18.0 15.6L19.8 17.6L17.6 19.8L15.6 18.0L13.7 18.8L13.5 21.5L10.5 21.5L10.3 18.8L8.4 18.0L6.4 19.8L4.2 17.6L6.0 15.6L5.2 13.7L2.5 13.5L2.5 10.5L5.2 10.3L6.0 8.4L4.2 6.4L6.4 4.2L8.4 6.0z"/>',send:'<path d="M4 12h15M13 6l6 6-6 6"/>',close:'<path d="M6 6l12 12M18 6L6 18"/>'};
 const ico=n=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
 /* Portraits: skin, hair colour, hair shape, and what makes each one recognisable. */
 const FACE={
