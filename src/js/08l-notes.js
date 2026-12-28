@@ -1,6 +1,6 @@
 /* ---- notes for two: a line, a missing word, words in order or a question, sent as text and opened in the game of its language ----
    The code itself is described in 05b-note.js. Everything that arrives is shown as plain text. */
-const GAME={es:['Spanish','Mexican Spanish Stories','Una nota para ti. Ábrela en Mexican Spanish Stories:','mexican-spanish-stories'],de:['German','Lebenslauf','Eine Nachricht für dich. Öffne sie in Lebenslauf:','german-life'],zh:['Chinese','人生','给你的小纸条，请在人生里打开：','mandarin-city']};
+const GAME={es:['Spanish','Chisme','Una nota para ti. Ábrela en Chisme:','mexican-spanish-stories'],de:['German','Lebenslauf','Eine Nachricht für dich. Öffne sie in Lebenslauf:','german-life'],zh:['Chinese','人生','给你的小纸条，请在人生里打开：','mandarin-city']};
 const NKIND={n:'Note',g:'Missing word',o:'Word order',q:'Question'};
 const safe=s=>String(s).replace(/[\[\]{}«»|*]/g,''),noteHTML=s=>es(esc(safe(s))).replace(/\n/g,'<br>');
 const noteBub=(s,f,mine)=>`<div class="${mine?'mine':'msg note2'}" data-s="${esc(safe(s))}">${mine?'':`<svg viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" fill="var(--pink)"/><path d="M40 62Q12 42 14 28 17 17 28 18q9 1 12 10 3-9 12-10 11-1 14 10 2 14-26 34z" fill="#fff"/></svg><div>${f?`<p class="who">${esc(f)}</p>`:''}`}<div class="bub">${noteHTML(s)}</div>${mine?'':'</div>'}</div>`;
