@@ -1828,3 +1828,4 @@ calcetines|socks
 humanos|humans
 federal|federal
 alrededor|around
+daño|harm, damage
