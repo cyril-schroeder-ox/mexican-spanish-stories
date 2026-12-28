@@ -21,6 +21,12 @@ let backTo=null;
 function sheet(html,back){$('sheet').innerHTML=html;$('sheet').scrollTop=0;if($('veil').hidden){backTo=document.activeElement;$('veil').hidden=false;$('sheet').focus({preventScroll:true})}$('sheet').querySelector('[data-back]')?.addEventListener('click',()=>back())}
 const closeSheet=()=>{if($('veil').hidden)return false;$('veil').hidden=true;$('sheet').innerHTML='';if(backTo?.isConnected&&backTo.tagName!='INPUT')backTo.focus({preventScroll:true});return true};
 $('veil').addEventListener('click',e=>{if(e.target==$('veil')||e.target.closest('[data-close]'))closeSheet()});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&!e.isComposing&&closeSheet())e.preventDefault()});
+/* a card also closes with a swipe down, once it is scrolled to its top */
+{const el=$('sheet');let y0=null,dy=0;const end=close=>{y0=null;el.style.transform='';if(close)closeSheet();dy=0};
+ el.addEventListener('touchstart',e=>{y0=e.touches.length==1&&el.scrollTop<=0&&!e.target.closest('input,textarea')?e.touches[0].clientY:null;dy=0},{passive:true});
+ el.addEventListener('touchmove',e=>{if(y0==null)return;const d=e.touches[0].clientY-y0;if(!dy&&d<8){if(d<-4)y0=null;return}dy=Math.max(1,d);if(e.cancelable)e.preventDefault();el.style.transform=`translateY(${dy}px)`},{passive:false});
+ el.addEventListener('touchend',()=>end(dy>70));el.addEventListener('touchcancel',()=>end(false))}
 const closeBtn='<button class="btn sec" data-close>Close</button>';
 /* A verb's forms in one tense, with buttons for the others. */
 const TABS=['pres','pret','imp','fut','cond','ps','is','cmd','perf','plup','isp'];
