@@ -9,7 +9,7 @@ Mi vecino *es* aburrido; siempre habla de su coche. || My neighbour is boring; h
 *Estoy* aburrido, ¿vamos al cine? || I'm bored, shall we go to the cinema? | Soy, Hay, Tengo | A mood: estar. Soy aburrido would be a confession.
 ¿Ya *estás* listo? El taxi llegó. || Are you ready? The taxi is here. | eres, hay, tienes | Estar listo: ready. Ser listo: clever.
 Itzel *es* muy lista. || Itzel is very clever. | está, hay, tiene | Ser listo: clever. Estar listo: ready.
-El café *está* muy rico. || The coffee is delicious. | es, hay, son | The cup you are tasting: estar. El café es rico is about coffee in general, or a coffee millionaire.
+Hoy el café me quedó bien: *está* muy rico. || My coffee turned out well today: it's delicious. | es, hay, son | The cup you are tasting: estar. El café es rico is about coffee in general, or a coffee millionaire.
 Mi abuelo *está* muerto desde hace diez años. || My grandfather has been dead for ten years. | es, hay, fue | Death is the result of dying, so estar. It lasts, and it is estar all the same.
 *Son* las tres y media. || It's half past three. | Están, Hay, Es | Hours are counted, so ser in the plural. Only es la una is singular.
 Las llaves *están* encima del refrigerador. || The keys are on top of the fridge. | son, hay, es | Position: estar, for things as for people.
@@ -37,7 +37,7 @@ Pedir que takes the subjunctive: te pido que vengas. Preguntar si takes the indi
 Le *pedí* un favor a mi vecina. || I asked my neighbour for a favour. | pregunté, dije, hice | You want something: pedir.
 Me *preguntó* si tenía hambre. || She asked me if I was hungry. | pidió, dijo, hizo | She wants an answer: preguntar si.
 *Pregúntale* a qué hora sale. || Ask him what time it leaves. | Pídele, Dile, Hazle | A question with a question word inside.
-¿Ya *pidieron*? || Have you ordered yet? | preguntaron, dijeron, contestaron | In a restaurant, pedir is to order.
+¿Ya *pidieron*, o les traigo la carta? || Have you ordered, or shall I bring you the menu? | preguntaron, dijeron, contestaron | In a restaurant, pedir is to order.
 Te *pido* que no le digas nada. || I'm asking you not to tell him anything. | pregunto, digo, quiero | A request: pedir que + subjunctive.
 Quiero *hacerte* una pregunta. || I want to ask you a question. | pedirte, preguntarte, decirte | A question is made: hacer una pregunta.
 @ know | Saber or conocer | Knowing facts, knowing people

@@ -3,10 +3,9 @@ function lies(){enter();const seen=G.lies=G.lies||{},Q=shuffle(DATA.lies).sort((
  screen(`${head('Contradictions')}<div class="bar"><i></i></div><main class="card case" id="card"></main><footer class="foot" id="foot"></footer>`);
  const next=()=>{app.querySelector('.bar i').style.width=n/N*100+'%';if(n==N)return result('Contradictions',`${ok} of ${N}`,ok==N?'cases closed. The commander nods.':'cases closed. The commander has kept the files open.','',[['More cases',lies],['Done',goHome]]);
   const c=Q[n],O=shuffle(c.s.map((x,i)=>({es:x[0],en:x[1],i}))),line=(es_,en,cls='')=>`<div class="fact ${cls}" data-s="${esc(es_)}"><p>${es(es_)}</p><button class="en" aria-expanded="false">EN</button><p class="tr" hidden>${esc(en)}</p></div>`;
-  $('card').innerHTML=`<h2>${es(c.t)}</h2><div class="file">${c.f.map(f=>line(...f)).join('')}</div><p class="mute">Which statement can't be true?</p>`;$('card').scrollTop=0;
-  $('foot').innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(x.es)}<small hidden>${esc(x.en)}</small></button>`).join('')}</div>${EN}`;
-  $('foot').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i].i==c.a;n++;if(good)ok++;seen[c.t]=good?(seen[c.t]||0)+1:0;worked();save();
-   $('foot').innerHTML=`<div class="opts">${O.filter((x,i)=>x.i==c.a||i==b.dataset.i).map(x=>`<div class="opt ${x.i==c.a?'r':'f'}" data-s="${esc(x.es)}">${es(x.es)}<small>${esc(x.en)}</small></div>`).join('')}</div><div class="say ${good?'ok':'no'}" style="margin-top:9px">${esc(c.n)}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=next})};
+  $('card').innerHTML=`<h2>${es(c.t)}</h2><div class="file">${c.f.map(f=>line(...f)).join('')}</div><p class="mute">Which statement can't be true?</p><div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(x.es)}<small hidden>${esc(x.en)}</small></button>`).join('')}</div>${EN}`;$('card').scrollTop=0;$('foot').hidden=true;
+  $('card').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i].i==c.a;n++;if(good)ok++;seen[c.t]=good?(seen[c.t]||0)+1:0;worked();save();
+   $('card').querySelector('.opts+.en').remove();$('card').querySelector('.opts').outerHTML=`<div class="opts">${O.filter((x,i)=>x.i==c.a||i==b.dataset.i).map(x=>`<div class="opt ${x.i==c.a?'r':'f'}" data-s="${esc(x.es)}">${es(x.es)}<small>${esc(x.en)}</small></div>`).join('')}</div><div class="say ${good?'ok':'no'}">${esc(c.n)}</div>`;$('foot').hidden=false;$('foot').innerHTML='<button class="btn" id="go">Continue</button>';$('card').scrollTop=$('card').scrollHeight;$('go').onclick=next})};
  next()}
 /* ---- ask the way: a town of corners, directions to one of them ---- */
 const TOWN={W:5,H:6,S:72,M:46};
