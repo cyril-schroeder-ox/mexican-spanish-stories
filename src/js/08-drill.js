@@ -10,12 +10,14 @@ function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;con
   const send=raw=>{const g=it.g[i],j=judge(raw,g),good=['ok','alt','tilde'].includes(j.r);if(!it.again&&!i)o.first?.(it);if(!it.again)grade(g,good&&!bad,bad?'hint':j.r);else if(good){worked();save()}fill[i]=good&&j.r!='tilde'?tidy(raw):best(g);if(!good)bad=true;const last=i==it.g.length-1;
    if(good&&!last){i++;return show()}
    const guide=g.sk=='vos'?'vos':j.r=='reg'?'usted':['tense','other'].includes(j.r)?choiceOf(g):formOf(g)||choiceOf(g);
-   if(last)after(it,!bad);top();
+   if(last)after(it,!bad);if(good&&last&&j.r=='ok'&&!it.why?.[i]){card.querySelector('.sent').innerHTML=es(it.es,k=>`<b style="color:var(--ok)">${cap(fill[k],starts(it.es,k))}</b>`);return flash(next)}
+   top();
    card.insertAdjacentHTML('beforeend',`<p class="big">${es(it.es,k=>k<=i?`<b style="color:var(--${k<i||good?'ok':'bad'})">${cap(fill[k],starts(it.es,k))}</b>`:'…')}</p><p class="mute">${esc(it.en)}</p><div class="say ${good?'ok':'no'}">${good?j.r=='tilde'?`Right, with an accent: <b>${best(g)}</b>.`:j.r=='alt'?`Right. <b>${best(g)}</b> works too.`:'Right.':say(j,raw,g)}${it.why?.[i]?`<p>${esc(it.why[i])}</p>`:''}</div>${good?'':`<div class="tabs"><button data-cell="${cellOf(g)}|${g.p}">All forms of ${g.v}</button>${guide?`<button data-guide="${guide}">${skName[guide]}</button>`:''}</div>`}`);
    foot.innerHTML='<button class="btn" id="go">Continue</button>';$('go').focus({preventScroll:true});$('go').onclick=()=>{if(last)return next();i++;show()}};
   show()}
  function choice(it){const O=shuffle(it.o);card.innerHTML=(o.top?.()||'')+`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}${it.ox?it.html:`<p class="big">${it.html||esc(it.q)}</p>${it.tr?enT(it.tr):''}`}`;card.scrollTop=0;foot.innerHTML=`<div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}">${esc(own(x))}${it.ox?`<small hidden>${esc(own(it.ox[x].en))}</small>`:''}</button>`).join('')}</div>${it.ox?EN:''}`;
   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==it.right;after(it,good);worked();save();foot.querySelectorAll('.opt').forEach((x,i)=>{x.disabled=true;if(O[i]==it.right)x.classList.add('r');else if(x==b)x.classList.add('f')});
+   if(good&&it.bare)return flash(next,450);
    if(it.full)card.querySelector('.big').innerHTML=it.full;foot.querySelector('.en')?.remove();foot.querySelectorAll('small').forEach(x=>x.hidden=false);if(it.tr){const t=card.querySelector('.tr');t.hidden=false;t.previousElementSibling.remove()}card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.ox?esc(own(it.ox[O[b.dataset.i]].n)):it.note||''}</div>`);if(it.ox){const [w,t,te]=it.ox[O[b.dataset.i]].re;card.lastElementChild.insertAdjacentHTML('beforebegin',said({w,es:t,en:te}))}card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
    foot.querySelectorAll('.opt').forEach(x=>{if(!x.classList.contains('r')&&!x.classList.contains('f'))x.hidden=true});$('go').onclick=next})}
  next()}
@@ -86,7 +88,7 @@ function cellItem(k){const [v,t]=k.split('|'),L=BANK[k];if(L&&(Math.random()<.75
 const others=(k,a,f)=>{const met=v=>G.words[v.k]||G.ep[v.ep]?1:0;return [...new Set([a,...shuffle(DATA.vocab.filter(v=>v.k!=k)).sort((x,y)=>met(y)-met(x)).slice(0,30).map(f)])].slice(0,4)};
 function wordItem(k){const w=G.words[k],V=VOC.get(k),x=V?.x||w.x,m=V?.m||w.m,note=`<b>${esc(k)}</b>: ${esc(m)}${V?`<p>${esc(V.n)}</p>`:''}`;
  if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:star(esc(x),1),tr:V.xe,o:others(k,s,v=>v.x.match(/\*(.+?)\*/)[1]),right:s,note}}
- return {word:k,html:star(esc(x)),o:others(k,m,v=>v.m),right:m,note}}
+ return {word:k,html:star(esc(x)),o:others(k,m,v=>v.m),right:m,note,bare:!V}}
 const dueGlue=()=>Object.keys(G.glue).filter(k=>GL.has(k)&&due(G.glue[k]));
 const dueN=()=>dueCells().length+dueWords().length+dueGlue().length;
 function revise(n=12){bank();const c=shuffle(dueCells()).map(cellItem),w=shuffle(dueWords()).map(wordItem),gl=shuffle(dueGlue()).map(deckItem);let L=shuffle([...c,...w,...gl]).slice(0,n);

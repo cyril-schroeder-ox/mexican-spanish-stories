@@ -71,8 +71,8 @@ function market(){enter();const N=3,seen=G.mkt=G.mkt||{},Q=shuffle(DATA.market).
     foot.innerHTML=`<div class="say ${o.d<0||o.d==best_&&!o.x?'ok':'no'}">${o.d<0?`<b>${was} → ${p} pesos.</b> `:''}${esc(own(o.n))}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=round;down()})};
   const pay=()=>{const note=[100,200,500,1000,2000].find(x=>x>p),ch=note-p,O=shuffle([...new Set([ch,...shuffle([ch+10,ch-10,ch+100,Math.abs(ch-100),ch+5,ch+50]).filter(x=>x>0&&x!=ch).slice(0,3)])]);
    put(S.w,`Son ${words(p)} pesos.`,`That's ${p} pesos.`);foot.innerHTML=`<p class="want">You give ${note==2000?'two 1000s':`a ${note} note`}. What is your change?</p><div class="opts two">${O.map((o,i)=>`<button class="opt" data-i="${i}">${words(o)}</button>`).join('')}</div>`;down();
-   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==ch;if(good)coins++;paid+=p;seen[S.id]=(seen[S.id]||0)+1;rows.push([S,p]);worked();save();
-    foot.innerHTML=`<div class="say ${good?'ok':'no'}"><b>${note} − ${p} = ${ch}</b>: ${words(ch)}.</div><button class="btn" id="go">${q+1<N?'Next stall':'Continue'}</button>`;$('go').onclick=()=>{q++;stall()};down()})};
+   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==ch;if(good)coins++;paid+=p;seen[S.id]=(seen[S.id]||0)+1;rows.push([S,p]);worked();save();const on=()=>{q++;stall()};if(good){b.classList.add('r');return flash(on)}
+    foot.innerHTML=`<div class="say no"><b>${note} − ${p} = ${ch}</b>: ${words(ch)}.</div><button class="btn" id="go">${q+1<N?'Next stall':'Continue'}</button>`;$('go').onclick=on;down()})};
   round()};
  const end=()=>result('At the market',`${paid} pesos`,`${paid<=fair?'You paid what the locals pay.':`Somebody from round the corner would have paid ${fair}.`} Change right ${coins} of ${N} times.`,rows.map(([S,p])=>`<div class="row"><span><b>${S.es}</b><small>${S.en}</small></span><em>${p}${p>S.fair?` <small>locals ${S.fair}</small>`:''}</em></div>`).join(''),[['Shop again',market],['Done',goHome]]);
  stall()}

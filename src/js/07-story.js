@@ -21,13 +21,13 @@ function play(ep,{over,store=true,part=0,act}={}){enter();const P=epsAt(ep),old=
   foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const o=l.o[b.dataset.i];S.fl.push(o.flag);if(o.fx)act.fx(o.fx);S.pick[S.i]=+b.dataset.i;put({w:'YO',es:o.es,en:o.en});S.i++;prog();step()})}
  function gap(l){const fill=[],key=S.i;let i=0,miss=0,hinted=false;
   const show=(note='')=>{foot.innerHTML=box(l,i,fill,{note});wire(foot,send,h=>{hinted=true;h.outerHTML=`<span class="mute">${TN[l.g[i].t][0]}</span>`;$('ans').focus({preventScroll:true})});down()};
-  const close=(first,why)=>{const g=l.g[i],id=key+':'+i;S.res[id]=first?1:0;fill[i]=fill[i]||best(g);
-   if(!first||why){const txt=l.why[i];foot.innerHTML=`<div class="say ${first?'ok':'no'}">${why||''}${txt?`<p>${esc(txt)}</p>`:''}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=on;$('go').focus({preventScroll:true});if(i==l.g.length-1)put(l,{fill});down()}
+  const close=(first,why,good)=>{const g=l.g[i],id=key+':'+i;S.res[id]=first?1:0;fill[i]=fill[i]||best(g);
+   if(why){const txt=l.why[i];foot.innerHTML=`<div class="say ${good?'ok':'no'}">${why||''}${txt?`<p>${esc(txt)}</p>`:''}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=on;$('go').focus({preventScroll:true});if(i==l.g.length-1)put(l,{fill});down()}
    else{if(i==l.g.length-1)put(l,{fill});on()}};
   const on=()=>{i++;miss=0;hinted=false;if(i<l.g.length)return show();S.i++;prog();step(1)};
   const send=raw=>{const g=l.g[i],j=judge(raw,g);
    if(['ok','alt','tilde'].includes(j.r)){const first=!miss&&!hinted;if(!miss)grade(g,!hinted,'hint');fill[i]=j.r=='tilde'?best(g):tidy(raw);
-    return close(first,j.r=='tilde'?`<p>Right, with an accent: <b>${best(g)}</b>.</p>`:j.r=='alt'?`<p>Right. The ${TN[g.t][0]} works too: <b>${best(g)}</b>.</p>`:miss||hinted?`<p><b>${best(g)}</b>. That's it.</p>`:'')}
+    return close(first,j.r=='tilde'?`<p>Right, with an accent: <b>${best(g)}</b>.</p>`:j.r=='alt'?`<p>Right. The ${TN[g.t][0]} works too: <b>${best(g)}</b>.</p>`:(miss||hinted)&&l.why[i]?`<p><b>${best(g)}</b>. That's it.</p>`:'',1)}
    if(!miss)grade(g,false,j.r);miss++;const f=[...fill];f[i]=tidy(raw);
    put(l,{fill:f,wrong:1});let re=l.re?.[j.r=='tense'?j.t:j.r=='other'?j.v:j.r=='reg'?j.t:''];if(re){if(re.flag&&!S.fl.includes(re.flag))S.fl.push(re.flag)}
    else if(j.r!='pron'){const R=DATA.react,p=pick(j.r=='tense'&&R[j.t]&&choiceOf(g)=='past'?R[j.t]:R[ep.st]||R.t);const X=esc(tidy(raw));re={w:peer,es:p[0].replace('X',X),en:p[1].replace('X',tidy(raw))}}
