@@ -573,3 +573,51 @@ bastón | walking stick | Camina con *bastón*. || He walks with a stick. | Fren
 acta | official record, minutes; certificate | Que quede en el *acta*. || Let the record show it. | Acta de nacimiento: birth certificate. El acta, but feminine: las actas.
 cómplice | accomplice | Mi hermana era mi *cómplice*. || My sister was my accomplice. | French complice. One form for everybody.
 acostumbrarse | to get used to | Ya *me acostumbré* al ruido. || I've got used to the noise. | Acostumbrarse a. Costumbre: a custom or a habit.
+@ o1
+comida corrida | set lunch | La *comida corrida* incluye agua. || The set lunch comes with a drink. | Corrida because the dishes follow one another. In Spain: menú del día.
+quincena | payday; fortnight | Te pago en la *quincena*. || I'll pay you on payday. | From quince: wages are paid every fifteen days. French quinzaine.
+atinar | to guess right, to hit the mark | ¡Le *atinaste*! || You got it! | Atinarle a algo. From tino, good aim. The opposite is fallar.
+sobrar | to be left over, to be too much | *Sobró* arroz. || There's rice left over. | Works like faltar, its opposite: what is left is the subject. Las sobras: leftovers.
+reseña | review | Leí la *reseña* del libro. || I read the review of the book. | From Latin resignare. Hacer una reseña.
+@ o2
+mesero | waiter | *Mesero*, la cuenta. || Waiter, the bill. | From mesa. In Spain it is camarero, in Argentina mozo.
+sueldo | wage, salary | Le subieron el *sueldo*. || She got a pay rise. | Latin solidus, a coin, like French solde and English soldier.
+calabacita | courgette | *Calabacitas* con elote. || Courgettes with sweetcorn. | In Spain it is calabacín. Calabaza is the big one.
+fiar | to sell on credit | Hoy no se *fía*. || No credit today. | From Latin fidere, to trust. Stressed í: fía, fían.
+cuadrar | to add up, to balance | Las cuentas no *cuadran*. || The accounts don't add up. | Literally to make square, from cuadro.
+@ o3
+parcela | plot of land | Siembra maíz en su *parcela*. || He grows maize on his plot. | French parcelle. A parcel is a paquete.
+vigilia | Lenten fast; staying awake | Los viernes de *vigilia* no hay carne. || No meat on Fridays in Lent. | Latin vigilia, being awake, as in vigil.
+ayunar | to fast | Hay que *ayunar* antes del examen. || You have to fast before the test. | Desayunar is to undo it: to break the fast. French jeûner, déjeuner.
+rumor | rumour | Corre el *rumor* de que cierran. || Rumour has it they're closing. | Un rumor corre. Chisme is juicier.
+@ o4
+changarro | small shop or business | Puso un *changarro* de tortas. || He opened a little sandwich place. | Mexican, affectionate or modest about your own.
+ortografía | spelling | Cuida tu *ortografía*. || Watch your spelling. | Orthography. Una falta de ortografía: a spelling mistake.
+falta de ortografía | spelling mistake | Una carta sin *faltas de ortografía*. || A letter without spelling mistakes. | Falta is a mistake here, as in French faute.
+partir | to cut, to split; to leave | *Parte* el pan en dos. || Cut the bread in two. | In Mexico mostly to cut: partir el pastel. To leave is irse.
+@ o5
+gotera | leak (in a roof) | Hay una *gotera* en la sala. || There's a leak in the living room. | From gota, a drop. A leak in a pipe is a fuga.
+llover a cántaros | to pour with rain | Está *lloviendo a cántaros*. || It's pouring. | Cántaro is a clay jug. English does it with cats and dogs.
+factura | invoice | ¿Me da *factura*? || Could I have an invoice? | French facture. For taxes in Mexico you always have to ask for it.
+paisaje | landscape | Qué *paisaje* tan bonito. || What beautiful scenery. | French paysage.
+@ o6
+sucursal | branch (of a business) | Abrieron otra *sucursal*. || They've opened another branch. | French succursale. A tree has ramas.
+ternura | tenderness | ¡Qué *ternura*! || How sweet! | From tierno. Said of puppies and, unkindly, of small competitors.
+piropo | compliment | Me echó un *piropo*. || He paid me a compliment. | On looks, often from a stranger. The neutral word is cumplido.
+presupuesto | budget; quote | No está en el *presupuesto*. || It isn't in the budget. | Pre-supuesto, supposed beforehand. Also the estimate a plumber gives you.
+@ o7
+pleito | quarrel; lawsuit | Se armó un *pleito*. || A quarrel broke out. | Latin placitum, like English plea.
+itacate | food to take home from a party | Llévate un *itacate*. || Take some food with you. | From Nahuatl itacatl. Refusing it is rude.
+mezclar | to mix | *Mezcla* la harina con el agua. || Mix the flour with the water. | French mêler. Una mezcla: a mixture.
+@ o8
+multa | fine | Me pusieron una *multa*. || I got a fine. | Poner una multa. Latin multa.
+credencial | ID card, badge | Enséñeme su *credencial*. || Show me your card. | In Mexico the INE voter card is "la credencial" you show everywhere.
+apostar | to bet | Te *apuesto* cien pesos. || I bet you a hundred pesos. | O to ue. Una apuesta: a bet.
+@ o9
+espesar | to thicken | Deja que *espese* la salsa. || Let the sauce thicken. | From espeso, French épais.
+pizca | pinch | Una *pizca* de sal. || A pinch of salt. | Ni pizca: not a bit.
+gripa | flu, bad cold | Me dio *gripa*. || I caught the flu. | Mexican and Colombian. Elsewhere gripe. French grippe.
+@ o10
+insulto | insult | No lo tomes como un *insulto*. || Don't take it as an insult. | French insulte, but masculine.
+estorbar | to be in the way | ¿No *estorbo* aquí? || Am I not in the way here? | Latin exturbare, as in disturb.
+almuerzo | late-morning meal; lunch | El *almuerzo* es a las once. || Almuerzo is at eleven. | In central Mexico a big snack before comida at two or three.

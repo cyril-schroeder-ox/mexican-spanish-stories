@@ -3,6 +3,8 @@ const cardRule=(l,r)=>(l.t||0)!=(r.t||0)?(l.t||0)>(r.t||0)?l:r:l.b>=r.b?l:r;
 const RULES={'cells.*':cardRule,'words.*':cardRule,'glue.*':cardRule,'days.*':'sum',wins:'sum','sk.*':'newer',acc:'newer','gos.*':'newer','phr.*':'newer',cross:'newer',story:'local',note2:'local',
   /* an episode: the copy that got further */
   'ep.*':(l,r)=>{const far=x=>(x.end?1e6:0)+(x.i||0),a=far(l)>=far(r)?l:r;return {...a,...(l.done||r.done?{done:1}:{})}},
+  /* a fonda is one piece: the one that got further */
+  fonda:(l,r)=>{const far=x=>[x.run,x.d,Object.values(x.ep||{}).reduce((a,e)=>a+(e.i||0),0)],[a,b]=[far(l),far(r)],i=a.findIndex((x,k)=>x!=b[k]);return i<0||a[i]>b[i]?l:r},
   day:(l,r)=>l.d!=r.d?l.d>r.d?l:r:l.i>=r.i?l:r,
   notes:(l,r)=>{const k=({ok,...x})=>JSON.stringify(x),M=new Map();for(const x of [...l,...r]){const y=M.get(k(x));M.set(k(x),y?{...y,...(y.ok||x.ok?{ok:1}:{})}:x)}return [...M.values()].slice(0,60)}};
 const SYNC=makeSync({name:'mss1',file:'mexican-spanish-stories.json',title:'Mexican Spanish Stories progress',get:()=>{if(!deep)pull();try{return JSON.parse(stored())||G}catch{return G}},set:replaceG,busy:()=>deep,

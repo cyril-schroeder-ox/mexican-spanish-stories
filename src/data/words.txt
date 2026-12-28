@@ -1883,3 +1883,111 @@ desastre|disaster
 seña|sign, mark
 lunar|mole, beauty spot
 particular|particular; private
+ahorro|saving; ahorros: savings
+local|premises, shop unit; local
+anterior|previous
+cortito|nice and short
+guisado|stew, main dish
+menú|menu
+normal|normal
+salero|salt cellar
+monedero|purse
+limosna|alms, charity
+jitomate|tomato (the red one, in Mexico)
+trabajador|worker
+gramo|gram
+porción|portion
+cisne|swan
+proveedor|supplier
+ceniza|ash
+tractor|tractor
+abasto|supply; abastos: supplies
+exprés|express
+penitencia|penance
+ploc|plop
+crítico|critic; critical
+descripción|description
+física,físico|physical
+delgadito|nice and thin, skinny
+elefante|elephant
+alumno|pupil
+imposible|impossible
+hamburguesa|hamburger
+cuaresma|Lent
+rapidito|very quickly
+do|C (the musical note)
+cántaro|clay jug; llover a cántaros: to pour
+inflable|inflatable
+gerente|manager
+regional|regional
+cadáver|dead body
+turismo|tourism
+curiosidad|curiosity
+portada|cover
+percusión|percussion
+alfabeto|alphabet
+guajillo|a mild dried chilli
+ambiente|atmosphere
+comino|cumin
+bisnieto,bisnieta|great-grandchild
+cumpleañera|birthday girl
+correcto|right, correct
+cm|cm
+solapa|lapel
+salubridad|public health, health department
+lavabo|basin
+fechado|dated
+dañado|damaged
+área|area
+comensal|diner, guest at table
+ochocientos|eight hundred
+inspector|inspector
+incógnita|unknown, unanswered question
+compasión|mercy, compassion
+contabilidad|accounts department
+picoso|hot, spicy
+jarra|jug
+serrano|serrano, a small hot green chilli
+sabor|flavour
+margen|margin
+márgenes|margins
+frasco|jar
+cancelación|cancellation
+enfermedad|illness
+terraza|terrace
+nublado|cloudy
+emoción|emotion, excitement
+cocinera,cocinero|cook
+resentimiento|resentment; sin resentimientos: no hard feelings
+venta|sale
+socia,socio|partner (in business); member
+fideo|noodle
+tlalpeño|from Tlalpan, in the south of Mexico City
+garbanzo|chickpea
+chipotle|smoked, dried jalapeño
+lenteja|lentil
+macho|male; plátano macho: plantain
+zanahoria|carrot
+codito|macaroni; little elbow
+aguachile|raw dish in lime and chilli
+pepino|cucumber
+poblano|from Puebla; chile poblano: a large mild green pepper
+ingrediente|ingredient
+tinga|shredded meat in chipotle and tomato
+deshebrada|shredded
+chicharrón|pork crackling
+remojado|soaked
+valiente|brave
+milanesa|breaded cutlet
+empanizado|breaded
+capeado|in egg batter
+tortita|little cake, patty
+empapelado|wrapped in paper or foil
+epazote|a strong Mexican herb, used with beans
+grasa|fat
+cualquier|any
+piloncillo|raw cane sugar, in cones
+jarro|clay mug
+atole|hot maize drink
+tuna|prickly pear
+bautizo|christening

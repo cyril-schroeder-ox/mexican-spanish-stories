@@ -38,3 +38,7 @@ s ¿«X»? El perro inclinó la cabeza. Mala señal. || "X"? The dog tilted his 
 s ¿Cómo que «X»? Hasta Solovino entendió otra cosa. || What do you mean, "X"? Even Solovino understood something else.
 s ¿«X»? A ver, otra vez, y te doy un premio. || "X"? Come on, once more, and I'll give you a treat.
 s «X». Alguien bostezó, y no fue el perro. || "X". Somebody yawned, and it wasn't the dog.
+o ¿«X»? A esa frase le falta sal. || "X"? That sentence needs salt.
+o ¿«X»? Eso no viene en el menú. || "X"? That isn't on the menu.
+o ¿Cómo que «X»? Con el aceite se oye raro. Otra vez. || What do you mean, "X"? It sounds odd over the hot oil. Once more.
+o ¿«X»? Eso todavía está crudo. || "X"? That's still raw.
