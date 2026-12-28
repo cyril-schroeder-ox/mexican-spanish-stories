@@ -1131,7 +1131,9 @@ const TICO={pastor:'<path d="M18 5h12v4l7 6-3 6 2 6-3 6-3 6H18l-3-6-3-6 2-6-3-6 
 const TNUM=['','uno','dos','tres','cuatro'],TEN=['no','one','two','three','four'];
 /* which part of an order each kind of line is about; the rest are toppings */
 const ABOUT={open:'meat',sorry:'meat',if:'meat',each:'meat',here:'go',go:'go',drink:'drink'};
-function taqOrder(n,last,gone){const T=DATA.taqueria,F=k=>pick(T.filter(x=>x.k==k)),notes=[],use=k=>{const f=F(k);notes.push(f);return f},fill=(f,o,oe)=>[f.es,f.en].map((s,i)=>s.replace(/\{(\w)\}/g,(m,k)=>(i?oe:o)[k]));
+/* an order has to fit above the tray on the smallest phone */
+function taqOrder(...a){let o;do o=taqMake(...a);while(o.es.length>126);return o}
+function taqMake(n,last,gone){const T=DATA.taqueria,F=k=>pick(T.filter(x=>x.k==k)),notes=[],use=k=>{const f=F(k);notes.push(f);return f},fill=(f,o,oe)=>[f.es,f.en].map((s,i)=>s.replace(/\{(\w)\}/g,(m,k)=>(i?oe:o)[k]));
  const av=Object.keys(MEAT),here=av.filter(m=>m!=gone),say=t=>{const L=Object.entries(t);return [0,1].map(i=>L.map(([m,c],k)=>`${(i?TEN:TNUM)[c]} ${MEAT[m][i]}${!i||k?'':c>1?' tacos':' taco'}`).join(i?' and ':' y '))};
  const some=()=>{const L=shuffle(here).slice(0,n>4&&Math.random()<.5?2:1),t={};L.forEach(m=>t[m]=1+(Math.random()*(L.length>1?2:3)|0));return t};
  const top=()=>{const A=shuffle(Object.keys(TOPS)),r=Math.random(),mk=(k,set,o={})=>{const f=use(k);return [set,...fill(f,o,Object.fromEntries(Object.entries(o).map(([q,v])=>[q,TOPS[v]])))]};
