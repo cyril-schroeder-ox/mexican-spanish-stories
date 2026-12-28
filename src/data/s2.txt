@@ -1,0 +1,64 @@
+@@ s2 | El paciente | En la veterinaria: ¿es o está? | serestar
+= Consultorio de la doctora Paz, viernes, 8:15 de la mañana
+PAZ: ¿Nombre del paciente? || Name of the patient?
+YO: Solovino. || Solovino.
+PAZ: Otro. Este mes van seis. || Another one. That makes six this month.
+NAR: Solovino está debajo de una silla. La silla es más chica que él. || Solovino is under a chair. The chair is smaller than he is.
+YO: Se rasca todo el día, doctora. ¿{estar.pres.2^ser} enfermo? || He scratches all day long, doctor. Is he ill?
+ !ser PAZ: ¿Que si «es» un enfermo? Qué manera de hablar de él. || Whether he "is" a sick individual? What a way to talk about him.
+ why: Estar enfermo: how he is at the moment. As a noun, un enfermo is a patient.
+PAZ: Está sano. Tiene [pulgas|pulga]. Usted también, a estas alturas. || He's healthy. He has fleas. So do you, by this point.
+YO: ¿Y de qué raza {ser.pres.2^estar}? || And what breed is he?
+ !estar PAZ: La raza no se «está», se es. Aunque con este tengo mis dudas. || You don't "be" a breed for a while. Although with this one I have my doubts.
+ why: What he is, not how he is: ser.
+PAZ: Mitad labrador, mitad pastor y mitad sofá. || Half Labrador, half shepherd and half sofa.
+YO: Son tres mitades. || That's three halves.
+PAZ: Súbalo a la [báscula] y verá. || Put him on the scales and you'll see.
+NAR: La báscula marca veintiocho kilos. || The scales say twenty-eight kilos.
+YO: Para vivir en la calle, {estar.pres.2^ser} bastante gordito. || For somebody who lives on the street, he's looking rather plump.
+ !ser PAZ: Si «es» gordito, así nació y ni modo. Pero si está gordito, alguien le da de comer. || If he "is" plump, he was born that way and that's that. But if he's got plump, somebody is feeding him.
+ why: Estar gordito is a state you notice, compared with what you expected. Ser gordito is his build.
+PAZ: Muy cierto. Alguien le da de comer. Y no una sola persona. || Very true. Somebody is feeding him. And not just one person.
+
+= La cicatriz
+NAR: La doctora le revisa la panza. Se detiene. || The doctor examines his belly. She stops.
+PAZ: Mire. Una [cicatriz]. Muy bien cosida. || Look. A scar. Very neatly stitched.
+YO: Entonces antes {ser.imp.2^estar} de alguien. || So he used to be somebody's.
+ !estar PAZ: ¿«Estaba» de alguien? De vacaciones se está. De alguien se es. || You "are" on holiday, with estar. You belong to somebody with ser.
+ why: Belonging takes ser: ser de alguien. How things used to be: era.
+PAZ: Una operación así cuesta lo que una moto. Alguien la pagó. || An operation like that costs as much as a motorbike. Somebody paid for it.
+YO: ¿Y dónde {estar.pres.2^ser} esa persona? || And where is that person?
+ !ser PAZ: ¿Dónde «es»? Eso se pregunta de las fiestas. || Where "is" it being held? You ask that about parties.
+ why: Where somebody is: estar. Only events take ser: ¿dónde es la fiesta?
+PAZ: No tiene chip. Si él supiera hablar, le preguntaríamos. || He has no chip. If he could talk, we'd ask him.
+NAR: Solovino mira hacia la puerta. No la mira como quien quiere salir. La mira como quien espera que alguien entre. || Solovino looks towards the door. Not like someone who wants to get out. Like someone waiting for somebody to come in.
+PAZ: Falta la vacuna. ¿Quién lo detiene? || He still needs his jab. Who's going to hold him?
+
+? La aguja es larga.
+- Yo. Lo abrazo. || Me. I'll hug him. => abrazo
+- Usted, doctora. Yo no puedo ver. || You, doctor. I can't look. => cierro
+
+@abrazo NAR: Lo abrazas. Tiembla. Tú también. La aguja entra y nadie grita, salvo tú. || You hug him. He trembles. So do you. The needle goes in and nobody screams, except for you.
+@cierro NAR: Cierras los ojos. Cuando los abres, el perro ya tiene la vacuna y te está cuidando a ti. || You close your eyes. When you open them, the dog has had his jab and is looking after you.
+
+= La azotea, una hora después
+NAR: Nico trajo champú de su hermana, una cubeta y sus lentes de nadar. || Nico has brought his sister's shampoo, a bucket and his swimming goggles.
+NICO: ¡El agua parece chocolate! || The water looks like chocolate!
+YO: ¡No {ser.imp.2^estar} café, Nico! ¡{estar.imp.2^ser} sucio! || He wasn't brown, Nico! He was dirty!
+ !estar NICO: ¿Cómo que no «estaba» café? Estaba cafecísimo. Hasta el baño. || What do you mean he "wasn't looking" brown? He was as brown as can be. Until the bath.
+ !ser NICO: ¿«Era» sucio? ¿Hacía trampa en las cartas? || He "was" dirty? As in, he cheated at cards?
+ why: His real colour takes ser. He never was brown.
+ why: Dirty until the bath: a state, so estar. Ser sucio is a dirty character.
+NAR: Abajo de la mugre hay un perro blanco, con una mancha en el lomo en forma de aguacate. || Under the grime there is a white dog, with a patch on his back in the shape of an avocado.
+NICO: Es otro perro. || It's a different dog.
+NAR: Solovino se sacude. Ahora los tres están mojados, y la ropa limpia de doña Chela también. || Solovino shakes himself. Now all three of you are wet, and so is Doña Chela's clean washing.
+NICO: Te toca llenar su [cartilla]. Dice «Dueño». || You have to fill in his vaccination card. It says "Owner".
+
+? ¿Qué escribes?
+- Mi nombre. Con lápiz. || My name. In pencil. => minombre
+- Un signo de interrogación. || A question mark. => signo
+
+@minombre NICO: ¿Por qué con lápiz? || Why in pencil?
+@minombre YO: Por si alguien lo está buscando. || In case somebody is looking for him.
+@signo NICO: Qué misterioso. Como de espías. || Very mysterious. Like spies.
+> Más abajo, la doctora escribió: «Señas particulares: oreja izquierda caída, cicatriz en la panza. Alguien lo quiso mucho.» || Further down, the doctor had written: "Distinguishing marks: left ear down, scar on the belly. Somebody loved him very much."

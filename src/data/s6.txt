@@ -1,0 +1,66 @@
+@@ s6 | Cinco nombres | Lo que dijo cada quien: que había venido, que se iba | said
+= Panadería de Tencha, 7:10 de la mañana
+TENCHA: Es mi perro desde marzo. Viene diario a las siete. Hoy ya vino. Se llevó su pan y se fue. || He's been my dog since March. He comes every day at seven. He's already been today. He took his bread and left.
+YO: ¿Hoy? ¿Está bien? ¿Para dónde se fue? || Today? Is he all right? Which way did he go?
+TENCHA: Para el despacho del licenciado. Ahí duerme la siesta. || To the lawyer's office. That's where he has his nap.
+NICO: Tu perro tiene agenda. || Your dog has a schedule.
+
+= Despacho del licenciado Rocha, 9:30
+NAR: Hay un escritorio enorme. Debajo hay un cojín con pelos blancos. || There's an enormous desk. Under it there's a cushion with white hairs on it.
+ROCHA: ¿Vienen por lo del divorcio? || Are you here about the divorce?
+YO: Por lo del perro. La panadera nos dijo que ya {venir.plup.2} hoy y que se había ido para acá. || About the dog. The baker told us he had already been today and that he had gone this way.
+ !pret ROCHA: ¿Que ya «vino»? Para usted es hoy; para ella ya era historia. || That he already "came"? For you it's today; for her it was already history.
+ !cond ROCHA: ¿Que «vendría»? Eso es promesa. Ella hablaba de algo hecho. || That he "would come"? That's a promise. She was talking about something done.
+ why: She said «ya vino». Told afterwards, it moves one step back: había venido.
+ROCHA: Ah, Colega. Sí, estuvo aquí. Me ayuda con los clientes difíciles. || Ah, Colleague. Yes, he was here. He helps me with difficult clients.
+NICO: ¿Cómo ayuda? || How does he help?
+ROCHA: Bosteza. Por eso le compré su cojín. || He yawns. That's why I bought him his cushion.
+ROCHA: Se fue a las nueve. Al gimnasio, creo. Volverá mañana, como siempre. || He left at nine. To the gym, I think. He'll be back tomorrow, as always.
+
+? El licenciado saca un papel. «¿Usted se dice dueñ«o|a» del perro?»
+- «Yo solo le abrí la puerta.» || "I only opened the door for him." => puerta
+- «Sí. Y tengo su cartilla.» || "Yes. And I've got his vaccination card." => dueno
+
+@puerta ROCHA: Buena respuesta. Nadie le puede ganar un juicio a esa respuesta. || Good answer. Nobody can win a case against that answer.
+@dueno ROCHA: Interesante. Yo tengo su cojín. || Interesting. I've got his cushion.
+
+= Gimnasio Titanes, 10:15
+NAR: Betsy levanta una pesa con una mano y te saluda con la otra. || Betsy is lifting a dumbbell with one hand and waving to you with the other.
+BETSY: ¿Rocky? Claro. Cuenta las sentadillas. Si haces trampa, ladra. || Rocky? Of course. He counts the squats. If you cheat, he barks.
+YO: El licenciado nos dijo que lo {encontrar.cond.3/imp} aquí. || The lawyer told us we would find him here.
+ !fut BETSY: ¿Que lo «encontrarán»? Puede ser, pero no aquí. Ya se fue. || That you "will find" him? Maybe, but not here. He's already gone.
+ !pret BETSY: ¿Que ya lo «encontraron»? ¿Entonces qué hacen aquí? || That you already "found" him? Then what are you doing here?
+ why: A future seen from the past: encontraríamos. In speech, íbamos a encontrar says the same.
+BETSY: Estuvo un rato. Se veía cansado, como si no hubiera dormido. || He was here for a while. He looked tired, as if he hadn't slept.
+YO: En mi casa sale todos los días a las cinco. ¿Viene para acá? || At my place he goes out every day at five. Does he come here?
+BETSY: No. Yo también le pregunté eso a Tencha, y tampoco. A las cinco nadie lo tiene. || No. I asked Tencha that too, and he doesn't go there either. At five nobody has him.
+NAR: Jueves, Bolillo, Colega, Rocky, Solovino. Cinco nombres, cinco platos. Con razón pesa veintiocho kilos. || Thursday, Bolillo, Colleague, Rocky, Solovino. Five names, five bowls. No wonder he weighs twenty-eight kilos.
+NICO: ¿Y a las cinco? || And at five?
+BETSY: Una clienta lo vio una vez por el Hospital Civil. Camina muy derecho, dice, como quien va al trabajo. || A client saw him once near the Hospital Civil. He walks very upright, she says, like someone going to work.
+YO: ¿Le preguntaste si {ir.imp.2} con alguien? || Did you ask her if he was with anyone?
+ !pres BETSY: ¿Si «va» con alguien? Ahorita no sé. Yo hablo de aquella vez. || Whether he "is" with anyone? Right now I don't know. I'm talking about that time.
+ !pret BETSY: ¿Si «fue» con alguien? Iba, nada más. Caminando. || Whether he "went" with someone? He was just walking along.
+ why: Asked in the past, the present «¿va con alguien?» becomes iba.
+BETSY: Solo. Siempre solo. En la tarde les ayudo a buscarlo. || Alone. Always alone. I'll help you look for him this afternoon.
+
+= Tu casa, 3:30 de la tarde
+NAR: Doña Chela te espera con un mapa, tres colores y los lentes de ver de lejos. || Doña Chela is waiting for you with a map, three coloured pencils and her distance glasses.
+CHELA: A ver. ¿Qué dijo cada quien? || Let's see. What did each of them say?
+YO: Tencha dijo que {ser.imp.2} su perro desde marzo. || Tencha said he had been her dog since March.
+ !pret CHELA: ¿Que «fue» su perro? ¿Y ya no? || That he "was" her dog, once? And not any more?
+ !plup CHELA: ¿Que «había sido»? ¿Y dejó de serlo? No lo creo. || That he "had been"? And stopped? I don't think so.
+ why: She said «es mi perro desde marzo», and he still is. One step back: era.
+YO: El licenciado dijo que él mismo le {comprar.plup.2} un cojín. || The lawyer said he had bought him a cushion himself.
+ !imp CHELA: ¿Se lo «compraba»? ¿Uno diario? Qué bien les va a los abogados. || He "used to buy" it? One a day? Lawyers must be doing well.
+ why: He bought it before he told you: había comprado.
+YO: Y Betsy dijo que me {ayudar.cond.2/imp} a buscarlo. || And Betsy said she would help me look for him.
+ !pret CHELA: ¿Que ya «ayudó»? ¿Y dónde está el perro? || That she already "helped"? And where's the dog?
+ why: What she promised, told afterwards: ayudaría. Iba a ayudar and dijo que me ayudaba are heard as well.
+CHELA: Todos lo tienen un rato. Nadie lo tiene a las cinco. Son las cuatro y media. Póngase los zapatos. || They all have him for a while. Nobody has him at five. It's half past four. Put your shoes on.
+
+= Hospital Civil, 5:00 en punto
+NAR: Frente a la puerta de urgencias hay una banca de cemento. En la banca, muy derecho, está sentado un perro blanco. || Opposite the emergency entrance there is a concrete bench. On the bench, very upright, sits a white dog.
+NAR: No los ve. Mira la puerta. Cada vez que se abre, levanta la oreja que puede levantar. || He doesn't see you. He's looking at the door. Every time it opens, he raises the ear he can raise.
+MODESTA: ¿Vienen por él? || Have you come for him?
+NAR: Es una enfermera. Trae un vaso de agua, y no es para ella. || It's a nurse. She has a cup of water with her, and it isn't for her.
+> «Ya era hora», dice la enfermera, «de que alguien viniera por Capitán.» || "It was about time," says the nurse, "that somebody came for Capitán."

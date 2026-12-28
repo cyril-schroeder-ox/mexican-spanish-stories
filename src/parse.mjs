@@ -38,7 +38,7 @@ function script(f){const E=[];let ep,beat,last;rd(f).forEach((l,n)=>{
   for(const l of e.L)for(const o of l.o||[])(KNOWN[e.st]??=new Set()).add(o.flag)}
  for(const e of E)for(const l of e.L)for(const o of l.o||[])(KNOWN[e.st]??=new Set()).add(o.flag);return E}
 export function load(){
- const eps=[...'tdrflm'].flatMap(s=>[1,2,3,4,5,6,7,8,9,10].filter(n=>fs.existsSync(path.join(SRC,'data',s+n+'.txt'))).flatMap(n=>script(s+n+'.txt'))),gossip=script('gossip.txt'),hoy=script('hoy.txt'),gato=script('gato.txt');
+ const eps=[...'tdrflms'].flatMap(s=>[1,2,3,4,5,6,7,8,9,10].filter(n=>fs.existsSync(path.join(SRC,'data',s+n+'.txt'))).flatMap(n=>script(s+n+'.txt'))),gossip=script('gossip.txt'),hoy=script('hoy.txt'),gato=script('gato.txt');
  const [whatif,said]=['whatif.txt','said.txt'].map(f=>rd(f).map((l,n)=>{const p=l.split('||').map(x=>x.trim());if(p.length!=3)die(f,n,'three parts');const g=gaps(p[1],f,n);if(f=='said.txt')for(const x of g)x.sk='said';return {fact:p[0],es:p[1],en:p[2],g}}));
  const phrases=rd('phrases.txt').map((l,n)=>{const p=l.split('||').map(x=>x.trim());if(p.length!=3)die('phrases.txt',n,'three parts');return {q:p[0],o:p[1].split('|').map(x=>x.trim()),n:p[2]}});
  const check=rd('check.txt').map((l,n)=>{const [sk,r]=l.split(' | '),[es,en]=two(r,'check.txt',n);return {sk,es,en,g:gaps(es,'check.txt',n)}});

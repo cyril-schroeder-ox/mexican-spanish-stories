@@ -1,0 +1,66 @@
+@@ s1 | Solo vino | Pretérito e imperfecto: qué pasó y cómo era | past
+= Guadalajara, colonia Santa Tere, jueves, 9:40 de la noche
+NAR: Llevas un mes en Guadalajara. Rentas un cuarto en la azotea de doña Chela. El contrato tiene tres reglas: no fiestas, no humo, no animales. || You've been in Guadalajara for a month. You rent a room on Doña Chela's roof. The contract has three rules: no parties, no smoke, no animals.
+NAR: Esta noche cenas donde siempre: en el puesto del Güero. || Tonight you're having dinner in the usual place: at el Güero's stall.
+GÜERO: ¿La quieres media [ahogada|torta ahogada] o bien ahogada? || Do you want it half drowned or fully drowned?
+YO: Media. La de ayer me {hacer.pret.2} llorar. || Half. Yesterday's made me cry.
+ !imp GÜERO: ¿Te «hacía» llorar? ¿Toda la noche? Pica, pero no tanto. || It "used to make" you cry? All night long? It's hot, but not that hot.
+ why: Yesterday's torta, one event, over with: hizo, with a z.
+NAR: Detrás de ti, alguien suspira. || Behind you, somebody sighs.
+NAR: Es un perro color café con leche. Tiene una oreja parada y la otra no. Mira tu torta como otros miran el mar. || It's a dog the colour of milky coffee. It has one ear up and the other one isn't. It looks at your torta the way others look at the sea.
+YO: ¿Es tuyo? || Is it yours?
+GÜERO: No es de nadie. Los jueves cena aquí. || He doesn't belong to anyone. On Thursdays he has dinner here.
+YO: Pues cuando llegué, ya {estar.imp.2} sentado ahí, como un cliente. || Well, when I got here he was already sitting there, like a customer.
+ !pret GÜERO: ¿«Estuvo» sentado? ¿Y luego pagó y se fue? || He "sat there for a while"? And then he paid and left?
+ why: The scene was already like that when you arrived: imperfecto.
+
+? El perro no parpadea. ¿Qué haces?
+- Le doy un pedazo de pan. || I give him a piece of bread. => torta
+- No lo miro. Si lo miro, pierdo. || I don't look at him. If I look at him, I lose. => nolomiro
+
+@torta NAR: Se lo come sin masticar. Luego te mira como a alguien de la familia. || He eats it without chewing. Then he looks at you like one of the family.
+@nolomiro NAR: No lo miras. Él te mira por los dos. || You don't look at him. He looks at you for both of you.
+
+= Camino a casa
+NAR: Caminas cuatro cuadras. Oyes tus pasos. Atrás oyes otros, más cortos. || You walk four blocks. You hear your own footsteps. Behind them you hear others, shorter ones.
+NICO: ¡Oye! ¡Te viene siguiendo un perro! || Hey! There's a dog following you!
+NAR: Es Nico, del departamento 2. Tiene nueve años y ya debería estar dormido. || It's Nico, from flat 2. He's nine and he should be asleep by now.
+YO: No me sigue. Nada más {ir.pres.3} para el mismo lado. || He's not following me. We're just going the same way.
+ !imp NICO: ¿«Íbamos»? Pues siguen yendo. || You "were going"? Well, you still are.
+ !pret NICO: ¿«Fuimos»? Pero si ahí viene, mira. || You "went"? But he's right there, look.
+ why: Right now: vamos. Nada más is how Mexicans say "only".
+NICO: ¿Y cómo se llama? || And what's his name?
+YO: No tiene nombre. Yo no lo llamé. Solo {venir.pret.2}. || He hasn't got a name. I didn't call him. He just came.
+ !imp NICO: ¿Solo «venía»? ¿Y a medio camino se arrepintió? || He "was just coming"? And halfway here he changed his mind?
+ why: Venir has the stem vin- in the pretérito: vine, viniste, vino. He came, and here he is.
+NICO: ¡[Solovino|Solovino]! || Solovino!
+YO: Eso no es un nombre. || That's not a name.
+NICO: Así se llaman todos los perros que llegan solos. Mira, ya se lo sabe. || That's what all dogs that turn up on their own are called. Look, he already knows it.
+NAR: El perro mueve la cola. Puede ser por el nombre. También puede ser por la torta. || The dog wags his tail. It may be because of the name. It may also be because of the torta.
+
+= La escalera de doña Chela
+NAR: Doña Chela está en la escalera, con una cubeta y una opinión. || Doña Chela is on the stairs with a bucket and an opinion.
+CHELA: ¿Y ese animal? || And what is that animal?
+YO: No es mío, doña Chela. En cuanto {salir.pret.0} del puesto, me empezó a seguir. || He isn't mine, Doña Chela. As soon as I left the stall, he started following me.
+ !imp CHELA: ¿En cuanto «salía»? ¿Cuántas veces salió? || As soon as you "were leaving"? How many times did you leave?
+ why: En cuanto, one moment: salí, and the next thing happened.
+CHELA: Regla número tres. || Rule number three.
+YO: Ya sé. De niñ«o|a» le {pedir.imp.0} un perro a mi mamá todos los días, y siempre contestaba como usted. || I know. As a child I used to ask my mum for a dog every day, and she always answered the way you do.
+ !pret CHELA: ¿Se lo «pidió»? ¿Una sola vez? Entonces no lo quería tanto. || You "asked" her? Just the once? Then you didn't want one that badly.
+ why: Every day, as a habit: pedía, next to contestaba. No stem change in the imperfecto.
+CHELA: Una mujer inteligente, su mamá. || An intelligent woman, your mum.
+NAR: Cierra la puerta. El perro se queda en la banqueta. No ladra. No llora. Se sienta a esperar, como si supiera hacerlo muy bien. || She shuts the door. The dog stays out on the pavement. He doesn't bark. He doesn't whine. He sits down to wait, as if he were very good at it.
+NAR: A las once empieza a llover. || At eleven it starts to rain.
+
+? Desde tu ventana se ve la banqueta. El perro sigue ahí.
+- Bajo por él. || I go down for him. => bajo
+- Espero a que pare la lluvia. || I wait for the rain to stop. => espero
+
+@espero NAR: A las once y diez no para. A las once y once ya vas en la escalera, sin zapatos. || At ten past eleven it hasn't stopped. At eleven minutes past you're already on the stairs, with no shoes on.
+@bajo NAR: Bajas sin zapatos, para no hacer ruido. || You go down with no shoes on, so as not to make any noise.
+YO: Solo por esta noche. ¿Me oíste? || Just for tonight. Did you hear me?
+NAR: El perro sube la escalera delante de ti, como si conociera el camino. || The dog climbs the stairs in front of you, as if he knew the way.
+YO: ¿Cómo {saber.pret.2.mean} cuál es mi puerta? || How did he find out which door is mine?
+ !imp NAR: No sabía. Se acaba de enterar, por el olor de tus zapatos. || He didn't know. He has just found out, from the smell of your shoes.
+ why: Saber in the pretérito is the moment of finding out: supo. Sabía would mean he knew all along.
+> En la mañana encuentras un zapato. Antes eran dos. || In the morning you find one shoe. There used to be two.

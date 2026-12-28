@@ -523,3 +523,53 @@ deseo | wish | Pide un *deseo*. || Make a wish. | You pedir a wish, you don't ha
 maleta | suitcase | Hacer la *maleta*. || To pack. | Desempacar: to unpack.
 calzones | underwear (Mexico) | *Calzones* rojos para el amor. || Red underwear for love. | Yellow for money. Markets sell both all December.
 ahogarse | to drown, to choke | No *te ahogues* en un vaso de agua. || Don't drown in a glass of water. | Don't make a mountain out of a molehill.
+@ s1
+torta ahogada | sandwich drowned in tomato and chilli sauce | Una *torta ahogada*, por favor. || One torta ahogada, please. | The dish of Guadalajara. Media ahogada is mild, bien ahogada is not.
+Solovino | name for a dog that turned up by itself | Mi perro se llama *Solovino*. || My dog is called Solovino. | Solo vino: he just came. A classic Mexican name for strays.
+parpadear | to blink | No *parpadees*. || Don't blink. | From párpado, eyelid.
+@ s2
+pulga | flea | El perro tiene *pulgas*. || The dog has fleas. | Un mercado de pulgas is a flea market.
+raza | breed; race | ¿De qué *raza* es? || What breed is he? | In Mexico la raza is also "the people", "the gang".
+báscula | scales | Súbete a la *báscula*. || Get on the scales. | French bascule is a seesaw. Weighing machines used to be one.
+cicatriz | scar | Le quedó una *cicatriz*. || It left him a scar. | Latin cicatrix, French cicatrice. Plural cicatrices.
+panza | belly | Me duele la *panza*. || My tummy hurts. | Everyday word; estómago is the formal one. French panse.
+vacuna | vaccine, jab | Ya le toca la *vacuna*. || He's due his jab. | From vaca: the first vaccine came from cows.
+cartilla | vaccination card; official booklet | Trae la *cartilla* del perro. || Bring the dog's vaccination card. | From carta. Leerle la cartilla a alguien: to read someone the riot act.
+mugre | grime | Quítate esa *mugre*. || Get that grime off. | As an insult before a noun: este mugre coche, this lousy car.
+señas particulares | distinguishing marks | Tiene un lunar como *seña particular*. || He has a mole as a distinguishing mark. | Used on official forms. Señas are signs, also in lengua de señas.
+@ s3
+premio | treat; prize | Dale un *premio*. || Give him a treat. | Latin praemium. Prima is a bonus.
+bostezar | to yawn | Deja de *bostezar*. || Stop yawning. | Un bostezo: a yawn.
+perseguir | to chase; to persecute | El gato *persigue* al ratón. || The cat is chasing the mouse. | Like seguir: persigo, persiga.
+salchicha | sausage | Huevo con *salchicha*. || Eggs with sausage. | French saucisse. Un perro salchicha is a dachshund.
+baba | drool | Se le cae la *baba* por su nieta. || He dotes on his granddaughter. | Literally "his drool falls".
+hacerse el muerto | to play dead | *Se hizo el muerto* para no contestar. || He played dead so as not to answer. | Hacerse + el: to pretend to be. Hacerse el tonto, el dormido.
+@ s4
+pluma | feather; pen | Una almohada de *plumas*. || A feather pillow. | Latin pluma. In Spain a ballpoint is a bolígrafo; in Mexico, a pluma.
+maceta | flowerpot | Riega las *macetas*. || Water the pots. | From Italian mazzetto, a little bunch of flowers.
+resistol | glue | Pégalo con *resistol*. || Stick it with glue. | A Mexican brand that became the word. Elsewhere pegamento or cola.
+no manches | no way, you're kidding | ¡*No manches*! ¿En serio? || No way! Really? | The polite version of a ruder phrase. Literally "don't stain".
+agacharse | to crouch, to bend down | Me duele cuando *me agacho*. || It hurts when I bend down. | Agacharse is with your knees or your back, either will do.
+@ s5
+cohete | firework, rocket | Los *cohetes* asustan a los perros. || Fireworks scare dogs. | In Mexico any firework that bangs. A space rocket is a cohete too.
+plumón | marker pen | Escríbelo con *plumón*. || Write it in marker. | Mexican. In Spain it is rotulador, and plumón is down.
+recompensa | reward | Ofrecen una *recompensa*. || They're offering a reward. | French récompense.
+cartel | poster | Pegamos *carteles* en la calle. || We put up posters in the street. | With stress on the end. A drug cartel can be cartel or cártel.
+correa | lead, strap | Ponle la *correa*. || Put his lead on. | Also the belt in an engine or on a watch.
+@ s6
+despacho | office (of a lawyer or accountant) | El *despacho* del licenciado. || The lawyer's office. | From despachar, to deal with. Not a dispatch.
+siesta | nap | Se echó una *siesta*. || He had a nap. | From Latin sexta hora, the sixth hour.
+sentadilla | squat (exercise) | Hice cincuenta *sentadillas*. || I did fifty squats. | From sentarse.
+con razón | no wonder | ¡*Con razón* no contestaba! || No wonder he wasn't answering! | Literally "with reason": now it all makes sense.
+@ s7
+cadera | hip | Se rompió la *cadera*. || She broke her hip. | Latin cathedra, a chair: the same word as cathedral.
+banca | bench | Siéntate en la *banca*. || Sit on the bench. | In Spain, banco. In Mexico el banco is the bank or a stool.
+casa de reposo | nursing home | Vive en una *casa de reposo*. || He lives in a nursing home. | Kinder than asilo. Reposar: to rest.
+silla de ruedas | wheelchair | Lo llevan en *silla de ruedas*. || They take him in a wheelchair. | Rueda, wheel, Latin rota.
+dar de alta | to discharge (from hospital) | Mañana me *dan de alta*. || They're discharging me tomorrow. | Dar de baja is the opposite: to take off the list.
+cachucha | cap | Quítate la *cachucha*. || Take your cap off. | Mexican and Colombian. In other countries it is a vulgar word: say gorra there.
+@ s8
+bastón | walking stick | Camina con *bastón*. || He walks with a stick. | French bâton.
+acta | official record, minutes; certificate | Que quede en el *acta*. || Let the record show it. | Acta de nacimiento: birth certificate. El acta, but feminine: las actas.
+cómplice | accomplice | Mi hermana era mi *cómplice*. || My sister was my accomplice. | French complice. One form for everybody.
+acostumbrarse | to get used to | Ya *me acostumbré* al ruido. || I've got used to the noise. | Acostumbrarse a. Costumbre: a custom or a habit.
