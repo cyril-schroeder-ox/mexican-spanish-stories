@@ -40,6 +40,6 @@ NAR: En el patio de la panadería hay una cubeta llena. Güicho viene llegando e
 YO: Don Nacho, ¿y usted qué le {decir.pret.2} a Lupita? || Don Nacho, and what did you say to Lupita?
  !imp NACHO: ¿Qué le «decía»? Después, muchas cosas. Ese día, una. || What "did I use to say"? Later on, lots of things. That day, one.
  why: That day, that one sentence: dijo, for usted.
-NACHO: «¿Quiere una toalla o un pan?» Quiso las dos cosas. Veintiséis años. || "Would you like a towel or some bread?" She wanted both. Twenty-six years.
+NACHO: «¿Quiere una toalla o un pan?» Quiso las dos cosas. Cuarenta y dos años. || "Would you like a towel or some bread?" She wanted both. Forty-two years.
 NAR: En la esquina truena un Judas de cartón. La gente aplaude. || At the corner a cardboard Judas explodes. People clap.
 > El domingo, todo el barrio amanece con sol. Y con catarro. || On Sunday the whole neighbourhood wakes up to sunshine. And a cold.

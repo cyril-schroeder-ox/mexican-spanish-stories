@@ -32,9 +32,9 @@ If both verbs have the same subject, drop que and use the infinitive: vine para 
 Siempre y cuando is "as long as" and very common in Mexico. It also takes the subjunctive.
 Habla más fuerte *para que* te oiga la abuela. || Speak louder so that Grandma can hear you. | para, porque, así que | Two different subjects, you and Grandma: para que + subjunctive.
 Vine *para* ayudarte. || I came to help you. | para que, por que, así que | The same person comes and helps, so para + infinitive.
-Te presto el coche, *siempre y cuando* le eches gasolina. || I'll lend you the car, as long as you put petrol in it. | a menos que, aunque no, para que | Siempre y cuando: "provided that". Not "always and when".
-No digo nada, *a menos que* me pregunten. || I won't say anything unless they ask me. | para que, en cuanto, ya que | A menos que: "unless", always with the subjunctive. French à moins que.
-Salió *sin que* nadie la viera. || She left without anybody seeing her. | sin, para que, a menos que | Two subjects, she and nobody: sin que + subjunctive. With one: salió sin hablar.
+Te presto el coche, *siempre y cuando* le eches gasolina. || I'll lend you the car, as long as you put petrol in it. | a menos que, aunque no, por si | Siempre y cuando: "provided that". Not "always and when".
+No digo nada, *a menos que* me pregunten. || I won't say anything unless they ask me. | así que, en cuanto, ya que | A menos que: "unless", always with the subjunctive. French à moins que.
+Salió *sin que* nadie la viera. || She left without anybody seeing her. | sin, así que, a menos que | Two subjects, she and nobody: sin que + subjunctive. With one: salió sin hablar.
 Llévate un suéter *por si* hace frío. || Take a jumper in case it's cold. | para que, a menos que, así que | Por si takes the indicative, unlike en caso de que. Por si las dudas: "just in case".
 @ time | Mientras, apenas, en cuanto | While, as soon as, still
 En cuanto and apenas: "as soon as". For what is still to come they take the subjunctive: en cuanto llegue. Mientras is "while"; with the subjunctive, "as long as".
@@ -50,8 +50,8 @@ Trabajo aquí *desde hace* tres años. || I've been working here for three years
 O sea: "I mean, in other words". Pues: "well", to begin an answer or gain time. Es que: "the thing is", to open an excuse. De hecho: "in fact". Por cierto: "by the way".
 Actualmente is "at present", never "actually", which is de hecho or en realidad. French actuellement is the reliable friend here.
 Además is "besides, what's more". Total, on its own, is "anyway, in the end": total, no fuimos.
-—¿Por qué no viniste? —*Es que* se me hizo tarde. || "Why didn't you come?" "The thing is, I was running late." | O sea, De hecho, Además | Es que opens the excuse. It is softer than porque.
-Me dejó en visto. *O sea*, ya no quiere hablar conmigo. || He left me on read. In other words, he doesn't want to talk to me any more. | Por cierto, En cambio, Es que | O sea restates it more clearly: "that is, I mean".
+—¿Por qué no viniste? —*Es que* se me hizo tarde. || "Why didn't you come?" "The thing is, I was running late." | Sin embargo, De hecho, Además | Es que opens the excuse. It is softer than porque.
+Me dejó en visto. *O sea*, ya no quiere hablar conmigo. || He left me on read. In other words, he doesn't want to talk to me any more. | Por cierto, En cambio, Aunque | O sea restates it more clearly: "that is, I mean".
 No es mala persona. *De hecho*, me ayudó mucho. || He isn't a bad person. In fact, he helped me a lot. | Actualmente, Por cierto, En cambio | De hecho backs up what you have just said: "in fact, actually". Actualmente means "currently".
 *Por cierto*, ¿ya le pagaste a doña Lucha? || By the way, have you paid Doña Lucha yet? | De hecho, Por lo tanto, O sea | Por cierto changes the subject: "by the way". It doesn't mean "for certain".
 Es tarde y, *además*, está lloviendo. || It's late and, what's more, it's raining. | sin embargo, en cambio, o sea | Además adds a further argument.

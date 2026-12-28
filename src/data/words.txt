@@ -1097,7 +1097,6 @@ confianzudo|too familiar, taking liberties
 cempasúchil|Mexican marigold, the flower of the dead
 junio|June
 altar|altar
-fútbol|football
 volumen|volume
 figura|figure, figurine
 porcelana|porcelain
@@ -1829,3 +1828,8 @@ humanos|humans
 federal|federal
 alrededor|around
 daño|harm, damage
+alejada|far away, set apart
+niveles|levels
+encargaron|they ordered
+presidenta|president (a woman)
+corregía|corrected (used to correct)

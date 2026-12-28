@@ -15,7 +15,7 @@ NAR: Ximena abraza a su papá. Después le pega en el brazo. Después lo abraza 
 XIMENA: ¡Tres noches leyendo los contratos de ese tipo! || Three nights reading that man's contracts!
 YO: Xime, ¿por qué no {avisar.pret.1}? || Xime, why didn't you let us know?
  !imp XIMENA: ¿Que por qué no «avisaba»? ¿Querías un boletín cada mañana? || Why didn't I "use to let you know"? Did you want a bulletin every morning?
- !perf XIMENA: ¿«Has avisado»? Ya, ya, primo de Madrid. || "Has avisado"? All right, all right, cousin from Madrid.
+ !perf XIMENA: ¿«Has avisado»? Ya, ya, prim«o|a» de Madrid. || "Has avisado"? All right, all right, cousin from Madrid.
  why: One thing she didn't do in a time that is over: no avisaste. French would say tu n'as pas prévenu; Mexico keeps the pretérito.
 XIMENA: Porque Damián lee los mensajes de mi papá. Él mismo le puso la contraseña. || Because Damián reads my dad's messages. He set up the password for him himself.
 NAR: Todos miran a Beto. || Everyone looks at Beto.

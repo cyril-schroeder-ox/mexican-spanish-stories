@@ -36,7 +36,7 @@ YO: No creo que se les haya {olvidar.part.2}. || I don't think they've forgotten
  !ger INÉS: ¿«Haya olvidando»? Haya, y luego olvidado. || Haya, and then olvidado.
  !inf INÉS: ¿«Haya olvidar»? Haya olvidado, corazón. || Haya olvidado, dear.
  why: Haya + participle: se les haya olvidado. No creo que asks for the subjunctive, and the forgetting would already have happened.
-NAR: En ese momento entra Güicho con un pastel enorme. Lo mandaron de Chicago en marzo. Pagado, con nombre y todo. || At that moment Güicho comes in with an enormous cake. It was ordered from Chicago in March. Paid for, with a name and everything.
+NAR: En ese momento entra Güicho con un pastel enorme. Lo encargaron desde Chicago en marzo. Pagado, con nombre y todo. || At that moment Güicho comes in with an enormous cake. It was ordered from Chicago in March. Paid for, with a name and everything.
 GÜICHO: Este sí tenía nombre: «Para la jefa». || This one did have a name: "For the boss".
 INÉS: Ay, mis muchachos. || Oh, my boys.
 YO: ¿Ve? No {olvidar.pret.2.seme=se les olvidó:se les}. || You see? They didn't forget.

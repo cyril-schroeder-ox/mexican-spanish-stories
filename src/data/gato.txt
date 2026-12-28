@@ -25,7 +25,7 @@ QUIROGA: Espérese. Ese gato vio algo. Tiene cara de testigo. || Wait. That cat 
 - Me lo como y me quedo. || I eat it and stay. => policia
 @policia QUIROGA: Contratado. No le digan a mi jefe. || Hired. Don't tell my boss.
 @libre QUIROGA: Típico. Come y no declara. || Typical. It eats and doesn't testify.
-> En la bolsa de la comandante había un boleto de camión. Iba al sur. || In the inspector's bag there was a bus ticket. It was going south.
+> En la bolsa de la comandante había un boleto de camión. Iba al sur. || In the commander's bag there was a bus ticket. It was going south.
 @@z4|El perico|The parrot|
 NAR: En la terminal conociste a un perico que lo sabía todo. O eso decía. || At the bus station you met a parrot who knew everything. Or so he said.
 PERICO: ¡Tabaco y jabón! ¡Tabaco y jabón! Yo conozco ese olor. || Tobacco and soap! Tobacco and soap! I know that smell.
