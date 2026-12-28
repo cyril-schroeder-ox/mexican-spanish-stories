@@ -1,0 +1,56 @@
+@@ s3 | ¡Siéntate! | Órdenes para un perro: ven, no muerdas, dámela | cmd
+= Un parque de Santa Tere, sábado, 10:00
+NAR: Doña Chela no sabe nada. O no ha dicho nada, que no es lo mismo. || Doña Chela knows nothing. Or she hasn't said anything, which isn't the same.
+NICO: Hoy lo educamos. Soy experto. Vi tres videos. || Today we train him. I'm an expert. I've watched three videos.
+YO: Está bien. Solovino, ¡{sentar.cmd.1=siéntate:te}! || All right. Solovino, sit!
+ !pres NICO: Le dijiste «te sientas». Eso no es una orden, es un chisme. || You told him "you're sitting down". That isn't an order, it's gossip.
+ why: Tú command, with te joined on: siéntate. The accent keeps the stress where it was.
+NAR: Solovino bosteza. || Solovino yawns.
+NICO: Más firme. || Firmer.
+YO: ¡{venir.cmd.1} acá! || Come here!
+ !pres NICO: ¿«Vienes» acá? Suena a pregunta. Y ya contestó que no. || "You're coming" here? It sounds like a question. And he's already answered no.
+ why: One of the eight short commands: ven, ten, pon, sal, haz, di, ve, sé.
+NAR: Solovino va. Hacia el otro lado. Ahí hay una paloma. || Solovino does come. In the other direction. There's a pigeon there.
+YO: ¡No, no, no! ¡No la {perseguir.ps.1.cmd}! || No, no, no! Don't chase it!
+ !pres NICO: «No la persigues.» ¿Cómo que no? ¡Mira cómo corre! || "You aren't chasing it." What do you mean? Look at him run!
+ !cmd NICO: Con «no» cambia. Hasta mi maestra lo dice. || With "no" it changes. Even my teacher says so.
+ why: A negative command takes the subjunctive: no la persigas, like seguir, siga.
+NAR: La paloma se va. Solovino la despide con la cola. No quería comérsela. Quería platicar. || The pigeon leaves. Solovino waves it off with his tail. He didn't want to eat it. He wanted to chat.
+
+= Media hora después
+NICO: El video dice que hay que darle un [premio] cada vez. || The video says you have to give him a treat every time.
+NAR: Nico trae salchichas. De repente, Solovino es el primero de la clase. || Nico has brought sausages. Suddenly, Solovino is top of the class.
+YO: Nico, no se las {dar.ps.1.cmd} todas. || Nico, don't give him all of them.
+ !pres NICO: «No se las das todas.» Claro que no: guardé una para mí. || "You aren't giving him" all of them. Of course I'm not: I've kept one for me.
+ why: No + subjunctive: no se las des. Dar is one of the short ones: dé, des, dé.
+NICO: Ya se comió cuatro. Falta la que tiene en la boca. || He's already eaten four. Not counting the one in his mouth.
+YO: Eso no es una salchicha. ¡Es mi llave! ¡{soltar.cmd.1=suéltala:la}! || That's not a sausage. It's my key! Drop it!
+ !pres NICO: «La sueltas.» Sí, algún día. || "You drop it." Yes, some day.
+ why: Soltar changes o to ue, and la is joined on: suéltala.
+NAR: La suelta. Está llena de baba, pero es una llave educada. || He drops it. It's covered in drool, but it's a well-trained key.
+
+? Queda una salchicha. ¿Qué le enseñan?
+- A dar la pata. || To give his paw. => pata
+- A hacerse el muerto. || To play dead. => muerto
+
+@pata YO: Solovino, ¡{dar.cmd.1=dame:me} la pata! || Solovino, give me your paw!
+ why: Da + me: dame. No accent needed, because the stress stays where it belongs.
+@pata NAR: Te da la pata. La izquierda, luego la derecha, luego la izquierda. Parece que ya sabía. || He gives you his paw. The left one, then the right one, then the left one. It looks as though he already knew how.
+@muerto YO: Solovino, ¡{hacer.cmd.1=hazte:te} el muerto! || Solovino, play dead!
+ why: Haz + te: hazte. Hacerse el muerto is to pretend to be dead; hacerse el tonto works the same way.
+@muerto NAR: Cae de lado, estira las patas y suspira. Una señora se persigna. Parece que ya sabía. || He falls on his side, stretches out his legs and sighs. A lady crosses herself. It looks as though he already knew how.
+NICO: ¡Es un genio! || He's a genius!
+YO: O alguien se lo enseñó antes. || Or somebody taught him before.
+
+= La puerta de la casa
+NAR: Regresan. Doña Chela está barriendo la banqueta. || You come back. Doña Chela is sweeping the pavement.
+YO: Nico, no {decir.ps.1.cmd} nada. Yo hablo. || Nico, don't say anything. I'll do the talking.
+ !pres NICO: Es que todavía no digo nada. || I'm not saying anything yet.
+ !cmd NICO: ¿No «di» nada? Eso hasta el perro lo oyó raro. || Even the dog thought that sounded odd.
+ why: Digo gives diga, digas: no digas nada.
+CHELA: Buenas tardes. ¿Y ese perro blanco? || Good afternoon. And that white dog?
+YO: Es… otro perro, doña Chela. || He's… a different dog, Doña Chela.
+CHELA: Ya veo. El de antier era café. || I see. The one from the day before yesterday was brown.
+NAR: Solovino se sienta. Nadie se lo pidió. Doña Chela lo mira. Él mira la escoba. || Solovino sits down. Nobody asked him to. Doña Chela looks at him. He looks at the broom.
+CHELA: Que no se quede aquí. Y límpiense las patas. Los tres. || He's not to stay here. And wipe your paws. All three of you.
+> Esa noche, en tu puerta aparece un plato hondo. No dice de quién es. || That night a bowl appears at your door. It doesn't say whose it is.

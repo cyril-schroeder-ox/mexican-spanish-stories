@@ -1,0 +1,60 @@
+@@ s5 | Se busca | Lo que buscas: un perro que tiene, alguien que sepa | rel
+= Calle Andrés Terán, fiesta de la parroquia, 8:50 de la noche
+NAR: Hay banda, hay churros y hay un castillo de fuegos artificiales de quince metros. Solovino lleva una correa nueva. || There's a band, there are churros and there's a fifteen-metre firework tower. Solovino is wearing a new lead.
+NICO: ¿Los perros saben qué es un [cohete]? || Do dogs know what a firework is?
+NAR: ¡Pum! || Bang!
+NAR: Miras la correa. La correa sigue ahí. El perro no. || You look at the lead. The lead is still there. The dog isn't.
+YO: ¡Solovino! ¡Solovino! || Solovino! Solovino!
+YO: ¡Señora! Busco un perro blanco que {tener.pres.2.rel} una mancha en el lomo. || Excuse me! I'm looking for a white dog that has a patch on his back.
+ !ps SEÑORA: ¿Que «tenga» una mancha? ¿Cualquiera? Allá venden cachorros. || One that "might have" a patch? Any one will do? They sell puppies over there.
+ why: This dog exists and you know him: indicative, tiene. Tenga would mean any dog that fits.
+SEÑORA: Pasó corriendo hace rato. Se llevó un churro. || He ran past a while ago. He took a churro.
+NICO: Es él. || That's him.
+NAR: Lo buscan hasta las dos de la mañana. Encuentran cuatro perros, dos zapatos y a un tío de Nico. A Solovino, no. || You look for him until two in the morning. You find four dogs, two shoes and an uncle of Nico's. Not Solovino.
+
+= Cocina de doña Chela, 7:00 de la mañana
+NAR: Doña Chela puso café sin que nadie se lo pidiera. || Doña Chela has made coffee without being asked.
+CHELA: Llorando no se encuentra a nadie. Hay que hacer carteles. || Nobody was ever found by crying. We need to make posters.
+YO: Necesito una foto donde no {salir.ps.2.rel} movido. || I need a photo where he isn't blurred.
+ !pres CHELA: ¿Una donde no «sale» movido? ¿Cuál es? Enséñemela. || One where he "isn't" blurred? Which one is it? Show me.
+ why: You don't know yet if such a photo exists: subjunctive, salga.
+NICO: Hay una. Sale dormido. || There is one. He's asleep in it.
+CHELA: Escríbale grande. Mi comadre no ve nada sin lentes. || Write it in big letters. My friend can't see a thing without her glasses.
+YO: ¿Tiene un plumón que se {leer.ps.2.rel} desde lejos? || Have you got a marker you can read from a distance?
+ !pres CHELA: ¿Uno que ya «se lee» desde lejos? El plumón no se lee, se usa. || One that you already "can read" from far away? You don't read a marker, you use it.
+ why: Any marker that does the job, and you don't know if she has one: subjunctive, lea.
+
+? Falta la recompensa.
+- «Recompensa: mil pesos.» || "Reward: one thousand pesos." => milpesos
+- «Recompensa: una torta ahogada.» || "Reward: one torta ahogada." => tortas
+
+@milpesos CHELA: ¿Y de dónde va a sacar mil pesos? || And where are you going to get a thousand pesos?
+@milpesos YO: Usted me renta. No pregunte. || You're my landlady. Don't ask.
+@tortas CHELA: Eso funciona mejor que el dinero. || That works better than money.
+NAR: El cartel dice: «Se busca. Blanco, orejas en desacuerdo, mancha de aguacate. Responde al nombre de Solovino. Bueno, a veces.» || The poster says: "Lost. White, ears that disagree, avocado patch. Answers to the name of Solovino. Well, sometimes."
+
+= El barrio, todo el día
+NAR: Pegan sesenta carteles. En la tortillería, en la iglesia, en un camión que se va con el cartel a Zapopan. || You put up sixty posters. At the tortilla shop, at the church, on a bus that leaves for Zapopan with the poster on it.
+YO: Güero, ¿conoces a alguien que lo {ver.psp.2.rel}? || Güero, do you know anyone who has seen him?
+ !perf GÜERO: ¿A alguien que lo «ha visto»? Pues sí: yo, todos los jueves. || Somebody who "has seen" him? Well yes: me, every Thursday.
+ !pret GÜERO: ¿Que lo «vio»? ¿Cuándo? ¿Quién? ¿Ya tienes una pista? || Who "saw" him? When? Who? Have you got a lead already?
+ why: Somebody who may not exist, and something already past: subjunctive, haya visto.
+GÜERO: Hoy es jueves. Si no viene hoy, me preocupo. || It's Thursday today. If he doesn't come today, I'll start worrying.
+NAR: Se hacen las nueve. Se hacen las diez. El Güero no vende la última torta. La deja en el banco, por si acaso. || Nine o'clock comes. Ten o'clock comes. El Güero doesn't sell the last torta. He leaves it on the stool, just in case.
+GÜERO: Yo le digo Jueves. || I call him Thursday.
+YO: ¿Cómo que Jueves? || What do you mean, Thursday?
+GÜERO: Pues de algún modo le tenía que decir. || Well, I had to call him something.
+YO: No hay nadie en este barrio que no lo {querer.ps.2.rel}, ¿verdad? || There's nobody in this neighbourhood who doesn't love him, is there?
+ !pres GÜERO: ¿Que no lo «quiere»? Dime quién y no le vendo. || Who "doesn't love" him? Tell me who and I won't serve them.
+ why: No hay nadie que: a person who doesn't exist, so subjunctive, quiera.
+
+= Tu cuarto, 11:40 de la noche
+NAR: Suena el teléfono. || The phone rings.
+@milpesos NAR: Es la llamada número diecinueve. Las primeras dieciocho querían los mil pesos y describían un perro negro. || It's call number nineteen. The first eighteen wanted the thousand pesos and described a black dog.
+@tortas NAR: Es la llamada número doce. Las primeras once preguntaban si la torta era con todo. || It's call number twelve. The first eleven asked if the torta came with everything.
+TENCHA: ¿Usted puso el cartel? Soy Tencha, de la panadería. || Are you the one who put up the poster? I'm Tencha, from the bakery.
+YO: ¡Sí! ¿Encontró a alguien que {saber.ps.2.rel} algo? || Yes! Did you find anyone who knows something?
+ !pres TENCHA: ¿Alguien que «sabe» algo? Sí: yo, señor«|a». Escúcheme. || Someone who "knows" something? Yes: me. Listen.
+ why: You are still hoping such a person exists: sepa.
+TENCHA: Está mal su cartel. El perro es mío. Y no se llama así. Se llama Bolillo. || Your poster is wrong. The dog is mine. And that's not his name. He's called Bolillo.
+> Antes de medianoche llaman otras dos personas. Las dos dicen lo mismo, con otro nombre. || Before midnight two more people call. They both say the same thing, with a different name.

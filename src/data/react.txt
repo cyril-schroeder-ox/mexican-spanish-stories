@@ -34,3 +34,7 @@ h ¿«X»? A ver, despacito, escalón por escalón. || "X"? Let's hear it slowly
 z ¿Miau? Sonó como «X». Otra vez. || Miaow? It sounded like "X". Again.
 z «X». El gato se corrige una pata. Y el verbo. || "X". The cat corrects one of its paws. And the verb.
 z ¿«X»? Ni en siete vidas. || "X"? Not in seven lives.
+s ¿«X»? El perro inclinó la cabeza. Mala señal. || "X"? The dog tilted his head. A bad sign.
+s ¿Cómo que «X»? Hasta Solovino entendió otra cosa. || What do you mean, "X"? Even Solovino understood something else.
+s ¿«X»? A ver, otra vez, y te doy un premio. || "X"? Come on, once more, and I'll give you a treat.
+s «X». Alguien bostezó, y no fue el perro. || "X". Somebody yawned, and it wasn't the dog.

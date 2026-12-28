@@ -1,0 +1,56 @@
+@@ s4 | Fue el viento | Accidentes sin culpable: se me olvidó, se le cayó | seme
+= Tu cuarto, dos semanas después, 6:20 de la tarde
+NAR: Dejaste a Solovino cuatro horas solo. Abres la puerta. || You left Solovino on his own for four hours. You open the door.
+NAR: Está nevando. No, son plumas. Tenías una almohada. || It's snowing. No, those are feathers. You used to have a pillow.
+NICO: ¡No manches! ¿Qué pasó aquí? || Wow! What happened here?
+YO: Es mi culpa. {olvidar.pret.2.seme=se me olvidó:se me} sacarlo a pasear. || It's my fault. I forgot to take him out for a walk.
+ !imp NICO: ¿Se te «olvidaba»? ¿Todos los días? Pobre. || You "used to forget"? Every day? Poor thing.
+ why: Se me olvidó: it slipped my mind. What was forgotten, sacarlo, is the subject, so third person singular.
+NAR: Solovino está sentado en medio de las plumas. Tiene una en la nariz. Pone cara de testigo. || Solovino is sitting in the middle of the feathers. He has one on his nose. He puts on the face of a witness.
+NICO: Se comió la almohada, el control de la tele… ¿y eso qué era? || He ate the pillow, the TV remote… and what was that?
+YO: Mis [chanclas|chancla]. Ya no tengo ni un par completo. || My flip-flops. I haven't got a single complete pair left.
+NICO: ¿Y ese ruido? || And that noise?
+NAR: ¡Crac! Viene del patio. La puerta está abierta. El perro ya no está en las plumas. || Crash! It comes from the courtyard. The door is open. The dog is no longer among the feathers.
+
+= El patio de doña Chela
+NAR: En el piso hay tierra, un geranio y treinta y dos pedazos de una [maceta]. En medio, Solovino. || On the floor there is soil, a geranium and thirty-two pieces of a flowerpot. In the middle, Solovino.
+NICO: Esa era de su mamá. De Tonalá. Tiene como cien años. || That was her mother's. From Tonalá. It's about a hundred years old.
+YO: Tenía. Mira, corrió atrás de un gato y {caer.pret.2.seme=se le cayó:se le}. || It was. Look, he ran after a cat and it fell because of him.
+ !imp NICO: ¿Se le «caía»? ¿Y la alcanzó a agarrar? || It "was falling"? And did he manage to catch it?
+ why: Se le cayó: le is the one it happened to, the dog. Se cayó alone would leave him out of it.
+NICO: Podemos pegarla. Tengo [resistol]. || We can stick it together. I've got glue.
+YO: ¿Treinta y dos pedazos? || Thirty-two pieces?
+NICO: Tengo mucho resistol. || I've got a lot of glue.
+NAR: Se oyen unas llaves en la calle. Doña Chela regresa del mercado. || You hear keys in the street. Doña Chela is coming back from the market.
+YO: ¡Nico, las plumas! ¡{quedar.pret.4.seme=se nos quedaron:se nos} pegadas en la ropa! || Nico, the feathers! They've got stuck to our clothes!
+ !imp NICO: ¿Se nos «quedaban»? Ahí siguen. || They "used to stay" on us? They're still there.
+ why: The feathers are the subject, so the verb is plural: quedaron. Nos is who suffers it.
+CHELA: Buenas. ¿Por qué parecen gallinas? || Afternoon. Why do you two look like chickens?
+
+? Doña Chela ve la maceta. Nadie respira.
+- «Fue Solovino. Vive conmigo desde hace dos semanas.» || "It was Solovino. He's been living with me for two weeks." => confieso
+- «Fue el viento.» || "It was the wind." => viento
+
+@confieso CHELA: Ya lo sé. ¿Quién cree que le puso el plato? || I know. Who do you think put the bowl there?
+@confieso NAR: Silencio. Solovino baja la oreja que podía bajar. || Silence. Solovino lowers the one ear that he could lower.
+@viento CHELA: El viento. Qué viento tan peludo. || The wind. What a hairy wind.
+@viento NAR: El viento mueve la cola. || The wind wags its tail.
+YO: Doña Chela, de verdad lo siento. No sé qué decir. {romper.pret.2.seme=se nos rompió:se nos} su maceta. || Doña Chela, I'm really sorry. I don't know what to say. We've broken your flowerpot.
+ !imp CHELA: ¿Se les «rompía»? Se rompe una vez. Con eso basta. || It "used to break" on you? It only breaks once. That's enough.
+ why: Se nos rompió admits it happened to you and leaves out any intention. Rompimos su maceta sounds as if you had meant to.
+CHELA: Era fea. || It was ugly.
+NICO: ¿Cómo? || What?
+CHELA: Era feísima. Mi mamá la quería mucho y a mí me daba pena tirarla. Cuarenta años regando esa cosa. || It was hideous. My mother loved it and I felt bad about throwing it out. Forty years of watering that thing.
+NAR: Se agacha, junta la tierra con las manos y mira a Solovino. || She crouches, gathers up the soil with her hands and looks at Solovino.
+CHELA: Un mes. A prueba. Y el geranio se cambia de maceta hoy mismo. || One month. On trial. And the geranium gets a new pot this very day.
+YO: Gracias, doña Chela. No {ocurrir.imp.2.seme=se me ocurría:se me} cómo decírselo. || Thank you, Doña Chela. I couldn't think how to tell you.
+ !pret CHELA: ¿No se le «ocurrió»? En dos semanas, ni una idea. || It "didn't occur" to you? In two weeks, not one idea.
+ why: Ocurrírsele algo a alguien: to come up with something. All that time nothing came to mind, so imperfecto.
+CHELA: Con un perro que ladra en mi azotea a las seis de la mañana, no hacía falta. || With a dog barking on my roof at six in the morning, there was no need.
+
+= La nueva maceta
+NAR: Es una lata de chiles. Queda mejor que la otra. || It's a chilli tin. It looks better than the old one.
+CHELA: ¿Y ese animal por qué se va todos los días a las cinco? || And why does that animal go off every day at five?
+YO: ¿Cómo que se va? || What do you mean, he goes off?
+CHELA: Baja la escalera y sale con el señor del 3. Regresa a las siete, muy serio, y se acuesta. Yo pensé que usted lo mandaba. || He goes down the stairs and leaves with the man from flat 3. He comes back at seven, very serious, and lies down. I thought you sent him.
+> A las cinco del día siguiente, Solovino mira el reloj de la cocina. De verdad lo mira. || At five the next day, Solovino looks at the kitchen clock. He really does look at it.

@@ -1829,3 +1829,57 @@ niveles|levels
 encargaron|they ordered
 presidenta|president (a woman)
 corregía|corrected (used to correct)
+animal|animal
+inteligente|intelligent
+consultorio|surgery, doctor's practice
+paciente|patient
+sano|healthy
+alturas|heights; a estas alturas: by now, at this point
+labrador|Labrador
+gordito|plump, chubby
+operación|operation
+chip|chip
+champú|shampoo
+cafecísimo|as brown as can be
+lomo|back (of an animal)
+signo|sign; signo de interrogación: question mark
+interrogación|question mark; questioning
+misterioso|mysterious
+hondo|deep; plato hondo: bowl
+experto,experta|expert
+video|video
+antier|the day before yesterday
+control|control; remote control
+par|pair
+geranio|geranium
+gallina|hen
+peludo|hairy, furry
+feísima,feísimo|very ugly
+parroquia|parish church
+castillo|castle; here: firework tower
+artificiales|artificial; fuegos artificiales: fireworks
+pum|bang
+cachorro|puppy
+desacuerdo|disagreement
+tortillería|tortilla shop
+dieciocho|eighteen
+agenda|diary, schedule
+colega|colleague
+gimnasio|gym
+juicio|trial, court case; judgement
+titanes|titans
+civil|civil
+urgencias|emergencies; emergency department
+cemento|cement, concrete
+ambulancia|ambulance
+reposo|rest
+rueda|wheel
+lengua|tongue; language
+rodilla|knee
+pariente|relative
+sesión|session
+jurídicamente|legally
+desastre|disaster
+seña|sign, mark
+lunar|mole, beauty spot
+particular|particular; private

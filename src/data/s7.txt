@@ -1,0 +1,68 @@
+@@ s7 | La banca | Cuánto tiempo: lleva meses esperando, desde cuándo | dur
+= Hospital Civil, 5:05 de la tarde
+YO: ¿Cuánto tiempo {llevar.pres.2.dur} viniendo? || How long has he been coming here?
+ !pret MODESTA: ¿Cuánto «llevó»? Pero si no ha dejado de venir. || How long "did he spend"? But he hasn't stopped coming.
+ !imp MODESTA: ¿Cuánto «llevaba»? ¿Hasta cuándo? Si ahí está sentado. || How long "had he been"? Until when? He's sitting right there.
+ why: Llevar + gerund, in the presente, for something still going on. English says "has been coming".
+MODESTA: Siete meses. Todos los días, de cinco a seis. Es la hora de visita. || Seven months. Every day, from five to six. Those are the visiting hours.
+MODESTA: Trajeron a un señor en ambulancia, con la cadera rota. Don Fermín. El perro llegó corriendo atrás. Nueve cuadras. || They brought a gentleman in an ambulance with a broken hip. Don Fermín. The dog arrived running behind it. Nine blocks.
+NICO: ¿Y dónde está el señor? || And where's the gentleman?
+MODESTA: Estuvo aquí dos semanas. Luego lo pasaron a una casa de reposo. || He was here for two weeks. Then they moved him to a nursing home.
+MODESTA: Salió por la otra puerta. || He left by the other door.
+NAR: Nadie dice nada. Un camión pasa. El perro no voltea. || Nobody says anything. A bus goes by. The dog doesn't turn his head.
+NICO: ¿Nadie le avisó? || Nobody told him?
+MODESTA: ¿Cómo se le avisa a un perro? || How do you tell a dog?
+YO: ¿Desde cuándo no lo {visitar.pres.2.dur} nadie? A don Fermín, digo. || Since when has nobody visited him? Don Fermín, I mean.
+ !pret MODESTA: ¿Desde cuándo no lo «visitó»? Dígalo como si siguiera, porque sigue. || Say it as if it were still going on, because it is.
+ why: Desde cuándo with the presente: nobody visits him, and it is still so. English needs "has visited".
+MODESTA: No tiene familia aquí. Tenía un perro. || He has no family here. He had a dog.
+
+? Son las cinco y media. El perro mira la puerta.
+- Me siento a su lado hasta las seis. || I sit down beside him until six. => banca
+- «Capitán, vámonos. Ya sé dónde está.» || "Capitán, let's go. I know where he is." => vamonos
+
+@banca NAR: Esperan los tres, sin hablar. A las seis en punto, el perro se baja de la banca, se estira y te ve. Mueve la cola. Ya terminó su turno. || The three of you wait, without talking. At six o'clock sharp the dog gets off the bench, stretches and sees you. He wags his tail. His shift is over.
+@vamonos NAR: Oye ese nombre y voltea tan rápido que casi se cae de la banca. Hace siete meses que nadie de su casa lo llama así. || He hears that name and turns round so fast that he nearly falls off the bench. It has been seven months since anyone from home called him that.
+
+= La camioneta del Güero, sábado, 11:00
+NAR: El Güero maneja. Atrás van Nico, el perro y doña Chela, que «solo viene por el paseo». || El Güero is driving. In the back are Nico, the dog and Doña Chela, who is "only along for the ride".
+GÜERO: ¿Y si no se acuerda de él? || What if he doesn't remember him?
+CHELA: Maneje. || Drive.
+YO: Hace siete meses que no se {ver.pres.4.dur}. || They haven't seen each other for seven months.
+ !pret CHELA: ¿Que no se «vieron»? ¿Y ya se vieron? Todavía no llegamos. || That they "didn't see" each other? And now they have? We aren't there yet.
+ !perf CHELA: Se entiende. Pero aquí decimos «no se ven», porque todavía no se ven. || I understand you. But we say no se ven here, because they still haven't.
+ why: Hace + time + que + presente: hace siete meses que no se ven.
+
+= Casa de reposo Los Fresnos
+NAR: Hay un letrero en la entrada: «No se admiten animales». Doña Chela lo lee dos veces. || There's a sign at the entrance: "No animals allowed". Doña Chela reads it twice.
+CHELA: Qué regla tan fea. || What an ugly rule.
+NAR: Se quita el suéter y se lo pone al perro. || She takes off her jumper and puts it on the dog.
+CHELA: Es mi sobrino. || He's my nephew.
+NAR: En el patio, bajo un árbol, hay un señor en silla de ruedas. Está de espaldas. Lleva una cachucha de los ferrocarriles. || In the courtyard, under a tree, there's a man in a wheelchair. He has his back to you. He's wearing a railwayman's cap.
+NAR: El perro se detiene. Huele el aire. Se le para la otra oreja, la que nunca se le para. || The dog stops. He smells the air. His other ear goes up, the one that never goes up.
+NAR: Corre. || He runs.
+FERMÍN: Capitán. || Capitán.
+FERMÍN: Llegas tarde. || You're late.
+NAR: Doña Chela dice que le entró una basura en el ojo. En los dos. || Doña Chela says she's got something in her eye. In both of them.
+YO: Don Fermín, él iba todas las tardes al hospital. Llevaba siete meses {esperar.ger.2.dur=esperándolo:lo}. || Don Fermín, he went to the hospital every afternoon. He had been waiting for you for seven months.
+ why: Llevar + time + gerund, with lo joined on: esperándolo. Llevaba, because now the wait is over.
+FERMÍN: Me dijeron que se había perdido. || They told me he had got lost.
+NICO: No, señor. El que se perdió fue usted. || No, sir. You're the one who got lost.
+FERMÍN: ¿Y usted quién es? || And who are you?
+
+? El perro tiene la cabeza en las rodillas de don Fermín.
+- «Yo solo lo cuidé. Es suyo.» || "I just looked after him. He's yours." => suyo
+- «Soy otr«o|a» que él escogió.» || "I'm someone else he chose." => escogido
+
+@suyo FERMÍN: Nadie cuida «solo». Siéntese aquí. || Nobody "just" looks after someone. Sit down here.
+@escogido FERMÍN: Entonces somos parientes. || Then we're related.
+YO: ¿Y desde cuándo lo {tener.pres.2.dur}? || And how long have you had him?
+ !pret FERMÍN: ¿Desde cuándo lo «tuve»? No me lo ponga en pasado, que aquí está. || Since when "did I have" him? Don't put him in the past, he's right here.
+ !imp FERMÍN: ¿Desde cuándo lo «tenía»? Lo tengo. Mire. || Since when "had I had" him? I have him. Look.
+ why: He still has him, so presente: ¿desde cuándo lo tiene?
+FERMÍN: Desde hace seis años. Me siguió desde la estación. Yo no lo llamé, ¿eh? || For six years. He followed me from the station. I didn't call him, mind you.
+YO: Solo vino. || He just came.
+FERMÍN: Solo vino. || He just came.
+NAR: Una enfermera pasa y se queda mirando el suéter. Luego sigue. No vio nada. || A nurse walks past and stares at the jumper. Then she walks on. She saw nothing.
+FERMÍN: Me dan de alta en dos semanas. Pero ya no me puedo agachar. No sé cómo le voy a poner el plato. || They're discharging me in two weeks. But I can't bend down any more. I don't know how I'm going to put his bowl down.
+> El perro se acuesta en el pasto, justo a la mitad, entre él y tú. || The dog lies down on the grass, exactly halfway between him and you.

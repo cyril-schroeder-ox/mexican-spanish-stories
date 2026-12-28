@@ -1,0 +1,76 @@
+@@ s8 | ¿De quién es? | Si no hubiera llovido: lo que pudo ser, y lo que va a ser | isp
+= Patio de doña Chela, dos semanas después, domingo, 4:00 de la tarde
+NAR: Hoy termina el mes de prueba. Hay nueve sillas, una olla de pozole y un perro que saluda a cada quien con un nombre distinto. || Today the trial month ends. There are nine chairs, a pot of pozole and a dog who greets each person under a different name.
+TENCHA: ¡Bolillo! || Bolillo!
+BETSY: ¡Rocky! || Rocky!
+ROCHA: Colega. || Colleague.
+GÜERO: ¡Jueves! || Thursday!
+CHELA: Hoy es domingo. Siéntense. || Today is Sunday. Sit down.
+NAR: Llega don Fermín, con bastón. El Güero corre a ayudarle. El perro llega primero. || Don Fermín arrives, with a walking stick. El Güero runs to help him. The dog gets there first.
+ROCHA: Se abre la sesión. Asunto: ¿de quién es este perro? || The session is open. The matter: whose dog is this?
+CHELA: Licenciado, esto es una comida. || Licenciado, this is a lunch.
+ROCHA: Se abre la comida. Que hable quien lo trajo. || The lunch is open. Let the person who brought him speak.
+YO: Yo no lo traje. Si esa noche no {llover.isp.2.isp}, ni siquiera habría bajado por él. || I didn't bring him. If it hadn't rained that night, I wouldn't even have gone down for him.
+ !plup ROCHA: ¿Si no «había llovido»? El francés acepta eso. El español pide «hubiera». || French accepts that. Spanish wants hubiera.
+ !condp ROCHA: ¿Si no «habría llovido»? En el «si», nunca. Conste en el acta. || After si, never. Let the record show it.
+ !is ROCHA: ¿Si no «lloviera»? Eso es hoy, y hoy hace sol. || If it "weren't raining"? That's today, and today it's sunny.
+ why: Looking back at what didn't happen: si + hubiera llovido.
+NICO: Y si no les hubiera tenido miedo a los cohetes, no habríamos ido al hospital. || And if he hadn't been scared of the fireworks, we wouldn't have gone to the hospital.
+YO: Es cierto. Nunca {encontrar.condp.3/isp} a don Fermín. || True. We would never have found Don Fermín.
+ !cond NICO: ¿Nunca lo «encontraríamos»? Pero si ya lo encontramos. || We "would never find" him? But we already did.
+ why: The other half of the sentence: habríamos encontrado. Hubiéramos encontrado is just as common in Mexico.
+FERMÍN: Ahora resulta que les debo algo a los cohetes. || So it turns out I owe something to the fireworks.
+
+= Los testigos
+ROCHA: Testigo número uno: doña Chela, la de las reglas. || Witness number one: Doña Chela, she of the rules.
+@confieso CHELA: Este animal rompió mi maceta, y su cómplice me lo dijo a la cara. Eso lo tomo en cuenta. || This animal broke my flowerpot, and his accomplice told me so to my face. I take that into account.
+@viento CHELA: En mi casa hace un viento terrible. Tiene cuatro patas. Ya me acostumbré. || There's a terrible wind in my house. It has four legs. I've got used to it.
+ROCHA: Testigo número dos: el propio perro. || Witness number two: the dog himself.
+@pata NAR: Solovino le da la pata al licenciado. La izquierda, luego la derecha. El licenciado, por costumbre, le da una tarjeta. || Solovino gives the lawyer his paw. The left, then the right. Out of habit, the lawyer gives him a business card.
+@muerto NAR: Solovino se hace el muerto. El licenciado pide un minuto de silencio. Tencha llora. El perro abre un ojo. || Solovino plays dead. The lawyer asks for a minute's silence. Tencha weeps. The dog opens one eye.
+FERMÍN: Eso se lo enseñé yo. || I taught him that.
+YO: Don Fermín, si yo {saber.isp.0.isp} que usted existía, lo habría buscado antes. || Don Fermín, if I had known you existed, I would have looked for you sooner.
+ !is FERMÍN: ¿Si «supiera»? Ya lo sabe. Aquí estoy, comiendo pozole. || If you "knew"? You do know. Here I am, eating pozole.
+ !plup FERMÍN: ¿Si «había sabido»? Le falta el «hubiera». A mí me faltó siete meses. || You're missing the hubiera. I missed it for seven months.
+ why: Back then you didn't know: si + hubiera sabido.
+FERMÍN: Si usted no le hubiera abierto la puerta, yo tendría una foto. Tengo un perro. No me pida perdón. || If you hadn't opened your door to him, I would have a photograph. I have a dog. Don't apologise to me.
+NAR: Don Fermín mira el plato. Alguien lo puso sobre una silla, para que no tenga que agacharse. Doña Chela mira para otro lado. || Don Fermín looks at the bowl. Somebody has put it on a chair, so that he doesn't have to bend down. Doña Chela looks the other way.
+
+= Cinco para las cinco
+NAR: El perro se levanta. Camina hasta la puerta. Mira a don Fermín. Te mira a ti. Se vuelve a sentar. Hoy no tiene a quién esperar: están todos. || The dog gets up. He walks to the door. He looks at Don Fermín. He looks at you. He sits down again. Today he has nobody to wait for: everyone is here.
+ROCHA: Falta decidir. || We still have to decide.
+YO: Yo quisiera que lo {decidir.is.2.queria} él. || I'd like him to decide it.
+ !ps ROCHA: «Quisiera que decida» se oye mucho. Pero en el acta le pongo «decidiera». || You hear that a lot. But in the record I'll put decidiera.
+ why: Quisiera que pulls the next verb into the past subjunctive: decidiera.
+CHELA: Ya decidió. Tiene cinco casas. Ustedes son los que no se deciden. || He already has. He's got five homes. You're the ones who can't decide.
+
+? Todos te miran a ti.
+- «Que viva conmigo. A las cinco vamos a ver a don Fermín, todos los días.» || "Let him live with me. At five we'll go and see Don Fermín, every day." => conmigo
+- «Que regrese a su casa, con don Fermín. Yo le pongo el plato.» || "Let him go back home, with Don Fermín. I'll put his bowl down." => confermin
+- «Que siga como está. Es de todos.» || "Let him carry on as he is. He belongs to everyone." => detodos
+
+@conmigo FERMÍN: ¿A las cinco? Tendré café. Llegue puntual. Él siempre llega. || At five? I'll have coffee ready. Be on time. He always is.
+@confermin FERMÍN: ¿Mañana y noche? || Morning and evening?
+@confermin YO: Mañana y noche. Me queda de camino. || Morning and evening. It's on my way.
+@confermin NICO: No le queda de camino. || It isn't on the way.
+@detodos ROCHA: Cinco dueños, un perro. Jurídicamente es un desastre. Me encanta. || Five owners, one dog. Legally it's a disaster. I love it.
+@detodos BETSY: Hay que hacer un horario. || We need a timetable.
+@detodos TENCHA: Él ya tiene uno. || He's already got one.
+PAZ: Perdón, llego tarde. Traigo la cartilla. ¿Qué escribo en «Dueño»? || Sorry I'm late. I've got the vaccination card. What do I write under "Owner"?
+@minombre NAR: Tu nombre sigue ahí, con lápiz. Todos esperan. || Your name is still there, in pencil. Everyone waits.
+@signo NAR: Tu signo de interrogación sigue ahí. Todos esperan. || Your question mark is still there. Everyone waits.
+@conmigo YO: Mi nombre. Y abajo, el de don Fermín. || My name. And underneath, Don Fermín's.
+@confermin YO: Fermín. Con pluma, doctora. || Fermín. In pen, doctor.
+@detodos YO: «El barrio.» || "The neighbourhood."
+PAZ: ¿Y en «Nombre»? || And under "Name"?
+NAR: Seis voces contestan al mismo tiempo. Ninguna dice lo mismo. || Six voices answer at once. No two say the same thing.
+CHELA: Un momento. Falta algo. || One moment. There's something missing.
+NAR: Doña Chela saca tu contrato, lee la regla número tres y pide una pluma. || Doña Chela takes out your contract, reads rule number three and asks for a pen.
+YO: Doña Chela, ojalá la {conocer.isp.0.isp} hace años. || Doña Chela, I wish I'd met you years ago.
+ !ps CHELA: ¿Ojalá me «conozca»? Ya me conoce. Y ya sabe a qué hora ceno. || You hope you "meet" me? You know me already. And you know what time I have dinner.
+ !is CHELA: ¿Ojalá me «conociera»? Me conoce mejor que mis hijos. || You wish you "knew" me? You know me better than my children do.
+ why: A wish about the past that can't come true any more: ojalá + hubiera conocido.
+CHELA: Ay, ya. Se enfría el pozole. || Oh, enough of that. The pozole's getting cold.
+> @conmigo La regla tres ahora dice: «No animales, menos ese». A las cinco, los dos van a tomar café. || Rule three now says: "No animals, except that one". At five, the two of you go for coffee.
+> @confermin La regla tres ahora dice: «No animales, solo visitas». El jueves, alguien rasca tu puerta. Solo vino. || Rule three now says: "No animals, only visitors". On Thursday, somebody scratches at your door. He just came.
+> La regla tres ya no existe. En su lugar, doña Chela escribió un horario. Los domingos les tocan a todos. || Rule three no longer exists. In its place Doña Chela has written a timetable. Sundays belong to everyone.
