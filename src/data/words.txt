@@ -773,7 +773,6 @@ quieto|still
 culpable|guilty, culprit
 plástico|plastic
 cucharada|spoonful
-varios|several
 barro|clay, mud
 precioso|beautiful, precious
 palabra|word
@@ -877,7 +876,6 @@ mezcalería|mezcal bar
 mezcal|mezcal, an agave spirit
 señal|signal, sign
 avería|breakdown (of a machine)
-chapulín|grasshopper, eaten toasted in Oaxaca
 aparte|besides; separately
 ajo|garlic
 siguiente|next
@@ -1010,7 +1008,6 @@ crío|kid (Spain). In Mexico: niño, chamaco
 prisa|hurry
 codo|elbow; stingy (Mexico)
 güey|mate, dude (Mexico)
-manchar|no manches: no way! (Mexico)
 manches|no manches: no way! (Mexico)
 neta|the truth; ¿neta?: really? (Mexico)
 chico|boy; small
@@ -1482,7 +1479,6 @@ inocente|innocent; gullible
 palomita|little dove; popcorn
 campanada|chime
 séptimo|seventh
-alegría|joy
 susto|fright
 entrevista|interview
 águila|eagle

@@ -12,7 +12,6 @@ const own=s=>s.replace(/«([^«»|]*)\|([^«»]*)»/g,(m,o,a)=>G.g=='a'?a:o);
 const VOC=new Map(DATA.vocab.map(v=>[v.k,v]));
 const vocabOf=(w,L)=>{for(const k of [w,L?.k,...(L?.v||[]).flatMap(x=>[x.v,x.v+'se'])])if(k&&VOC.has(k))return VOC.get(k);return null};
 /* Spanish with every word tappable. [phrase|key] is one unit. fill gives the text of each gap. */
-let SENT='';
 function es(s,fill=()=>''){s=own(s);let i=0;const word=w=>`<w>${w}</w>`,words=t=>t.replace(/&#\d+;|[\p{L}]+/gu,m=>m[0]=='&'?m:word(m));
  return s.split(/(\[[^\]]+\]|\{[^}]+\})/).map(p=>{if(p[0]=='['){const [t,k]=p.slice(1,-1).split('|');return `<w class="key" data-k="${esc(k||t.toLowerCase())}">${t}</w>`}if(p[0]=='{')return fill(i++);return words(p)}).join('')}
 const plain=s=>own(s).replace(/\[([^\]|]+)(\|[^\]]+)?\]/g,'$1');

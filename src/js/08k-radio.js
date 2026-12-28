@@ -12,7 +12,7 @@ function onAir(d){enter();const fl=[],E=G.radio[d.id]=G.radio[d.id]||[];let i=0,
  const names=s=>[...new Set(s.b.flatMap(b=>b.t))].map(t=>TN[t][0]);
  /* every tense offered is a good one; what was typed decides which */
  const turn=s=>{let miss=0;const all=s.b.flatMap(b=>b.g.map(g=>({b,g})));
-  const show=(why='',val='')=>{foot.innerHTML=box(s,0,[],{hint:false,note:`${why&&`<div class="say no">${why}</div>`}<p class="mute">${s.w=='NAR'?'':WHO[s.w]+': '}${names(s).join(' / ')}</p>`});wire(foot,send,()=>{});down()};
+  const show=(why='')=>{foot.innerHTML=box(s,0,[],{hint:false,note:`${why&&`<div class="say no">${why}</div>`}<p class="mute">${s.w=='NAR'?'':WHO[s.w]+': '}${names(s).join(' / ')}</p>`});wire(foot,send,()=>{});down()};
   const send=raw=>{const J=all.map(x=>({...x,j:judge(raw,x.g)})),hit=J.find(x=>x.j.r=='ok')||J.find(x=>x.j.r=='tilde');
    if(hit){if(!miss)grade(hit.g,true,'ok');worked();save();return go(hit.b,hit.j.r=='tilde'?`<p>${say(hit.j,raw,hit.g)}</p>`:'',hit.g)}
    const near=J.find(x=>!['tense','form'].includes(x.j.r))||J.find(x=>x.j.r=='tense')||J[0];if(!miss)grade(near.g,false,near.j.r);miss++;save();
