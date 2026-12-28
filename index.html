@@ -926,7 +926,7 @@ function domino(){enter();const foe=pick(story().foes),N=11,T=domTiles(N+2),C=sh
  const put=(t,by)=>{chain.push({...t,her:by});i++;miss=0;hand.forEach(x=>x.no=0)};
  const play=k=>{const t=hand[k],g=C[i];if(!mine||t.no)return;
   if(t.g==g){if(!miss){me++;grade(g,true)}note=['ok',`<b>${g.f}</b>: ${esc((DATA.verbs[g.v]||'').split(/[;(]/)[0])}, ${PSHORT[g.p]}, ${TN[g.t][0]}.`];hand.splice(k,1);put(t,false);return turn()}
-  if(!miss){grade(g,false,t.g.v==g.v&&t.g.t!=g.t?'tense':'form');missed.push({g:[g],en:`${PERS[g.p]}, ${TN[g.t][0]}`})}miss++;t.no=1;note=['no',`<b>${t.g.f}</b> is ${t.g.v}: ${PSHORT[t.g.p]}, ${TN[t.g.t][0]}.`];draw()};
+  if(!miss){grade(g,false,t.g.v==g.v&&t.g.t!=g.t?'tense':'form');her++;missed.push({g:[g],en:`${PERS[g.p]}, ${TN[g.t][0]}`})}miss++;t.no=1;note=['no',`<b>${t.g.f}</b> is ${t.g.v}: ${PSHORT[t.g.p]}, ${TN[t.g.t][0]}.`];draw()};
  const turn=()=>{if(i>=N){mine=false;draw();$('foot').insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">See how it went</button>');$('go').onclick=end;$('go').scrollIntoView({block:'nearest'});return}const g=C[i],have=hand.some(t=>t.g==g);mine=have;draw();if(!have)setTimeout(()=>{if(!live)return;const t=tile(g,C[i+1]);
    if(Math.random()<.25){hand.unshift(t);note=[note?.[0]||'ok',`${note?`${note[1]}<br>`:''}${WHO[foe]}: <b>¡Paso!</b> The tile is yours.`]}else{her++;put(t,true)}turn()},1100)};
  const end=()=>{if(me>her)G.wins++;save();result('Verb dominoes',me>her?'You win':me==her?'A draw':`${WHO[foe]} wins`,`${me} to ${her}.`,missRows(missed),[['Play again',domino],['Done',goHome]])};
@@ -1008,7 +1008,7 @@ function market(){enter();const N=3,seen=G.mkt=G.mkt||{},Q=shuffle(DATA.market).
    foot.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const good=O[b.dataset.i]==ch;if(good)coins++;paid+=p;seen[S.id]=(seen[S.id]||0)+1;rows.push([S,p]);worked();save();
     foot.innerHTML=`<div class="say ${good?'ok':'no'}"><b>${note} − ${p} = ${ch}</b>: ${words(ch)}.</div><button class="btn" id="go">${q+1<N?'Next stall':'Continue'}</button>`;$('go').onclick=()=>{q++;stall()};down()})};
   round()};
- const end=()=>result('At the market',`${paid} pesos`,`${paid<=fair*1.05?'You paid what the locals pay.':`Somebody from round the corner would have paid ${fair}.`} Change right ${coins} of ${N} times.`,rows.map(([S,p])=>`<div class="row"><span><b>${S.es}</b><small>${S.en}</small></span><em>${p}${p>S.fair?` <small>locals ${S.fair}</small>`:''}</em></div>`).join(''),[['Shop again',market],['Done',goHome]]);
+ const end=()=>result('At the market',`${paid} pesos`,`${paid<=fair?'You paid what the locals pay.':`Somebody from round the corner would have paid ${fair}.`} Change right ${coins} of ${N} times.`,rows.map(([S,p])=>`<div class="row"><span><b>${S.es}</b><small>${S.en}</small></span><em>${p}${p>S.fair?` <small>locals ${S.fair}</small>`:''}</em></div>`).join(''),[['Shop again',market],['Done',goHome]]);
  stall()}
 
 /* ---- fix the message: find the wrong verb, then put it right; some messages are fine ---- */
@@ -1080,8 +1080,8 @@ function loop(step){let last=0,id=0,run=true;const tick=t=>{if(!run)return;const
  return {pause(){run=false;cancelAnimationFrame(id)},go(){if(run)return;run=true;last=0;id=requestAnimationFrame(tick)},stop(){run=false;cancelAnimationFrame(id)}}}
 const hearts=n=>`<span class="lives" aria-label="${n} lives left">${[0,1,2].map(i=>`<svg viewBox="0 0 48 48" class="${i<n?'':'off'}"><path d="M24 43Q4 28 5 16 7 6 16 7q6 1 8 7 2-6 8-7 9-1 11 9 1 12-19 27z"/></svg>`).join('')}</span>`;
 const hiscore=(k,s)=>{const H=G.hi=G.hi||{},old=H[k]||0;if(s>old)H[k]=s;save();return s>old&&old?`Your best so far. Before it was ${old}.`:s>old?'Your first score to beat.':`Your best is ${old}.`};
-/* Both get faster with every right answer and ease off after a mistake, so that they settle at the speed somebody can read. */
-const easier=n=>Math.max(0,n-10);
+/* Both get faster with every right answer and ease off after a mistake, but the end always comes: at full speed nobody reads in peace. */
+const easier=n=>Math.max(0,n-5);
 /* ---- piñatas: hit the ones whose words call for the subjunctive, let the others come down ---- */
 const PINC=['#ff5fa8','#ffc21a','#27b4a4','#ff7a3c','#9b6be0','#2f9bd0'];
 const pinSVG=()=>`<svg viewBox="-60 -60 120 108" aria-hidden="true">${[0,1,2,3,4,5,6].map(i=>`<g transform="rotate(${i*360/7})"><path d="M-12-18L0-50 12-18z" fill="${PINC[i%6]}"/><path d="M0-50l-5-8M0-50l5-8" stroke="${PINC[(i+2)%6]}" stroke-width="2.500"/></g>`).join('')}<circle r="25" fill="#fff"/><circle r="21" fill="#ffc21a"/></svg>`;
@@ -1098,7 +1098,7 @@ function pinatas(){enter();let score=0,combo=0,lives=3,wait=.4,n=0,bag=[];const 
  let over=false;
  const wrong=o=>{lives--;combo=0;n=easier(n);missed.push(o.d);mark('ps',0);L.pause();over=true;o.el.classList.add('f');hud();foot.innerHTML=`<div class="say no"><p><b>${esc(o.d.es)}</b> ${esc(o.d.en)}</p><p>${o.d.s?'This one called for the subjunctive.':'This one takes the indicative.'} ${esc(o.d.n)}</p></div><button class="btn" id="go">${lives?'Go on':'See how it went'}</button>`;
   $('go').onclick=()=>{drop(o);if(!lives)return end();over=false;foot.innerHTML=rule;L.go()}};
- const step=dt=>{const speed=(field.clientHeight+120)/Math.max(6,13-n*.12);wait-=dt;if(wait<=0&&F.length<5){add();wait=Math.max(1.500,3.600-n*.035)}
+ const step=dt=>{const speed=(field.clientHeight+120)/Math.max(4.800,13-n*.15);wait-=dt;if(wait<=0&&F.length<5){add();wait=Math.max(1.100,3.600-n*.045)}
   for(const o of [...F]){o.t+=dt;o.y+=speed*dt;draw(o);if(o.y>field.clientHeight-105){if(o.d.s)return wrong(o);score+=5;n++;hud();o.el.classList.add('safe');F.splice(F.indexOf(o),1);setTimeout(()=>o.el.remove(),350)}}};
  const end=()=>{L.stop();if(score>50)mark('ps',1);const best_=hiscore('pin',score);result('Subjunctive piñatas',`${score} points`,best_,[...new Set(missed)].map(d=>`<div class="row"><span><b>${esc(d.es)}</b><small>${esc(d.n)}</small></span></div>`).join(''),[['Play again',pinatas],['Done',goHome]])};
  const L=loop(dt=>document.hidden||!$('veil').hidden||step(dt))}
@@ -1112,7 +1112,7 @@ function race(){enter();let lane=1,score=0,combo=0,lives=3,n=0,y=0,gate=null,roa
   const o=new Set(),reg=asRegular(g.v,g.t,g.p)[0],add=f=>{if(f&&!A.includes(f))o.add(f)};if(reg?.length>2&&flat(reg)!=flat(right)&&Math.random()<.6)add(reg);for(const f of shuffle([...[0,1,2,3,4].filter(p=>p!=g.p).map(p=>form(g.v,g.t,p).split('|')[0]),...['pres','pret','imp','ps','is','cond'].filter(t=>t!=g.t).map(t=>form(g.v,t,g.p).split('|')[0])]))if(o.size<2)add(f);
   const O=shuffle([right,...o]),el=document.createElement('div');el.className='gate';el.innerHTML=O.map(f=>`<span data-r="${f==right?1:0}">${f}</span>`).join('');field.append(el);y=-70;gate={g,O,right,el,it};
   $('ask').innerHTML=`<b>${g.v}</b>${EN}<em class="tr" hidden>${esc((DATA.verbs[g.v]||'').split(/[;(]/)[0])}</em><span>${PERS[g.p].split(' / usted')[0]} · ${TN[g.t][0].replace(/^(presente|imperfecto|pluscuamperfecto|perfecto) de subjuntivo$/,'subjuntivo, $1')}</span>`};
- const step=dt=>{const H=field.clientHeight,secs=Math.max(5,9.500-n*.1),v=(H-60)/secs;road=(road+v*1.6*dt)%80;field.style.setProperty('--y',road+'px');y+=v*dt;gate.el.style.transform=`translateY(${y}px)`;if(y>H-150)pass()};
+ const step=dt=>{const H=field.clientHeight,secs=Math.max(3.400,9.500-n*.2),v=(H-60)/secs;road=(road+v*1.6*dt)%80;field.style.setProperty('--y',road+'px');y+=v*dt;gate.el.style.transform=`translateY(${y}px)`;if(y>H-150)pass()};
  const pass=()=>{const G_=gate,f=G_.O[lane],ok=f==G_.right;grade(G_.g,ok,ok?'':readAs(G_.g.v,f).some(r=>r[0]!=G_.g.t)?'tense':'form');if(ok){n++;combo++;score+=5+Math.min(10,combo);hud();const el=G_.el;el.children[lane].classList.add('r');setTimeout(()=>el.remove(),900);return next()}
   lives--;combo=0;n=easier(n);missed.push({g:[G_.g],en:G_.it.en});hud();L.pause();stopd=true;van.classList.add('bump');G_.el.children[lane].classList.add('f');G_.el.children[G_.O.indexOf(G_.right)].classList.add('r');
   foot.hidden=false;foot.innerHTML=`<div class="say no"><p>${say(judge(f,G_.g),f,G_.g)}</p><p>It is <b>${G_.right}</b>.</p></div><button class="btn" id="go">${lives?'Drive on':'See how it went'}</button>`;
@@ -1146,11 +1146,11 @@ function whereAre(){enter();const N=8,seen=G.where=G.where||{},rank=x=>Math.rand
  next()}
 
 /* ---- lucha libre: every tense is a hold, a verb typed right lands it, and different tenses in a row make a combo ----
-   Six opponents, one after the other; each has a mask to lose and tenses that hurt more than others. */
+   Six opponents, one after the other, each harder than the last (t: seconds before they strike, hit and counter: what it costs you); each has a mask to lose and tenses that hurt more than others. */
 const MOVES={pret:'Tope',imp:'Llave',pres:'Raquetazo',fut:'Huracarrana',cond:'Quebradora',ps:'Plancha',is:'Tijera',plup:'Suplex',isp:'Candado',cmd:'Patada voladora'};
-const RUDOS=[{n:'Kid Presente',en:'Lives for the moment',weak:['pres'],hp:105,t:48,c:['#2f9bd0','#ffd23c']},{n:'El Pretérito',en:'Never looks back',weak:['strong','stem'],hp:125,t:46,c:['#c4362a','#fff0dc']},
- {n:'La Futura',en:'Will finish you tomorrow',weak:['fut'],hp:140,t:44,c:['#7d4aa8','#6fdcc6']},{n:'El Imperativo',en:'Only gives orders',weak:['cmd'],hp:155,t:42,c:['#1f7a4b','#ff9f4d']},
- {n:'La Subjuntiva',en:'Doubts that you exist',weak:['ps','is'],hp:170,t:40,c:['#d4006a','#ffc9b0']},{n:'El Pluscuamperfecto',en:'Had won before the bell rang',weak:['plup','isp'],hp:190,t:38,c:['#17131c','#ffc21a']}];
+const RUDOS=[{n:'Kid Presente',en:'Lives for the moment',weak:['pres'],hp:105,t:48,hit:9,counter:14,c:['#2f9bd0','#ffd23c']},{n:'El Pretérito',en:'Never looks back',weak:['strong','stem'],hp:125,t:45,hit:10,counter:16,c:['#c4362a','#fff0dc']},
+ {n:'La Futura',en:'Will finish you tomorrow',weak:['fut'],hp:140,t:42,hit:11,counter:18,c:['#7d4aa8','#6fdcc6']},{n:'El Imperativo',en:'Only gives orders',weak:['cmd'],hp:155,t:39,hit:12,counter:20,c:['#1f7a4b','#ff9f4d']},
+ {n:'La Subjuntiva',en:'Doubts that you exist',weak:['ps','is'],hp:170,t:36,hit:13,counter:22,c:['#d4006a','#ffc9b0']},{n:'El Pluscuamperfecto',en:'Had won before the bell rang',weak:['plup','isp'],hp:190,t:34,hit:14,counter:25,c:['#17131c','#ffc21a']}];
 const holdOf=g=>g.sk=='cmd'?'cmd':g.t;
 const maskSVG=([a,b],k='')=>`<g ${k}><path d="M0-64c24 0 30 17 27 37-2 17-12 28-27 28s-25-11-27-28c-3-20 3-37 27-37z" fill="${a}"/><path d="M0-64c-7 8-7 18 0 25 7-7 7-17 0-25z" fill="${b}"/><path d="M-22-30q9-13 19 1-9 9-19-1zM22-30q-9-13-19 1 9 9 19-1z" fill="${b}"/><circle cx="-12" cy="-30" r="3.400" fill="#17131c"/><circle cx="12" cy="-30" r="3.400" fill="#17131c"/><path d="M-9-13q9-6 18 0-9 9-18 0z" fill="${b}"/><path d="M-5-12h10" stroke="#17131c" stroke-width="2"/></g>`;
 const wrestler=([a,b],skin)=>`<path d="M-26 4q26-14 52 0l14 62q-40 14-80 0z" fill="${b}" opacity=".9"/><path d="M-26 6Q0-8 26 6l-5 42h-42z" fill="${skin}"/><path d="M-24 8q-20 8-18 34M24 8q20 8 18 34" stroke="${skin}" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M-42 36v10M42 36v10" stroke="${a}" stroke-width="14" stroke-linecap="round"/><path d="M-21 46h42l3 16H4L0 58l-4 4h-20z" fill="${a}"/><path d="M-13 60v26M13 60v26" stroke="${skin}" stroke-width="15"/><path d="M-13 80v18h-8M13 80v18h8" stroke="${b}" stroke-width="15" stroke-linejoin="round" fill="none"/>${maskSVG([a,b])}`;
@@ -1172,9 +1172,9 @@ function fight(n){enter();const R=RUDOS[n],HP=100,missed=[],used=[];let me=HP,fo
  const type=it=>{const g=it.g[0];foot.innerHTML=box(it,0,[],{hint:false,note:`<p class="mute">${label(g)}</p>`});wire(foot,raw=>{const j=judge(raw,g),ok=['ok','alt','tilde'].includes(j.r);all++;used.push(g.v);grade(g,ok,j.r);worked();save();busy=true;L.pause();ok?land(it):fail(it,`<p>${say(j,raw,g)}</p><p>It is <b>${best(g)}</b>.</p>`)},()=>{})};
  const land=it=>{const h=holdOf(it.g[0]),p=power(it);right++;combo=p.again?[h]:[...combo,h];foe-=p.dmg;guard=0;hud();foot.innerHTML=`<div class="say ok"><b>${cap(best(it.g[0]),1)}.</b> ${esc(it.en)}</div><button class="btn" id="go">Continue</button>`;$('go').focus({preventScroll:true});$('go').onclick=()=>foe<=0?end(true):choose();shout(`¡${MOVES[h]}!${p.m>1?` ×${p.m}`:''}`);anim('me',['ps','is','fut','cmd'].includes(h)?'fly':'lunge');setTimeout(()=>anim('foe',foe<=0?'down':'ouch'),260);};
  const hit=d=>{me-=d;combo=[];guard=0;hud();anim('foe','lunge');setTimeout(()=>anim('me',me<=0?'down':'ouch'),260)};
- const fail=(it,why)=>{missed.push(it);hit(14);shout('¡Contra!',1);foot.innerHTML=`<div class="say no">${why}</div><button class="btn" id="go">Continue</button>`;$('go').focus({preventScroll:true});$('go').onclick=()=>me<=0?end(false):choose()};
+ const fail=(it,why)=>{missed.push(it);hit(R.counter);shout('¡Contra!',1);foot.innerHTML=`<div class="say no">${why}</div><button class="btn" id="go">Continue</button>`;$('go').focus({preventScroll:true});$('go').onclick=()=>me<=0?end(false):choose()};
  const later=(f,ms)=>setTimeout(()=>{if(live)f()},ms);
- const step=dt=>{if(busy)return;guard+=dt/R.t;$('guard').style.width=Math.min(1,guard)*100+'%';if(guard>=1){hit(9);shout('¡Zas!',1);if(me<=0){busy=true;L.pause();foot.innerHTML='';later(()=>end(false),1300)}}};
+ const step=dt=>{if(busy)return;guard+=dt/R.t;$('guard').style.width=Math.min(1,guard)*100+'%';if(guard>=1){hit(R.hit);shout('¡Zas!',1);if(me<=0){busy=true;L.pause();foot.innerHTML='';later(()=>end(false),1300)}}};
  const end=w=>{L.stop();const first=w&&!G.masks.includes(n);if(w){G.wins++;if(first)G.masks.push(n)}save();const nx=w&&RUDOS[n+1];
   result('Lucha libre',w?'¡Uno, dos, tres!':'Pinned',w?`${first?`${R.n} loses the mask. `:''}${right} of ${all} holds landed.`:`${R.n} keeps the mask. ${right} of ${all} holds landed.`,`${w?`<svg class="won" viewBox="-34 -68 68 72">${maskSVG(R.c)}</svg>`:''}${missRows(missed)}`,[nx?[`Fight ${nx.n}`,()=>fight(n+1)]:['Fight again',()=>fight(n)],['Done',lucha]])};
  const L=loop(dt=>document.hidden||!$('veil').hidden||step(dt));L.pause();hud();choose()}
@@ -1224,7 +1224,7 @@ function taqueria(){enter();let n=0,served=0,tips=0,lives=3,wait=1,last=null,gon
  const after=()=>{last=O;n++;save()};
  const lose=D=>{busy=true;L.pause();lives--;missed.push(O);after();hud();$('order').innerHTML=`${bubble({w:O.who,es:O.es,en:O.en})}`;foot.innerHTML=`<div class="say no"><p><b>${D?cap(D.join(', '),1)+'.':'Too slow. The customer has gone next door.'}</b></p><p>${(D?O.notes.filter(f=>D.k.has(ABOUT[f.k]||'top')||f.k=='same'):[]).map(f=>esc(f.n)).join(' ')}</p></div><button class="btn" id="go">${lives?'Next, please':'See how it went'}</button>`;$('go').onclick=lives?next:end};
  const end=()=>{L.stop();const h=hiscore('taq',tips);result('Taquería',`${tips} pesos`,`${served} ${served==1?'customer':'customers'} served. ${h}`,missed.map(o=>`<div class="row"><span><b>${esc(o.es)}</b><small>${esc(o.en)}</small></span></div>`).join(''),[['Open again',taqueria],['Done',goHome]])};
- const step=dt=>{if(busy)return;wait-=dt/Math.max(34,50-n);$('guard').style.width=Math.max(0,wait)*100+'%';if(wait<=0)lose()};
+ const step=dt=>{if(busy)return;wait-=dt/Math.max(26,50-n*1.200);$('guard').style.width=Math.max(0,wait)*100+'%';if(wait<=0)lose()};
  const L=loop(dt=>document.hidden||!$('veil').hidden||step(dt));L.pause();next()}
 
 /* ---- radio novela: you write the next line of a play. Several tenses are right, and each one sends the plot another way ----
