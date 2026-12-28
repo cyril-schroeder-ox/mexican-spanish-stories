@@ -135,6 +135,7 @@ table{border-collapse:collapse;width:100%;font-size:16px}td{padding:5px 8px 5px 
 /* taquería */
 .tray{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:6px}.tray.three{grid-template-columns:repeat(3,auto)}.tray button{position:relative;display:grid;justify-items:center;background:var(--panel);border-radius:12px;padding:5px 2px 4px;min-height:58px}.tray svg{width:32px;height:32px}.tray small{font-size:13px;line-height:1.2}.tray [aria-pressed=true]{background:var(--sun);color:#2d0a22}.tray i{position:absolute;top:2px;right:7px;font:400 19px/1 Title,serif}.tray [disabled]{opacity:.35}.tray [disabled] small{text-decoration:line-through}.three button{grid-template-columns:auto auto;align-items:center;justify-content:center;gap:3px;min-height:44px;padding:4px 3px}.three svg{width:22px;height:24px}#order{font-size:16px;padding-top:6px}#order .msg{max-width:none}#order .bub{padding:7px 11px;line-height:1.35}#order.long{font-size:15px}
 #toast{width:max-content;max-width:calc(100vw - 32px)}
+a{color:var(--pinkt)}
 /* notes for two */
 .tiles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;align-items:center}.tiles button{min-height:42px;padding:0 13px;border-radius:10px;background:var(--panel);font-size:17px}.tiles [aria-pressed=true]{background:var(--pink);color:#fff}.tiles [disabled]{opacity:.25}.tiles.set{min-height:58px;border-bottom:2px solid var(--line);padding-bottom:8px}.tiles .mute{width:100%}
 .compose{display:grid;align-content:start;gap:12px}.compose .tiles{margin:0}.line{width:100%;height:48px;border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:0 12px;font-size:16px}.bub{overflow-wrap:anywhere}
@@ -285,7 +286,8 @@ function lookup(w){w=w.toLowerCase();if(NAMES.has(w))return {name:1,k:w,m:'a nam
 const KEY='mss1',MIN=6e4,DAY=864e5,STEP=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
 const fresh=()=>({v:1,sk:{},cells:{},words:{},ep:{},days:{},phr:{},glue:{},wins:0,story:'t'});
 let G;try{G={...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{G=fresh()}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}}
+let afterSave=null;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}afterSave?.()}
 const today=(off=0)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const streak=()=>{let n=0,o=G.days[today()]?0:1;for(;;o++){if(G.days[today(o)])n++;else if(!G.cov?.[today(o)])return n}};
 /* one or two missed days are covered when there is something left to cover them with; every full week adds one, two at most */
@@ -313,14 +315,14 @@ function formOf({v,t,p}){const x=VX[v]||{},y=VX[x.like]||x;
  return {ps:'ps',is:'is',cmd:'cmd'}[t]||null}
 /* ---- repetition: verb cells ("caber|pret") and words ---- */
 const due=x=>x&&x.d<=Date.now();
-const lapse=x=>{x.b=0;x.d=Date.now()+STEP[0];x.n=(x.n||0)+1};
-const rise=x=>{if(!due(x))return;x.b=Math.min(x.b+1,STEP.length-1);x.d=Date.now()+STEP[x.b]*(.9+Math.random()*.2)};
+const lapse=x=>{x.t=Date.now();x.b=0;x.d=Date.now()+STEP[0];x.n=(x.n||0)+1};
+const rise=x=>{if(!due(x))return;x.t=Date.now();x.b=Math.min(x.b+1,STEP.length-1);x.d=Date.now()+STEP[x.b]*(.9+Math.random()*.2)};
 const cellOf=g=>g.v+'|'+g.t;
 function grade(g,ok,how){worked();tally(ok);const c=cellOf(g),ch=choiceOf(g),fo=formOf(g);
  if(ok){if(g.t!='pron'&&odd(g.v,g.t,g.p)){const k=`${g.v}|${g.t}|${g.p}`;G.met=G.met||{};if(!G.met[k]){G.met[k]=1;(G.fresh=G.fresh||[]).push('f:'+k)}}mark(ch,1);if(fo!=ch)mark(fo,1);if(G.cells[c])rise(G.cells[c])}
  else{if(how=='tense'||how=='hint'||how=='other'||how=='reg')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
  save()}
-const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,d:Date.now()+STEP[0],...o};(G.fresh=G.fresh||[]).push('w:'+k);save()}};
+const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,t:Date.now(),d:Date.now()+STEP[0],...o};(G.fresh=G.fresh||[]).push('w:'+k);save()}};
 const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])),dueWords=()=>Object.keys(G.words).filter(k=>due(G.words[k]));
 
 /* ---------- drawings ---------- */
@@ -521,6 +523,73 @@ const NOTE=(()=>{const RX=/note-(es|de|zh)(\d+)-([A-Za-z0-9+=]{4,6000})-([0-9a-z
  const from=text=>{const s=String(text??''),m=s.match(RX);if(!m)return {error:/note-(es|de|zh)\d/.test(s)?'broken':'none'};const [,lang,v,b,c]=m;if(sum(`${lang}${v}-${b}`)!=c)return {error:'broken'};if(v!='1')return {error:'newer',lang};
   try{const x=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(b.replace(/=/g,'/')),q=>q.charCodeAt(0))));if(!x||typeof x!='object')throw 0;const note=tidyNote(x);return note.t?{lang,note}:{error:'broken'}}catch{return {error:'broken'}}};
  return {make,from}})();
+
+/* ---- the same progress on several devices ----
+   Shared by the games. Progress goes to a private GitHub gist of the player's own, one gist and one file for each game, and comes back merged.
+   The key is the one the reader keeps (all apps live at one address), so it is pasted once for each device. It is only ever sent to api.github.com.
+
+     makeSync({name:'mss1',             prefix of what is kept here: mss1sync, mss1before
+               file:'mexican-spanish-stories.json', title:'Mexican Spanish Stories progress',
+               get:()=>G, set:x=>{…},   the progress as plain data, and how to put merged progress in its place and store it
+               busy:()=>deep,           true while a game holds parts of the progress: merging waits, sending does not
+               rules:{'days.*':'sum'},  how to merge what both devices changed, see below
+               fix:x=>{…},              puts merged progress in order, if needed
+               show:changed=>{…}})      after every attempt; changed is true when the progress on this device is new
+
+   Merging compares both sides with the last state they shared. What only one side changed is taken from that side, removals too.
+   What both changed: objects key by key, lists as sets, numbers the larger one, anything else from the side that changed last, unless a rule for
+   the path (* stands for any key) says 'sum', 'max', 'newer', 'local' or is a function (here,there,before). Without a shared state nothing is removed.
+   The file counts the times each device wrote it. When a write of this device was overwritten by another one, that shows, and the shared state is not trusted. */
+const mergeState=(()=>{const obj=x=>x&&typeof x=='object'&&!Array.isArray(x);
+ const eq=(a,b)=>{if(a===b)return true;if(!a||!b||typeof a!='object'||typeof b!='object'||Array.isArray(a)!=Array.isArray(b))return false;const A=Object.keys(a).filter(k=>a[k]!==undefined),B=Object.keys(b).filter(k=>b[k]!==undefined);return A.length==B.length&&A.every(k=>eq(a[k],b[k]))};
+ const merge=(here,there,before,{rules={},newer='there'}={})=>{const has=before!=null,R=Object.entries(rules).map(([k,v])=>[k.split('.'),v]);
+  const go=(l,r,b,path)=>{if(eq(l,r))return l;if(has){if(eq(l,b))return r;if(eq(r,b))return l}if(l===undefined)return r;if(r===undefined)return l;
+   const rule=R.find(([p])=>p.length==path.length&&p.every((x,i)=>x=='*'||x==path[i]))?.[1];
+   if(typeof rule=='function')return rule(l,r,b);if(rule=='local')return l;if(rule=='newer')return newer=='here'?l:r;
+   if(typeof l=='number'&&typeof r=='number')return rule=='sum'&&has?Math.max(l,r,l+r-(+b||0)):Math.max(l,r);
+   if(obj(l)&&obj(r)){const o={};for(const k of new Set([...Object.keys(l),...Object.keys(r)])){if(k=='__proto__')continue;const v=go(l[k],r[k],obj(b)?b[k]:undefined,[...path,k]);if(v!==undefined)o[k]=v}return o}
+   if(Array.isArray(l)&&Array.isArray(r)){const J=x=>JSON.stringify(x),L=new Set(l.map(J)),N=new Set(r.map(J)),B=new Set((Array.isArray(b)?b:[]).map(J));return [...new Set([...L,...N])].filter(x=>L.has(x)&&N.has(x)||!B.has(x)).map(x=>JSON.parse(x))}
+   return newer=='here'?l:r};
+  return go(here,there,has?before:undefined,[])};
+ return Object.assign(merge,{eq})})();
+const SYNCKEY='mgr1tok';
+function makeSync(o){const API='https://api.github.com',SK=o.name+'sync',copy=x=>JSON.parse(JSON.stringify(x));let st={},busy=false,again=false,timer=0;
+ try{st=JSON.parse(localStorage.getItem(SK)||'{}')}catch{}
+ const keep=()=>{try{localStorage.setItem(SK,JSON.stringify(st));return true}catch{return false}},key=()=>{try{return localStorage.getItem(SYNCKEY)||''}catch{return ''}};
+ const can=!window.claude&&/^http/.test(location.protocol),on=()=>can&&!!key()&&!st.off;
+ if(!st.dev){st.dev=[...crypto.getRandomValues(new Uint8Array(6))].map(x=>x.toString(36)).join('');keep()}
+ const call=async(path,opt={})=>{const r=await fetch(API+path,{cache:'no-store',...opt,headers:{Authorization:'Bearer '+key(),Accept:'application/vnd.github+json',...(opt.body?{'Content-Type':'application/json'}:{})}});if(!r.ok)throw {status:r.status};return r.json()};
+ /* the oldest gist with this file, so that two devices that both made one end up in the same place */
+ const find=async()=>{let F=[];for(let p=1;p<=10;p++){const a=await call(`/gists?per_page=100&page=${p}`);F.push(...a.filter(g=>g.files&&g.files[o.file]));if(a.length<100)break}return F.sort((a,b)=>a.created_at<b.created_at?-1:1)[0]?.id};
+ const pack=(s,v)=>JSON.stringify({app:o.name,v,at:st.at||Date.now(),s});
+ async function run(){if(!on())return;if(navigator.onLine===false)return done('offline');if(busy){again=true;return}busy=true;clearTimeout(timer);timer=0;let changed=false,res='ok';
+  try{if(!st.gist)st.gist=await find();
+   if(!st.gist){await call('/gists',{method:'POST',body:JSON.stringify({description:o.title,public:false,files:{[o.file]:{content:JSON.stringify({app:o.name,v:{},at:0,s:null})}}})});st.gist=await find();if(!st.gist)throw {status:0}}
+   let g;try{g=await call('/gists/'+st.gist)}catch(e){if(e.status==404){delete st.gist;keep();if(!run.retry){run.retry=true;again=true}}throw e}run.retry=false;
+   const f=g.files?.[o.file];let txt=f?.content||'';if(f?.truncated)txt=await(await fetch(f.raw_url,{cache:'no-store'})).text();
+   let R=null;try{R=JSON.parse(txt)}catch{}if(R&&(R.app!=o.name||typeof R.v!='object'))R=null;const v={...(R?.v||{})},mine=v[st.dev]||0;
+   if(st.pend){if(mine==st.pend.n){st.base=st.pend.s;st.n=st.pend.n}delete st.pend}
+   const base=st.base&&mine>=(st.n||0)?st.base:null,there=R?.s||null,here=copy(o.get()),same=mergeState.eq;
+   let out=here;
+   if(there){const merged=mergeState(here,there,base,{rules:o.rules,newer:base&&(st.at||0)>(R.at||0)?'here':'there'});if(o.fix)o.fix(merged);changed=!same(here,merged);
+    if(changed){if(o.busy?.()){const only=base&&same(base,there);if(!only){changed=false;st.wait=1;throw {status:-1}}changed=false}
+     else{if(!st.seen){try{localStorage.setItem(o.name+'before',JSON.stringify(here))}catch{throw {status:-2}}}o.set(copy(merged));out=merged}}}
+   st.seen=1;delete st.wait;
+   if(!there||!same(there,out)){const n=(st.n||0)>mine?st.n+1:mine+1;v[st.dev]=n;st.pend={n,s:out};keep();await call('/gists/'+st.gist,{method:'PATCH',body:JSON.stringify({files:{[o.file]:{content:pack(out,v)}}})});st.n=n;delete st.pend}else st.n=mine;
+   st.base=out;st.t=Date.now();delete st.bad}
+  catch(e){const s=e?.status;res=s==401?'key':s==403||s==404&&!st.gist?'refused':s==-1?'later':s==-2?'full':'offline';if(res=='key'||res=='refused')st.bad=res}
+  busy=false;keep();done(res,changed);if(again){again=false;timer=setTimeout(run,1500)}}
+ const done=(res,changed)=>{api.last=res;o.show?.(!!changed)};
+ const api={last:'',run,can,on,key:()=>!!key(),bad:()=>st.bad||'',time:()=>st.t||0,off:()=>!!st.off,
+  /* call after every change of the progress: it is sent a little later, several changes at once */
+  touch(){st.at=Date.now();if(on()&&!timer)timer=setTimeout(()=>{timer=0;run()},20000)},
+  use(k){try{localStorage.setItem(SYNCKEY,k.trim())}catch{}delete st.bad;delete st.gist;delete st.off;keep();return run()},
+  turn(x){if(x)delete st.off;else st.off=1;keep();return x?run():undefined},
+  /* progress was replaced by hand: compare with nothing, so that no other device loses anything */
+  forget(){delete st.base;delete st.pend;keep()},
+  before(){try{return JSON.parse(localStorage.getItem(o.name+'before')||'null')}catch{return null}},
+  start(){if(!can)return;addEventListener('online',run);document.addEventListener('visibilitychange',()=>run());setInterval(run,3e5);run()}};
+ return api}
 
 /* ---------- typing a verb, and understanding what was typed ---------- */
 const tidy=s=>s.toLowerCase().normalize('NFC').replace(/[.,;:!?¡¿"«»]/g,'').trim().replace(/\s+/g,' ');
@@ -1062,7 +1131,9 @@ const TICO={pastor:'<path d="M18 5h12v4l7 6-3 6 2 6-3 6-3 6H18l-3-6-3-6 2-6-3-6 
 const TNUM=['','uno','dos','tres','cuatro'],TEN=['no','one','two','three','four'];
 /* which part of an order each kind of line is about; the rest are toppings */
 const ABOUT={open:'meat',sorry:'meat',if:'meat',each:'meat',here:'go',go:'go',drink:'drink'};
-function taqOrder(n,last,gone){const T=DATA.taqueria,F=k=>pick(T.filter(x=>x.k==k)),notes=[],use=k=>{const f=F(k);notes.push(f);return f},fill=(f,o,oe)=>[f.es,f.en].map((s,i)=>s.replace(/\{(\w)\}/g,(m,k)=>(i?oe:o)[k]));
+/* an order has to fit above the tray on the smallest phone */
+function taqOrder(...a){let o;do o=taqMake(...a);while(o.es.length>126);return o}
+function taqMake(n,last,gone){const T=DATA.taqueria,F=k=>pick(T.filter(x=>x.k==k)),notes=[],use=k=>{const f=F(k);notes.push(f);return f},fill=(f,o,oe)=>[f.es,f.en].map((s,i)=>s.replace(/\{(\w)\}/g,(m,k)=>(i?oe:o)[k]));
  const av=Object.keys(MEAT),here=av.filter(m=>m!=gone),say=t=>{const L=Object.entries(t);return [0,1].map(i=>L.map(([m,c],k)=>`${(i?TEN:TNUM)[c]} ${MEAT[m][i]}${!i||k?'':c>1?' tacos':' taco'}`).join(i?' and ':' y '))};
  const some=()=>{const L=shuffle(here).slice(0,n>4&&Math.random()<.5?2:1),t={};L.forEach(m=>t[m]=1+(Math.random()*(L.length>1?2:3)|0));return t};
  const top=()=>{const A=shuffle(Object.keys(TOPS)),r=Math.random(),mk=(k,set,o={})=>{const f=use(k);return [set,...fill(f,o,Object.fromEntries(Object.entries(o).map(([q,v])=>[q,TOPS[v]])))]};
@@ -1242,7 +1313,7 @@ function home(){leaveScreen?.();leaveScreen=null;TURN=null;cover();if(!STORIES[G
  const go={day:dayGo,check:levelCheck,rev:()=>revise(),ep:()=>startEp(e)};$('main').onclick=go[main[2]];if($('rev'))$('rev').onclick=()=>revise();$('book').onclick=()=>notebook();$('two').onclick=notes;if($('cat'))$('cat').onclick=catBook;$('set').onclick=settings;
  app.querySelectorAll('[data-story]').forEach(b=>b.onclick=()=>{G.story=b.dataset.story;save();home()});
  app.querySelectorAll('[data-ep]').forEach(b=>b.onclick=()=>startEp(E[b.dataset.ep]));app.querySelectorAll('[data-game]').forEach(b=>b.onclick=()=>b.dataset.game=='check'?levelCheck():GAMES[b.dataset.game][2]());
- if(recapDue()&&$('veil').hidden)recap()}
+ if(recapDue()&&$('veil').hidden)recap();if(SYNC.last=='later')SYNC.run()}
 function notebook(tab='tenses'){enter();const T={tenses:'Tenses',verbs:'Verbs',words:'Words'},when=x=>due(x)?'Due':`${Math.max(1,Math.ceil((x.d-Date.now())/DAY))} d`;
  const C=Object.keys(G.cells).sort((a,b)=>G.cells[a].d-G.cells[b].d),W=Object.keys(G.words).sort((a,b)=>a.localeCompare(b,'es'));
  const body={tenses:()=>SK.map(id=>{const s=skill(id);return `<button class="row" data-guide="${id}"><span><b>${skName[id]}</b><span class="meter ${s>.8?'good':''}" style="display:block"><i style="width:${s==null?0:Math.max(6,s*100)}%"></i></span></span><em>${s==null?'New':s>.8?'Solid':s>.5?'Shaky':'Weak'}</em></button>`}).join(''),
@@ -1254,15 +1325,38 @@ function notebook(tab='tenses'){enter();const T={tenses:'Tenses',verbs:'Verbs',w
 const theme=()=>{let t='';try{t=localStorage.getItem('mss1theme')||''}catch{}return t};
 const setTheme=t=>{try{localStorage.setItem('mss1theme',t)}catch{}if(t)document.documentElement.dataset.theme=t;else if(!window.claude)delete document.documentElement.dataset.theme};
 function settings(){const seg=(id,L,v)=>`<div class="seg" id="${id}">${L.map(([k,t])=>`<button data-k="${k}" aria-pressed="${k==v}">${t}</button>`).join('')}</div>`;
- sheet(`<h2>Settings</h2><p>Your character</p>${seg('sg',[['o','He'],['a','She']],G.g||'o')}<p>Appearance</p>${seg('st',[['','System'],['light','Light'],['dark','Dark']],theme())}<p>Move your progress to another device</p><textarea id="bk" aria-label="Progress code" placeholder="Paste a progress code here"></textarea><div class="seg"><button id="cp">Copy my code</button><button id="ld">Load pasted code</button></div>${closeBtn}`);
- $('sg').onclick=e=>{const k=e.target.dataset.k;if(k){G.g=k;save();closeSheet();home();settings()}};$('st').onclick=e=>{const k=e.target.dataset.k;if(k!=null){setTheme(k);settings()}};
+ sheet(`<h2>Settings</h2><p>Your character</p>${seg('sg',[['o','He'],['a','She']],G.g||'o')}<p>Appearance</p>${seg('st',[['','System'],['light','Light'],['dark','Dark']],theme())}${syncBox()}<details><summary class="mute">Move your progress with a code</summary><textarea id="bk" aria-label="Progress code" placeholder="Paste a progress code here"></textarea><div class="seg"><button id="cp">Copy my code</button><button id="ld">Load pasted code</button></div></details>${closeBtn}`);
+ syncWire();$('sg').onclick=e=>{const k=e.target.dataset.k;if(k){G.g=k;save();closeSheet();home();settings()}};$('st').onclick=e=>{const k=e.target.dataset.k;if(k!=null){setTheme(k);settings()}};
  $('cp').onclick=async()=>{const t=btoa(unescape(encodeURIComponent(JSON.stringify(G))));$('bk').value=t;try{await navigator.clipboard.writeText(t);toast('Copied')}catch{$('bk').select();toast('Select and copy the code')}};
- $('ld').onclick=()=>{try{const x=JSON.parse(decodeURIComponent(escape(atob($('bk').value.trim()))));if(x.v!=1)throw 0;G={...fresh(),...x};save();closeSheet();home();toast('Progress loaded')}catch{toast('That code is not complete')}}}
+ $('ld').onclick=()=>{try{const x=JSON.parse(decodeURIComponent(escape(atob($('bk').value.trim()))));if(x.v!=1)throw 0;SYNC.forget();G={...fresh(),...x};save();closeSheet();home();toast('Progress loaded')}catch{toast('That code is not complete')}}}
 function welcome(){sheet(`<h2>Who are you in these stories?</h2><div class="opts"><button class="btn" data-g="o">He<small>llegué cansado</small></button><button class="btn" data-g="a">She<small>llegué cansada</small></button></div>`);
  $('sheet').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{G.g=b.dataset.g;save();closeSheet();if(!deep)home()})}
 
+/* ---- how this game's progress is merged, and the switch in the settings; the helper is 05c-sync.js ---- */
+const cardRule=(l,r)=>(l.t||0)!=(r.t||0)?(l.t||0)>(r.t||0)?l:r:l.b>=r.b?l:r;
+const SYNC=makeSync({name:'mss1',file:'mexican-spanish-stories.json',title:'Mexican Spanish Stories progress',get:()=>G,
+ set:x=>{G={...fresh(),...x};try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}},busy:()=>deep,
+ rules:{'cells.*':cardRule,'words.*':cardRule,'glue.*':cardRule,'days.*':'sum',wins:'sum','sk.*':'newer',acc:'newer','gos.*':'newer','phr.*':'newer',cross:'newer',story:'local',note2:'local',
+  /* an episode: the copy that got further */
+  'ep.*':(l,r)=>{const far=x=>(x.end?1e6:0)+(x.i||0),a=far(l)>=far(r)?l:r;return {...a,...(l.done||r.done?{done:1}:{})}},
+  day:(l,r)=>l.d!=r.d?l.d>r.d?l:r:l.i>=r.i?l:r,
+  notes:(l,r)=>{const k=({ok,...x})=>JSON.stringify(x),M=new Map();for(const x of [...l,...r]){const y=M.get(k(x));M.set(k(x),y?{...y,...(y.ok||x.ok?{ok:1}:{})}:x)}return [...M.values()].slice(0,60)}},
+ /* a day practised on the other device needs no cover */
+ fix:x=>{for(const d of Object.keys(x.cov||{}))if(x.days?.[d]){delete x.cov[d];x.ice=Math.min(2,(x.ice??1)+1)}},
+ show:changed=>{if(changed&&!deep){if($('sheet').querySelector('[data-g]')&&G.g)closeSheet();home()}const e=$('syncline');if(e)e.textContent=syncText()}});
+afterSave=SYNC.touch;
+const syncText=()=>{const t=SYNC.time(),d=new Date(t),b=SYNC.bad();if(b=='key')return 'GitHub no longer accepts this key. Paste a new one.';if(b)return 'This key may not store progress. Make one with the box gist ticked.';if(SYNC.last=='full')return 'This device is out of storage, so nothing was merged.';if(!t)return navigator.onLine===false?'Starts when you are online.':'Connecting…';
+ return `Synced ${d.toDateString()==new Date().toDateString()?'at '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}):d.toLocaleDateString([],{day:'numeric',month:'long'})}.`};
+const syncBox=()=>{if(!SYNC.can)return '';const need=!SYNC.key()||SYNC.bad();
+ return `<p>Same progress on your other devices</p>${need?`<p class="mute">${SYNC.key()?`<span id="syncline">${syncText()}</span>`:'Make a GitHub key with the box gist ticked and paste it here, once on each device.'} <a href="https://github.com/settings/tokens/new?scopes=gist&description=Language%20games" target="_blank" rel="noopener">Get a key</a></p><input class="line" id="skey" type="password" autocomplete="off" placeholder="GitHub key" aria-label="GitHub key"><button class="btn sec" id="sgo">Connect</button>`:
+  `<div class="seg" id="sy"><button data-k="1" aria-pressed="${!SYNC.off()}">On</button><button data-k="" aria-pressed="${SYNC.off()}">Off</button></div>${SYNC.off()?'':`<p class="mute" id="syncline">${syncText()}</p>`}`}${SYNC.before()?'<button class="btn sec" id="sback">Undo the first sync</button>':''}`};
+const syncWire=()=>{const seen=p=>Promise.resolve(p).then(()=>$('skey')||$('sy')?settings():0);
+ if($('sgo'))$('sgo').onclick=()=>{const k=$('skey').value.trim();if(!k)return $('skey').focus();$('skey').value='';$('sgo').textContent='Connecting…';seen(SYNC.use(k))};
+ if($('sy'))$('sy').onclick=e=>{const k=e.target.dataset.k;if(k!=null)seen(SYNC.turn(!!k))};
+ if($('sback'))$('sback').onclick=()=>{const x=SYNC.before();SYNC.turn(false);SYNC.forget();G={...fresh(),...x};try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}closeSheet();home();toast('This device is back to its own progress. Sync is off')}};
+
 if(theme())setTheme(theme());
-home();hashNote();if(!G.g)welcome();
+home();SYNC.start();hashNote();if(!G.g)welcome();
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible'&&!deep&&$('veil').hidden)home()});
 
 }

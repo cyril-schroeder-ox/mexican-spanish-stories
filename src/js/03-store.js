@@ -2,7 +2,8 @@
 const KEY='mss1',MIN=6e4,DAY=864e5,STEP=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
 const fresh=()=>({v:1,sk:{},cells:{},words:{},ep:{},days:{},phr:{},glue:{},wins:0,story:'t'});
 let G;try{G={...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{G=fresh()}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}}
+let afterSave=null;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}afterSave?.()}
 const today=(off=0)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const streak=()=>{let n=0,o=G.days[today()]?0:1;for(;;o++){if(G.days[today(o)])n++;else if(!G.cov?.[today(o)])return n}};
 /* one or two missed days are covered when there is something left to cover them with; every full week adds one, two at most */
@@ -30,12 +31,12 @@ function formOf({v,t,p}){const x=VX[v]||{},y=VX[x.like]||x;
  return {ps:'ps',is:'is',cmd:'cmd'}[t]||null}
 /* ---- repetition: verb cells ("caber|pret") and words ---- */
 const due=x=>x&&x.d<=Date.now();
-const lapse=x=>{x.b=0;x.d=Date.now()+STEP[0];x.n=(x.n||0)+1};
-const rise=x=>{if(!due(x))return;x.b=Math.min(x.b+1,STEP.length-1);x.d=Date.now()+STEP[x.b]*(.9+Math.random()*.2)};
+const lapse=x=>{x.t=Date.now();x.b=0;x.d=Date.now()+STEP[0];x.n=(x.n||0)+1};
+const rise=x=>{if(!due(x))return;x.t=Date.now();x.b=Math.min(x.b+1,STEP.length-1);x.d=Date.now()+STEP[x.b]*(.9+Math.random()*.2)};
 const cellOf=g=>g.v+'|'+g.t;
 function grade(g,ok,how){worked();tally(ok);const c=cellOf(g),ch=choiceOf(g),fo=formOf(g);
  if(ok){if(g.t!='pron'&&odd(g.v,g.t,g.p)){const k=`${g.v}|${g.t}|${g.p}`;G.met=G.met||{};if(!G.met[k]){G.met[k]=1;(G.fresh=G.fresh||[]).push('f:'+k)}}mark(ch,1);if(fo!=ch)mark(fo,1);if(G.cells[c])rise(G.cells[c])}
  else{if(how=='tense'||how=='hint'||how=='other'||how=='reg')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
  save()}
-const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,d:Date.now()+STEP[0],...o};(G.fresh=G.fresh||[]).push('w:'+k);save()}};
+const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,t:Date.now(),d:Date.now()+STEP[0],...o};(G.fresh=G.fresh||[]).push('w:'+k);save()}};
 const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])),dueWords=()=>Object.keys(G.words).filter(k=>due(G.words[k]));

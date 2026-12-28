@@ -20,6 +20,8 @@ for(const e of [...D.eps,...D.gossip,...D.hoy,...D.gato])for(const l of e.L)for(
 const T={'.html':'text/html','.js':'text/javascript','.png':'image/png','.webmanifest':'application/json'};
 const srv=http.createServer((q,r)=>{const p=path.join(ROOT,q.url=='/'?'index.html':q.url.split('?')[0]);fs.readFile(p,(e,d)=>{r.writeHead(e?404:200,{'content-type':T[path.extname(p)]||'text/plain'});r.end(d)})}).listen(0);
 const URL_=`http://localhost:${srv.address().port}/`,b=await chromium.launch();
+/* two devices with the same progress, before the network goes */
+{const {syncTests}=await import('./sync.mjs');await syncTests({ok,b,URL_,ROOT,SHOT}).catch(e=>ok(false,e.stack));if(process.env.ONLY=='sync'){await b.close();srv.close();console.log(n+' checks'+(process.exitCode?' with failures':' passed'));process.exit()}}
 /* a phone, and somebody who plays on it */
 async function phone(name){const ctx=await b.newContext({viewport:{width:412,height:780},hasTouch:true,isMobile:true,deviceScaleFactor:SHOT?2:1,colorScheme:'light'}),p=await ctx.newPage();if(name!='today')await p.addInitScript(()=>{const d=new Date(),k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,g=JSON.parse(localStorage.getItem('mss1')||'{"v":1}');if(g.day?.i!=3){g.day={d:k,i:3,g:'fix'};localStorage.setItem('mss1',JSON.stringify(g))}});if(name!='today')await p.addLocatorHandler(p.locator('#skiprecap'),()=>p.locator('#skiprecap').click());const learned={};let gapN=0,asked=0;
  p.on('pageerror',e=>ok(false,name+' page error '+e.message));p.on('console',m=>m.type()=='error'&&ok(false,name+' '+m.text()));p.setDefaultTimeout(3000);

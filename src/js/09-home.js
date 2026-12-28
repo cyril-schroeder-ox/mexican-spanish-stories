@@ -31,7 +31,7 @@ function home(){leaveScreen?.();leaveScreen=null;TURN=null;cover();if(!STORIES[G
  const go={day:dayGo,check:levelCheck,rev:()=>revise(),ep:()=>startEp(e)};$('main').onclick=go[main[2]];if($('rev'))$('rev').onclick=()=>revise();$('book').onclick=()=>notebook();$('two').onclick=notes;if($('cat'))$('cat').onclick=catBook;$('set').onclick=settings;
  app.querySelectorAll('[data-story]').forEach(b=>b.onclick=()=>{G.story=b.dataset.story;save();home()});
  app.querySelectorAll('[data-ep]').forEach(b=>b.onclick=()=>startEp(E[b.dataset.ep]));app.querySelectorAll('[data-game]').forEach(b=>b.onclick=()=>b.dataset.game=='check'?levelCheck():GAMES[b.dataset.game][2]());
- if(recapDue()&&$('veil').hidden)recap()}
+ if(recapDue()&&$('veil').hidden)recap();if(SYNC.last=='later')SYNC.run()}
 function notebook(tab='tenses'){enter();const T={tenses:'Tenses',verbs:'Verbs',words:'Words'},when=x=>due(x)?'Due':`${Math.max(1,Math.ceil((x.d-Date.now())/DAY))} d`;
  const C=Object.keys(G.cells).sort((a,b)=>G.cells[a].d-G.cells[b].d),W=Object.keys(G.words).sort((a,b)=>a.localeCompare(b,'es'));
  const body={tenses:()=>SK.map(id=>{const s=skill(id);return `<button class="row" data-guide="${id}"><span><b>${skName[id]}</b><span class="meter ${s>.8?'good':''}" style="display:block"><i style="width:${s==null?0:Math.max(6,s*100)}%"></i></span></span><em>${s==null?'New':s>.8?'Solid':s>.5?'Shaky':'Weak'}</em></button>`}).join(''),
@@ -43,9 +43,9 @@ function notebook(tab='tenses'){enter();const T={tenses:'Tenses',verbs:'Verbs',w
 const theme=()=>{let t='';try{t=localStorage.getItem('mss1theme')||''}catch{}return t};
 const setTheme=t=>{try{localStorage.setItem('mss1theme',t)}catch{}if(t)document.documentElement.dataset.theme=t;else if(!window.claude)delete document.documentElement.dataset.theme};
 function settings(){const seg=(id,L,v)=>`<div class="seg" id="${id}">${L.map(([k,t])=>`<button data-k="${k}" aria-pressed="${k==v}">${t}</button>`).join('')}</div>`;
- sheet(`<h2>Settings</h2><p>Your character</p>${seg('sg',[['o','He'],['a','She']],G.g||'o')}<p>Appearance</p>${seg('st',[['','System'],['light','Light'],['dark','Dark']],theme())}<p>Move your progress to another device</p><textarea id="bk" aria-label="Progress code" placeholder="Paste a progress code here"></textarea><div class="seg"><button id="cp">Copy my code</button><button id="ld">Load pasted code</button></div>${closeBtn}`);
- $('sg').onclick=e=>{const k=e.target.dataset.k;if(k){G.g=k;save();closeSheet();home();settings()}};$('st').onclick=e=>{const k=e.target.dataset.k;if(k!=null){setTheme(k);settings()}};
+ sheet(`<h2>Settings</h2><p>Your character</p>${seg('sg',[['o','He'],['a','She']],G.g||'o')}<p>Appearance</p>${seg('st',[['','System'],['light','Light'],['dark','Dark']],theme())}${syncBox()}<details><summary class="mute">Move your progress with a code</summary><textarea id="bk" aria-label="Progress code" placeholder="Paste a progress code here"></textarea><div class="seg"><button id="cp">Copy my code</button><button id="ld">Load pasted code</button></div></details>${closeBtn}`);
+ syncWire();$('sg').onclick=e=>{const k=e.target.dataset.k;if(k){G.g=k;save();closeSheet();home();settings()}};$('st').onclick=e=>{const k=e.target.dataset.k;if(k!=null){setTheme(k);settings()}};
  $('cp').onclick=async()=>{const t=btoa(unescape(encodeURIComponent(JSON.stringify(G))));$('bk').value=t;try{await navigator.clipboard.writeText(t);toast('Copied')}catch{$('bk').select();toast('Select and copy the code')}};
- $('ld').onclick=()=>{try{const x=JSON.parse(decodeURIComponent(escape(atob($('bk').value.trim()))));if(x.v!=1)throw 0;G={...fresh(),...x};save();closeSheet();home();toast('Progress loaded')}catch{toast('That code is not complete')}}}
+ $('ld').onclick=()=>{try{const x=JSON.parse(decodeURIComponent(escape(atob($('bk').value.trim()))));if(x.v!=1)throw 0;SYNC.forget();G={...fresh(),...x};save();closeSheet();home();toast('Progress loaded')}catch{toast('That code is not complete')}}}
 function welcome(){sheet(`<h2>Who are you in these stories?</h2><div class="opts"><button class="btn" data-g="o">He<small>llegué cansado</small></button><button class="btn" data-g="a">She<small>llegué cansada</small></button></div>`);
  $('sheet').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{G.g=b.dataset.g;save();closeSheet();if(!deep)home()})}
