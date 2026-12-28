@@ -165,6 +165,8 @@ a{color:var(--pinkt)}
 #sheet h2{font-size:28px}
 .row .meter{margin-top:7px}
 .stick{position:sticky;bottom:0;background:var(--bg);padding:8px 0;margin:-8px 0}
+#sheet>[data-close]{position:sticky;bottom:0;z-index:1;box-shadow:0 0 0 8px var(--bg),0 40px 0 8px var(--bg)}#sheet:has(>[data-close]) .stick{bottom:52px;z-index:1}
+@media(pointer:coarse){#sheet{padding-top:10px}#sheet::before{content:"";width:36px;height:4px;border-radius:2px;background:var(--soft);opacity:.45;justify-self:center}}
 .mean{font-size:19px}
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
 .tabs button{flex:none;min-height:42px;padding:0 13px;border-radius:10px;background:var(--panel);font-size:15px}
@@ -474,6 +476,12 @@ let backTo=null;
 function sheet(html,back){$('sheet').innerHTML=html;$('sheet').scrollTop=0;if($('veil').hidden){backTo=document.activeElement;$('veil').hidden=false;$('sheet').focus({preventScroll:true})}$('sheet').querySelector('[data-back]')?.addEventListener('click',()=>back())}
 const closeSheet=()=>{if($('veil').hidden)return false;$('veil').hidden=true;$('sheet').innerHTML='';if(backTo?.isConnected&&backTo.tagName!='INPUT')backTo.focus({preventScroll:true});return true};
 $('veil').addEventListener('click',e=>{if(e.target==$('veil')||e.target.closest('[data-close]'))closeSheet()});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&!e.isComposing&&closeSheet())e.preventDefault()});
+/* a card also closes with a swipe down, once it is scrolled to its top */
+{const el=$('sheet');let y0=null,dy=0;const end=close=>{y0=null;el.style.transform='';if(close)closeSheet();dy=0};
+ el.addEventListener('touchstart',e=>{y0=e.touches.length==1&&el.scrollTop<=0&&!e.target.closest('input,textarea')?e.touches[0].clientY:null;dy=0},{passive:true});
+ el.addEventListener('touchmove',e=>{if(y0==null)return;const d=e.touches[0].clientY-y0;if(!dy&&d<8){if(d<-4)y0=null;return}dy=Math.max(1,d);if(e.cancelable)e.preventDefault();el.style.transform=`translateY(${dy}px)`},{passive:false});
+ el.addEventListener('touchend',()=>end(dy>70));el.addEventListener('touchcancel',()=>end(false))}
 const closeBtn='<button class="btn sec" data-close>Close</button>';
 /* A verb's forms in one tense, with buttons for the others. */
 const TABS=['pres','pret','imp','fut','cond','ps','is','cmd','perf','plup','isp'];

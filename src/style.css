@@ -149,6 +149,8 @@ a{color:var(--pinkt)}
 #sheet h2{font-size:28px}
 .row .meter{margin-top:7px}
 .stick{position:sticky;bottom:0;background:var(--bg);padding:8px 0;margin:-8px 0}
+#sheet>[data-close]{position:sticky;bottom:0;z-index:1;box-shadow:0 0 0 8px var(--bg),0 40px 0 8px var(--bg)}#sheet:has(>[data-close]) .stick{bottom:52px;z-index:1}
+@media(pointer:coarse){#sheet{padding-top:10px}#sheet::before{content:"";width:36px;height:4px;border-radius:2px;background:var(--soft);opacity:.45;justify-self:center}}
 .mean{font-size:19px}
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
 .tabs button{flex:none;min-height:42px;padding:0 13px;border-radius:10px;background:var(--panel);font-size:15px}
