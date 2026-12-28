@@ -1,0 +1,265 @@
+@@z1|Primera vida|First life|
+NAR: Eres Timbre, el gato gris de la Roma. Nadie te preguntó nunca de dónde vienes. Hoy lo vas a contar. || You are Timbre, the grey cat of the Roma. Nobody has ever asked you where you come from. Today you're going to tell it.
+YO: {nacer.pret.0} en una caja de limones, atrás del mercado. || I was born in a box of limes, behind the market.
+ why: A single event: nací, regular in the pretérito.
+YO: Éramos cinco. Los otros {tener.imp.4} nombre. Yo no. || There were five of us. The others had names. I didn't.
+ why: How things were then: imperfecto, tenían.
+LUCHA: ¡Ay, no! Otro gato no. Bueno, uno. || Oh, no! Not another cat. Well, one.
+> Doña Lucha te dio leche. Y luego oíste una voz que te llamó por tu nombre. || Doña Lucha gave you milk. And then you heard a voice that called you by your name.
+@@z2|La voz|The voice|
+NAR: Era de noche. La voz dijo «Timbre», y tú supiste que hablaba de ti. || It was night. The voice said "Timbre", and you knew that it meant you.
+YO: No {ver.pret.0} a nadie. Solo olí tabaco y jabón. || I didn't see anybody. I only smelt tobacco and soap.
+ why: Vi: one syllable, no accent.
+LUCHA: ¿A quién le maúllas, chiquito? Ahí no hay nadie. || Who are you meowing at, little one? There's nobody there.
+YO: Desde entonces la {buscar.pres.0}. || I've been looking for it ever since.
+ why: Desde entonces with the presente: it still goes on. English says "have been".
+> Los gatos tenemos siete vidas. Decidiste gastarlas todas en eso. || We cats have seven lives. You decided to spend them all on this.
+@@z3|El pescado|The fish|
+NAR: La primera pista olía a pescado. Te llevó a un restaurante llamado La Perla. || The first clue smelt of fish. It took you to a restaurant called La Perla.
+FABIOLA: ¡Fuera de mi cocina! ¿Quién dejó entrar a este gato? || Out of my kitchen! Who let this cat in?
+YO: Nadie me {dejar.pret.2} entrar. Entré. || Nobody let me in. I went in.
+ why: Dejar + infinitive: to let. Dejó, one event.
+QUIROGA: Espérese. Ese gato vio algo. Tiene cara de testigo. || Wait. That cat saw something. It has the face of a witness.
+? La comandante te ofrece un camarón.
+- Me lo como y me voy. || I eat it and leave. => libre
+- Me lo como y me quedo. || I eat it and stay. => policia
+@policia QUIROGA: Contratado. No le digan a mi jefe. || Hired. Don't tell my boss.
+@libre QUIROGA: Típico. Come y no declara. || Typical. It eats and doesn't testify.
+> En la bolsa de la comandante había un boleto de camión. Iba al sur. || In the inspector's bag there was a bus ticket. It was going south.
+@@z4|El perico|The parrot|
+NAR: En la terminal conociste a un perico que lo sabía todo. O eso decía. || At the bus station you met a parrot who knew everything. Or so he said.
+PERICO: ¡Tabaco y jabón! ¡Tabaco y jabón! Yo conozco ese olor. || Tobacco and soap! Tobacco and soap! I know that smell.
+YO: Si lo conoces, {decir.cmd.1} de quién es. || If you know it, tell me whose it is.
+ why: Command for tú: di. Short and irregular, with no accent.
+PERICO: ¿Y qué me das? || And what will you give me?
+YO: No te {comer.pres.0}. || I won't eat you.
+ why: The presente for a promise about right now, as in English "I won't".
+PERICO: Oaxaca. Un hombre que barre de noche. ¡Oaxaca! || Oaxaca. A man who sweeps at night. Oaxaca!
+> Una combi roja calentaba el motor. La puerta estaba abierta. || A red van was warming up its engine. The door was open.
+@@z5|La combi|The van|
+TOÑO: ¿De quién es el gato? || Whose is the cat?
+ITZEL: Tuyo no. Tiene cara de saber leer un mapa. || Not yours. It looks as if it can read a map.
+YO: Me {dormir.pret.0} encima del mapa. Así aprendo yo. || I fell asleep on top of the map. That's how I learn.
+ why: Me dormí: fell asleep. In yo the o stays; it only turns into u in durmió.
+NAR: La combi subió, bajó y tosió. Tres veces se detuvo. Nadie se preocupó. || The van climbed, went down and coughed. It stopped three times. Nobody worried.
+TOÑO: Faltan veinte minutos. || Twenty minutes to go.
+YO: {faltar.imp.4} seis horas. || There were six hours to go.
+ why: The hours are what is missing, so the plural: faltaban.
+> En la noche el camino se llenó de niebla. Y en la niebla había alguien. || At night the road filled with fog. And in the fog there was somebody.
+@@z6|La niebla|The fog|
+NAR: Una señora de blanco pedía aventón en la curva. Toño no la vio. Tú sí. || A lady in white was hitching a lift on the bend. Toño didn't see her. You did.
+YO: Los gatos {ver.pres.3} lo que ustedes prefieren no ver. || We cats see what you prefer not to see.
+ why: Los gatos vemos: "we cats". The verb alone says that the speaker is one of them.
+ITZEL: ¿Por qué se le para el pelo? || Why is its fur standing on end?
+TOÑO: Tiene frío. Yo también. || It's cold. So am I.
+YO: Ella me {preguntar.pret.2} por el mismo hombre que yo buscaba. || She asked me about the same man I was looking for.
+ why: Preguntar por alguien: to ask after somebody. One question: preguntó.
+> «Si lo encuentras», dijo, «dile que ya puede descansar.» || "If you find him", she said, "tell him he can rest now."
+@@z7|El hotel|The hotel|
+NAR: El hotel olía a tabaco y jabón. Corriste. Por fin. || The hotel smelt of tobacco and soap. You ran. At last.
+REMIGIA: ¡Un gato! ¡Chema! Ah, no. Se me olvida que ya no hay Chema. || A cat! Chema! Oh, no. I keep forgetting that there's no Chema any more.
+YO: ¿Cómo que ya no? Si lo {estar.pres.0} viendo. || What do you mean, no more? I'm looking at him.
+ why: Happening right now: estoy viendo. Si at the start protests: "but".
+NAR: Al fondo del pasillo, un hombre barría un piso que ya estaba limpio. || At the end of the corridor, a man was sweeping a floor that was already clean.
+CHEMA: Buenas noches, Timbre. Tardaste. || Good evening, Timbre. You took your time.
+> Era la voz. || It was the voice.
+@@z8|Don Chema|Don Chema|
+YO: ¿Cómo {saber.pret.1} mi nombre? || How did you find out my name?
+ why: Finding out is an instant: supiste.
+CHEMA: Yo te lo puse. Cada vez que llegabas sonaba un timbre en el cielo. Bueno, en la recepción. || I gave it to you. Every time you arrived, a bell rang in heaven. Well, at reception.
+YO: Pero yo nunca {haber.imp.0} estado aquí. || But I had never been here.
+ why: Before that moment: había estado.
+CHEMA: En esta vida, no. || Not in this life.
+? Don Chema te ofrece un lugar junto a la escoba.
+- Me quedo una noche. || I'll stay one night. => noche
+- Le doy el recado de la señora de blanco. || I give him the message from the lady in white. => recado
+@noche CHEMA: Una noche. Aquí las noches duran lo que uno quiera. || One night. Here the nights last as long as you like.
+@recado CHEMA: ¿Que ya puedo descansar? Dile que todavía me falta el pasillo. || That I can rest now? Tell her I still have the corridor to do.
+> «Antes de este hotel fuiste el gato de un faro», dijo. «Pregunta allá.» || "Before this hotel you were a lighthouse cat", he said. "Ask there."
+@@z9|El mercado|The market|
+NAR: Para llegar al mar hay que comer. En el mercado de Tehuantepec, todas las señoras mandan. || To get to the sea you have to eat. In the market of Tehuantepec, all the ladies are in charge.
+DALIA: Este gato es mío. || This cat is mine.
+YO: Qué curioso. Yo {pensar.imp.0} que la señora era mía. || How odd. I thought the lady was mine.
+ why: What was in your head: pensaba.
+DALIA: Tiene hambre, pero no lo pide. Eso es educación. || It's hungry, but it doesn't ask. That's good manners.
+YO: Me {dar.pret.2} un pescado entero. Nadie habló de dinero. || She gave me a whole fish. Nobody mentioned money.
+ why: Dar: dio, without an accent, like vio.
+> Debajo del puesto viste una red. Y en la red, una etiqueta: «Isla del Faro». || Under the stall you saw a net. And on the net, a label: "Lighthouse Island".
+@@z10|El barco|The boat|
+NAR: Los gatos odian el agua. Es mentira: odian que se lo recuerden. || Cats hate water. That's a lie: they hate to be reminded of it.
+YO: Me {subir.pret.0} al barco sin que nadie me viera. || I got onto the boat without anybody seeing me.
+ why: One step: me subí. After sin que, the past subjunctive: viera.
+ABEL: Ya te vi. || I saw you.
+YO: Casi sin que nadie me {ver.is.2}. || Almost without anybody seeing me.
+ why: Sin que always takes the subjunctive; here in the past: viera.
+ABEL: Vas al faro, ¿verdad? Mi hermano siempre tuvo gatos grises. || You're going to the lighthouse, aren't you? My brother always had grey cats.
+> «Uno por uno», dijo Abel. «O el mismo, siempre. Nunca supe.» || "One after the other", said Abel. "Or always the same one. I never knew."
+@@z11|El faro|The lighthouse|
+NAR: Subiste noventa escalones. Los contaste con las patas, no con la cabeza. || You climbed ninety steps. You counted them with your paws, not with your head.
+YO: Arriba {haber.imp.2} un cojín con mi forma. || At the top there was a cushion in my shape.
+ why: What was there: había.
+ABEL: Nadie lo ha tocado en treinta años. || Nobody has touched it for thirty years.
+YO: Me acosté. Me {quedar.pret.2} perfecto. || I lay down. It fitted me perfectly.
+ why: Quedar with me: how something fits. The cushion is the subject: me quedó.
+ABEL: Entonces sí eres tú. || Then it really is you.
+? La lámpara está apagada.
+- Me duermo. Ya llegué. || I go to sleep. I've arrived. => duerme
+- Maúllo hasta que la prendan. || I meow until they light it. => luz
+@luz NAR: La luz giró sobre el mar. Lejos, un barco contestó. || The light turned over the sea. Far away, a ship answered.
+@duerme NAR: Soñaste con una luz que giraba sobre el mar. Al despertar, estaba prendida. || You dreamt of a light turning over the sea. When you woke up, it was on.
+> Debajo del cojín había una llave. Tenía un número: 402. || Under the cushion there was a key. It had a number: 402.
+@@z12|El collar|The collar|
+YO: No {poder.pres.0} cargar una llave. No tengo bolsas. || I can't carry a key. I have no pockets.
+ why: Puedo: o becomes ue under stress. Bolsas are pockets in Mexico; in Spain, bolsillos.
+JULIETA: Ven. Te hago un collar. || Come here. I'll make you a collar.
+YO: Es la única vez que {dejar.pret.0} que alguien me pusiera algo. || It's the only time I've let somebody put something on me.
+ why: Dejé, and then que + past subjunctive: pusiera.
+JULIETA: ¿Y qué abre esa llave? || And what does that key open?
+ABEL: Una puerta en la capital. Mi hermano se la quitó a un pianista, jugando dominó. || A door in the capital. My brother won it off a pianist, playing dominoes.
+> Dominó. En todo México hay un solo hombre que nunca pierde al dominó. || Dominoes. In all of Mexico there is only one man who never loses at dominoes.
+@@z13|El que nunca pierde|The one who never loses|
+NAR: Don Arturo acomodaba sus fichas. Las veías todas desde la repisa. || Don Arturo was arranging his tiles. You could see them all from the shelf.
+MECHE: Ese gato te está viendo las fichas, Arturo. || That cat is looking at your tiles, Arturo.
+YO: {tener.imp.2} la mula de seises y no lo decía. || He had the double six and wasn't saying so.
+ why: The state of his hand at that time: tenía.
+ARTURO: Un gato no juega dominó. || A cat doesn't play dominoes.
+? Doña Meche te mira con interés.
+- Maúllo seis veces. || I meow six times. => meche
+- Me callo. Es su familia. || I keep quiet. It's their family. => arturo
+@meche MECHE: ¡Seis! ¡Lo sabía! Este gato cena conmigo. || Six! I knew it! This cat is having dinner with me.
+@arturo ARTURO: Un gato discreto. Denle pollo. || A discreet cat. Give it some chicken.
+> Don Arturo recordaba al pianista. «Perdió la llave a propósito», dijo. || Don Arturo remembered the pianist. "He lost the key on purpose", he said.
+@@z14|A propósito|On purpose|
+ARTURO: Tenía el juego ganado. Y puso la ficha equivocada, mirándome a los ojos. || He had the game won. And he played the wrong tile, looking me in the eye.
+YO: ¿Por qué {querer.cond.2} alguien perder su llave? || Why would anybody want to lose their key?
+ why: Querría: querer loses its e and doubles the r.
+EMI: Para no poder volver. || So as not to be able to go back.
+NAR: Emi tiene siete años. A veces los demás tardan más. || Emi is seven. Sometimes it takes the others longer.
+YO: Esa noche no {dormir.pret.0}. Los gatos dormimos siempre. Imagínate. || I didn't sleep that night. We cats always sleep. Imagine.
+ why: Dormí: regular in yo.
+> Quedaba una pregunta: quién había perdido a quién. || One question was left: who had lost whom.
+@@z15|Pan de Puebla|Bread from Puebla|
+NAR: Camino a la capital hay una panadería en Atlixco donde nadie corre a los gatos. || On the way to the capital there's a bakery in Atlixco where nobody chases cats away.
+CUCA: ¡Mira quién llegó! Pásale, mi rey. Hay crema. || Look who's here! Come in, my king. There's cream.
+YO: {oír.pret.0} «crema» y olvidé todo lo demás. || I heard "cream" and forgot everything else.
+ why: Oír: oí, with an accent, but oyó with a y.
+NACHO: Mi Lupita tenía uno igualito. Se subía a la foto de la pared. || My Lupita had one just like it. It used to climb up to the photo on the wall.
+YO: Me {subir.pret.0} a la foto de la pared. No sé por qué. || I climbed up to the photo on the wall. I don't know why.
+ why: He tells a habit, se subía; you tell one event, me subí.
+> En la foto, Lupita cargaba un gato gris. Tenía tus ojos. || In the photo, Lupita was holding a grey cat. It had your eyes.
+@@z16|Las cuentas|Doing the sums|
+YO: Hice cuentas: el hotel, el faro, la panadería. Ya {ir.imp.3} en la quinta vida. || I did the sums: the hotel, the lighthouse, the bakery. We were on the fifth life by now.
+ why: Ir en: to be at a certain point. Íbamos, one of only three irregular verbs in the imperfecto.
+PERLA: ¿Con quién habla el gato? || Who is the cat talking to?
+CUCA: Con los que ya no compran pan. || With the ones who don't buy bread any more.
+? Es dos de noviembre. Hay un lugar vacío junto a la ofrenda.
+- Me siento ahí toda la noche. || I sit there all night. => ofrenda
+- Me como el pan de muerto. || I eat the bread of the dead. => pan
+@ofrenda NACHO: Déjenlo. Está acompañando. || Leave it. It's keeping them company.
+@pan NACHO: Déjenlo. Para eso es. || Leave it. That's what it's for.
+YO: En la madrugada alguien me {rascar.pret.2} la oreja. No había nadie. || In the small hours somebody scratched my ear. There was nobody there.
+ why: One event at one moment: rascó.
+> Olía a pan recién hecho. Y a despedida. || It smelt of freshly baked bread. And of goodbye.
+@@z17|El organillero|The organ grinder|
+NAR: En el centro de la capital, un señor daba vueltas a una caja que lloraba. || In the centre of the capital, a man was turning the handle of a box that wept.
+LUPE: No corras, gato. Está desafinado, no enojado. || Don't run, cat. It's out of tune, not angry.
+YO: Esa canción ya la {conocer.imp.0}. || I already knew that song.
+ why: A state: conocía. Conocí would mean hearing it for the first time.
+LUPE: Me la enseñó un muchacho en el ochenta y cinco. Nunca me dijo el final. || A young man taught it to me in eighty-five. He never told me the ending.
+YO: Se detenía siempre en la misma nota. Me {doler.imp.4} los bigotes. || It always stopped at the same note. My whiskers hurt.
+ why: Doler works like gustar: the whiskers do the hurting, so dolían.
+> «Vivía en la Roma», dijo don Lupe. «Arriba de una muchacha que se reía fuerte.» || "He lived in the Roma", said Don Lupe. "Above a girl who laughed out loud."
+@@z18|El museo|The museum|
+NAR: Llovía. Te metiste a un museo, que es una casa donde nadie se sienta. || It was raining. You slipped into a museum, which is a house where nobody sits down.
+MATEO: Oficialmente, aquí no hay ningún gato. || Officially, there is no cat here.
+YO: Oficialmente, yo tampoco lo {ver.pret.0} a él dormido. || Officially, I didn't see him asleep either.
+ why: Tampoco goes with a negative idea without another no: tampoco lo vi.
+MONTES: Mateo, ¿por qué hay una silla con pelos? || Mateo, why is there a chair with hairs on it?
+MATEO: Es del siglo dieciséis, doctora. || It's from the sixteenth century, doctor.
+YO: Me {traer.pret.4} leche en un plato que valía millones. || They brought me milk on a plate worth millions.
+ why: Trajeron: strong stem, and after j the i disappears.
+> En una vitrina había una foto de la Roma antes del temblor. Reconociste la ventana. || In a display case there was a photo of the Roma before the earthquake. You recognised the window.
+@@z19|La ventana|The window|
+YO: Era mi ventana. Yo {estar.imp.0} en la foto. || It was my window. I was in the photo.
+ why: The background of a scene: estaba.
+NAR: Un gato gris, en el tercer piso. Detrás, una muchacha se reía. Arriba, un muchacho miraba hacia abajo. || A grey cat, on the third floor. Behind it, a girl was laughing. Above, a boy was looking down.
+MONTES: Qué raro. La foto es de 1985 y el gato está idéntico. || How strange. The photo is from 1985 and the cat is identical.
+YO: Gracias. Me {cuidar.pres.0}. || Thank you. I look after myself.
+ why: Cuidarse: me cuido, a habit in the presente.
+> Ya sabías adónde ir. Solo te faltaba cruzar la ciudad. Con las patas mojadas. || Now you knew where to go. You only had to cross the city. With wet paws.
+@@z20|La ciudad|The city|
+NAR: Veintidós millones de personas. Todas con zapatos. || Twenty-two million people. All of them wearing shoes.
+YO: Un taxi se {detener.pret.2}. Eso no pasa nunca. || A taxi stopped. That never happens.
+ why: Detener goes like tener: detuvo.
+CHUY: Súbete, güero. ¿A dónde? || Get in, mate. Where to?
+YO: {poner.pret.0} la pata en el mapa. Entendió. || I put my paw on the map. He understood.
+ why: Puse: strong stem pus-, no accent.
+CHUY: La Roma. Yo tuve un gato ahí. O él me tuvo a mí. || The Roma. I had a cat there. Or he had me.
+? En el semáforo venden pescado frito.
+- Lo miro fijamente. || I stare at it. => frito
+- Miro hacia adelante. Tengo una misión. || I look straight ahead. I have a mission. => mision
+@frito CHUY: Está bien, está bien. Dos, por favor. || All right, all right. Two, please.
+@mision CHUY: Qué serio. Pareces mi suegro. || So serious. You look like my father-in-law.
+> El edificio seguía ahí. Con una grieta. Y con harina en la ventana de abajo. || The building was still there. With a crack in it. And with flour on the downstairs window.
+@@z21|La portera|The caretaker|
+TEO: No. No puede ser. || No. It can't be.
+YO: Me {sentar.pret.0} en su escalón, como antes. || I sat down on her step, as I used to.
+ why: One action: me senté. The habit, me sentaba, is hidden in como antes.
+TEO: Tú te fuiste el mismo día que ella. || You left on the same day as she did.
+NAR: Se tapó la cara con el delantal. Tú hiciste lo único que sabes hacer: quedarte. || She covered her face with her apron. You did the only thing you know how to do: stay.
+YO: No le {reclamar.pret.0} nada. Los gatos no reclamamos. Miramos. || I didn't reproach her for anything. We cats don't reproach. We look.
+ why: Reclamar: to complain to somebody about what they did. A false friend of "reclaim".
+> «Todo fue culpa mía», dijo doña Teo. Era la primera vez que lo decía en voz alta. || "It was all my fault", said Doña Teo. It was the first time she had said it out loud.
+@@z22|El nuevo vecino|The new neighbour|
+NAR: Un mes antes de la mudanza del 302, alguien rentó el 402. Subió de noche, con un piano. || A month before somebody moved into 302, somebody rented 402. He went up at night, with a piano.
+YO: ¿Cómo se {subir.pres.2} un piano de noche sin que nadie lo oiga? || How do you get a piano upstairs at night without anybody hearing it?
+ why: Se + verb: how one does something. Without anybody in particular.
+ANDRÉS: Con cuatro amigos y muchos calcetines. || With four friends and a lot of socks.
+YO: Le {enseñar.pret.0} la llave. Se puso blanco. Más que su pelo. || I showed him the key. He went white. Whiter than his hair.
+ why: Enseñar is to show as well as to teach.
+ANDRÉS: Esa llave la perdí para no poder volver. || I lost that key so that I couldn't come back.
+> «Y tú me la traes», dijo. «Qué gato tan mal educado.» || "And you bring it back to me", he said. "What a badly behaved cat."
+@@z23|El plan|The plan|
+YO: Él no {abrir.imp.2} la puerta. Ella no contestaba el teléfono. Humanos. || He wouldn't open the door. She wouldn't answer the phone. Humans.
+ why: The imperfecto with no can mean "wouldn't": it kept on not happening.
+NAR: Necesitabas a alguien nuevo. Alguien que hiciera preguntas. || You needed somebody new. Somebody who asked questions.
+TEO: Mañana llega gente al 302. || Somebody is moving into 302 tomorrow.
+YO: Perfecto. {dejar.pret.0} la primera carta sobre la mesa de doña Teo. || Perfect. I left the first letter on Doña Teo's table.
+ why: Done in one go: dejé.
+? ¿De dónde sacaste la carta?
+- Se la quité al cartero. || I took it from the postman. => robo
+- El cartero me la dio. || The postman gave it to me. => amigo
+@robo CARTERO: ¡Oye! ¡Esa es correspondencia federal! || Hey! That's federal mail!
+@amigo CARTERO: Tú repartes mejor que yo. No le digas a nadie. || You deliver better than I do. Don't tell anybody.
+> Al día siguiente llovía. Alguien llegó con dos maletas. || The next day it was raining. Somebody arrived with two suitcases.
+@@z24|Dos maletas|Two suitcases|
+YO: Me {caer.pret.2} bien desde el principio. Pisaba despacio. || I liked them from the start. They walked softly.
+ why: Caer bien: to come across well. The person is the subject: me cayó bien.
+BRUNO: ¿Tú crees que aguante? Los últimos se fueron en una semana. || Do you think they'll last? The last ones left within a week.
+YO: {aguantar.pret.2}. || They lasted.
+ why: Seen as a whole, afterwards: aguantó.
+NAR: Lo demás ya lo sabes. Tú lo viste desde abajo; Timbre, desde el techo. || You know the rest. You saw it from below; Timbre saw it from the roof.
+> Falta decir quién escondió la llave en el faro. || It remains to be told who hid the key in the lighthouse.
+@@z25|El último recado|The last message|
+NAR: Una noche bajó un olor por la escalera. Tabaco y jabón. || One night a smell came down the stairs. Tobacco and soap.
+CHEMA: Vine a ver si terminabas tu trabajo. || I came to see whether you would finish your job.
+YO: ¿Usted {esconder.pret.2} la llave? || Did you hide the key?
+ why: Usted, for a gentleman of a hundred and ten: escondió.
+CHEMA: Yo nada más barrí alrededor. A veces una cosa tiene que esperar a que la encuentren. || I only swept around it. Sometimes a thing has to wait to be found.
+@recado CHEMA: ¿Y sabes qué? Ya terminé el pasillo. || And do you know what? I've finished the corridor.
+@noche CHEMA: Te guardé tu lugar junto a la escoba. No hay prisa. || I kept your place by the broom. There's no hurry.
+YO: ¿Y si {querer.is.0} quedarme aquí? || And what if I wanted to stay here?
+ why: A wish you hardly dare to say: quisiera.
+> «Entonces ya no necesitas otra vida», dijo. «Te alcanza con esta.» || "Then you don't need another life", he said. "This one is enough."
+@@z26|Séptima vida|Seventh life|
+NAR: Es de noche en la Roma. En el 402 suenan cuatro manos. En el 302 hay luz. || It's night in the Roma. In 402 four hands are playing. In 302 the light is on.
+@policia QUIROGA: ¿Aquí vive un gato gris? Me debe un informe. || Does a grey cat live here? It owes me a report.
+@libre QUIROGA: Vengo por un testigo. Traje camarones. || I've come for a witness. I brought prawns.
+@meche MECHE: Yo vine por el del dominó. || I've come for the one with the dominoes.
+@luz ABEL: Y yo a decirle que el faro sigue prendido. || And I've come to tell it that the lighthouse is still lit.
+TEO: ¡Cuánta gente! ¿Todos conocen a Timbre? || So many people! Do you all know Timbre?
+YO: Yo los {conocer.pret.0} a todos en otras vidas. Bueno, en esta. || I met them all in other lives. Well, in this one.
+ why: The moment of meeting: conocí.
+YO: No sé si {ser.ps.2/pres} la última. Pero es la buena. || I don't know whether it's the last one. But it's the good one.
+ why: No sé si takes the indicative too; sea leaves more room for doubt.
+> Te subes a la ventana. Alguien dice tu nombre. Esta vez sabes quién es. || You jump up onto the window. Somebody says your name. This time you know who it is.

@@ -3,7 +3,7 @@
 function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;const missed=[];
  screen(`${head(o.title)}<div class="bar"><i></i></div><main class="card" id="card"></main><footer class="foot" id="foot"></footer>`);const card=$('card'),foot=$('foot');
  const next=()=>{app.querySelector('.bar i').style.width=(o.endless?n/(n+Q.length||1):n/all)*100+'%';if(!Q.length||o.stop?.())return o.end({ok,n,missed});const it=Q.shift();it.o?choice(it):typed(it)};
- const after=(it,good)=>{n++;if(good)ok++;else{missed.push(it);if(o.again){Q.splice(Math.min(3,Q.length),0,{...it,again:1})}}o.each?.(it,good)};
+ const after=(it,good)=>{n++;if(good)ok++;else{missed.push(it);if(o.again){Q.splice(Math.min(3,Q.length),0,{...it,again:1})}}if(it.o&&!it.again)tally(good);o.each?.(it,good)};
  function typed(it){let i=0,bad=false;const fill=[];
   const top=()=>card.innerHTML=(o.top?.()||'')+(it.top?`${it.lead?`<p class="mute">${esc(it.lead)}</p>`:''}<p class="big">${es(it.top)}</p>`:it.lead?`<p class="mute">${esc(it.lead)}</p>`:'');
   const show=()=>{top();card.insertAdjacentHTML('beforeend',line(it,i,fill));foot.innerHTML=box(it,i,fill,{hint:!!o.hint,split:1});wire(foot,send,h=>{bad=true;h.outerHTML=`<span class="mute">${TN[it.g[i].t][0]}</span>`;$('ans').focus({preventScroll:true})})};
@@ -19,7 +19,7 @@ function drill(items,o){enter();const Q=[...items],all=Q.length;let n=0,ok=0;con
    if(it.full)card.querySelector('.big').innerHTML=it.full;foot.querySelector('.en')?.remove();foot.querySelectorAll('small').forEach(x=>x.hidden=false);if(it.tr){const t=card.querySelector('.tr');t.hidden=false;t.previousElementSibling.remove()}card.insertAdjacentHTML('beforeend',`<div class="say ${good?'ok':'no'}">${it.ox?esc(own(it.ox[O[b.dataset.i]].n)):it.note||''}</div>`);if(it.ox){const [w,t,te]=it.ox[O[b.dataset.i]].re;card.lastElementChild.insertAdjacentHTML('beforebegin',said({w,es:t,en:te}))}card.scrollTop=card.scrollHeight;foot.insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">Continue</button>');
    foot.querySelectorAll('.opt').forEach(x=>{if(!x.classList.contains('r')&&!x.classList.contains('f'))x.hidden=true});$('go').onclick=next})}
  next()}
-const result=(title,big,text,rows,btns)=>{screen(`${head(title)}<main class="card" style="justify-content:${rows?'flex-start':'center'}"><h2 style="font-size:38px">${big}</h2><p>${text}</p>${rows||''}</main><footer class="foot">${btns.map(([t],i)=>`<button class="btn ${i?'sec':''}" data-b="${i}" ${i?'style="margin-top:8px"':''}>${t}</button>`).join('')}</footer>`);app.querySelectorAll('[data-b]').forEach(b=>b.onclick=btns[b.dataset.b][1])};
+const result=(title,big,text,rows,btns)=>{if(TURN)btns=[["Continue",TURN]];screen(`${head(title)}<main class="card" style="justify-content:${rows?'flex-start':'center'}"><h2 style="font-size:38px">${big}</h2><p>${text}</p>${rows||''}</main><footer class="foot">${btns.map(([t],i)=>`<button class="btn ${i?'sec':''}" data-b="${i}" ${i?'style="margin-top:8px"':''}>${t}</button>`).join('')}</footer>`);app.querySelectorAll('[data-b]').forEach(b=>b.onclick=btns[b.dataset.b][1])};
 const missRows=M=>{const s=new Set();return M.filter(x=>x.g).flatMap(x=>x.g.map(g=>[g,x])).filter(([g])=>G.cells[cellOf(g)]?.b===0&&!s.has(cellOf(g))&&s.add(cellOf(g))).map(([g,x])=>`<button class="row" data-cell="${cellOf(g)}|${g.p}"><span><b>${best(g)}</b><small>${esc(x.en)}</small></span><em>${g.v}</em></button>`).join('')};
 /* ---- level check: the harder question first; the second one only after a miss ---- */
 function levelCheck(){const first=[],second={};for(const c of DATA.check){if(first.some(f=>f.sk==c.sk))second[c.sk]=c;else first.push(c)}
@@ -39,7 +39,7 @@ function framed(sk,only){const key=sk=='fut'&&Math.random()<.5?'fut2':sk,[t,mk,e
  if(!pool.length)return null;const c=pick(pool),g={v:c.v,t,p:c.p,...(sk=='cmd'?{sk:'cmd'}:{})};
  return {es:mk(pick(WHOP[c.p]),'{}',c.x).replace('{}','{x}'),en:`${en} (${c.ve||(DATA.verbs[c.v]||'').split(/[;,(]/)[0].trim()} ${c.xe})`.replace('to to ','to '),g:[g],...(key=='fut2'?{lead:TN.fut[0]}:{})}}
 /* Skills by weight: unknown 1, weak up to 3, solid .4. */
-const weigh=ids=>{const w=ids.map(i=>{const s=skill(i);return s==null?1:.4+2.6*(1-s)});let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<ids.length;i++)if((r-=w[i])<0)return ids[i];return ids[0]};
+const weigh=ids=>{const w=ids.map(i=>{const s=skill(i);return s==null?1:[1+.6*(1-s),.4+2.6*(1-s),.15+4*(1-s)][pace()+1]});let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<ids.length;i++)if((r-=w[i])<0)return ids[i];return ids[0]};
 const DS=['strong','stem','pres','fut','ps','is','plup','isp','cmd'];
 function duelItems(n){const O=[],s=new Set();for(let i=0;i<200&&O.length<n;i++){const x=framed(weigh(DS));if(x&&!s.has(x.g[0].v)){s.add(x.g[0].v);O.push(x)}}return O}
 /* ---- a sentence on top, and what becomes of it: what if, reported speech ---- */
@@ -79,7 +79,7 @@ const gossip=ep=>play(ep,{store:false,over:(S,ok,all)=>{(G.gos=G.gos||{})[ep.id]
 /* ---- daily revision: what is due, then what is shaky ---- */
 const BANK={};
 const bank=()=>{for(const k in BANK)delete BANK[k];const add=(es,en,gs,why,top)=>gs.forEach(g=>(BANK[cellOf(g)]??=[]).push({es,en,g:gs,why,top}));
- for(const e of [...DATA.eps.filter(e=>G.ep[e.id]),...DATA.gossip])e.L.forEach((l,i)=>{if(l.g&&(G.ep[e.id]?.done||e.id[0]=='g'||G.ep[e.id].i>i))add(l.es,own(l.en),l.g,l.why)});
+ for(const e of [...[...DATA.eps,...DATA.hoy,...DATA.gato].filter(e=>G.ep[e.id]),...DATA.gossip])e.L.forEach((l,i)=>{if(l.g&&(G.ep[e.id]?.done||e.id[0]=='g'||G.ep[e.id].i>i))add(l.es,own(l.en),l.g,l.why)});
  for(const c of DATA.check)add(c.es,c.en,c.g);for(const w of [...DATA.whatif,...DATA.said])add(w.es,w.en,w.g,null,w.fact)};
 const FRAMEOF={pret:v=>VX[v]?.strong||VX[VX[v]?.like]?.strong?'strong':'stem',pres:()=>'pres',cond:()=>'fut',fut:()=>'fut',ps:()=>'ps',is:()=>'is',plup:()=>'plup',isp:()=>'isp'};
 function cellItem(k){const [v,t]=k.split('|'),L=BANK[k];if(L&&(Math.random()<.75||!FRAMEOF[t]))return {...pick(L),cell:k};const f=FRAMEOF[t]?.(v);return (f&&framed(f,v))||(L&&{...pick(L),cell:k})||{es:'{x}',en:`${DATA.verbs[v]||v}: ${TN[t][1]}`,g:[{v,t,p:G.cells[k]?.p??0}],lead:TN[t][0],cell:k}}
@@ -90,6 +90,6 @@ const dueGlue=()=>Object.keys(G.glue).filter(k=>GL.has(k)&&due(G.glue[k]));
 const dueN=()=>dueCells().length+dueWords().length+dueGlue().length;
 function revise(n=12){bank();const c=shuffle(dueCells()).map(cellItem),w=shuffle(dueWords()).map(wordItem),gl=shuffle(dueGlue()).map(deckItem);let L=shuffle([...c,...w,...gl]).slice(0,n);
  if(L.length<Math.min(8,n)){const more=duelItems(Math.min(8,n)-L.length);L=[...L,...more]}
- drill(L,{title:'Daily revision',again:1,endless:1,each:(it,good)=>{if(it.glue)return deckEach(it,good);if(it.word&&!it.again){const x=G.words[it.word];good?rise(x):lapse(x);save()}},
+ drill(L,{title:'Daily revision',hint:pace()<0,again:1,endless:1,each:(it,good)=>{if(it.glue)return deckEach(it,good);if(it.word&&!it.again){const x=G.words[it.word];good?rise(x):lapse(x);save()}},
   end:({missed})=>{G.rev=today();save();const left=dueN(),bad=missed.filter(x=>!x.again).length,s=streak();result('Daily revision',s>1?`${s} days in a row`:'Done for today',`${L.length-bad} of ${L.length} right the first time.`,missRows(missed),left>3?[[`${left} more are due`,()=>revise(n)],['Done',goHome]]:[['Done',goHome]])}})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-guide]');if(b)guideSheet(b.dataset.guide)});

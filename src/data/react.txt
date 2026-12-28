@@ -28,3 +28,9 @@ m ¿«X»? A esa frase le falta horno. || "X"? That sentence needs more time in 
 m ¿«X»? Otra vez, que se me quema el pan. || "X"? Again, my bread is burning.
 m ¿Cómo que «X»? Amásalo otra vez. || What do you mean, "X"? Knead it again.
 m ¿«X»? Con más calma, son las cuatro de la mañana. || "X"? Take it easy, it's four in the morning.
+h ¿«X»? Las paredes de este edificio oyen, pero no entienden. || "X"? The walls of this building have ears, but they don't understand.
+h ¿Cómo que «X»? Otra vez, que sonó el elevador. || What do you mean, "X"? Again, the lift made a noise.
+h ¿«X»? A ver, despacito, escalón por escalón. || "X"? Let's hear it slowly, one step at a time.
+z ¿Miau? Sonó como «X». Otra vez. || Miaow? It sounded like "X". Again.
+z «X». El gato se corrige una pata. Y el verbo. || "X". The cat corrects one of its paws. And the verb.
+z ¿«X»? Ni en siete vidas. || "X"? Not in seven lives.

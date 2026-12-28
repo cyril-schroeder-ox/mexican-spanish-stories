@@ -1,6 +1,6 @@
 /* ---------- two games against the clock ----------
    Both run on one loop that stops while the page is hidden and while a mistake is being explained. */
-function loop(step){let last=0,id=0,run=true;const tick=t=>{if(!run)return;const dt=last?Math.min(50,t-last):0;last=t;if(dt)step(dt/1000);id=requestAnimationFrame(tick)};id=requestAnimationFrame(tick);
+function loop(step){let last=0,id=0,run=true;const tick=t=>{if(!run)return;const dt=last?Math.min(50,t-last):0;last=t;if(dt)step(dt/1000*[.85,1,1.12][pace()+1]);id=requestAnimationFrame(tick)};id=requestAnimationFrame(tick);
  return {pause(){run=false;cancelAnimationFrame(id)},go(){if(run)return;run=true;last=0;id=requestAnimationFrame(tick)},stop(){run=false;cancelAnimationFrame(id)}}}
 const hearts=n=>`<span class="lives" aria-label="${n} lives left">${[0,1,2].map(i=>`<svg viewBox="0 0 48 48" class="${i<n?'':'off'}"><path d="M24 43Q4 28 5 16 7 6 16 7q6 1 8 7 2-6 8-7 9-1 11 9 1 12-19 27z"/></svg>`).join('')}</span>`;
 const hiscore=(k,s)=>{const H=G.hi=G.hi||{},old=H[k]||0;if(s>old)H[k]=s;save();return s>old&&old?`Your best so far. Before it was ${old}.`:s>old?'Your first score to beat.':`Your best is ${old}.`};

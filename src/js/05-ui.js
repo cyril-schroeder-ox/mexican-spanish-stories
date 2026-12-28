@@ -39,7 +39,7 @@ document.addEventListener('click',e=>{const w=e.target.closest('w');if(w){e.prev
  if(e.target.closest('[data-home]'))history.back()});
 /* Android's back button closes the sheet, then the screen. */
 let deep=false;const enter=()=>{if(!deep){deep=true;history.pushState({in:1},'')}};
-addEventListener('popstate',()=>{if(!deep)return;if(closeSheet()){history.pushState({in:1},'');return}deep=false;home()});
+addEventListener('popstate',()=>{if(!deep)return;if(closeSheet()){history.pushState({in:1},'');return}deep=false;TURN=null;home()});
 const goHome=()=>{if(deep)history.back();else home()};
 const guideHTML=g=>`<h2>${g.t}</h2>${g.p.map(p=>`<p>${esc(p)}</p>`).join('')}<div>${g.x.map(x=>`<div class="ex">${es(x[0])}<small>${esc(x[1])}</small></div>`).join('')}</div>`;
 const guideSheet=id=>sheet(guideHTML(DATA.guide.find(g=>g.id==id))+closeBtn);

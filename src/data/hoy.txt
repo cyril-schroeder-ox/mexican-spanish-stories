@@ -1,0 +1,237 @@
+@@h1|La llave|The key|
+NAR: Te mudas al departamento 302 de un edificio viejo de la Roma. Llueve. La portera te espera con una llave. || You move into flat 302 in an old building in the Roma district. It's raining. The caretaker is waiting for you with a key.
+TEO: ¿Trae muchas cosas? El elevador no sirve desde el ochenta y cinco. || Have you brought much? The lift hasn't worked since eighty-five.
+YO: Nada más dos maletas. Lo demás lo {vender.pret.0}. || Just two suitcases. I sold the rest.
+ why: Done and finished, so the pretérito: vendí.
+TEO: Mejor. Aquí las cosas viejas nunca se van. || All the better. Old things never leave this place.
+YO: ¿Hay algo que yo {deber.ps.0} saber? || Is there anything I should know?
+ why: Algo que…, and nobody knows yet whether it exists: subjunctive. Deba.
+TEO: El agua se va los martes. Y le llegó correo. || The water goes off on Tuesdays. And there's post for you.
+NAR: Te da un sobre amarillo. Dice «Departamento 302». La fecha del sello es septiembre de 1985. || She gives you a yellow envelope. It says "Flat 302". The date on the postmark is September 1985.
+> La carta lleva más de cuarenta años en camino. Y todavía está cerrada. || The letter has been on its way for more than forty years. And it's still sealed.
+@@h2|La primera carta|The first letter|
+NAR: Dejaste la carta sobre la mesa toda la noche. Te despiertas y sigue ahí. || You left the letter on the table all night. You wake up and it's still there.
+? ¿Qué haces con la carta?
+- La abro. No aguanto más. || I open it. I can't stand it any longer. => abrir
+- La guardo. No es para mí. || I put it away. It isn't for me. => guardar
+@abrir NAR: Una sola línea, con tinta azul: «Hoy tampoco me atreví a tocar tu puerta.» || A single line, in blue ink: "Today, again, I didn't dare to knock on your door."
+@guardar NAR: A contraluz se lee una línea: «Hoy tampoco me atreví a tocar tu puerta.» || Against the light you can read one line: "Today, again, I didn't dare to knock on your door."
+YO: ¿Quién la {escribir.condp.2}? || Who could have written it?
+ why: A guess about the past: habría escrito. In speech you also hear quién la escribiría.
+NAR: Tocan a la puerta. Tres golpes, muy despacio. || There's a knock at the door. Three knocks, very slow.
+> Miras por la mirilla. No hay nadie. Pero la escalera cruje. || You look through the peephole. There's nobody there. But the stairs are creaking.
+@@h3|El cartero|The postman|
+NAR: Abres. En el tapete hay otra carta amarilla. Bajas corriendo y alcanzas al cartero. || You open the door. On the mat there's another yellow letter. You run down and catch up with the postman.
+YO: ¡Oiga! ¿Quién le {dar.pret.2} esta carta? || Excuse me! Who gave you this letter?
+ why: Dar takes the endings of the -er verbs: di, diste, dio. And no accent.
+CARTERO: Venía en la bolsa, como todas. || It was in the bag, like all the others.
+YO: ¡Pero el sello es de 1985! || But the postmark is from 1985!
+CARTERO: Yo reparto, no pregunto. Si tuviera que leer los sellos, no acabaría nunca. || I deliver, I don't ask. If I had to read the postmarks, I'd never finish.
+YO: ¿Y hay más? || And are there more?
+CARTERO: Mañana, a lo mejor. Hoy nada más traía una. || Tomorrow, maybe. I only had one today.
+> En la noche, arriba de tu cuarto, alguien empieza a tocar el piano. || At night, above your room, somebody starts to play the piano.
+@@h4|El 402|Flat 402|
+NAR: El piano sonó hasta las tres. Una canción lenta, siempre la misma. Siempre se detiene en la misma nota. || The piano went on until three. A slow song, always the same one. It always stops at the same note.
+YO: Doña Teo, ¿quién {vivir.pres.2} en el 402? || Doña Teo, who lives in 402?
+ why: You are asking about now, so the presente. Her answer won't be about now.
+TEO: Nadie. || Nobody.
+YO: Pues anoche nadie {estar.imp.2} tocando el piano. || Well, last night nobody was playing the piano.
+ why: An action that was in progress: estaba tocando.
+TEO: Son las tuberías, «joven|señorita». || It's the pipes, my dear.
+NAR: Lo dice sin mirarte. Tiene harina en las manos, y le tiemblan. || She says it without looking at you. There's flour on her hands, and they're shaking.
+> En su cocina, detrás de ella, hay una foto. Una muchacha está sentada frente a un piano. || In her kitchen, behind her, there's a photo. A young woman is sitting at a piano.
+@@h5|El consejo|The advice|
+NAR: Tercera carta. Ahora son dos líneas: «El jueves voy a cantar bajo tu ventana. Si no quieres oírme, no la abras.» || Third letter. This time there are two lines: "On Thursday I'm going to sing under your window. If you don't want to hear me, don't open it."
+YO: Bruno, ¿qué día {ser.pres.2} hoy? || Bruno, what day is it today?
+ why: Days take ser: hoy es jueves.
+BRUNO: Jueves. ¿Por qué pones esa cara? || Thursday. Why are you making that face?
+NAR: Son las once de la noche. En la calle, alguien afina una guitarra. || It's eleven at night. In the street, somebody is tuning a guitar.
+? ¿Qué haces?
+- Abro la ventana. || I open the window. => ventana
+- Apago la luz y escucho. || I turn off the light and listen. => escucha
+@ventana NAR: Abres. La calle está vacía. Algo salta del árbol y cae en tu cuarto. || You open it. The street is empty. Something jumps from the tree and lands in your room.
+@escucha NAR: La guitarra se calla. Algo pequeño golpea el vidrio. Una vez. Dos veces. || The guitar falls silent. Something small taps on the glass. Once. Twice.
+> Son dos ojos verdes. Y algo brilla debajo de ellos. || Two green eyes. And something is shining below them.
+@@h6|El gato|The cat|
+@ventana NAR: Un gato gris camina por tu cama como si pagara la renta. || A grey cat walks across your bed as if it were paying the rent.
+@escucha NAR: Es un gato gris. Rasca el vidrio hasta que lo dejas entrar. || It's a grey cat. It scratches at the glass until you let it in.
+NAR: Del collar le cuelga una llave pequeña, con un número: 402. || From its collar hangs a small key with a number: 402.
+BRUNO: Ah, es Timbre. Entra y sale cuando quiere. || Oh, that's Timbre. He comes and goes whenever he wants.
+YO: ¿Y de quién es? || And whose is he?
+BRUNO: De nadie. O sea, de todos. Pero nunca lo he visto entrar al 402. || Nobody's. Well, everybody's. But I've never seen him go into 402.
+YO: Porque tú duermes de noche. || Because you sleep at night.
+NAR: El gato mira hacia el techo. El piano empieza otra vez. || The cat looks up at the ceiling. The piano starts again.
+> Tienes una llave en la mano y una escalera enfrente. || You have a key in your hand and a staircase in front of you.
+@@h7|La puerta|The door|
+NAR: Subes con el gato. En el 402 la pintura es nueva, pero el timbre no tiene nombre. || You go up with the cat. The paint on 402 is new, but there's no name by the bell.
+YO: ¿Hola? {subir.pret.0} por la música. || Hello? I came up because of the music.
+ why: You did it a moment ago, and it's done: subí. In Mexico that is the pretérito.
+NAR: El piano se detiene. En la misma nota de siempre. || The piano stops. On the same note as always.
+? ¿Usas la llave?
+- La meto en la cerradura. || I put it in the lock. => llave
+- No. Toco con la mano. || No. I knock. => toca
+@llave NAR: La llave entra, pero no gira. Del otro lado, alguien sostiene la perilla. || The key goes in but won't turn. On the other side, somebody is holding the knob.
+@toca NAR: Tres golpes, muy despacio. Del otro lado, alguien contesta con tres golpes. || Three knocks, very slow. From the other side, somebody answers with three knocks.
+YO: No {querer.pres.0} molestar. Vivo abajo, en el 302. || I don't want to disturb you. I live downstairs, in 302.
+ why: E becomes ie when it is stressed: quiero.
+> Silencio. Luego, por debajo de la puerta, sale un papel. || Silence. Then a piece of paper comes out from under the door.
+@@h8|El papel|The piece of paper|
+NAR: El papel está doblado en cuatro. Solo dice: «¿Eres tú, Violeta?» || The paper is folded in four. All it says is: "Is that you, Violeta?"
+YO: No. Pero {poder.pres.0} buscarla. || No. But I can look for her.
+ why: O becomes ue under stress: puedo.
+NAR: Nadie contesta. Se oyen pasos que se alejan. El gato se queda. || Nobody answers. You hear steps moving away. The cat stays.
+BRUNO: ¿Violeta? En este edificio no hay ninguna Violeta. || Violeta? There's no Violeta in this building.
+YO: A lo mejor la {haber.imp.2} antes. || Maybe there used to be one.
+ why: Había: there was. It never takes a plural, not even for a hundred Violetas.
+BRUNO: Pregúntale a doña Teo. Ella ya vivía aquí cuando inventaron la lluvia. || Ask Doña Teo. She was already living here when they invented rain.
+> Bajas. Dices el nombre. A doña Teo se le cae la taza. || You go down. You say the name. Doña Teo drops her cup.
+@@h9|La taza rota|The broken cup|
+TEO: ¿Quién le dijo ese nombre? || Who told you that name?
+YO: Me lo {decir.pret.2} una puerta. || A door told me.
+ why: Dijo: strong stem dij-, and no accent on the o.
+NAR: Doña Teo barre los pedazos. Tarda mucho para una taza tan chica. || Doña Teo sweeps up the pieces. It takes her a long time for such a small cup.
+TEO: Violeta era mi hermana. Vivía en el 302. || Violeta was my sister. She lived in 302.
+YO: ¿En mi departamento? || In my flat?
+TEO: En el suyo. Hasta la mañana del temblor. || In hers. Until the morning of the earthquake.
+YO: Lo {sentir.pres.0} mucho, doña Teo. No sabía. || I'm so sorry, Doña Teo. I didn't know.
+ why: Lo siento: e becomes ie. And no sabía, because not knowing was a state.
+TEO: No ponga esa cara. No se murió. Se enojó. || Don't make that face. She didn't die. She got angry.
+> «Y lleva cuarenta años enojada conmigo», dice. || "And she's been angry with me for forty years", she says.
+@@h10|Lo que hizo doña Teo|What Doña Teo did|
+TEO: Después del temblor vaciaron el edificio. Cada quien se fue con lo que traía puesto. || After the earthquake they cleared the building. Everybody left with the clothes they had on.
+TEO: Violeta esperaba una carta. Me preguntó diez veces si había llegado algo. || Violeta was waiting for a letter. She asked me ten times whether anything had come.
+YO: ¿Y {haber.imp.2} llegado algo? || And had anything come?
+ why: Before that moment in the past: había llegado.
+TEO: Nada. Pero le dije que él se había ido con otra. Para que dejara de esperar. || Nothing. But I told her he had gone off with somebody else. So that she would stop waiting.
+? ¿Qué le dices?
+- Usted quería ayudar. || You wanted to help. => suave
+- Le mintió a su hermana. || You lied to your sister. => duro
+@suave TEO: Eso me digo todas las noches. No funciona. || That's what I tell myself every night. It doesn't work.
+@duro TEO: Sí. Gracias por no disfrazarlo. || Yes. Thank you for not dressing it up.
+YO: ¿Y quién era «él»? || And who was "he"?
+TEO: El muchacho del 402. Tocaba el piano. Muy mal. || The boy from 402. He played the piano. Very badly.
+> Arriba, alguien toca el piano. Muy mal. || Upstairs, somebody is playing the piano. Very badly.
+@@h11|La bolsa|The mailbag|
+NAR: En la mañana el cartero llega temprano. Trae una carta y cara de no haber dormido. || In the morning the postman comes early. He has a letter and the face of somebody who hasn't slept.
+CARTERO: Ya pregunté. Estaban arreglando la oficina de correos y encontraron una bolsa detrás de una pared. || I asked. They were repairing the post office and found a mailbag behind a wall.
+YO: ¿Desde el temblor? || Since the earthquake?
+CARTERO: Desde ese mismo día. Ciento doce cartas. Mi jefe dijo que las tiráramos. || Since that very day. A hundred and twelve letters. My boss told us to throw them away.
+YO: ¿Y usted qué {hacer.pret.2}? || And what did you do?
+ why: Hizo, with a z, so that the sound stays the same.
+CARTERO: Yo reparto. Una por día, para que nadie se dé cuenta. || I deliver. One a day, so that nobody notices.
+YO: ¿Cuántas quedan para el 302? || How many are left for 302?
+CARTERO: Tres. Y una es distinta. || Three. And one of them is different.
+> «Pesa más que las otras», dice. «Y no tiene sello.» || "It's heavier than the others", he says. "And it has no postmark."
+@@h12|Andrés|Andrés|
+NAR: Esta vez, la puerta del 402 está abierta. Un señor de pelo blanco le da sardinas al gato. || This time, the door of 402 is open. A white-haired man is feeding the cat sardines.
+ANDRÉS: Disculpe lo del papel. Oí pasos en la escalera y por un momento creí que tenía veinte años. || Forgive me for the note. I heard footsteps on the stairs and for a moment I thought I was twenty.
+YO: ¿Usted {escribir.pret.2} las cartas? || Did you write the letters?
+ why: He wrote them and stopped: escribió.
+ANDRÉS: Una por día, durante un mes. Nunca me contestó. || One a day, for a month. She never answered.
+YO: Es que nunca le {llegar.pret.4}. || That's because they never reached her.
+ why: The letters are the ones that arrive: llegaron. Es que gives the reason.
+NAR: Andrés deja la lata en la mesa. El gato aprovecha. || Andrés puts the tin on the table. The cat takes its chance.
+ANDRÉS: ¿Nunca? || Never?
+> Se sienta frente al piano. No toca nada. Cuarenta años caben en ese silencio. || He sits down at the piano. He doesn't play anything. Forty years fit into that silence.
+@@h13|La promesa|The promise|
+ANDRÉS: Renté este departamento hace un mes. Quería oír la escalera otra vez. Es una tontería. || I rented this flat a month ago. I wanted to hear the stairs again. It's silly.
+YO: ¿Por qué no me abrió cuando {tocar.pret.0}? || Why didn't you open when I knocked?
+ why: C becomes qu before é: toqué.
+ANDRÉS: Porque mientras no abriera, podía ser ella. || Because as long as I didn't open, it could be her.
+ANDRÉS: Prométame que no le va a decir nada a Teo. || Promise me you won't say anything to Teo.
+? ¿Se lo prometes?
+- Se lo prometo. || I promise. => secreto
+- No puedo. Ella tiene que saberlo. || I can't. She has to know. => verdad
+@secreto ANDRÉS: Gracias. En este edificio las paredes oyen. || Thank you. In this building the walls have ears.
+@verdad ANDRÉS: Entonces dígale que ya no toco tan mal. || Then tell her I don't play that badly any more.
+YO: Ella dice que Violeta {seguir.pres.2} enojada. || She says Violeta is still angry.
+ why: Seguir + adjective: to still be. E becomes i: sigue.
+ANDRÉS: ¿Sigue? ¿En presente? || Still is? In the present tense?
+> Se pone de pie. «¿Violeta está viva?» || He stands up. "Violeta is alive?"
+@@h14|El teléfono|The telephone|
+NAR: Doña Teo tiene un número en un cuaderno viejo. No lo ha marcado nunca. || Doña Teo has a number in an old notebook. She has never dialled it.
+@secreto TEO: No me diga por qué lo quiere. Ya oí el piano. No soy tonta. || Don't tell me why you want it. I've heard the piano. I'm not stupid.
+@verdad TEO: Así que volvió. Y sigue tocando la misma canción, el necio. || So he came back. And he's still playing the same song, the stubborn fool.
+YO: ¿Quiere que la {llamar.ps.0} yo? || Do you want me to call her?
+ why: Quiere que + another person: subjunctive. Llame.
+TEO: Dígale que… No. Dígale nada más que el elevador sigue sin servir. || Tell her that… No. Just tell her that the lift still doesn't work.
+NAR: Marcas. Suena cuatro veces. Contesta una máquina, con voz de mujer. || You dial. It rings four times. A machine answers, with a woman's voice.
+VIOLETA: Soy Violeta. No estoy, o no quiero estar. Hable después del tono. || This is Violeta. I'm not in, or I don't want to be. Speak after the tone.
+> El tono. Tienes treinta segundos. || The tone. You have thirty seconds.
+@@h15|Treinta segundos|Thirty seconds|
+? ¿Qué dices?
+- Le llegaron unas cartas. Con cuarenta años de retraso. || Some letters have come for you. Forty years late. => cartas
+- Su hermana quiere hablar con usted. || Your sister wants to talk to you. => hermana
+YO: Vivo en el 302. Si quiere, {venir.cmd.2} por favor a la Roma. || I live in 302. If you like, please come to the Roma.
+ why: Usted command of venir: venga. Cartas or no cartas, you don't call her tú.
+NAR: Cuelgas. Doña Teo está detrás de ti, con dos tazas de café y ninguna pregunta. || You hang up. Doña Teo is behind you with two cups of coffee and no questions.
+TEO: ¿Y si no llama? || And what if she doesn't call?
+YO: Llamará. Nadie {grabar.pres.2} un mensaje así si no espera a alguien. || She will. Nobody records a message like that unless they're waiting for somebody.
+ why: Nadie is singular, and a general truth goes in the presente: graba.
+NAR: Pasa una hora. Pasan dos. El café se enfría. || An hour goes by. Two hours. The coffee gets cold.
+> A medianoche suena el teléfono. Una vez. Y se corta. || At midnight the phone rings. Once. And then it stops.
+@@h16|La penúltima|The last but one|
+NAR: El cartero sube los tres pisos. Está sudando, pero sonríe. || The postman climbs the three floors. He's sweating, but smiling.
+CARTERO: La penúltima. Y me dijeron que no preguntara, pero ¿cómo va la cosa? || The last but one. And they told me not to ask, but how is it going?
+YO: Mal. Ella no {contestar.perf.2}. || Badly. She hasn't answered.
+ why: The matter is still open, so ha contestado. No contestó would close it.
+NAR: La carta dice: «Mañana me voy a Veracruz. Si me pides que me quede, me quedo.» || The letter says: "Tomorrow I'm leaving for Veracruz. If you ask me to stay, I'll stay."
+CARTERO: Híjole. Y ella nunca la leyó. || Oh, no. And she never read it.
+YO: Él creyó que no le {importar.imp.2}. || He thought she didn't care.
+ why: What he believed was going on at that time: imperfecto. Importaba.
+CARTERO: Pues falta una. La que pesa. || Well, there's one left. The heavy one.
+> En la noche no hay piano. Es la primera vez. || At night there is no piano. It's the first time.
+@@h17|Sin piano|No piano|
+NAR: Subes. La puerta del 402 está abierta. No hay nadie. Hay una maleta junto al piano. || You go up. The door of 402 is open. There's nobody there. There's a suitcase next to the piano.
+ANDRÉS: Me voy mañana. A mi edad uno ya no espera cuarenta años más. || I'm leaving tomorrow. At my age you don't wait another forty years.
+? ¿Qué le dices?
+- Quédese un día más. || Stay one more day. => quedese
+- Entonces toque la canción completa, una vez. || Then play the whole song, just once. => cancion
+@quedese ANDRÉS: Un día. Se lo debo al gato. || One day. I owe it to the cat.
+@cancion ANDRÉS: No me sé el final. Lo iba a escribir ella. || I don't know the ending. She was going to write it.
+YO: Por eso siempre {parar.pres.2} en la misma nota. || That's why you always stop at the same note.
+ why: A habit in the present, and he is usted: para.
+NAR: Andrés no contesta. Abajo se abre la puerta de la calle. || Andrés doesn't answer. Downstairs the street door opens.
+YO: ¿{esperar.pres.2} a alguien? || Are you expecting somebody?
+ why: Esperar a alguien: with a, because it's a person.
+> Alguien sube. Despacio. Un escalón, una pausa, un escalón. || Somebody is coming up. Slowly. One step, a pause, one step.
+@@h18|La escalera|The stairs|
+NAR: Son pasos de alguien que conoce cada escalón. Se salta el séptimo, que está flojo. || They're the steps of somebody who knows every stair. They skip the seventh, which is loose.
+BRUNO: ¿Quién es? Trae un paraguas y no saluda. || Who is that? She's got an umbrella and doesn't say hello.
+NAR: La señora se detiene en el tercer piso, frente a tu puerta. No sube más. || The lady stops on the third floor, in front of your door. She doesn't go any higher.
+VIOLETA: ¿Usted es la voz del teléfono? || Are you the voice on the phone?
+YO: Sí. Qué bueno que {venir.pret.2}. || Yes. I'm so glad you came.
+ why: She is here, so it happened: vino. Qué bueno que also takes the subjunctive, but Mexicans often use the pretérito for a fact.
+@cartas VIOLETA: Vengo por mis cartas. Por nada más. || I've come for my letters. For nothing else.
+@hermana VIOLETA: Vengo a gritarle a mi hermana. Llevo años ensayando. || I've come to shout at my sister. I've been rehearsing for years.
+NAR: Detrás de ti, doña Teo sale con el delantal puesto. Las dos se miran. || Behind you, Doña Teo comes out with her apron on. The two of them look at each other.
+YO: Las {dejar.pres.0} solas. || I'll leave you alone.
+ why: The presente for something you're about to do: las dejo. Las, because both are women.
+> No gritan. Eso es lo que te asusta. || They don't shout. That's what frightens you.
+@@h19|La última carta|The last letter|
+CARTERO: Es la última. Me la traje en la bolsa de la camisa. || This is the last one. I brought it in my shirt pocket.
+NAR: El sobre pesa. No es de Andrés. La letra es redonda, y la tinta es verde. || The envelope is heavy. It isn't from Andrés. The handwriting is round, and the ink is green.
+VIOLETA: Esa la escribí yo. La mañana del temblor. || I wrote that one. On the morning of the earthquake.
+YO: Entonces es para él. Nunca la {recibir.pret.2}. || Then it's for him. He never got it.
+ why: A closed fact: recibió.
+? ¿Quién se la lleva?
+- Yo se la subo. || I'll take it up to him. => subo
+- Usted. Son veinte escalones. || You. It's twenty steps. => ella
+@subo VIOLETA: Dígale que siento la tardanza. || Tell him I'm sorry for the delay.
+@ella VIOLETA: Veintiuno. El séptimo está flojo. || Twenty-one. The seventh is loose.
+> Dentro del sobre no hay palabras. Hay una hoja de música. || There are no words in the envelope. There is a sheet of music.
+@@h20|El final de la canción|The end of the song|
+NAR: Es el final de la canción. Ocho compases, con tinta verde. || It's the ending of the song. Eight bars, in green ink.
+@subo NAR: Andrés los lee de pie. Luego oye los pasos detrás de ti. || Andrés reads them standing up. Then he hears the steps behind you.
+@ella NAR: Desde tu cuarto oyes veintiún pasos. Luego, nada. Luego, una silla que se mueve. || From your room you hear twenty-one steps. Then nothing. Then a chair being moved.
+ANDRÉS: Tardaste. || You took your time.
+VIOLETA: Se fue la luz. || There was a power cut.
+YO: Bruno, ¿{oír.pres.1} eso? || Bruno, can you hear that?
+ why: Oír: oigo, but oyes, oye, with a y between the vowels.
+BRUNO: Son cuatro manos. Y siguen tocando bastante mal. || That's four hands. And they still play pretty badly.
+@suave TEO: Esta noche voy a dormir, por fin. || Tonight I'm going to sleep, at last.
+@duro TEO: Me gritó una hora. Qué gusto me dio. || She shouted at me for an hour. It was lovely.
+YO: Ojalá no {parar.ps.4} nunca. || I hope they never stop.
+ why: Ojalá + subjunctive: paren.
+NAR: En la mañana hay una carta en tu tapete. El sobre es blanco y el sello es de hoy. || In the morning there's a letter on your mat. The envelope is white, and the postmark is today's.
+> «Para el 302. Gracias por tocar la puerta.» || "To flat 302. Thank you for knocking."

@@ -4,7 +4,13 @@ const fresh=()=>({v:1,sk:{},cells:{},words:{},ep:{},days:{},phr:{},glue:{},wins:
 let G;try{G={...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{G=fresh()}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}}
 const today=(off=0)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-const streak=()=>{let n=0,o=G.days[today()]?0:1;while(G.days[today(o)]){n++;o++}return n};
+const streak=()=>{let n=0,o=G.days[today()]?0:1;for(;;o++){if(G.days[today(o)])n++;else if(!G.cov?.[today(o)])return n}};
+/* one or two missed days are covered when there is something left to cover them with; every full week adds one, two at most */
+const iceN=()=>G.ice??1;
+const cover=()=>{const k=[1,2,3].findIndex(o=>G.days[today(o)]||G.cov?.[today(o)]);if(k<1||k>iceN())return;G.cov=G.cov||{};for(let o=1;o<=k;o++)G.cov[today(o)]=1;G.ice=iceN()-k;save()};
+/* the last thirty first tries steer what comes next, so that about seventeen of twenty are right */
+const tally=ok=>{const a=G.acc=G.acc||[];a.push(ok?1:0);if(a.length>30)a.shift()};
+const pace=()=>{const a=G.acc||[];if(a.length<12)return 0;const m=a.reduce((x,y)=>x+y,0)/a.length;return m<.75?-1:m>.93?1:0};
 const worked=()=>{G.days[today()]=(G.days[today()]||0)+1};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a},pick=a=>a[Math.random()*a.length|0];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -27,9 +33,9 @@ const due=x=>x&&x.d<=Date.now();
 const lapse=x=>{x.b=0;x.d=Date.now()+STEP[0];x.n=(x.n||0)+1};
 const rise=x=>{if(!due(x))return;x.b=Math.min(x.b+1,STEP.length-1);x.d=Date.now()+STEP[x.b]*(.9+Math.random()*.2)};
 const cellOf=g=>g.v+'|'+g.t;
-function grade(g,ok,how){worked();const c=cellOf(g),ch=choiceOf(g),fo=formOf(g);
- if(ok){mark(ch,1);if(fo!=ch)mark(fo,1);if(G.cells[c])rise(G.cells[c])}
+function grade(g,ok,how){worked();tally(ok);const c=cellOf(g),ch=choiceOf(g),fo=formOf(g);
+ if(ok){if(g.t!='pron'&&odd(g.v,g.t,g.p)){const k=`${g.v}|${g.t}|${g.p}`;G.met=G.met||{};if(!G.met[k]){G.met[k]=1;(G.fresh=G.fresh||[]).push('f:'+k)}}mark(ch,1);if(fo!=ch)mark(fo,1);if(G.cells[c])rise(G.cells[c])}
  else{if(how=='tense'||how=='hint'||how=='other'||how=='reg')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
  save()}
-const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,d:Date.now()+STEP[0],...o};save()}};
+const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,d:Date.now()+STEP[0],...o};(G.fresh=G.fresh||[]).push('w:'+k);save()}};
 const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])),dueWords=()=>Object.keys(G.words).filter(k=>due(G.words[k]));

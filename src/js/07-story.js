@@ -7,9 +7,9 @@ const bubble=(l,o={})=>{if(l.k=='scene')return `<h3 class="scene">${es(l.es)}</h
  if(l.w=='NAR')return `<div class="nar in" ${s}>${es(l.es)}${t}</div>`;
  if(l.w=='YO')return `<div class="mine in ${o.wrong?'wrong':''}" ${s}><div class="bub">${es(l.es,i=>`<mark>${esc(cap((o.fill||[])[i]||'…',starts(l.es,i)))}</mark>`)}</div>${o.wrong?'':t}</div>`;
  return `<div class="msg in ${o.cont?'cont':''}" ${s}>${face(l.w)}<div><p class="who">${WHO[l.w]||''}</p><div class="bub">${es(l.es)}</div></div>${t}</div>`};
-function play(ep,{over,store=true}={}){enter();const S=store?(G.ep[ep.id]&&!G.ep[ep.id].end?G.ep[ep.id]:G.ep[ep.id]={i:0,fl:[],res:{},pick:{},done:G.ep[ep.id]?.done}):{i:0,fl:[],res:{},pick:{}};
+function play(ep,{over,store=true,part=0}={}){enter();const S=store?(G.ep[ep.id]&&!G.ep[ep.id].end?G.ep[ep.id]:G.ep[ep.id]={i:0,fl:[],res:{},pick:{},done:G.ep[ep.id]?.done}):{i:0,fl:[],res:{},pick:{}};
  screen(`${head(ep.es)}<div class="bar"><i></i></div><main class="scroll"><div class="log" id="log"></div></main><footer class="foot" id="foot"></footer>`);
- const L=ep.L,log=$('log'),foot=$('foot'),main=app.querySelector('.scroll'),has=flagsOf(ep,S),seen=l=>!l.if||has(l.if);let lastW='',peer=(STORIES[ep.st]||STORIES.t).peer;
+ const L=ep.L,log=$('log'),foot=$('foot'),main=app.querySelector('.scroll'),has=flagsOf(ep,S),seen=l=>!l.if||has(l.if);let lastW='',peer={h:'TEO',z:'LUCHA'}[ep.st]||(STORIES[ep.st]||STORIES.t).peer,from=0;
  const down=()=>requestAnimationFrame(()=>main.scrollTo({top:main.scrollHeight,behavior:'instant'}));
  const add=h=>{log.insertAdjacentHTML('beforeend',h);down()};
  const put=(l,o={})=>{if(!l.k||l.k=='line'){o.cont=l.w==lastW;lastW=l.w;if(FACE[l.w]&&l.w!='YO')peer=l.w}else lastW='';add(bubble(l,o))};
@@ -35,7 +35,7 @@ function play(ep,{over,store=true}={}){enter();const S=store?(G.ep[ep.id]&&!G.ep
    show(`<div class="say no">${say(j,raw,g)}</div>`)};
   show()}
  /* auto: the player just answered, so what follows appears at once. */
- function step(auto){let n=0;for(;;){while(S.i<L.length&&!seen(L[S.i]))S.i++;if(S.i>=L.length)return finish();const l=L[S.i];
+ function step(auto){let n=0;for(;;){while(S.i<L.length&&!seen(L[S.i]))S.i++;if(S.i>=L.length)return finish();const l=L[S.i];if(part&&from>=part&&(l.b||l.g||l.k=='ask')){ro.disconnect();foot.innerHTML='<button class="btn" id="go">Stop here for today</button><button class="btn sec" id="on" style="margin-top:8px">Keep playing</button>';$('go').onclick=()=>over(null);$('on').onclick=()=>{part=0;ro.observe(main);step()};return down()}from++;
    if(n&&l.b&&!(l.k=='scene'))return next();
    if(l.k=='ask'){if(n)return next();return ask(l)}if(l.g){return gap(l)}put(l);S.i++;n++;prog();if(l.k=='scene')n=0}}
  function finish(){S.end=1;const R=Object.values(S.res),ok=R.filter(Boolean).length;if(store){S.done=1;save()}ro.disconnect();foot.innerHTML='<button class="btn" id="go">See how it went</button>';$('go').onclick=()=>over(S,ok,R.length);down()}
@@ -51,6 +51,6 @@ function epEnd(ep,S,ok,all){const bad=Object.entries(S.res).filter(x=>!x[1]).map
   app.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const k=b.dataset.w,h=on.has(k);h?on.delete(k):on.add(k);b.setAttribute('aria-pressed',!h);b.style.opacity=h?.5:1;b.querySelector('em').textContent=h?'I know it':'Learn';lab()});
   $('go').onclick=()=>{for(const k of on)learnWord(k);after()}};
  const has=flagsOf(ep,S),k=ep.next.findIndex(x=>!x[2]||has(x[2])),end=ep.next[k<0?0:k],many=ep.next.length>1;if(many){const E=G.ends=G.ends||{},L=E[ep.id]=E[ep.id]||[];if(!L.includes(k)){L.push(k);save()}}
- const after=()=>{screen(`${head(ep.es)}<main class="card"><p class="big">${es(end[0])}</p><p class="mute">${esc(end[1])}</p>${many?`<p style="margin-top:12px">Ending ${G.ends[ep.id].length} of ${ep.next.length} found</p>`:''}</main><footer class="foot">${nx?`<button class="btn" id="go">Play episode ${i+2}<small>${own(nx.es)} · ${esc(nx.en)}</small></button>`:other?`<button class="btn" id="go">Next story<small>${STORIES[other].es}</small></button>`:'<button class="btn" data-home>Done</button>'}</footer>`);if(nx)$('go').onclick=()=>startEp(nx);else if(other)$('go').onclick=()=>{G.story=other;save();goHome()}}}
+ const after=()=>{screen(`${head(ep.es)}<main class="card"><p class="big">${es(end[0])}</p>${enT(end[1])}${many?`<p style="margin-top:12px">Ending ${G.ends[ep.id].length} of ${ep.next.length} found</p>`:''}</main><footer class="foot">${nx?`<button class="btn" id="go">Play episode ${i+2}<small>${own(nx.es)} · ${esc(nx.en)}</small></button>`:other?`<button class="btn" id="go">Next story<small>${STORIES[other].es}</small></button>`:'<button class="btn" data-home>Done</button>'}</footer>`);if(nx)$('go').onclick=()=>startEp(nx);else if(other)$('go').onclick=()=>{G.story=other;save();goHome()}}}
 const startEp=ep=>play(ep,{over:(S,ok,all)=>epEnd(ep,S,ok,all)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cell]');if(b){const [v,t,p]=b.dataset.cell.split('|');verbSheet(v,t,+p)}});
