@@ -13,16 +13,16 @@ You greet people one by one, and you say goodbye one by one as well. Un hola par
 - ¡Hola a todos! ¿Cómo están? || Hi, everyone! How are you all? | NAR: Silencio. Alguien tose. || Silence. Somebody coughs. | Too much. One general buenas tardes is the right size.
 # You need batteries. The shopkeeper is arranging bottles.
 + Buenos días. ¿Tendrá pilas? || Good morning. Would you have any batteries? | LUPE: Buenos días. Claro que sí, ¿de cuáles? || Good morning. Of course, which ones? | Greeting, then question. ¿Tendrá…? in the future is a soft way to ask if a shop has something.
-- ¿Hay pilas? || Are there any batteries? | LUPE: … Buenos días. || … Good morning. | His buenos días is a small lesson. The question is fine, but the greeting comes first.
-- Oiga, pilas. || Hey, batteries. | LUPE: Se acabaron. || We're out of them. | They weren't out of them.
+- Una pregunta. ¿Hay pilas? || A question. Are there any batteries? | LUPE: … Buenos días. || … Good morning. | His buenos días is a small lesson. The question is fine, but the greeting comes first.
+- Oiga, joven. Deme unas pilas. || Hey, young man. Give me some batteries. | LUPE: Se acabaron. || We're out of them. | They weren't out of them.
 # Your friend introduces a cousin. She leans towards you, cheek first. || SOFI: Mira, ella es Carla. || Look, this is Carla.
 + Un beso en la mejilla. Mucho gusto. || A kiss on the cheek. Nice to meet you. | SOFI: Ya se conocen, qué bueno. || Now you know each other, great. | One only, right cheek to right cheek. Your lips don't have to land.
 - Le doy dos besos. || I give her two kisses. | SOFI: Uno, uno. Eso es en España. || One, one. That's in Spain. | The second kiss meets thin air, or worse, her mouth.
 - Doy un paso atrás y le doy la mano. || I step back and hold out my hand. | SOFI: No muerde, ¿eh? || She doesn't bite, you know. | Holding out your hand is fine if you do it first. Stepping back from a kiss looks like a refusal.
 # In the lift of an office building. The doors open at the fourth floor and a stranger gets out. || SEÑOR: Que tenga buen día. || Have a good day.
 + Igualmente, hasta luego. || You too, goodbye. | NAR: No lo vuelves a ver nunca. || You never see him again. | Igualmente returns any good wish. Hasta luego is said to people you will never meet again.
-- ¿Lo conozco? || Do I know you? | SEÑOR: No, no. Buen día. || No, no. Good day. | He was only being polite. Wishing strangers well on the way out is normal.
-- Gracias a Dios. || Thank God. | SEÑOR: ¿Perdón? || Pardon? | That says you are glad he is leaving.
+- Perdón, ¿lo conozco? || Sorry, do I know you? | SEÑOR: No, no. Buen día. || No, no. Good day. | He was only being polite. Wishing strangers well on the way out is normal.
+- Gracias a Dios, hasta nunca. || Thank God, goodbye for ever. | SEÑOR: ¿Perdón? || Pardon? | That says you are glad he is leaving.
 ~ Your friend's father comes in. You stand up and say that you're glad to meet him. | Mucho gusto, señor. Ya {tener.imp.0} ganas de conocerlo. || Pleased to meet you, sir. I'd been looking forward to it. | The wish was there for a while: imperfecto. Tener ganas de: to feel like, to look forward to.
 ~ You didn't say hello to your aunt when you came in. You explain. | Perdón, tía, no te {ver.pret.0}. || Sorry, Auntie, I didn't see you. | One moment, finished: pretérito. This sentence repairs most forgotten greetings.
 @ mesa | At the table | Provecho, tortillas and the long talk afterwards
@@ -52,8 +52,8 @@ After eating comes la sobremesa: nobody clears off, coffee appears, and the talk
 - ¿Me jura que no? || Do you swear it isn't? | TAQUERO: Se lo juro por mi compadre. || I swear on my compadre. | You'll get the same answer, only funnier.
 # Your friend's grandmother has filled your plate for the third time. || MECHE: ¿No le gustó? || Didn't you like it?
 + Me encantó, pero ya no me cabe nada. || I loved it, but I can't fit in another thing. | MECHE: Entonces se lleva un poquito. || Then you'll take a little home. | Praise first, then the full stomach. Caber: there is no room left. You'll go home with a box.
-- No, gracias. || No, thank you. | MECHE: No le gustó. || They didn't like it. | A bare no sounds like a verdict on the food.
-- Estoy a dieta. || I'm on a diet. | MECHE: Mañana. || Tomorrow. | Diets begin on Mondays. This has never worked on a grandmother.
+- No, gracias, ya no quiero más. || No, thank you, I don't want any more. | MECHE: No le gustó. || They didn't like it. | Without a word of praise, no sounds like a verdict on the food.
+- Me encantó, pero estoy a dieta. || I loved it, but I'm on a diet. | MECHE: Mañana. || Tomorrow. | Diets begin on Mondays. This has never worked on a grandmother.
 ~ You turn up at your friends' at three, and they lay a place for you. You had lunch already. | Muchas gracias, pero ya {comer.pret.0}. || Thank you very much, but I've already eaten. | Ya + pretérito in Mexico, where Spain says ya he comido. You'll be given a coffee instead.
 ~ You thank the cook. | Todo {estar.imp.2^ser} riquísimo, señora. || Everything was delicious, ma'am. | Food you have just tasted takes estar: the state it was in on your plate. The imperfecto describes.
 @ hora | What time means | Ahorita, al rato, and eight for nine
@@ -63,8 +63,8 @@ Being on time matters for work, the doctor, the cinema and Mass. If somebody wan
 Ya voy en camino often means that somebody is looking for their shoes.
 # The invitation to a party at Sofi's flat says eight o'clock. When do you ring the bell?
 + Como a las ocho y media o nueve. || At about half past eight or nine. | SOFI: ¡Pásale! Eres de «los primeros|las primeras». || Come in! You're one of the first. | An hour late is still early. Bring ice, there is never enough.
-- A las ocho en punto. || At eight sharp. | SOFI: Ay… es que me estoy bañando. || Oh… the thing is, I'm in the shower. | You'll help with the chairs. Being punctual at a private party catches people half dressed.
-- A las doce. || At midnight. | SOFI: ¡Ya solo queda arroz! || There's only rice left! | Late has an end too. By then the food has gone, though not the guests.
+- A las ocho en punto, ni un minuto más. || At eight sharp, not a minute later. | SOFI: Ay… es que me estoy bañando. || Oh… the thing is, I'm in the shower. | You'll help with the chairs. Being punctual at a private party catches people half dressed.
+- Como a las doce o doce y media. || At about midnight or half past. | SOFI: ¡Ya solo queda arroz! || There's only rice left! | Late has an end too. By then the food has gone, though not the guests.
 # You have a job interview at ten. || INGENIERO: Lo espero mañana a las diez. || I'll expect you tomorrow at ten.
 + Llego diez minutos antes. || I arrive ten minutes early. | INGENIERO: Qué puntual. Tome asiento. || How punctual. Have a seat. | At work the clock is the clock. You may be the one who waits, and you shouldn't remark on it.
 - Llego a las diez y media, como todos. || I arrive at half past ten, like everybody. | INGENIERO: Su cita era a las diez. || Your appointment was at ten. | Elastic time is for parties. Offices, doctors and buses keep to the clock.
@@ -98,23 +98,23 @@ The other way round, a first no is often only manners. Offer again, and accept w
 - ¿Sí o no? || Yes or no? | PABLO: Es que… tengo a mi mamá enferma. || The thing is… my mother's ill. | You forced him to invent an illness. Yo te aviso was the answer.
 # You're invited to a christening, and you can't go. || TACHO: ¿Cuento con ustedes el domingo? || Can I count on you on Sunday?
 + Híjole, nos encantaría, pero salimos de viaje. || Oh dear, we'd love to, but we're going away. | TACHO: Qué lástima. Les guardo pastel. || What a pity. I'll keep you some cake. | Regret, wish, reason. In that order it hurts nobody.
-- No. || No. | TACHO: Ah. Bueno. || Oh. Right. | Correct grammar, and a year of silence.
-- Sí, claro, ahí estaremos. || Yes, of course, we'll be there. | NAR: El domingo hay dos platos servidos y nadie llega. || On Sunday there are two plates served and nobody comes. | Saying yes and not turning up is common, and at a small party it stings. Better a kind no.
+- No, el domingo no vamos a ir. || No, we're not coming on Sunday. | TACHO: Ah. Bueno. || Oh. Right. | Correct grammar, and a year of silence.
+- Sí, claro, nos encantaría, ahí estaremos. || Yes, of course, we'd love to, we'll be there. | NAR: El domingo hay dos platos servidos y nadie llega. || On Sunday there are two plates served and nobody comes. | Saying yes and not turning up is common, and at a small party it stings. Better a kind no.
 # You ask a man in the street for the post office. He thinks for a long time. || SEÑOR: Mmm… sí. Todo derecho, como tres cuadras. || Hmm… yes. Straight ahead, about three blocks.
 + Gracias. Y le pregunto a otra persona en la esquina. || Thank you. And I ask someone else at the corner. | SEÑORA: Uy, no. Es para el otro lado. || Oh, no. It's the other way. | He didn't want to leave you without an answer. Ask twice, and follow the answer that comes quickly.
-- ¿Está seguro? || Are you sure? | SEÑOR: Segurísimo. || Absolutely sure. | Now he has to be. The long mmm had already told you.
-- Camino tres cuadras. || I walk three blocks. | NAR: Hay una farmacia muy bonita. || There's a very pretty chemist's. | Many people would rather give a wrong direction than say no sé, which feels unhelpful.
+- ¿Está seguro? ¿No es para el otro lado? || Are you sure? Isn't it the other way? | SEÑOR: Segurísimo. || Absolutely sure. | Now he has to be. The long mmm had already told you.
+- Gracias. Y camino tres cuadras derecho. || Thank you. And I walk three blocks straight ahead. | NAR: Hay una farmacia muy bonita. || There's a very pretty chemist's. | Many people would rather give a wrong direction than say no sé, which feels unhelpful.
 # Your neighbour brings you a slice of cake. You're allergic to nuts. || INÉS: Lo hice yo. Tiene nuez. || I made it myself. It has nuts in it.
 + Qué detalle, muchas gracias. Soy «alérgico|alérgica» a la nuez, pero se ve precioso. || How thoughtful, thank you so much. I'm allergic to nuts, but it looks lovely. | INÉS: ¡Ay, no! Mañana le hago uno de limón. || Oh, no! Tomorrow I'll make you a lemon one. | Health is a reason nobody argues with. Qué detalle: what a kind gesture.
-- No puedo comer eso. || I can't eat that. | INÉS: Perdón, no quería molestar. || Sorry, I didn't mean to bother you. | The same fact without the thanks. She'll think twice before ringing again.
-- Gracias. Y se lo doy al perro. || Thank you. And I give it to the dog. | INÉS: ¿Le gustó? ¡Le traje más! || Did you like it? I've brought you more! | White lies grow. And nuts are bad for the dog.
+- No puedo comer eso. Soy «alérgico|alérgica» a la nuez y me hace mucho daño. || I can't eat that. I'm allergic to nuts and they make me very ill. | INÉS: Perdón, no quería molestar. || Sorry, I didn't mean to bother you. | The same fact without the thanks. She'll think twice before ringing again.
+- Qué detalle, muchas gracias, se ve precioso. Y luego se lo doy al perro. || How thoughtful, thank you so much, it looks lovely. And then I give it to the dog. | INÉS: ¿Le gustó? ¡Le traje más! || Did you like it? I've brought you more! | White lies grow. And nuts are bad for the dog.
 # A street seller follows you with bracelets. || VENDEDOR: Llévese una, «joven|güera». || Take one with you.
 + No, gracias, que le vaya bien. || No, thank you, all the best. | VENDEDOR: Igualmente. || Same to you. | With sellers a friendly no is fine, said while you walk on. Que le vaya bien closes the matter.
 - Ahorita no, tal vez luego. || Not right now, maybe later. | VENDEDOR: Aquí lo espero. Todo el día. || I'll wait for you here. All day. | Ahorita no is a polite no as well, but tal vez luego gave him hope.
 - Sigo caminando y no lo miro. || I walk on and don't look at him. | VENDEDOR: Buenas tardes, ¿eh? || Good afternoon to you too. | People do it, but a gracias costs nothing.
 # Your guest says no to a coffee. || INÉS: No, no se moleste. || No, don't trouble yourself.
 + No es molestia. ¿Con azúcar? || It's no trouble. With sugar? | INÉS: Bueno, si insiste. Dos. || Well, if you insist. Two. | No se moleste is about you, not about the coffee. The second offer is the real one.
-- Bueno. || All right. | NAR: La visita mira la cafetera el resto de la tarde. || Your visitor looks at the coffee pot for the rest of the afternoon. | You took her at her word. Offer at least twice.
+- Bueno, entonces no hago. || All right, then I won't make any. | NAR: La visita mira la cafetera el resto de la tarde. || Your visitor looks at the coffee pot for the rest of the afternoon. | You took her at her word. Offer at least twice.
 - ¿Por qué? ¿No le gusta mi café? || Why? Don't you like my coffee? | INÉS: ¡No, cómo cree! || No, of course not! | Now she has to apologise. A cheerful second offer was enough.
 ~ You have to turn down an invitation, warmly. | Me {encantar.cond.2} ir, pero ese día trabajo. || I'd love to go, but I'm working that day. | The conditional says what you would wish. Everybody hears the pero coming.
 ~ You couldn't go to a friend's party, and you explain afterwards. | {querer.imp.0} ir, pero no {poder.pret.0} salir de la oficina. || I wanted to go, but I couldn't get out of the office. | The wish lasted, so imperfecto. It failed at a given moment, so pretérito. Quise ir would mean that you tried.
@@ -145,8 +145,8 @@ Saying goodbye is a chapter in itself: at the table, at the door, at the gate, a
 - Espero afuera a que pare. || I wait outside until it stops. | MARTA: ¿Qué haces ahí? || What are you doing there? | Nobody leaves a guest in the rain. No te quedes ahí, pásale.
 # You leave your friends' house at night. They have hugged you twice. || SOFI: ¡Avisas cuando llegues! || Let us know when you get in!
 + Al llegar escribo: ya llegué, gracias por todo. || When I get home I write: I'm home, thanks for everything. | SOFI: Qué bueno. Descansa. || Good. Sleep well. | Somebody really does stay up until the message comes. Two words are enough: ya llegué.
-- Se me olvida y me duermo. || I forget and fall asleep. | NAR: Siete llamadas perdidas. || Seven missed calls. | Forgetting it is the one thing they won't forgive quickly.
-- No hace falta, vivo cerca. || No need, I live close by. | SOFI: Avisas. || Let us know. | It wasn't a question.
+- Al llegar me duermo, y les escribo al otro día. || When I get home I fall asleep, and I write to them the next day. | NAR: Siete llamadas perdidas. || Seven missed calls. | Forgetting it is the one thing they won't forgive quickly.
+- Les digo que no hace falta, que vivo cerca. || I tell them there's no need, I live close by. | SOFI: Avisas. || Let us know. | It wasn't a question.
 ~ You have brought flowers for the hostess. | Le {traer.pret.0} unas flores. || I've brought you some flowers. | Traer has a strong stem: traje. Spain would say le he traído.
 ~ The hosts beg you to stay a bit longer. You must be up early. | Me {quedar.cond.0=quedaría:me}, pero mañana {madrugar.pres.0}. || I'd stay, but I'm up early tomorrow. | The conditional for the wish, the present for tomorrow's timetable. Madrugar: to get up at dawn, one word for five in English.
 @ calle | Out and about | Fares, tips and small change
@@ -160,7 +160,7 @@ Con permiso before you squeeze past, and propio is the answer you'll hear: go ah
 - Camino hasta adelante. || I walk to the front. | SEÑORA: ¡Ay, mi pie! || Ouch, my foot! | Eight people, eight feet. The coin gets there more easily than you.
 # You eat at a taco stand. Nobody has written anything down. || TAQUERO: ¿Cuántos fueron? || How many was it?
 + Cinco de pastor y un agua de jamaica. || Five al pastor and a hibiscus water. | TAQUERO: Ciento diez. || A hundred and ten. | You eat first, and you say yourself how many there were. The whole system runs on honesty.
-- ¿No los contó usted? || Didn't you count them? | TAQUERO: Confío en «usted, joven|usted, güera». || I trust you. | He probably did count them. But the question is an honour, not a mistake.
+- No sé. ¿No los contó usted? || I don't know. Didn't you count them? | TAQUERO: Confío en «usted, joven|usted, güera». || I trust you. | He probably did count them. But the question is an honour, not a mistake.
 - Tres. Bueno, fueron cinco. || Three. Well, it was five. | TAQUERO: Ya sabía. || I knew. | He always knows.
 # A man with a red cloth helps you park, waving: viene, viene, viene. || SEÑOR: Ahí se lo cuido. || I'll look after it for you.
 + Gracias. Y al irme le doy unas monedas. || Thank you. And I give him some coins when I leave. | SEÑOR: Que le vaya bien, jefe. || All the best, boss. | People call them viene-viene or franeleros. A few coins on leaving are usual. If somebody demands a fixed sum in advance, park elsewhere.
@@ -191,8 +191,8 @@ Que + subjunctive is the grammar of kindness: que te mejores, que descanses, que
 - Digo que no me gusta el pastel. || I say that I don't like cake. | RULO: Peor para ti. || Worse for you. | The push comes anyway. It isn't about the cake.
 # At a wake. Your friend's father has died. You're standing in front of your friend.
 + Lo siento mucho. Aquí estoy para lo que necesites. || I'm so sorry. I'm here for whatever you need. | MARTA: Gracias por venir. || Thank you for coming. | With a long hug. Mi más sentido pésame is the formal phrase, for people you don't know well.
-- Que te diviertas. || Have fun. | NAR: Alguien te lleva a la cocina. || Somebody leads you to the kitchen. | A kind wish, on the wrong day.
-- Bueno, ya era grande. || Well, he was old already. | MARTA: … || … | True things of this kind are for the family to say, not for the guests.
+- Lo siento mucho. Y que te diviertas, a pesar de todo. || I'm so sorry. And have fun, in spite of everything. | NAR: Alguien te lleva a la cocina. || Somebody leads you to the kitchen. | A kind wish, on the wrong day.
+- Lo siento mucho. Pero bueno, ya era muy grande. || I'm so sorry. But well, he was very old already. | MARTA: … || … | True things of this kind are for the family to say, not for the guests.
 # The person beside you on the bus sneezes for the third time. || SEÑORA: ¡Achú! Ay, perdón. || Atishoo! Oh, sorry.
 + ¡Salud! || Bless you! | SEÑORA: Gracias. Es el polvo. || Thanks. It's the dust. | To strangers too, and to every single sneeze.
 - ¿Está enferma? || Are you ill? | SEÑORA: No, no, es alergia. || No, no, it's an allergy. | Now she feels that she has to explain herself. Salud was all it needed.
@@ -203,8 +203,8 @@ Que + subjunctive is the grammar of kindness: que te mejores, que descanses, que
 - Lo miro mucho tiempo sin decir nada. || I look at him for a long time without a word. | INÉS: … Bueno, ya nos vamos. || … Well, we're off. | By the old belief this is exactly how the evil eye works.
 # You're invited to a wedding. The bride asks if you want to be padrino or madrina of the cake. || NOVIA: ¿Le entras? || Are you in?
 + Con mucho gusto. ¿Cuánto cuesta el pastel? || With great pleasure. How much is the cake? | NOVIA: ¡Gracias! Luego te digo. || Thank you! I'll tell you later. | Padrinos pay for a piece of the wedding: the cake, the rings, the music. It is an honour with an invoice.
-- Claro, me encanta el pastel. || Sure, I love cake. | NOVIA: Qué lindo. Son ocho mil. || How sweet. It's eight thousand. | You haven't been invited to eat it. You've been invited to pay for it.
-- ¿No tienes dinero? || Haven't you got any money? | NOVIA: No es eso… || It's not that… | Sharing the cost among many is the custom, not a sign of trouble. Saying a gentle no is all right.
+- Con mucho gusto. Me encanta el pastel. || With great pleasure. I love cake. | NOVIA: Qué lindo. Son ocho mil. || How sweet. It's eight thousand. | You haven't been invited to eat it. You've been invited to pay for it.
+- ¿Por qué yo? ¿No tienes dinero para el pastel? || Why me? Haven't you got money for the cake? | NOVIA: No es eso… || It's not that… | Sharing the cost among many is the custom, not a sign of trouble. Saying a gentle no is all right.
 ~ A friend is in bed with the flu. | Que te {mejorar.ps.1.queviva} pronto. || Get well soon. | Que + subjunctive: a wish with the ojalá left out.
 ~ Your friend blows out the candles. | ¡Felicidades! Que {cumplir.ps.1.queviva} muchos más. || Happy birthday! And many more. | Cumplir años: to complete years. You don't turn thirty, you complete thirty.
 @ oficio | Work and messages | Greet first, then ask
@@ -213,17 +213,17 @@ Titles are used daily: licenciado for anyone with a degree, ingeniera, doctora, 
 The telephone is answered with ¿bueno? In Spain they say ¿diga?
 ¿Mande? is what a polite child says when somebody calls. Some people find it old-fashioned or too humble, and prefer ¿perdón? or ¿cómo?. A bare ¿qué? is only for close friends.
 # You need a document from a colleague, and you write to her.
-+ ¡Hola, Laura! ¿Cómo estás? Oye, ¿me podrías mandar el contrato? || Hi, Aurora! How are you? Listen, could you send me the contract? | LAURA: ¡Hola! Bien, gracias, ¿y tú? Ahorita te lo mando. || Hi! Fine, thanks, and you? I'll send it to you in a bit. | Greeting, question, then the matter, all in one message. The oye is the hinge.
-- Mándame el contrato. || Send me the contract. | LAURA: ¿Pasó algo? || Has something happened? | Without a greeting it reads as an order, or as an emergency.
-- Hola. || Hi. | NAR: Laura ve tu «hola» y espera. Tú también esperas. || Laura sees your "hi" and waits. You wait too. | Half the country does this, and the other half complains about it. Put the question in the same message.
++ ¡Hola, Laura! ¿Cómo estás? Oye, ¿me podrías mandar el contrato? || Hi, Laura! How are you? Listen, could you send me the contract? | LAURA: ¡Hola! Bien, gracias, ¿y tú? Ahorita te lo mando. || Hi! Fine, thanks, and you? I'll send it to you in a bit. | Greeting, question, then the matter, all in one message. The oye is the hinge.
+- Laura, necesito el contrato. Mándamelo hoy antes de las cinco. || Laura, I need the contract. Send it to me today before five. | LAURA: ¿Pasó algo? || Has something happened? | Without a greeting it reads as an order, or as an emergency.
+- ¡Hola, Laura! ¿Cómo estás? (Y espero a que conteste.) || Hi, Laura! How are you? (And I wait for an answer.) | NAR: Laura ve tu «hola» y espera. Tú también esperas. || Laura sees your "hi" and waits. You wait too. | Half the country does this, and the other half complains about it. Put the question in the same message.
 # The phone rings. You pick up.
 + ¿Bueno? || Hello? | SEÑORA: Buenas tardes, ¿con quién hablo? || Good afternoon, who am I speaking to? | ¿Bueno? as a question, only on the phone. It's said to date from the days when you checked whether the line was good.
 - Buenos días a todos. || Good morning, everybody. | SEÑORA: ¿A todos? || Everybody? | There is one of her.
 - ¿Diga? || Yes? | SEÑORA: ¡Ah! ¿Es usted de España? || Oh! Are you from Spain? | Dígame and diga are how Spain answers.
 # The lawyer, whose name is Montes, comes into the meeting. || MONTES: Buenos días. || Good morning.
 + Buenos días, licenciada Montes. || Good morning, Ms Montes. | MONTES: Buenos días. ¿Empezamos? || Good morning. Shall we begin? | Title plus surname. The title alone works too: buenos días, licenciada.
-- Hola, Montes. || Hi, Montes. | MONTES: … Buenos días. || … Good morning. | A bare surname is for school and football.
-- Buenos días, señorita. || Good morning, miss. | MONTES: Licenciada. || "Licenciada". | She studied for that word. At work use the title.
+- Buenos días, Montes. || Good morning, Montes. | MONTES: … Buenos días. || … Good morning. | A bare surname is for school and football.
+- Buenos días, señorita Montes. || Good morning, Miss Montes. | MONTES: Licenciada. || "Licenciada". | She studied for that word. At work use the title.
 # Your friend's grandmother calls you from the kitchen. || MECHE: ¡Oiga! || I say!
 + ¿Mande? || Yes? | MECHE: Qué bien «educado|educada». Venga, pruebe esto. || How well brought up. Come here, try this. | To her it's the polite form. Younger people often say ¿qué pasó? or ¿perdón? instead.
 - ¿Qué? || What? | MECHE: ¿Cómo que «qué»? || What do you mean, "what"? | Normal among friends. To a grandmother it sounds rude.

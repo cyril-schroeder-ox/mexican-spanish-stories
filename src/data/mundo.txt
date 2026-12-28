@@ -21,7 +21,7 @@ LO!uy: Ponete *la remera* azul. || Put on the blue T-shirt. | la playera | la bu
 # You look in a Buenos Aires supermarket for the caramel you know from Mexico. What do you ask for? || NAR: Todo el pasillo te está oyendo. || The whole aisle can hear you.
 + ¿Dónde está el dulce de leche? || Where is the dulce de leche? | FLOR: Ahí, son tres estantes. || There, it's three shelves. | They're near relatives. Dulce de leche is made from cow's milk, cajeta from goat's milk.
 - ¿Dónde está la cajeta? || Where is the cajeta? | NAR: Silencio. Alguien se ríe detrás del arroz. || Silence. Somebody laughs behind the rice. | You have just asked for something very different. The most famous trap between the two countries.
-- ¿Tiene conchas? || Have you got any "conchas"? | NAR: El cajero se pone rojo. || The cashier goes red. | The other famous trap. The pastry stays in Mexico.
+- ¿Dónde están las conchas? || Where are the "conchas"? | NAR: El cajero se pone rojo. || The cashier goes red. | The other famous trap. The pastry stays in Mexico.
 @ co | Colombia | Usted with your best friend, and don't give papaya
 In Bogotá people say usted to their friends, to their brothers and even to the dog. It isn't cold at all. In Medellín and Cali you'll hear vos, on the coast tú.
 Qué pena con usted has nothing to do with sorrow. It means I'm so sorry to bother you, and it starts half of all requests.
@@ -30,7 +30,7 @@ No dar papaya, don't give papaya, is the first rule of life: don't make yourself
 LO!: ¿Le provoca un *tinto*? || Would you like a black coffee? | café negro | vino, jugo, helado | ¿Le provoca…? is ¿se le antoja…?. Elsewhere tinto is red wine, which makes for odd breakfasts.
 LO!: Tengo un *guayabo* terrible. || I've got a terrible hangover. | cruda | resfriado, sueño, jefe | A guayabo is a guava tree. Nobody can quite explain it.
 LO!: Quihubo, *parce*, ¿bien o qué? || Hi, mate, all well? | güey | jefe, señor, primo | From parcero. Quihubo, from ¿qué hubo?, you know from Mexico as well.
-LO: Hay mucho *trancón* en la séptima. || There's a lot of traffic on Seventh Avenue. | tráfico | ruido, polvo, sol | From trancar, to block. In Bogotá the avenues have numbers, and people give directions with them.
+LO: Hay mucho *trancón* en la séptima. || There's a lot of traffic on Seventh Avenue. | tráfico | desfile, ruido, mercado | From trancar, to block. In Bogotá the avenues have numbers, and people give directions with them.
 LO: Esa película es muy *bacana*. || That film is really cool. | padre | larga, triste, vieja | Bacano, or una chimba, which is ruder.
 LO: ¿Me regala un *esfero*? || Could I have a pen? | una pluma | un cuaderno, un papel, un libro | Esferográfico. ¿Me regala…? is as Colombian as it is Mexican, and it is still not a present.
 LO: Pásame *esa vaina*. || Pass me that thing. | esa cosa | esa silla, esa llave, esa carta | Vaina is anything at all. ¡Qué vaina!: what a nuisance.
@@ -46,17 +46,17 @@ Cuban Spanish is fast and swallows its s: ¿cómo ehtá? People ask with the pro
 Queues are an art. You don't stand in line; you ask ¿el último?, remember that person, and sit down in the shade.
 Tú comes quickly, and so do mi amor and mi vida, from people you've known for a minute.
 In Havana and the west papaya is a vulgar word. The fruit is called fruta bomba.
-LO!do,pr: La *guagua* viene llena. || The bus is full. | El camión, or simply bus | El refri, La cola, La maleta | Also in Puerto Rico, the Dominican Republic and the Canary Islands. In Chile and Peru a guagua is a baby.
+LO!do,pr: La *guagua* viene llena. || The bus is full. | El camión | El elevador, La cola, La maleta | Also in Puerto Rico, the Dominican Republic and the Canary Islands. In Chile and Peru a guagua is a baby.
 LO!: ¿Qué bolá, *asere*? || What's up, mate? | güey | doctor, vecino, hijo | Asere comes from the languages of West Africa. Informal, among friends.
 LO!: La *jama* está en la mesa. || The food is on the table. | comida | ropa, llave, cuenta | The verb is jamar. Peru says jama too.
 LO!: Salgo de la *pincha* a las cinco. || I leave work at five. | chamba | escuela, playa, clínica | In Mexico pinche is something else entirely, and best left at home.
 LO: Dame la *jaba* con el pan. || Give me the bag with the bread. | bolsa | mesa, canasta, caja | Everybody carries one, in case something turns up.
-LO: ¿Me haces un lugar en el *almendrón*? || Is there room for me in the old car? | carro viejo | barco, elevador, caballo | The big American cars of the fifties, used as shared taxis. An almendra is an almond, and so is their shape.
+LO: ¿Me haces un lugar en el *almendrón*? || Is there room for me in the old car? | carro viejo | carro nuevo, barco viejo, caballo blanco | The big American cars of the fifties, used as shared taxis. An almendra is an almond, and so is their shape.
 ?? How would a Mexican say: ¿qué tú quieres? || The Cuban way of asking. | ¿Qué quieres? | ¿Qué te quiere?; ¿Quién te quiere?; ¿Qué tuviste? | The word order is the Caribbean's. You'll hear it in Puerto Rico and in the Dominican Republic too.
 # You want ice cream in Havana. Twenty people are sitting around in the park, in no order at all.
-+ ¿El último? || Who's last? | YANET: Yo. Y detrás de mí va la señora de azul. || Me. And behind me comes the lady in blue. | Now you're after the lady in blue. When the next person comes and asks, el último is you.
++ Pregunto: ¿el último? || I ask: who's last? | YANET: Yo. Y detrás de mí va la señora de azul. || Me. And behind me comes the lady in blue. | Now you're after the lady in blue. When the next person comes and asks, el último is you.
 - Me paro frente a la ventanilla. || I stand in front of the window. | YANET: Oye, mi amor, ¡la cola! || Hey, love, there's a queue! | The queue exists. It's only invisible.
-- ¿Nadie está formado? || Is nobody queuing? | YANET: Todo el mundo, mi vida. || Everybody, darling. | Formarse is the Mexican word. In Cuba you hacer la cola, and you may do it sitting down.
+- Pregunto: ¿nadie está formado? || I ask: is nobody queuing? | YANET: Todo el mundo, mi vida. || Everybody, darling. | Formarse is the Mexican word. In Cuba you hacer la cola, and you may do it sitting down.
 # At a fruit stall in Havana you see a large papaya. What do you ask for? || NAR: El vendedor sonríe antes de tiempo. || The vendor smiles too early.
 + ¿A cómo la fruta bomba? || How much is the fruta bomba? | YANET: ¡Mira, si ya eres de aquí! || Look at that, you're a local already! | ¿A cómo…? works in Mexico too. The name of the fruit doesn't.
 - ¿A cómo la papaya? || How much is the papaya? | NAR: El vendedor llama a su primo para que lo oiga también. || The vendor calls his cousin over so that he can hear it too. | In the west of the island it's slang for the female genitals. In the east people simply say papaya.
@@ -67,15 +67,15 @@ Friends use a vos of their own: the word is mostly tú, but the verb ends in -á
 In the evening there is no dinner, but once: tea, bread and avocado, called palta.
 Pico is a very rude word in Chile, so las tres y pico, a little after three, makes people giggle.
 LO!: ¿*Cachái* o no? || Do you get it or not? | Entiendes | Vienes, Comes, Duermes | Cachar, perhaps from English to catch. In Mexico cachar is to catch a ball, or to catch somebody out.
-LO!: Vuelvo *al tiro*. || I'll be right back. | en un segundo | mañana, a pie, nunca | A tiro is a shot. Unlike ahorita, al tiro really does mean now, more or less.
-LO!: Me quedé una hora en un *taco*. || I was stuck in a traffic jam for an hour. | embotellamiento | restaurante, elevador, examen | No tortilla involved. The heel of a shoe is a taco as well.
+LO!: Vuelvo *al tiro*. || I'll be right back. | en un segundo | en una semana, en un taxi, en la noche | A tiro is a shot. Unlike ahorita, al tiro really does mean now, more or less.
+LO!: Me quedé una hora en un *taco*. || I was stuck in a traffic jam for an hour. | embotellamiento | restaurante, estacionamiento, consultorio | No tortilla involved. The heel of a shoe is a taco as well.
 LO!: La película era muy *fome*. || The film was very boring. | aburrida | larga, cara, violenta | The most useful word in Chile. For jokes, parties and people.
-LO!pe,bo,ec: La *guagua* está llorando. || The baby is crying. | El bebé, La bebé | La abuela, La radio, La vecina | From Quechua wawa. Always la guagua, boys included. In Cuba you'd be saying that the bus is crying.
+LO!pe,bo,ec: La *guagua* está llorando. || The baby is crying. | El bebé o la bebé | El perro o la perra, El abuelo o la abuela, El vecino o la vecina | From Quechua wawa. Always la guagua, boys included. In Cuba you'd be saying that the bus is crying.
 LO!: Mi *polola* es de Valparaíso. || My girlfriend is from Valparaíso. | novia | prima, jefa, maestra | Pololo, polola, and the verb pololear. Novia in Chile is closer to fiancée.
 LO!: Me duele *la guata*. || My stomach hurts. | la panza | la espalda, la muela, la rodilla | From Mapudungun. A guatón is a fat man, said more often and more kindly than you'd expect.
-LO: ¿Vamos al *carrete* de Seba? || Shall we go to Seba's party? | la fiesta | mercado, banco, doctor | Carretear: to go out partying. The next day you have a caña, a hangover.
+LO: ¿Vamos al *carrete* de Seba? || Shall we go to Seba's party? | la fiesta | la oficina, la clínica, la cabaña | Carretear: to go out partying. The next day you have a caña, a hangover.
 LO: Le puse *palta* al pan. || I put avocado on the bread. | aguacate | mantequilla, azúcar, queso | From Quechua, used in Chile, Peru and Argentina. Aguacate is Nahuatl. Two empires, two words.
-?? What do you eat at la once? || It isn't eleven o'clock. | Tea with bread, avocado and cheese, in the early evening | A second breakfast at eleven; Eleven small dishes; Nothing: it's a card game | Nobody knows for sure where the name is from. A favourite story counts the eleven letters of aguardiente, which the men didn't want to say aloud.
+?? What do you eat at la once? || It isn't eleven o'clock. | Tea with bread, avocado and cheese, in the early evening | Coffee with a pastry, in the middle of the morning; Soup with bread and wine, at eleven at night; Eleven small dishes, on a Sunday at noon | Nobody knows for sure where the name is from. A favourite story counts the eleven letters of aguardiente, which the men didn't want to say aloud.
 ?? How would a Mexican say: ¿cómo estái, po? || Among friends. | ¿Cómo estás, pues? | ¿Dónde estás, pues?; ¿Cómo están ustedes?; ¿Quién eres tú? | Estái is the vos of Chile, estás in Mexico. Po is pues with its tail bitten off.
 # You're at your friend's in Santiago at seven in the evening. || CATA: ¿Te quedái a tomar once? || Are you staying for "once"?
 + Ya po, feliz. || Sure, I'd love to. | CATA: Buena. Pon la palta en la mesa. || Good. Put the avocado on the table. | Ya po: all right then. You sound as if you had lived there for a year.
@@ -89,17 +89,17 @@ The national drink is the pisco sour. Say to nobody in Lima that pisco is Chilea
 LO!: Él es mi *pata* del colegio. || He's my mate from school. | cuate | tío, maestro, perro | Pata is a man's friend, or any man. Your closest friend is your causa.
 LO!: Vamos a mi *jato*. || Let's go to my place. | casa | oficina, carro, equipo | Jatear is to sleep. The youth of Lima have a word for everything.
 LO: Tengo *chamba* hasta las seis. || I've got work until six. | Chamba, the same | Dinero, Hambre, Visitas | One of the words that Mexico and Peru share. Chela for beer is another.
-LO!: Estoy *misio* hasta fin de mes. || I'm broke until the end of the month. | sin un peso | de viaje, a dieta, de malas | The currency is the sol. A luca is one of them, though in Argentina, Chile and Colombia it's a thousand pesos.
+LO!: Estoy *misio* hasta fin de mes. || I'm broke until the end of the month. | sin un peso | sin trabajo, sin novia, sin ganas | The currency is the sol. A luca is one of them, though in Argentina, Chile and Colombia it's a thousand pesos.
 LO: ¡Qué *roche*! || How embarrassing! | oso | padre, asco, susto | ¡Qué roche! is ¡qué oso!. Both beat ¡qué vergüenza!
 LO!bo: Pídele la *yapa* a la casera. || Ask the market lady for a bit extra. | el pilón | la cuenta, la receta, la bolsa | From Quechua. Casera is what seller and customer call each other. In Colombia and the Caribbean it's la ñapa.
 LO!: Sopa con *choclo* y queso. || Soup with corn and cheese. | elote | arroz, frijol, calabaza | Quechua here, Nahuatl in Mexico. Also in Chile, Argentina, Bolivia and Ecuador.
 LO: El niño salió *calato* a la calle. || The boy ran out into the street naked. | encuerado | enojado, corriendo, dormido | From Quechua q'ala. In Mexico encuerado, in the south en pelotas.
-?? A Peruvian says: ahí nos vemos, al toque. When? || Also heard in Argentina. | Right away, or so they say | Next week; At noon; When the bell rings | Al toque, al tiro, ahorita: every country promises speed in words of its own.
+?? A Peruvian says: ahí nos vemos, al toque. When? || Also heard in Argentina. | Right away, or so they say | Next week, if it rains; At noon, by the church; Late at night, as always | Al toque, al tiro, ahorita: every country promises speed in words of its own.
 ?? A Peruvian friend is asado. What happened? || It isn't about the grill. | They are angry | They are sunburnt; They are drunk; They are in love | Estar asado: to be cross. In Argentina an asado is the best Sunday of the month.
 # It's nine in the evening in Lima, and you'd love a ceviche. || ROSA: ¿Qué se les antoja cenar? || What do you feel like having for dinner?
 + Unos anticuchos, ¿y mañana ceviche a mediodía? || Some anticuchos, and ceviche tomorrow at noon? | ROSA: Ya sabes comer en Lima. || You know how to eat in Lima. | Anticuchos are skewers of beef heart, sold in the street when it gets dark. Most cevicherías close in the afternoon.
-- Un ceviche. || A ceviche. | ROSA: ¿A esta hora? Eso es para turistas. || At this hour? That's for tourists. | You'll find one, but Peruvians believe in fresh fish at midday.
-- Un pisco chileno. || A Chilean pisco. | ROSA: Nadie oyó eso. Nadie oyó nada. || Nobody heard that. Nobody heard a thing. | The two countries have been quarrelling over pisco for generations.
+- Un ceviche, ¿y mañana otro a mediodía? || A ceviche, and another one tomorrow at noon? | ROSA: ¿A esta hora? Eso es para turistas. || At this hour? That's for tourists. | You'll find one, but Peruvians believe in fresh fish at midday.
+- Unos anticuchos, ¿y un pisco chileno? || Some anticuchos, and a Chilean pisco? | ROSA: Nadie oyó eso. Nadie oyó nada. || Nobody heard that. Nobody heard a thing. | The two countries have been quarrelling over pisco for generations.
 @ ve | Venezuela | Chamo, coroto and three words for banana
 Venezuelans are quick with tú and with nicknames: chamo, mi pana, mi amor. Vaina is used for everything, as in Colombia.
 Beans are caraotas, popcorn is cotufas, a banana is a cambur, and a straw is a pitillo.
@@ -109,7 +109,7 @@ LO!: Epa, *chamo*, ¿cómo estás? || Hi, mate, how are you? | güey | jefe, doc
 LO!: Me comí un *cambur*. || I ate a banana. | plátano | pepino, taco, helado | In Venezuela a plátano is the big one for cooking, in Mexico the plátano macho.
 LO!: Arroz con *caraotas* negras. || Rice with black beans. | frijoles | uvas, aceitunas, chiles | With shredded beef and fried plantain it makes pabellón, the national dish.
 LO!: Compré *cotufas* para la película. || I bought popcorn for the film. | palomitas | refrescos, boletos, dulces | Every country has a word of its own: pochoclo in Argentina, cabritas in Chile, crispetas in Colombia, canguil in Ecuador.
-LO: Recoge tus *corotos*. || Pick up your things. | cosas, triques | zapatos, perros, papeles | A coroto is any object you don't want to name.
+LO: Recoge tus *corotos*. || Pick up your things. | cosas y triques | zapatos y botas, papeles y cartas, perros y gatos | A coroto is any object you don't want to name.
 LO!: Tengo un *ratón* horrible. || I've got a horrible hangover. | una cruda | un jefe, un gato, un dolor de muela | A mouse in the head. Cruda, guayabo, caña, ratón: a hangover needs a local name.
 LO: ¿Me das *la cola* hasta el centro? || Can you give me a lift to the centre? | un aventón | la mano, el cambio, un refresco | La cola is also the traffic jam in which you'll both be sitting.
 # Your friend Wilmer slams down the phone. || WILMER: ¡Estoy arrecho! || I'm "arrecho"!
@@ -123,8 +123,8 @@ The colmado is the corner shop, the bar and the living room of the street. It de
 Here ahorita is honest: it means later. Nobody expects you now.
 LO!: Dame *un chin* de café. || Give me a little coffee. | tantito | una taza, un litro, un kilo | Un chin, un chinchín: a little bit, probably from Taíno. For even less there's un chin chin.
 LO!: ¿*Qué lo que*, manín? || What's up, mate? | Qué onda | Quién es, Qué hora es, Dónde estás | Written KLK. A good answer is tranquilo.
-LO!: Tíralo al *zafacón*. || Throw it in the bin. | bote de basura | suelo, río, perro | Also in Puerto Rico. It may come from safety can, though nobody can prove it.
-LO!: Voy al *colmado* por hielo. || I'm going to the corner shop for ice. | la tienda de la esquina | hospital, banco, mercado | In Puerto Rico too it's a grocery shop. In Mexico colmado would only mean full to the brim.
+LO!: Tíralo al *zafacón*. || Throw it in the bin. | bote de basura | bote de pintura, cajón de ropa, costal de papas | Also in Puerto Rico. It may come from safety can, though nobody can prove it.
+LO!: Voy al *colmado* por hielo. || I'm going to the corner shop for ice. | la tienda de la esquina | la casa de la vecina, la cocina de mi tía, la farmacia del centro | In Puerto Rico too it's a grocery shop. In Mexico colmado would only mean full to the brim.
 LO: Ella se compró una *yipeta*. || She bought herself an SUV. | camioneta | bicicleta, casa, falda | From Jeep, with a Spanish ending.
 ?? A Dominican tells you: ahorita te llamo. When? || Santo Domingo, ten in the morning. | Later today | In this very second; Never again; Next year | In Puerto Rico as well. In Mexico the tone would have to tell you.
 # You're sitting in the colmado. The owner puts a big cold beer and four small glasses on the table. || ALTAGRACIA: Una fría para la mesa. || A cold one for the table.
@@ -138,9 +138,9 @@ Ay bendito is sympathy, surprise, impatience and affection, depending on the mel
 Careful with bicho. In Mexico and in most countries it is a bug. In Puerto Rico it's a vulgar word for the penis. An insect is an insecto there, or a sabandija.
 LO!do: Un jugo de *china*, por favor. || An orange juice, please. | naranja | uva, piña, limón | The Dominicans say it as well. The sweet orange came from the East. Naranja on the island is the bitter one.
 LO!: No tengo *chavos* para eso. || I don't have the money for that. | lana | ganas, tiempo, permiso | Estar pelado is to be broke. In Mexico un chavo is a boy.
-LO!: ¿Vamos a *janguear* esta noche? || Shall we hang out tonight? | salir, echar relajo | dormir, estudiar, limpiar | From to hang out. The noun is el jangueo.
-LO!: Hay un *tapón* en la autopista. || There's a traffic jam on the motorway. | embotellamiento | perro, tope, puente | Also in the Dominican Republic. A tapón is a plug, like the one in the sink.
-LO!: Me puse *los mahones* nuevos. || I put on my new jeans. | los pantalones de mezclilla | los zapatos, los lentes, los aretes | From the cloth of Mahón, on Menorca. In Mexico jeans is fine as well.
+LO!: ¿Vamos a *janguear* esta noche? || Shall we hang out tonight? | salir y echar relajo | dormir y descansar, estudiar y leer, limpiar y lavar | From to hang out. The noun is el jangueo.
+LO!: Hay un *tapón* en la autopista. || There's a traffic jam on the motorway. | embotellamiento | puesto de tacos, perro perdido, puente roto | Also in the Dominican Republic. A tapón is a plug, like the one in the sink.
+LO!: Me puse *los mahones* nuevos. || I put on my new jeans. | los pantalones de mezclilla | los zapatos de tacón, los aretes de plata, los lentes de sol | From the cloth of Mahón, on Menorca. In Mexico jeans is fine as well.
 LO: ¡Qué *revolú*! || What a commotion! | relajo | rico, raro, milagro | Children, a party, politics: all of them make a revolú.
 # There's a cockroach in your hotel room in San Juan. You ring reception. || NILDA: Buenas, ¿en qué le puedo ayudar? || Good evening, how can I help you?
 + Hay un insecto enorme en mi cuarto. || There's an enormous insect in my room. | NILDA: Ay bendito. Ahora mismo subo. || Oh dear. I'll come up right away. | Insecto is safe everywhere. So is cucaracha.
@@ -160,8 +160,8 @@ LO: Pasame ese *chunche*. || Pass me that thing. | esa cosa | ese plato, ese lib
 ~ Your friend in Guatemala is leaving. You ask if they are coming tomorrow. | ¿{venir.pres.1.vos=venís} mañana? || Are you coming tomorrow? | Venir, venís. The vos of Guatemala has the same endings in the present as the Argentine one.
 # You sit down in a small eatery in Antigua. The people at the next table are eating. || LUISA: Buen provecho. || Enjoy your meal.
 + Muchas gracias, igualmente. || Thank you very much, same to you. | LUISA: Que le vaya bien. || All the best. | The same custom as in Mexico, and just as serious. You say it on coming and on going.
-- Todavía no como. || I'm not eating yet. | LUISA: Ah… bueno. Para cuando coma. || Oh… right. For when you do. | It's a greeting, not a remark.
-- ¿Nos conocemos? || Do we know each other? | LUISA: Ahora sí. || We do now. | Well answered. But a gracias would have been enough.
+- Gracias, pero todavía no como. || Thank you, but I'm not eating yet. | LUISA: Ah… bueno. Para cuando coma. || Oh… right. For when you do. | It's a greeting, not a remark.
+- Perdón, ¿nos conocemos? || Sorry, do we know each other? | LUISA: Ahora sí. || We do now. | Well answered. But a gracias would have been enough.
 @ cr | Costa Rica | Pura vida answers everything
 The people are ticos, because they make things small with -ico: un momentico, un gatico.
 Pura vida is hello, goodbye, thank you, you're welcome and I'm fine. The phrase may have come over from a Mexican film of the fifties.
@@ -172,7 +172,7 @@ LO!: Tengo mucho *brete* hoy. || I've got a lot of work today. | chamba | sueño
 LO!: Almorzamos en una *soda*. || We had lunch in a cheap eatery. | fonda | farmacia, lancha, fiesta | Nobody drinks a soda there. You order a casado: rice, beans, salad, plantain and meat, married on one plate.
 LO!: ¡Qué *tuanis* ese carro! || That car is so cool! | padre | caro, viejo, lento | It sounds like too nice, but it seems to come from an old secret code in which the vowels were swapped.
 LO: Amanecí de *goma*. || I woke up with a hangover. | crudo | buenas, malas, viaje | Goma is rubber or glue. In all of Central America it's the morning after.
-?? The taxi driver asks for the address. What sounds right in San José? || No street has a number. | De la iglesia, cien metros al norte y cincuenta al este | Calle Diez, número cuarenta; Es la casa azul; Donde vivo yo | Cien metros is one block, however long it is.
+?? The taxi driver asks for the address. What sounds right in San José? || No street has a number. | De la iglesia, cien metros al norte y cincuenta al este | De la iglesia, avenida Norte número cincuenta; Calle Diez, número ciento cincuenta, segundo piso; Código postal diez mil cien, casa cincuenta | Cien metros is one block, however long it is.
 # In a San José café you hear a mother speaking to her daughter of four. || NAR: «Venga, mi amor. ¿Usted quiere jugo?» || "Come here, darling. Would you like some juice?"
 + Qué cariñosa. || How affectionate. | ESTEBAN: Claro. Así le habla también al perro. || Of course. She talks to the dog like that, too. | Usted here is warm. A mother in Mexico who said it would be angry.
 - ¿Por qué está enojada? || Why is she angry? | ESTEBAN: ¿Quién? ¿Ella? Si le está dando jugo. || Who? Her? She's giving her juice. | In Mexico usted to your own child is a warning. Not here.
@@ -185,7 +185,7 @@ Never say that Gardel, the tango singer, was Argentine. Uruguay is sure that he 
 LO!: Me compré unos *championes* blancos. || I bought myself some white trainers. | tenis | trofeos, calcetines, caballos | From a brand called Champion. In Argentina zapatillas, in Chile too.
 LO!: *Ta*, nos vemos mañana. || OK, see you tomorrow. | Sale | Nunca, Mande, Ni modo | From está. With a question mark it asks: ¿ta?, all right?
 LO!: El *botija* juega en la calle. || The boy is playing in the street. | chamaco | gato, viejo, vecino | Gurí is another word for it, from Guaraní. In Mexico a botija is a clay jug, or a belly.
-LO: Pedí un *chivito* con papas fritas. || I ordered a steak sandwich with chips. | una torta de carne | un cabrito, un caldo, un pescado | No goat in it. The story goes that a customer asked for kid, and the cook only had beef.
+LO: Pedí un *chivito* con papas fritas. || I ordered a steak sandwich with chips. | una torta de carne | un cabrito al horno, un caldo de res, un pescado frito | No goat in it. The story goes that a customer asked for kid, and the cook only had beef.
 LO: La *pileta* está fría. || The pool is cold. | alberca | sopa, cerveza, calle | As in Argentina. In Uruguay it's piscina as well.
 ~ You ask a friend in Montevideo if they can come with you. | ¿{poder.pres.1.vos=podés} venir conmigo? || Can you come with me? | Poder, podés. No ue, because the stress has moved.
 # You're on the waterfront in Montevideo. Your friend Gonzalo has a thermos under one arm and a mate in his hand. He needs to pay for the bread. || GONZALO: Bancame un segundo. || Hold on for me a second.
@@ -226,7 +226,7 @@ Nearly everybody speaks Guaraní and Spanish, and most people mix them. The mixt
 Friends say vos, with the Argentine endings: vos sabés. Little Guaraní words hang on to Spanish ones: vení na, come, please.
 The national drink is tereré: mate with ice water and herbs, passed round a circle at any hour, in any heat.
 The guarani is also the money. A coffee costs thousands of them, so check the zeros.
-LO!: ¿Tomamos un *tereré*? || Shall we have an iced mate? | mate con hielo | café, tequila, taxi | The rules are those of mate: one cup, one straw, one person who pours, and gracias means I've had enough.
+LO!: ¿Tomamos un *tereré*? || Shall we have an iced mate? | mate con hielo | café con leche, agua con gas, vino con fruta | The rules are those of mate: one cup, one straw, one person who pours, and gracias means I've had enough.
 LO!: Vení *na* un ratito. || Come here a moment, please. | por favor | nunca, siempre, mañana | A Guaraní particle that turns an order into a request. Mexico would use tantito.
 LO!: Hace calor, *che ama*. || It's hot, my dear. | mi reina | mi jefe, mi perro, mi casa | Che here is Guaraní for my, and not the Argentine che. Che ama is said to a woman.
 ~ You ask a friend in Asunción whether they know where the bus stops. | ¿{saber.pres.1.vos=sabés} dónde para el colectivo? || Do you know where the bus stops? | Saber, sabés. Colectivo is the city bus, as in formal Argentine.
