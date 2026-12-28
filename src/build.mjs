@@ -17,7 +17,7 @@ sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r.update().ca
 sw.addEventListener("controllerchange",()=>{if(!had)return;if(Date.now()-t0<20000||document.visibilityState!="visible")go();else pend=true})}</script>\n</body>`;
 fs.writeFileSync(path.join(OUT,'index.html'),html.replace('<title>',()=>head+'<title>').replace('</body>',()=>sw));
 const icons=['icon-192.png','icon-512.png','mask-192.png','mask-512.png'];for(const f of icons)fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,f));
-fs.writeFileSync(path.join(OUT,'manifest.webmanifest'),JSON.stringify({id:'/mexican-spanish-stories/',name:'Mexican Spanish Stories',short_name:'Mexican Spanish',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#4b0f45',theme_color:'#4b0f45',icons:icons.map(f=>({src:f,sizes:f.match(/\d+/)[0]+'x'+f.match(/\d+/)[0],type:'image/png',purpose:f[0]=='m'?'maskable':'any'}))}));
+fs.writeFileSync(path.join(OUT,'manifest.webmanifest'),JSON.stringify({id:'/mexican-spanish-stories/',name:'Chisme: Mexican Spanish stories',short_name:'Chisme',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#4b0f45',theme_color:'#4b0f45',icons:icons.map(f=>({src:f,sizes:f.match(/\d+/)[0]+'x'+f.match(/\d+/)[0],type:'image/png',purpose:f[0]=='m'?'maskable':'any'}))}));
 const files=['index.html','manifest.webmanifest',...icons],h=crypto.createHash('sha1');for(const f of files)h.update(fs.readFileSync(path.join(OUT,f)));const V='mss-'+h.digest('hex').slice(0,10);
 fs.writeFileSync(path.join(OUT,'sw.js'),`const V='${V}',CORE=${JSON.stringify(['./',...files])};
 const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));

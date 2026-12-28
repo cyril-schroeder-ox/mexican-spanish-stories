@@ -7,7 +7,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="mask-192.png">
 <meta name="mobile-web-app-capable" content="yes">
-<title>Mexican Spanish Stories</title>
+<title>Chisme</title>
 <meta name="claude:search" content="A story game for intermediate learners of Mexican Spanish. You play a telenovela, a detective case, a road trip, meeting the in-laws, a ghost story and a year of festivals by typing the verbs in your own lines, and characters react when the tense is wrong. Includes Mexico against Spain, glue words, road signs, asking the way, manners and customs, lotería, haggling at the market, proverbs, a crossword, two arcade games, a level check, verb games, a grammar guide, word cards and daily revision. A colour for each story.">
 <meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
 <style>
@@ -48,6 +48,7 @@ p{margin:0}
 .poster{position:relative;margin:-14px -16px 0;height:43dvh;min-height:230px;max-height:430px;overflow:hidden;color:#fff;background:#4b0f45}
 .poster>svg{position:absolute;inset:0;width:100%;height:100%}
 .poster .cap{position:absolute;left:16px;right:16px;bottom:12px;text-shadow:0 2px 10px #2d0a22}
+.brand{position:absolute;left:8px;top:24px;height:44px;margin:0;padding:0 14px;display:flex;flex-direction:column;justify-content:center;border-radius:22px;background:#2d0a2299}.brand b{font:400 20px/1.05 Title,serif}.brand small{font-size:12px;line-height:1.2}
 .poster h1{font-size:clamp(34px,10vw,52px)}
 .poster .set{position:absolute;right:8px;top:24px;background:#2d0a2299}
 .home{flex:1;overflow-y:auto;padding:14px 16px 24px;display:grid;gap:14px;align-content:start;grid-auto-rows:max-content}
@@ -178,6 +179,7 @@ textarea{width:100%;height:80px;border:2px solid var(--line);border-radius:12px;
 @media(min-width:700px){.home{padding-inline:24px}.poster{margin-inline:-24px}.eps{gap:12px}}
 @media(max-height:520px){.poster{height:34dvh;min-height:140px}.verb{margin-bottom:5px}.want{margin-bottom:4px;font-size:15px}.duel svg{width:36px;height:36px}.duel strong{font-size:26px}.card{gap:6px}.card .sent{font-size:20px}.card .want{font-size:16px}.foot{padding-top:7px;padding-bottom:7px}.sent{font-size:17px}.card{justify-content:flex-start;padding-top:10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:330px){.ep{padding-inline:8px}.ep b{font-size:14px}}
 
 </style>
 </head>
@@ -1192,7 +1194,7 @@ function onAir(d){enter();const fl=[],E=G.radio[d.id]=G.radio[d.id]||[];let i=0,
 
 /* ---- notes for two: a line, a missing word, words in order or a question, sent as text and opened in the game of its language ----
    The code itself is described in 05b-note.js. Everything that arrives is shown as plain text. */
-const GAME={es:['Spanish','Mexican Spanish Stories','Una nota para ti. Ábrela en Mexican Spanish Stories:','mexican-spanish-stories'],de:['German','Lebenslauf','Eine Nachricht für dich. Öffne sie in Lebenslauf:','german-life'],zh:['Chinese','人生','给你的小纸条，请在人生里打开：','mandarin-city']};
+const GAME={es:['Spanish','Chisme','Una nota para ti. Ábrela en Chisme:','mexican-spanish-stories'],de:['German','Lebenslauf','Eine Nachricht für dich. Öffne sie in Lebenslauf:','german-life'],zh:['Chinese','人生','给你的小纸条，请在人生里打开：','mandarin-city']};
 const NKIND={n:'Note',g:'Missing word',o:'Word order',q:'Question'};
 const safe=s=>String(s).replace(/[\[\]{}«»|*]/g,''),noteHTML=s=>es(esc(safe(s))).replace(/\n/g,'<br>');
 const noteBub=(s,f,mine)=>`<div class="${mine?'mine':'msg note2'}" data-s="${esc(safe(s))}">${mine?'':`<svg viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" fill="var(--pink)"/><path d="M40 62Q12 42 14 28 17 17 28 18q9 1 12 10 3-9 12-10 11-1 14 10 2 14-26 34z" fill="#fff"/></svg><div>${f?`<p class="who">${esc(f)}</p>`:''}`}<div class="bub">${noteHTML(s)}</div>${mine?'':'</div>'}</div>`;
@@ -1303,7 +1305,7 @@ function home(){leaveScreen?.();leaveScreen=null;TURN=null;cover();if(!STORIES[G
  document.documentElement.dataset.story=G.story;document.querySelector('meta[name=theme-color]')?.setAttribute('content',S.bar);
  const main=fresh?['Start with the level check','Five minutes: which tenses need work','check']:!dayDone()?[G.day?.d==today()&&G.day.i?'Continue today':'Today',(c=>[c?c.serial!=null?`Part ${c.serial+1} of ${TALE}`:own(c.ep.es):'A few reviews and a game',s>1?`${s} days in a row`:''].filter(Boolean).join(' · '))(chapter()),'day']:allDone?[n?`Revise ${n}`:'Daily revision',n?'':'A short round on what is shaky','rev']:[st&&!st.end&&st.i?`Continue episode ${i+1}`:`Play episode ${i+1}`,`${own(e.es)} · ${e.en}`,'ep'];
  const row=k=>`<button class="row" data-game="${k}"><span><b>${GAMES[k][0]}</b><small>${GAMES[k][1]}</small></span></button>`;
- screen(`<main class="home"><section class="poster">${S.art()}<button class="ic set" id="set" aria-label="Settings">${ico('gear')}</button><div class="cap"><h1>${S.es}</h1><p>${S.en}</p></div></section>
+ screen(`<main class="home"><section class="poster">${S.art()}<p class="brand"><b>Chisme</b><small>Mexican Spanish stories</small></p><button class="ic set" id="set" aria-label="Settings">${ico('gear')}</button><div class="cap"><h1>${S.es}</h1><p>${S.en}</p></div></section>
  <div class="pick" role="group" aria-label="Story">${Object.entries(STORIES).map(([k,x])=>`<button data-story="${k}" aria-pressed="${k==G.story}">${x.kind}</button>`).join('')}</div><button class="btn" id="main">${main[0]}${main[1]?`<small>${main[1]}</small>`:''}</button>
  ${(S.year?[E]:[E.slice(0,6),E.slice(6)]).map((L,n)=>L.length?`${n||E.length>6&&!S.year?`<h3>Season ${n+1}</h3>`:''}<div class="eps">${L.map(x=>{const k=E.indexOf(x),d=G.ep[x.id]?.done,ends=G.ends?.[x.id];return `<button class="ep ${d?'done':''} ${k==i&&!d?'now':''}" data-ep="${k}"><b>${k+1}. ${own(x.es)}</b><span>${d?ends&&x.next.length>1?`${ends.length} of ${x.next.length} endings`:'Played':x.en}</span></button>`}).join('')}</div>`:'').reduce((a,h,n)=>i>5&&n==1?h+a:a+h,'')}
  <div>${main[2]=='rev'?'':!fresh&&!dayDone()?'':`<button class="row" id="rev"><span><b>Revise</b><small>${s>1?`${s} days in a row`:n?'Verbs and words you missed':'A short round on what is shaky'}</small></span><em>${n||''}</em></button>`}${G.un?`<button class="row" id="cat"><span><b>${CAT}</b><small>Chapter ${Math.min(G.un,DATA.gato.length)} of ${DATA.gato.length}</small></span></button>`:''}

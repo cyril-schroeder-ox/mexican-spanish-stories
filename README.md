@@ -1,4 +1,6 @@
-# Mexican Spanish Stories
+# Chisme
+
+Mexican Spanish stories.
 
 A story game for intermediate learners of Mexican Spanish. There are six stories: *La casa de Narvarte* (telenovela), *El caso de la Roma* (detective), *Rumbo al sur* (road trip), *Los suegros* (the in-laws), *Cuarto 13* (a ghost story) and *La Espiga* (a year of Mexican festivals). You play by typing the verbs in your own lines. When the tense is wrong, the characters understand what you actually said and answer that. It covers tenses, irregular verbs, small connecting words, Mexico against Spain, and vocabulary a little beyond the basics, with comparisons to French and Latin. It runs in the browser, installs as an app, and works entirely offline after the first visit. There is no audio.
 
