@@ -6,7 +6,7 @@ LEO: Como la puerta del baño. || Like the bathroom door.
 YO: Doña Ana era hija de un hombre rico y celoso. Carlos era minero y no {tener.imp.2} ni un peso. || Doña Ana was the daughter of a rich and jealous man. Carlos was a miner and didn't have a single peso.
  !pret NOVIA: ¿No «tuvo» ni un peso? ¿Nunca, en toda su vida? Pobrecito. || He "never got" a single peso? In his whole life? Poor thing.
  why: The background of the story, so imperfecto: era, tenía.
-YO: Se veían en la iglesia. Mientras el padre {rezar.imp.2.cuento}, ellos se pasaban cartas. || They used to see each other in church. While the priest prayed, they passed each other letters.
+YO: Se veían en la iglesia. Mientras el cura {rezar.imp.2.cuento}, ellos se pasaban cartas. || They used to see each other in church. While the priest prayed, they passed each other letters.
  !pret MAESTRA: ¿Mientras «rezó»? Mientras necesita una acción que se estira. || Mientras needs an action that stretches.
  !pres NOVIO: ¿Mientras «reza»? ¿Siguen ahí? || Are they still there?
  why: Mientras + imperfecto for the action that was going on in the background. Both were habits here.

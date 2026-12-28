@@ -25,7 +25,7 @@ LUPE: Porque no era del museo. Era de ella. Y ella me lo dio. || Because it didn
 LUPE: Venía cada domingo. Se paraba junto a la fuente. Nunca pidió otra canción. || She used to come every Sunday. She'd stand by the fountain. She never asked for another song.
 YO: ¿Y qué pasó? || And what happened?
 LUPE: Un domingo no vino. Pensé: se habrá enfermado. Luego pensé: se habrá cansado. Luego leí el periódico. || One Sunday she didn't come. I thought: she'll have fallen ill. Then I thought: she'll have got tired of it. Then I read the paper.
-NAR: Porfirio le acomoda la gorra. Es la gorra del repuesto. || Porfirio straightens his cap for him. It is his spare cap.
+NAR: Porfirio le acomoda la gorra. Es la gorra de repuesto. || Porfirio straightens his cap for him. It is his spare cap.
 
 ? Guardas el recibo en la bolsa.
 - Le enseñas el papel. || You show him the paper. => papel9

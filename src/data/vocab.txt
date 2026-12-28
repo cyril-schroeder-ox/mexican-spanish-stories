@@ -184,7 +184,6 @@ despacio | slowly | Hable más *despacio*, por favor. || Speak more slowly, plea
 @ r4
 tlayuda | large crisp tortilla with beans, cheese and meat | Una *tlayuda* alcanza para dos. || One tlayuda is enough for two. | From Oaxaca, eaten late at night. From Nahuatl, for husked maize.
 chapulines | toasted grasshoppers | Los *chapulines* se comen con limón y sal. || Grasshoppers are eaten with lime and salt. | From Nahuatl chapolin. Chapultepec is the hill of the grasshopper.
-antojársele a alguien | to fancy something | *Se me antojó* un helado. || I suddenly fancied an ice cream. | The thing is the subject: se me antojan unos tacos. In Spain: me apetecen.
 crudo | raw; hungover (Mexico) | Hoy no puedo: ando *crudo*. || I can't today: I'm hungover. | The cruda is cured with chilaquiles. In Spain, resaca.
 a los dos minutos | two minutes later | *A los dos minutos* ya estaba dormido. || Two minutes later he was asleep. | A + los/las + time: a la semana, a los tres años.
 saber a | to taste of | Esta agua *sabe a* cloro. || This water tastes of chlorine. | Oler a works the same way: huele a quemado.
@@ -293,7 +292,6 @@ cubeta | bucket | Trae la *cubeta*, está goteando. || Bring the bucket, it's dr
 martillo | hammer | ¿Me prestas el *martillo*? || Will you lend me the hammer? | French marteau.
 arrugado | creased, wrinkled | Llegó con la camisa *arrugada*. || He arrived with a creased shirt. | From arruga, a wrinkle, on cloth or on a face.
 cárcel | prison | Salió de la *cárcel* en mayo. || He came out of prison in May. | Latin carcer. In slang: el bote, the can.
-enterarse | to find out | ¿Cómo *te enteraste*? || How did you find out? | Enterarse de algo: news reaches you. Supe says the same in one word.
 callarse | to be quiet, to shut up | *Se calló* cuando entré. || He went quiet when I came in. | ¡Cállate! is strong, but in Mexico it can also mean no way!
 suéter | jumper, sweater | Llévate un *suéter*, va a refrescar. || Take a jumper, it's going to get chilly. | English sweater, written the Spanish way.
 almohada | pillow | Lo voy a consultar con la *almohada*. || I'll sleep on it. | Another Arabic word, with its al-.
@@ -394,7 +392,6 @@ rezar | to pray | Mi abuela *reza* todas las noches. || My grandmother prays eve
 encerrar | to lock up | Lo *encerraron* en su cuarto. || They locked him in his room. | E to ie: encierro. Un encierro is a sit-in.
 dar a | to overlook, to face | Mi ventana *da al* patio. || My window looks onto the courtyard. | French donner sur.
 de repente | suddenly | *De repente* se apagó todo. || Suddenly everything went off. | In Mexico also now and then: de repente viene a comer.
-darse cuenta | to realise | No *me di cuenta*. || I didn't notice. | Always with de: me di cuenta de que… Realizar means to carry out.
 brinco | jump | Dio un *brinco* del susto. || She jumped with fright. | Mexicans brincan where Spaniards saltan.
 recién | newly, just | Pan *recién* hecho. || Freshly made bread. | Before a participle: recién casados, recién llegado, recién nacido.
 mostrador | counter | Deje la llave en el *mostrador*. || Leave the key on the counter. | From mostrar, to show.
@@ -442,7 +439,6 @@ encima | on top | Ponle queso *encima*. || Put cheese on top. | Encima de la mes
 muñeco | doll, figure | Un *muñeco* de nieve. || A snowman. | Muñeca is a doll, and also your wrist.
 roncar | to snore | Mi tío *ronca* como tráiler. || My uncle snores like a lorry. | Mexicans compare most loud things to lorries.
 tortuga | tortoise, turtle | La *tortuga* se escondió. || The tortoise has hidden. | One word for land and sea.
-tocarle a uno | to be one's turn, to fall to one | *Te toca* a ti. || It's your turn. | Tocar is also to touch, to play music and to knock.
 masticar | to chew | *Mastica* despacio. || Chew slowly. | French mâcher, English masticate.
 @ m2
 masa | dough | La *masa* está lista. || The dough is ready. | In Mexico masa alone means corn dough.
@@ -466,7 +462,7 @@ catarro | a cold | Traigo *catarro*. || I've got a cold. | Also gripa in Mexico,
 @ m4
 pastel | cake (Mexico) | *Pastel* de chocolate. || Chocolate cake. | Tarta in Spain.
 horno | oven | Mételo al *horno*. || Put it in the oven. | French four, Latin furnus: the f turned into a silent h.
-quemar | to burn | Se me *quemó* la mano. || I burnt my hand. | Quemarse también with the sun.
+quemar | to burn | Me *quemé* la mano. || I burnt my hand. | Quemarse también with the sun.
 lista | list; ready, clever | ¿Ya estás *lista*? || Are you ready? | Ser listo: to be clever. Estar listo: to be ready.
 a medias | half, halfway | Lo dejó *a medias*. || He left it half finished. | Also: to split the cost, vamos a medias.
 sorpresa | surprise | Es una *sorpresa*. || It's a surprise. | Llevarse una sorpresa: to get a surprise.

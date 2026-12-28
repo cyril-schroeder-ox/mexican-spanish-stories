@@ -1,6 +1,6 @@
 @@ l3 | La Planchada | Dicen que había, contó que vio: repetir lo que otros dijeron | said
 = La Posada del Silencio, tercera noche, 10:50
-NAR: Una enfermera jubilada pide un té y la mesa más lejos de la ventana. || A retired nurse orders tea and the table furthest from the window.
+NAR: Una enfermera jubilada pide un té y la mesa más alejada de la ventana. || A retired nurse orders tea and the table furthest from the window.
 AURORA: Trabajé treinta años en el Hospital Juárez, en la capital. De noche. || I worked for thirty years at the Juárez Hospital, in the capital. At night.
 CHEMA: Entonces usted la conoció. || Then you knew her.
 AURORA: ¿A la Planchada? Yo no. Mi compañera, sí. || La Planchada? I didn't. My colleague did.
@@ -35,7 +35,7 @@ AURORA: Cuando despertó, corrió a verlo. Estaba sentado. Tenía color. || When
 - ¿Cómo estaba tendida la cama? || How was the bed made? => cama
 
 @quien3 AURORA: Él dijo que la otra enfermera. La del uniforme antiguo. || He said the other nurse. The one in the old uniform.
-@cama AURORA: Perfecta. Ni una arruga. Las sábanas, almidonadas. En ese hospital ya no había almidón desde 1960. || Perfect. Not a crease. The sheets were starched. That hospital had had no starch since 1960.
+@cama AURORA: Perfecta. Ni una arruga. Las sábanas, almidonadas. En ese hospital no había almidón desde 1960. || Perfect. Not a crease. The sheets were starched. That hospital had had no starch since 1960.
 YO: ¿Y su compañera le preguntó al enfermo qué le {decir.plup.2.said} esa enfermera? || And did your colleague ask the patient what that nurse had said to him?
  !pret AURORA: También se vale en la plática. Pero vamos por orden: primero habló, luego le preguntaron. || Fine in conversation too. But let's keep the order: first she spoke, then they asked him.
  !imp AURORA: ¿Qué le «decía»? ¿Toda la noche? Fue una sola frase. || What she "was saying"? All night long? It was a single sentence.

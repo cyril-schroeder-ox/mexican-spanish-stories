@@ -29,7 +29,7 @@ NAR: Sofi te dice al oído que son flores de muertos. || Sofi whispers in your e
 @cuento GRACIELA: ¿Ah, sí? ¿De la suerte de quién? || Oh, really? Whose luck?
 
 = La sala
-NAR: En el sillón hay un señor que ve el fútbol sin volumen. Es don Arturo. Asiente. Eso fue el saludo. || In the armchair there is a man watching the football with no sound. It is Don Arturo. He nods. That was the greeting.
+NAR: En el sillón hay un señor que ve el futbol sin volumen. Es don Arturo. Asiente. Eso fue el saludo. || In the armchair there is a man watching the football with no sound. It is Don Arturo. He nods. That was the greeting.
 YO: Buenas tardes, don Arturo. ¿Quién {ir.pres.2} ganando? || Good afternoon, Don Arturo. Who's winning?
  !imp ARTURO: ¿Quién «iba»? Yo, hasta que tocaste el timbre. || Who "was"? I was, until you rang the bell.
  !pret ARTURO: ¿Quién «fue»? Todavía no se acaba. || Who "did"? It isn't over yet.

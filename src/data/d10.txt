@@ -20,7 +20,7 @@ LUPE: Te habría dicho que tocaras. || I'd have told you to play.
 NAR: Mateo no esperaba eso. || Mateo wasn't expecting that.
 
 @papel9 LUPE: Doctora, su mamá me dejó esto. || Doctor, your mother left me this.
-@papel9 NAR: La doctora Montes lee el papel. Se quita los lentes. Reconoce la letra: es la de sus tareas de la primaria. || Dr Montes reads the paper. She takes off her glasses. She recognises the handwriting: it's the one from her primary school homework.
+@papel9 NAR: La doctora Montes lee el papel. Se quita los lentes. Reconoce la letra: es la misma que le corregía las tareas de la primaria. || Dr Montes reads the paper. She takes off her glasses. She recognises the handwriting: it's the same one that corrected her primary school homework.
 @papel9 MONTES: Decía que se lo habían robado. Toda la vida. || She said it had been stolen from her. All her life.
 @papel9 YO: Tal vez no {querer.pret.2/is} que usted se enojara. || Perhaps she didn't want you to be angry.
  !pres MONTES: ¿«No quiere»? Mi mamá murió en el noventa y uno. || My mother died in ninety-one.

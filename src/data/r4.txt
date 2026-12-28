@@ -67,8 +67,8 @@ TUERCAS: Ah, bueno. Me quedan dos bandas. Una es roja. || Ah, good. I have two b
 TOÑO: ¡La roja! || The red one!
 TUERCAS: La roja no sirve. Me gusta el color. || The red one doesn't work. I like the colour.
 ITZEL: ¿Cuánto falta para la boda? || How long until the wedding?
-YO: Nos {quedar.pres.4} treinta y dos horas. || We have thirty-two hours left.
+YO: Nos {quedar.pres.4} veintiséis horas. || We have twenty-six hours left.
  !pret ITZEL: ¿Nos «quedaron»? ¿Ya se acabaron? || We "had" left? Are they over already?
- why: What is left is the subject, in the plural: nos quedan treinta y dos horas. Quedarle algo a alguien: to have something left.
+ why: What is left is the subject, in the plural: nos quedan veintiséis horas. Quedarle algo a alguien: to have something left.
 ITZEL: Y una sierra. || And a mountain range.
 > Entre Oaxaca y el mar hay dos mil curvas. Toño las contó una vez. Perdió la cuenta. || Between Oaxaca and the sea there are two thousand bends. Toño once counted them. He lost count.
