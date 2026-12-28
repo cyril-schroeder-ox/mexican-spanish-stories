@@ -11,10 +11,10 @@ bandera | la bandera | flag | Verde, blanco y colorado: … del soldado. || Gree
 campana | la campana | bell | Tú con la… y yo con tu hermana. || You take this one, and I'll take your sister.
 mano | la mano | hand | La que saluda, la que roba y la que firma. || It greets, it steals and it signs.
 bota | la bota | boot | Una igual que la otra, y las dos te aprietan. || One just like the other, and both pinch you.
-corazon | el corazón | heart | No me extrañes, que regreso en el camión. || Don't miss me, I'm coming back on the bus.
+corazon | el corazón | heart | No me extrañes, …, que regreso en el camión. || Don't miss me, my own, I'm coming back on the bus.
 escalera | la escalera | ladder | Súbeme paso a pasito, no quieras pegar brinquitos. || Climb me step by little step, don't try to hop.
 estrella | la estrella | star | La guía de los marineros. || The sailors' guide.
-nopal | el nopal | prickly pear cactus | Al que todos van a ver cuando tienen que comer. || The one everybody goes to see when they need to eat.
+nopal | el nopal | prickly pear cactus | Es verde, tiene espinas, y aun así se come. || It's green and has spines, and people eat it all the same.
 maceta | la maceta | flowerpot | El que nace para… no sale del corredor. || Whoever is born to be one never leaves the corridor.
 corona | la corona | crown | El sombrero de los reyes. || The hat of kings.
 pescado | el pescado | fish | El que por la boca muere, aunque mudo fuere. || It dies by its mouth, even though it's mute.

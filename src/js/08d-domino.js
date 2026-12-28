@@ -21,7 +21,7 @@ function domino(){enter();const foe=pick(story().foes),N=11,T=domTiles(N+2),C=sh
  const put=(t,by)=>{chain.push({...t,her:by});i++;miss=0;hand.forEach(x=>x.no=0)};
  const play=k=>{const t=hand[k],g=C[i];if(!mine||t.no)return;
   if(t.g==g){if(!miss){me++;grade(g,true)}note=['ok',`<b>${g.f}</b>: ${esc((DATA.verbs[g.v]||'').split(/[;(]/)[0])}, ${PSHORT[g.p]}, ${TN[g.t][0]}.`];hand.splice(k,1);put(t,false);return turn()}
-  if(!miss){grade(g,false,t.g.v==g.v&&t.g.t!=g.t?'tense':'form');her++;missed.push({g:[g],en:`${PERS[g.p]}, ${TN[g.t][0]}`})}miss++;t.no=1;note=['no',`<b>${t.g.f}</b> is ${t.g.v}: ${PSHORT[t.g.p]}, ${TN[t.g.t][0]}.`];draw()};
+  if(!miss){grade(g,false,t.g.v==g.v&&t.g.t!=g.t?'tense':'form');missed.push({g:[g],en:`${PERS[g.p]}, ${TN[g.t][0]}`})}miss++;t.no=1;note=['no',`<b>${t.g.f}</b> is ${t.g.v}: ${PSHORT[t.g.p]}, ${TN[t.g.t][0]}.`];draw()};
  const turn=()=>{if(i>=N){mine=false;draw();$('foot').insertAdjacentHTML('beforeend','<button class="btn" id="go" style="margin-top:8px">See how it went</button>');$('go').onclick=end;$('go').scrollIntoView({block:'nearest'});return}const g=C[i],have=hand.some(t=>t.g==g);mine=have;draw();if(!have)setTimeout(()=>{if(!live)return;const t=tile(g,C[i+1]);
    if(Math.random()<.25){hand.unshift(t);note=[note?.[0]||'ok',`${note?`${note[1]}<br>`:''}${WHO[foe]}: <b>¡Paso!</b> The tile is yours.`]}else{her++;put(t,true)}turn()},1100)};
  const end=()=>{if(me>her)G.wins++;save();result('Verb dominoes',me>her?'You win':me==her?'A draw':`${WHO[foe]} wins`,`${me} to ${her}.`,missRows(missed),[['Play again',domino],['Done',goHome]])};

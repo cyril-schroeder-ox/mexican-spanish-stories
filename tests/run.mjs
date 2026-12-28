@@ -1,4 +1,5 @@
-/* node tests/run.mjs: checks the verb forms, then plays the whole game in phone-sized browsers, one for each story, all offline after one opening. */
+/* node tests/run.mjs: checks the verb forms, then plays the whole game in phone-sized browsers, one for each story, all offline after one opening.
+   ONLY=sync, keep, fair or games runs that part alone. */
 import {createRequire} from 'node:module';import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import {load,V} from '../src/parse.mjs';
 const require=createRequire(import.meta.url),{chromium}=require('playwright'),ROOT=path.resolve(import.meta.dirname,'..'),SHOT=process.env.SHOTS;
 let n=0;const ok=(c,m)=>{n++;if(!c){console.error('FAIL',m);process.exitCode=1}},eq=(a,b)=>ok(a===b,`${a} should be ${b}`);
@@ -21,7 +22,7 @@ const T={'.html':'text/html','.js':'text/javascript','.png':'image/png','.webman
 const srv=http.createServer((q,r)=>{const p=path.join(ROOT,q.url=='/'?'index.html':q.url.split('?')[0]);fs.readFile(p,(e,d)=>{r.writeHead(e?404:200,{'content-type':T[path.extname(p)]||'text/plain'});r.end(d)})}).listen(0);
 const URL_=`http://localhost:${srv.address().port}/`,b=await chromium.launch();
 /* two devices with the same progress, before the network goes */
-{const {syncTests}=await import('./sync.mjs');await syncTests({ok,b,URL_,ROOT,SHOT}).catch(e=>ok(false,e.stack));const {keepTests}=await import('./keep.mjs');if(process.env.ONLY!='sync')await keepTests({ok,b,URL_,D}).catch(e=>ok(false,e.stack));if(/sync|keep/.test(process.env.ONLY)){await b.close();srv.close();console.log(n+' checks'+(process.exitCode?' with failures':' passed'));process.exit()}}
+{const {syncTests}=await import('./sync.mjs');if(!/keep|fair|games/.test(process.env.ONLY||''))await syncTests({ok,b,URL_,ROOT,SHOT}).catch(e=>ok(false,e.stack));const {keepTests}=await import('./keep.mjs'),{fairTests}=await import('./fair.mjs'),only=process.env.ONLY||'';if(!/sync|fair|games/.test(only))await keepTests({ok,b,URL_,D}).catch(e=>ok(false,e.stack));if(!/sync|keep|games/.test(only))await fairTests({ok,b,URL_,D}).catch(e=>ok(false,e.stack));if(only&&only!='games'){await b.close();srv.close();console.log(n+' checks'+(process.exitCode?' with failures':' passed'));process.exit()}}
 /* a phone, and somebody who plays on it */
 async function phone(name){const ctx=await b.newContext({viewport:{width:412,height:780},hasTouch:true,isMobile:true,deviceScaleFactor:SHOT?2:1,colorScheme:'light'}),p=await ctx.newPage();if(name!='today')await p.addInitScript(()=>{const d=new Date(),k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,g=JSON.parse(localStorage.getItem('mss1')||'{"v":1}');if(g.day?.i!=3){g.day={d:k,i:3,g:'fix'};localStorage.setItem('mss1',JSON.stringify(g))}});if(name!='today')await p.addLocatorHandler(p.locator('#skiprecap'),()=>p.locator('#skiprecap').click());const learned={};let gapN=0,asked=0;
  p.on('pageerror',e=>ok(false,name+' page error '+e.message));p.on('console',m=>m.type()=='error'&&ok(false,name+' '+m.text()));p.setDefaultTimeout(3000);
