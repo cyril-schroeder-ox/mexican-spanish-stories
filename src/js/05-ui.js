@@ -1,11 +1,16 @@
 /* ---------- screens, text you can tap, and the sheet ---------- */
 const $=id=>document.getElementById(id),app=$('app');
-let leaveScreen=null;
-const screen=(html,onLeave)=>{leaveScreen?.();leaveScreen=onLeave||null;app.innerHTML=html;return app};
+let leaveScreen=null,hop=null;
+const screen=(html,onLeave)=>{hop=null;leaveScreen?.();leaveScreen=onLeave||null;app.innerHTML=html;return app};
 const head=(t,extra='')=>`<header class="top"><button class="ic" data-home aria-label="Back">${ico('back')}</button><h2>${t}</h2>${extra}</header>`;
 let toastT;const toast=t=>{$('toast').textContent=t;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),2200)};
 /* English is there for the asking, never before: a button that shows what follows it, or the small print of the answers before it. */
 const EN='<button class="en" aria-expanded="false">EN</button>',enT=(s,cls='')=>`${EN}<p class="tr ${cls}" hidden>${esc(own(s))}</p>`;
+/* A right answer that has nothing new to show stays green for a moment, then the game goes on by itself; a tap or Enter goes on at once. A word card opened meanwhile is left in peace. */
+const flash=(then,ms=550)=>{const f=$('foot'),go=hop=()=>{if(hop!=go)return;hop=null;f.classList.remove('got');then()},wait=()=>{if(hop==go)$('veil').hidden?go():setTimeout(wait,300)};f.classList.add('got');setTimeout(wait,ms)};
+/* and where a right answer does come with a note, a tap beside the words and buttons is as good as Continue (the second half of a double tap isn't) */
+document.addEventListener('click',e=>{const t=e.target;if(!t.closest?.('#app')||t.closest('w,.top'))return;if(hop){e.stopImmediatePropagation();e.preventDefault();return hop()}
+ if(e.detail<2&&!t.closest('button:not(:disabled),a,input,summary')&&app.querySelector('.say.ok'))app.querySelector('.foot #go')?.click()},true);
 /* where two things to tap overlap, the one nearest to the finger gets the tap: first the one whose own box is nearer (the EN button answers a little outside of its box), then the one whose middle is */
 const nearest=(x,y,L)=>L.map(e=>{const d=[...e.getClientRects()].map(r=>[Math.hypot(Math.max(r.left-x,0,x-r.right),Math.max(r.top-y,0,y-r.bottom)),Math.hypot(e.matches('g')?r.left+r.width/2-x:0,r.top+r.height/2-y)]).sort((a,b)=>a[0]-b[0]||a[1]-b[1])[0];return [e,...d]}).sort((a,b)=>a[1]-b[1]||a[2]-b[2])[0]?.[0];
 document.addEventListener('click',e=>{if(!e.isTrusted||!e.detail)return;const hit=e.target.closest?.('button,w,g[role=button]');if(!hit)return;const L=[...new Set(document.elementsFromPoint(e.clientX,e.clientY).map(x=>x.closest('button,w,g[role=button]')).filter(x=>x&&!x.disabled))].filter(x=>x==hit||!x.contains(hit)&&!hit.contains(x)&&x.closest('#sheet')==hit.closest('#sheet')),n=nearest(e.clientX,e.clientY,L);

@@ -1,6 +1,6 @@
 /* Can somebody who has to read win? Every game on a small phone: what can be tapped is big enough and not covered;
    and the games against the clock at the speed of a learner who reads one thing at a time, in real time. */
-import {taqBot} from './taqueria-bot.mjs';
+import {taqBot} from './taqueria-bot.mjs';import {V} from '../src/parse.mjs';
 const SMALL={cross:20,streets:34};/* the crossword takes the cell nearest to the finger; every corner of the town answers to its whole block */
 const small=min=>{const out=[];for(const e of document.querySelectorAll('button,[role=button],input,[data-x]')){if(e.disabled||e.closest('[hidden],.keys')||e.matches('.en,.pin')||!e.getClientRects().length)continue;const r=e.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;if(y<60||y>innerHeight-4)continue;
   const t=document.elementFromPoint(x,y),mine=t&&(t==e||e.contains(t));if(mine?Math.min(r.width,r.height)<min:!e.closest('.scroll,.card,.home'))out.push(`${(e.getAttribute('aria-label')||e.textContent||e.dataset.x).trim().slice(0,20)} ${Math.round(r.width)}x${Math.round(r.height)}${mine?'':' covered'}`)}return out};
@@ -16,7 +16,7 @@ export async function fairTests({ok,b,URL_,D}){
   await f(p,open).catch(e=>ok(false,'fair '+name+': '+e.message));await c.close()};
  let both=0;
  const all='fonda gossip whatif lies said streets signs spain glue pairs trato albur domino loteria market refran fix tabu cross race lucha taqueria radio phrases modales mundo'.split(' ');
- const taps=n=>phone('taps',async(p,open)=>{for(let i=n;i<all.length;i+=3){const g=all[i];await open(g);for(let k=0;k<3;k++){await p.waitForTimeout(350);const L=await p.evaluate(small,SMALL[g]||(g=='fix'?34:28));ok(!L.length,`${g}: too small or covered: ${L.slice(0,4).join('; ')}`);
+ const taps=n=>phone('taps',async(p,open)=>{for(let i=n;i<all.length;i+=3){const g=all[i];await open(g);for(let k=0;k<3;k++){await p.waitForTimeout(350);await p.waitForFunction(()=>!document.querySelector('.got'));const L=await p.evaluate(small,SMALL[g]||(g=='fix'?34:28));ok(!L.length,`${g}: too small or covered: ${L.slice(0,4).join('; ')}`);
    const O=await p.evaluate(shared);if(O.length){await p.evaluate(()=>{window.stop_=e=>{window.got_=e.target;e.stopImmediatePropagation()};document.addEventListener('click',stop_,true)});for(const [i,[x,y,m]] of O.entries()){await p.evaluate(()=>{window.got_=null});await p.touchscreen.tap(x,y);await p.waitForTimeout(20);both++;ok(await p.evaluate(i=>!!got_&&(T_[i]==got_||T_[i].contains(got_)),i),`${g}: the nearest gets the tap: ${m}`)}await p.evaluate(()=>document.removeEventListener('click',stop_,true))}
    if(!await p.evaluate(()=>{const e=document.querySelector('[data-g="0"],.foot #go:not([disabled]),.opt:not([disabled])');e?.click();return !!e}))break}await p.goto(URL_)}});
  const T=Object.fromEntries(D.triggers.map(t=>[t.es,t.s]));
@@ -34,6 +34,15 @@ export async function fairTests({ok,b,URL_,D}){
   phone('taquería, long orders',async(p,open)=>{await open('taqueria');const L=D.taqueria,same=L.filter(x=>x.k=='same').map(x=>x.es),tops=L.filter(x=>/^(all|none|one|two|only|verd|salad)$/.test(x.k)).map(x=>x.es.replace('{a}','cilantro').replace('{b}','cebolla'));
     /* the order that refers to the last customer comes by chance: here with every wording, the longest name and the fullest tray */
     const bad=await p.evaluate(([S,T])=>{const o=document.getElementById('order'),msg=o.innerHTML,pic=document.querySelector('.tray svg').outerHTML;o.classList.add('long');return S.flatMap(s=>T.map(t=>s.replace('{w}','la enfermera').replace('{x}',t)+'.')).filter(t=>{o.innerHTML=msg+'<p class="was-had"><small>La enfermera:</small>'+[1,1,1,1,1,1].map(n=>`<span>${n}${pic}</span>`).join('')+'</p>';o.querySelector('.bub').textContent=t;return o.scrollHeight>o.clientHeight+1||o.scrollWidth>o.clientWidth+1})},[same,tops]);ok(same.length&&tops.length>9&&!bad.length,`"the same as the last customer" fits: ${bad.slice(0,2).join(' ')}`)}),
+  /* after a right answer: nothing new to show, and the next question comes by itself, or at once with a tap or Enter; a note waits for a tap beside it; a mistake waits for the button */
+  phone('pace',async(p,open)=>{const q=()=>p.locator('.bar i').evaluate(e=>e.style.width),right=async()=>{const en=await p.locator('.want').textContent(),g=D.check.find(c=>c.en==en).g[0];await p.fill('#ans',(g.ans||V.forms(g.v,g.t,g.p))[0]);await p.press('#ans','Enter')},
+    moved=(w,ms)=>p.waitForFunction(w=>document.querySelector('.bar i').style.width!=w,w,{timeout:ms}).then(()=>1,()=>0);
+   await open('check');let w=await q();await right();ok(await p.locator('.got').count()&&!await p.locator('#go').count(),'a right verb needs no button');ok(await moved(w,1500),'and goes on by itself');
+   w=await q();await right();await p.press('#ans','Enter');ok(await moved(w,150),'Enter goes on at once');w=await q();await right();await p.locator('.card').tap({position:{x:150,y:4}});ok(await moved(w,150),'a tap goes on at once');
+   w=await q();await right();await p.locator('.card .sent w').first().tap();await p.waitForTimeout(1200);ok(await p.locator('#sheet h2').count()&&await q()==w,'an open word card is left in peace');await p.keyboard.press('Escape');ok(await moved(w,1500),'and closing it goes on');
+   await right();await p.goBack();await p.waitForSelector('#main');await p.waitForTimeout(900);ok(await p.locator('#main').count(),'leaving is not undone');
+   await open('phrases');const say=async good=>{const L=(await p.locator('.opt').allTextContents()),i=L.findIndex(t=>D.phrases.some(x=>x.o[0]==t)==good);await p.locator('.opt').nth(i).tap()};w=await q();await say(true);await p.waitForTimeout(1000);ok(await p.locator('.say.ok').count()&&await q()==w,'a note stays');await p.locator('.card').tap({position:{x:150,y:4}});ok(await moved(w,300),'until a tap beside it');
+   w=await q();await say(false);if(await p.locator('.say.no').count()){await p.waitForTimeout(600);await p.locator('.card').tap({position:{x:150,y:4}});ok(!await moved(w,400),'a mistake waits for the button')}}),
   phone('lucha',async(p,open)=>{await open('lucha');await p.click('#go');await p.waitForTimeout(12000);await p.locator('.hold').first().click();await p.waitForTimeout(17000);ok(await p.locator('#hpme').evaluate(e=>e.style.width)=='100%','the last opponent leaves half a minute for a hold');
    await p.fill('#ans','xxxx');await p.press('#ans','Enter');await p.click('#go');ok(await p.locator('.hold').count()==3,'a wrong hold is not the end')})]));
  ok(both>20,`taps where two targets overlap: ${both}`)}

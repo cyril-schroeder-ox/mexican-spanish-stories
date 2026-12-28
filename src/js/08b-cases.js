@@ -43,5 +43,6 @@ function streets(){enter();const N=6;let n=0,ok=0;
   $('card').innerHTML=town(r);$('foot').innerHTML=`${bubble({w,es:txt,en:r.say.map(x=>x[1]).join(' ')})}<p class="mute" id="ask">Tap the corner where you end up.</p>`;
   $('town').querySelectorAll('.dot').forEach(g=>g.onclick=()=>{if($('go'))return;const good=g.dataset.c==r.end+'',at=c=>$('town').querySelector(`[data-c="${c}"]`);n++;if(good)ok++;worked();save();
    $('way').setAttribute('d','M'+r.P.map(([x,y])=>`${TOWN.M+x*TOWN.S} ${TOWN.M+y*TOWN.S}`).join('L'));if(!good)g.classList.add('f');at(r.end+'').classList.add('r');
-   $('ask').outerHTML=`<div class="say ${good?'ok':'no'}" style="margin-top:8px">${good?'You found it.':'Not that corner. Follow the line.'}</div><button class="btn" id="go">Continue</button>`;$('go').onclick=next})};
+   if(good)return flash(next,700);
+   $('ask').outerHTML=`<div class="say no" style="margin-top:8px">Not that corner. Follow the line.</div><button class="btn" id="go">Continue</button>`;$('go').onclick=next})};
  next()}
