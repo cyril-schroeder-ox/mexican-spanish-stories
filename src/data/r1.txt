@@ -39,8 +39,7 @@ TOÑO: Tranquilos. Conozco un [atajo]. || Relax. I know a short cut.
 ITZEL: No. || No.
 TOÑO: Ni siquiera lo he dicho. || I haven't even said it.
 ITZEL: La última vez, tu atajo pasaba por Querétaro. || Last time, your short cut went through Querétaro.
-YO: ¿Y si {preguntar.pres.3}? || What if we ask someone?
- !is TOÑO: ¿Y si «preguntáramos»? Bonito, pero yo no necesito preguntar. || What if we "were to ask"? Nice, but I don't need to ask.
+YO: ¿Y si {preguntar.pres.3/is}? || What if we ask someone?
  !ps ITZEL: Después de «si», ese no. Nunca. || Not that one after "si". Never.
  why: ¿Y si + present…? makes a suggestion: "what if we…?". With preguntáramos it is more timid, and just as correct.
 TOÑO: Los Hernández no preguntan. Los Hernández sienten el camino. || We Hernándezes don't ask. We Hernándezes feel the way.

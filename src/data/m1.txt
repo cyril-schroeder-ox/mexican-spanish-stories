@@ -34,10 +34,9 @@ YO: Espero que te {traer.ps.4} todo. || I hope they bring you everything.
 @extra PERLA: Qué maldad. Ya eres de los nuestros. || How wicked. You're one of us now.
 NAR: A las once de la noche queda una sola rosca. La última siempre es para la casa. || At eleven at night there is only one rosca left. The last one is always for the house.
 NACHO: Corta. || Cut it.
-YO: Ojalá no me {tocar.ps.2} el muñeco. || I hope I don't get the doll.
+YO: Ojalá no me {tocar.ps.2/is} el muñeco. || I hope I don't get the doll.
  !pres CUCA: ¿«Ojalá no me toca»? Con esa gramática, te toca. || With that grammar, you'll get it.
- !is CUCA: ¿«Tocara»? Con tanto miedo, seguro te sale. || With that much fear, it's sure to be you.
- why: Ojalá + present subjunctive. C becomes qu before e: toque. Me toca: it's my turn, it falls to me.
+ why: Ojalá + present subjunctive; tocara would sound less hopeful. C becomes qu before e: toque. Me toca: it's my turn, it falls to me.
 NAR: Muerdes algo duro. Todos dejan de masticar. Todos sonríen. || You bite something hard. Everybody stops chewing. Everybody smiles.
 CUCA: Dos de febrero. Somos muchos. || Second of February. There are a lot of us.
 > En casa, el muñeco te mira desde un plato. Faltan veintisiete días. || At home the doll looks at you from a plate. Twenty-seven days to go.

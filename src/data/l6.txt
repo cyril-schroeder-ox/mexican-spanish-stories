@@ -3,10 +3,9 @@
 NAR: No se fue la luz a las once. Nadie sabía qué hacer. Los huéspedes esperaron una hora y se fueron a dormir, decepcionados. || The lights didn't go out at eleven. Nobody knew what to do. The guests waited for an hour and went to bed, disappointed.
 NAR: Tú no. Tú estás en el pasillo, frente a una puerta que ayer era un dibujo. || Not you. You are in the corridor, in front of a door that yesterday was a drawing.
 CHEMA: Sabía que iba a venir. || I knew you'd come.
-YO: Don Chema, ¿por qué no me lo {decir.plup.2}? || Don Chema, why hadn't you told me?
- !pret CHEMA: ¿Por qué no se lo «dije»? Se lo dije. Cada noche, un poquito. || Why "didn't I tell" you? I did. A little every night.
+YO: Don Chema, ¿por qué no me lo {decir.plup.2/pret}? || Don Chema, why hadn't you told me?
  !imp CHEMA: ¿Por qué no se lo «decía»? Por educación. || Out of politeness.
- why: Up to now, looking back: había dicho, for usted. No me lo dijo is fine in speech as well, but he takes it literally.
+ why: Up to now, looking back: había dicho, for usted. No me lo dijo is just as good in speech.
 CHEMA: No es fácil. Uno dice «estoy muerto» y la gente se va. || It isn't easy. You say "I'm dead" and people leave.
 YO: ¿Qué {pasar.pret.2} esa noche? || What happened that night?
  !imp CHEMA: ¿Qué «pasaba»? Lo de siempre: truenos, turistas, un gato. || What "used to happen"? The usual: thunder, tourists, a cat.
@@ -30,10 +29,9 @@ YO: Al {ver.inf.2.cuento} el fuego, usted no lo pensó. || On seeing the fire, y
  !pret CHEMA: ¿«Al vi»? Cuando lo vi. O al ver. || Cuando lo vi. Or al ver.
  why: Al + infinitive: the moment he saw it.
 CHEMA: No había tiempo de pensar. || There was no time to think.
-YO: Sacó a la niña en brazos. Y luego volvió, porque se le {olvidar.plup.2.seme} el sombrero. || You carried the little girl out in your arms. And then you went back, because you had forgotten your hat.
- !pret CHEMA: ¿Se me «olvidó»? Pues sí. Pero antes. Por eso volví. || Well, yes. But earlier. That's why I went back.
+YO: Sacó a la niña en brazos. Y luego volvió, porque se le {olvidar.plup.2.seme/pret} el sombrero. || You carried the little girl out in your arms. And then you went back, because you had forgotten your hat.
  !imp CHEMA: ¿Se me «olvidaba»? A mí nunca se me olvidaba. Solo esa vez. || I never used to forget it. Just that once.
- why: He forgot it first and went back afterwards: se le había olvidado.
+ why: He forgot it first and went back afterwards: se le había olvidado. Se le olvidó is common in speech.
 CHEMA: … Era un sombrero muy bueno. || … It was a very good hat.
 NAR: El reloj de la sala marca las tres y diez. Esta vez es verdad. || The clock in the lounge says ten past three. This time it's true.
 YO: La niña era doña Remigia. || The little girl was Doña Remigia.

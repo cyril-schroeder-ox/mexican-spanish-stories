@@ -10,7 +10,7 @@ LO!uy: Me *re gustó* la película. || I really loved the film. | gustó un mont
 LO: Hoy no salgo, tengo *fiaca*. || I'm not going out today, I can't be bothered. | flojera | hambre, fiebre, visita | From Italian fiacca, weariness.
 LO: ¿Me prestás *guita*? || Will you lend me some money? | lana | ropa, tiempo, crédito | Plata is the everyday word all over the south. A thousand pesos are una luca.
 LO!uy: Ponete *la remera* azul. || Put on the blue T-shirt. | la playera | la bufanda, la falda, la pijama | Ponete is the vos command of ponerse. No accent, since the stress is regular.
-~ You ask somebody your age at a party where they're from. | ¿De dónde {ser.pres.1.vos=sos}? || Where are you from? | Vos sos is the one present form you can't work out from the infinitive. All the others you can.
+~ You ask somebody your age at a party where they're from. | ¿De dónde {ser.pres.1.vos=sos}? || Where are you from? | Vos sos can't be worked out from the infinitive, and neither can vas and has. All the others can.
 ~ You ask a friend whether they're hungry. | ¿{tener.pres.1.vos=tenés} hambre? || Are you hungry? | Tener, tenés. No stem change: the stress sits on the ending, so the e stays.
 ~ You ask a friend if they want to go to the cinema. | ¿{querer.pres.1.vos=querés} ir al cine? || Do you want to go to the cinema? | Querer, querés. No ie, for the same reason.
 ~ You call a friend over to look at something. | {venir.cmd.1.vos=vení}, mirá esto. || Come here, look at this. | Venir without the r, and an accent: vení. In Mexico: ven, mira esto.

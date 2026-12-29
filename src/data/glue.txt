@@ -32,7 +32,7 @@ If both verbs have the same subject, drop que and use the infinitive: vine para 
 Siempre y cuando is "as long as" and very common in Mexico. It also takes the subjunctive.
 Habla más fuerte *para que* te oiga la abuela. || Speak louder so that Grandma can hear you. | para, porque, así que | Two different subjects, you and Grandma: para que + subjunctive.
 Vine *para* ayudarte. || I came to help you. | para que, por que, así que | The same person comes and helps, so para + infinitive.
-Te presto el coche, *siempre y cuando* le eches gasolina. || I'll lend you the car, as long as you put petrol in it. | a menos que, aunque no, por si | Siempre y cuando: "provided that". Not "always and when".
+Te presto el coche, *siempre y cuando* le eches gasolina. || I'll lend you the car, as long as you put petrol in it. | a menos que, así que, por si | Siempre y cuando: "provided that". Not "always and when".
 No digo nada, *a menos que* me pregunten. || I won't say anything unless they ask me. | así que, en cuanto, ya que | A menos que: "unless", always with the subjunctive. French à moins que.
 Salió *sin que* nadie la viera. || She left without anybody seeing her. | sin, así que, a menos que | Two subjects, she and nobody: sin que + subjunctive. With one: salió sin hablar.
 Llévate un suéter *por si* hace frío. || Take a jumper in case it's cold. | para que, a menos que, así que | Por si takes the indicative, unlike en caso de que. Por si las dudas: "just in case".
@@ -40,11 +40,11 @@ Llévate un suéter *por si* hace frío. || Take a jumper in case it's cold. | p
 En cuanto and apenas: "as soon as". For what is still to come they take the subjunctive: en cuanto llegue. Mientras is "while"; with the subjunctive, "as long as".
 Todavía is "still", todavía no "not yet", ya "already" or "now", ya no "no longer". Only one of them fits in each case, and French has the same four: encore, pas encore, déjà, ne plus.
 Desde is "since" a point; desde hace is "for" a length: vivo aquí desde hace dos años. In Mexico you will often hear tengo dos años viviendo aquí.
-*Mientras* tú cocinas, yo pongo la mesa. || While you cook, I'll set the table. | En cuanto, Desde, Apenas | Two things at the same time: mientras.
-*En cuanto* sepa algo, te aviso. || As soon as I know something, I'll let you know. | Mientras, Desde que, Hasta que | En cuanto: "as soon as", with the subjunctive because it is still to come.
-*Ya no* vivo ahí. Me cambié en mayo. || I don't live there any more. I moved in May. | Todavía no, Ya, Todavía | Ya no: "no longer". Todavía no would be "not yet".
-*Todavía no* llega el camión. Llevo media hora esperando. || The bus hasn't come yet. I've been waiting for half an hour. | Ya no, Ya, Todavía | Todavía no: "not yet". Mexicans say it with the present: todavía no llega.
-Trabajo aquí *desde hace* tres años. || I've been working here for three years. | desde, por, hace que | A length up to now: desde hace, with the present. Desde alone needs a starting point: desde 2023.
+*Mientras* tú cocinas, yo pongo la mesa. || While you cook, I'll set the table. | Hasta que, Desde, Para que | Two things at the same time: mientras.
+*En cuanto* sepa algo, te aviso. || As soon as I know something, I'll let you know. | Mientras, Desde que, Sin que | En cuanto: "as soon as", with the subjunctive because it is still to come.
+*Ya no* vivo ahí. Me fui en mayo. || I don't live there any more. I left in May. | Todavía no, Ya, Todavía | Ya no: "no longer". Todavía no would be "not yet".
+*Todavía no* llega el camión, pero ya no tarda. || The bus hasn't come yet, but it won't be long. | Ya no, Ya, Todavía | Todavía no: "not yet". Mexicans say it with the present: todavía no llega.
+Trabajo aquí *desde hace* tres años. || I've been working here for three years. | desde, en, hace que | A length up to now: desde hace, with the present. Desde alone needs a starting point: desde 2023.
 *Apenas* me senté, sonó el timbre. || I had hardly sat down when the doorbell rang. | Mientras, Aunque, Hasta | Apenas: "hardly, no sooner". In Mexico it is also "only just": apenas llegué, I've only just arrived.
 @ talk | O sea, pues, de hecho | The words that steer a conversation
 O sea: "I mean, in other words". Pues: "well", to begin an answer or gain time. Es que: "the thing is", to open an excuse. De hecho: "in fact". Por cierto: "by the way".
@@ -55,13 +55,13 @@ Me dejó en visto. *O sea*, ya no quiere hablar conmigo. || He left me on read. 
 No es mala persona. *De hecho*, me ayudó mucho. || He isn't a bad person. In fact, he helped me a lot. | Actualmente, Por cierto, En cambio | De hecho backs up what you have just said: "in fact, actually". Actualmente means "currently".
 *Por cierto*, ¿ya le pagaste a doña Lucha? || By the way, have you paid Doña Lucha yet? | De hecho, Por lo tanto, O sea | Por cierto changes the subject: "by the way". It doesn't mean "for certain".
 Es tarde y, *además*, está lloviendo. || It's late and, what's more, it's raining. | sin embargo, en cambio, o sea | Además adds a further argument.
-Discutimos dos horas y, *total*, no decidimos nada. || We argued for two hours and in the end decided nothing. | por cierto, además, actualmente | Total sums up, a little tired: "anyway, in the end".
+Discutimos dos horas y, *total*, no decidimos nada. || We argued for two hours and in the end decided nothing. | por cierto, en cambio, actualmente | Total sums up, a little tired: "anyway, in the end".
 @ rel | Lo que, el que, cuyo | What, which, whose
 Qué asks. Lo que is "what" inside a sentence, "the thing that": no entiendo lo que dices. French ce que, ce qui.
 After a preposition a thing takes el que, la que, los que, las que: la casa en la que crecí. A person takes quien: el amigo con quien vivo.
 Cuyo is "whose" and agrees with the thing owned: la vecina cuyo perro ladra. It is Latin cuius. It belongs to writing; in speech people get round it.
-No entiendo *lo que* dices. || I don't understand what you're saying. | que, el que, cual | "The thing that": lo que. You will also hear no entiendo qué dices, which is an indirect question.
+No entiendo *lo que* dices. || I don't understand what you're saying. | que, la que, cual | "The thing that": lo que. You will also hear no entiendo qué dices, which is an indirect question.
 La casa en *la que* crecí ya no existe. || The house I grew up in no longer exists. | lo que, qué, quien | After en the article agrees with la casa: la que. Donde would work too.
-El señor con *quien* hablé era Julián. || The man I spoke to was Julián. | que, lo que, cuyo | A person after a preposition: quien, or el que.
+El señor con *quien* hablé era Julián. || The man I spoke to was Julián. | cual, lo que, cuyo | A person after a preposition: quien, or el que.
 La vecina, *cuyo* perro ladra toda la noche, nos invitó a cenar. || The neighbour, whose dog barks all night, invited us to dinner. | que su, quien, cuya | Cuyo agrees with perro, not with vecina.
 Llegó dos horas tarde, *lo cual* no me sorprendió. || She arrived two hours late, which didn't surprise me. | la cual, que, cuál | "Which" for the whole idea: lo cual, or lo que. French ce qui.

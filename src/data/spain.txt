@@ -46,7 +46,7 @@ MX: Pásame la *cobija*. || Pass me the blanket. | manta | sábana, almohada, to
 MX: Vive a tres *cuadras*. || He lives three blocks away. | manzanas | esquinas, casas, plazas | In Spain blocks are manzanas, like apples, and a cuadra is a stable.
 @ food | Food | Order without surprises
 Most of the difference is in the vegetables: many Mexican words come from Nahuatl, the language of the Aztecs, such as aguacate, chile, cacahuate, elote, ejote and guajolote.
-ES: Un *zumo* de naranja, por favor. || An orange juice, please. | jugo | caldo, licuado, refresco | Zumo exists only in Spain. Compare French jus and Latin ius.
+ES: Un *zumo* de naranja, por favor. || An orange juice, please. | jugo | caldo, licuado, refresco | Zumo exists only in Spain. Jugo comes from Latin sucus, sap, like French suc.
 ES: Quiero *patatas* fritas. || I want chips. | papas | pepinos, calabazas, zanahorias | Papa is the original word, from Quechua. Spain mixed it with batata.
 ES: Una *tortilla* con cebolla. || An omelette with onion. | tortilla de huevo | tostada, empanada, tlayuda | In Mexico a tortilla is made of maize. For the potato one, say tortilla española.
 ES: Me pones un *bocadillo* de jamón. || Can I get a ham sandwich. | torta | pastel, tamal, bolillo | A torta is a filled roll in Mexico. In Spain, a torta is a flat cake or a slap.
@@ -64,7 +64,7 @@ MX: Unos *hot cakes*, por favor. || Some pancakes, please. | tortitas | bocadill
 Mexican chat runs on a few words: güey (mate), chido and padre (cool), neta (truly), órale (come on), sale (OK), ni modo (oh well).
 Peninsular chat runs on others: tío, guay, vale, venga, joder, qué va.
 ES: ¡Qué *guay*! || How cool! | padre | feo, fresa, codo | ¡Qué padre! Or ¡qué chido!, more street. Está padrísimo for more of it.
-ES: *Vale*, nos vemos a las ocho. || OK, see you at eight. | Sale | Pena, Ni modo, Aguas | Sale, or sale y vale. Vale comes from Latin vale, "be well", the Roman goodbye.
+ES: *Vale*, nos vemos a las ocho. || OK, see you at eight. | Sale | Pena, Ni modo, Aguas | Sale, or sale y vale. Vale comes from valer, to be worth. The Romans said vale, "be well", for goodbye.
 ES: *Tío*, no me lo creo. || Mate, I don't believe it. | Güey | Señor, Primo, Jefe | Güey, written wey in messages. Only with friends. From buey, ox.
 ES: Tengo que *currar* mañana. || I have to work tomorrow. | chambear | cotorrear, chismear, regatear | La chamba is the job. Mañana hay chamba.
 ES: No tengo *pasta*. || I'm broke. | lana | masa, chela, ropa | Lana, literally wool. Also varo for a peso: cien varos.

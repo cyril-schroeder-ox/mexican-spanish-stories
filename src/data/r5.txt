@@ -31,7 +31,7 @@ YO: ¿Y él? ¿Te {buscar.pret.2}? || And him? Did he get in touch with you?
  !imp TOÑO: ¿Que si me «buscaba»? Al principio, sí. Cada semana. || Whether he "used to"? At first, yes. Every week.
  !perf TOÑO: ¿Que si me «ha buscado»? Hoy no. || Whether he "has"? Not today.
  why: Did it happen or not: ¿te buscó? He answers with the imperfecto, because it happened every week.
-TOÑO: Le puse «visto» a todo. || I left everything on read.
+TOÑO: Lo dejé todo en visto. || I left everything on read.
 YO: Todavía {estar.pres.1^ser} a tiempo. || You're still in time.
  !ser TOÑO: ¿«Soy» a tiempo? Ni a tiempo ni puntual. || "Soy" a tiempo? Neither in time nor punctual.
  why: Estar a tiempo de: to be in time, not too late. A situation, so estar.

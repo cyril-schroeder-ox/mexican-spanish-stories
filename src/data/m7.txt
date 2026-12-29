@@ -24,7 +24,7 @@ PERLA: Es para que encuentren la casa. La flor los guía. || It's so that they c
 CUCA: Hoy vienen los niños. Mañana, los grandes. Se les pone lo que les gustaba. || Today the children come. Tomorrow, the grown-ups. You put out what they liked.
 YO: Don Nacho, ¿qué le {gustar.imp.2.gus} a Lupita? || Don Nacho, what did Lupita like?
  !pret NACHO: ¿Qué le «gustó»? ¿De la fiesta? Todavía no llega. || What "did she enjoy"? At the party? She hasn't arrived yet.
- !pres NACHO: ¿Qué le «gusta»? … Sí. También puede ser. || What "does she like"? … Yes. That's possible too.
+ !pres NACHO: ¿Qué le «gusta»? … Ojalá pudiera preguntarle. || What "does she like"? … I wish I could ask her.
  why: What she liked, always: le gustaba. The thing liked is the subject: qué, singular.
 NACHO: El café con demasiada azúcar. Los boleros. Ganar en la lotería. || Coffee with too much sugar. Boleros. Winning at lotería.
 YO: ¿Y los dulces? || And sweets?
@@ -35,10 +35,9 @@ YO: Es cierto, en la foto trae una. ¿Le {encantar.imp.4.gus}, no? || That's rig
  why: The skulls are the subject, so plural: le encantaban las calaveritas.
 NAR: Cada quien pone algo. Cuca, una cubeta chiquita. Güicho, sal. Perla, un pedazo de encaje. || Everybody puts something. Cuca, a tiny bucket. Güicho, salt. Perla, a piece of lace.
 NACHO: ¿Y tú? Tú no la conociste. || And you? You never met her.
-YO: No. Pero me {hacer.imp.4.gus} falta sus historias. || No. But I needed her stories.
+YO: No. Pero me {hacer.imp.4.gus/pres} falta sus historias. || No. But I needed her stories.
  !pret NACHO: ¿Me «hicieron»? Ya las tienes, casi todas. || You've got them now, nearly all of them.
- !pres NACHO: ¿Te «hacen»? Todavía hay más. Siéntate. || You "still need" them? There are more. Sit down.
- why: Hacer falta works like gustar: the stories are the subject, so me hacían falta. The missing had been going on.
+ why: Hacer falta works like gustar: the stories are the subject, so me hacían falta. The missing had been going on. Me hacen falta fits too, if you still want more.
 NAR: Don Nacho pone el pan. Redondo, con sus huesitos de masa y azúcar. Pone la silla. No la tuya. La que nadie usa. || Don Nacho puts down the bread. Round, with its little bones of dough, and sugar. He sets the chair. Not yours. The one nobody uses.
 
 = Medianoche

@@ -35,7 +35,7 @@ TOÑO: ¿Tú qué harías? Si fueras yo. || What would you do? If you were me.
  !is TOÑO: ¿«Dijera»? Si tú fueras yo. Pero tú eres tú. || If you were me. But you're you.
  !pres TOÑO: ¿Se lo «dices»? ¿Tú? ¡No! || You're telling her? You? No!
  why: Yo que tú, if I were you, + conditional. Decir has the short stem dir-: diría.
-@callate YO: Yo que tú, no le {pedir.cond.0.yoque} que se quede. || If I were you, I wouldn't ask her to stay.
+@callate YO: Yo que tú, no le {pedir.cond.0.yoque} que se quedara. || If I were you, I wouldn't ask her to stay.
  !fut TOÑO: ¿No le «pedirás»? ¿Tú qué tienes que pedirle? || You "won't ask" her? What would you have to ask her?
  !is TOÑO: ¿«Pidiera»? Ajá, si tú fueras yo… || Uh-huh, if you were me…
  !pres TOÑO: ¿Tú no le «pides»? Qué bueno. ¿Y yo? || You're not asking? Good. And me?
@@ -64,8 +64,7 @@ NAR: Suena el celular de Itzel. Son las seis. || Itzel's phone rings. It's six o
 @dile TOÑO: Debería haber una tabla. || There ought to be a spreadsheet.
 @callate ITZEL: Sí. Sí, acepto. || Yes. Yes, I accept.
 @callate TOÑO: Alguien tiene que cuidar al guajolote. || Somebody has to look after the turkey.
-YO: Oigan. ¿Y si la {arreglar.pres.3}? || Hey. What if we fix her?
- !is ITZEL: ¿Y si la «arregláramos»? Qué delicado. Pero sí. || How delicately put. But yes.
+YO: Oigan. ¿Y si la {arreglar.pres.3/is}? || Hey. What if we fix her?
  !fut ITZEL: ¿«Y si la arreglaremos»? Después de «y si», nunca futuro. || After y si, never the future.
  !ps ITZEL: ¿«Y si la arreglemos»? O «arreglémosla», o «y si la arreglamos». || Either "arreglémosla" or "y si la arreglamos".
  why: ¿Y si…? makes a suggestion, and takes the present, or arregláramos to sound more tentative.

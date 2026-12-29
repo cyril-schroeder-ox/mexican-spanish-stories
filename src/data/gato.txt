@@ -112,7 +112,7 @@ ABEL: Entonces sí eres tú. || Then it really is you.
 YO: No {poder.pres.0} cargar una llave. No tengo bolsas. || I can't carry a key. I have no pockets.
  why: Puedo: o becomes ue under stress. Bolsas are pockets in Mexico; in Spain, bolsillos.
 JULIETA: Ven. Te hago un collar. || Come here. I'll make you a collar.
-YO: Es la única vez que {dejar.pret.0} que alguien me pusiera algo. || It's the only time I've let somebody put something on me.
+YO: Es la única vez que {dejar.pret.0/perf} que alguien me pusiera algo. || It's the only time I've let somebody put something on me.
  why: Dejé, and then que + past subjunctive: pusiera.
 JULIETA: ¿Y qué abre esa llave? || And what does that key open?
 ABEL: Una puerta en la capital. Mi hermano se la quitó a un pianista, jugando dominó. || A door in the capital. My brother won it off a pianist, playing dominoes.

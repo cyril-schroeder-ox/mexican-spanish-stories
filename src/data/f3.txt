@@ -57,10 +57,10 @@ RULO: ¿Sofi? Sofi es campeona. Mi papá no la deja jugar en Navidad. || Sofi? S
 NAR: Tacho se va en taxi. El Oso se va caminando. Rulo se queda. || Tacho leaves in a taxi. Oso leaves on foot. Rulo stays.
 RULO: Oye. En serio. || Hey. Seriously.
 RULO: Mi hermana se puso muy triste con el último. Mi mamá se volvió loca. Mi papá se quedó callado tres meses. || My sister was very sad after the last one. My mum went crazy. My dad went silent for three months.
-YO: Rulo, tu papá siempre {estar.pres.2^ser} callado. || Rulo, your dad is always quiet.
- !ser RULO: ¿«Es» callado? También. Pero esa vez estaba más. || He "is a quiet man"? That too. But that time he was quieter.
+YO: Rulo, cada vez que lo veo, tu papá {estar.pres.2^ser} callado. || Rulo, every time I see him, your dad is quiet.
+ !ser RULO: Callado «es», de nacimiento. Pero cada vez que lo ves, «está». || He is a quiet man, from birth. But each time you see him, está.
  !imp RULO: Estaba, y sigue. || He was, and he still is.
- why: Both exist: es callado is his character, está callado is his state. With siempre, estar says that whenever you look, there he is in silence.
+ why: Es callado is his character, está callado is his state. Cada vez que lo veo asks how you find him each time, so estar.
 RULO: Más callado. Se oía. || Quieter. You could hear it.
 YO: Yo no quiero que se {poner.ps.2.cambio} triste. || I don't want her to be sad.
  !pres RULO: ¿No quieres que «se pone»? Al oído suena feo, pero te entendí. || It sounds ugly to the ear, but I got you.

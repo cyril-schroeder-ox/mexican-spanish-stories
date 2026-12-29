@@ -95,10 +95,9 @@ LUCHA: Treinta años guardé ese secreto. ¡Treinta! || Thirty years I kept that
 = La azotea, de noche
 NAR: Ramiro y Julián juegan dominó. Tu tía les hace trampa a los dos. || Ramiro and Julián are playing dominoes. Your aunt is cheating both of them.
 XIMENA: ¿Cuándo regresas a Lyon? || When do you go back to Lyon?
-YO: El vuelo {salir.pres.2} mañana. || The flight leaves tomorrow.
- !fut XIMENA: ¿«Saldrá»? ¿O sea que no estás segur«o|a»? || "Saldrá"? So you're not sure?
+YO: El vuelo {salir.pres.2/fut} mañana. || The flight leaves tomorrow.
  !ps XIMENA: ¿Que «salga»? ¿Eso quieres? || "Let it leave"? Is that what you want?
- why: A timetable takes the present, as in English: sale mañana.
+ why: A timetable takes the present, as in English: sale mañana. Saldrá is right too, and more formal.
 XIMENA: ¿Y tú? || And you?
 ? Miras las luces de la Narvarte.
 - Yo no salgo mañana. || I'm not leaving tomorrow. => queda
