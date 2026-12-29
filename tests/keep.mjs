@@ -30,6 +30,11 @@ export async function keepTests({ok,b,URL_,D}){
  await p.click('#main');for(let i=0;i<4&&!await p.locator('.hook').count();i++)await p.click('#foot #go');ok(await p.locator('.hook').textContent()==last.next[want][0]&&/The end/.test(await p.locator('main').textContent()),'the ending that was chosen');ok(JSON.stringify((await state(p)).ends)==JSON.stringify({s8:[want]}),'and it is counted');await p.goBack();await p.waitForSelector('#main');
  /* progress from a newer version on another device: verbs this one doesn't know wait */
  await put(p,base({cells:{'ventanear|pret':{p:0,b:0,t:1,d:1},'caber|pret':{p:0,b:0,t:1,d:1}}}));await p.click('#book');await p.click('[data-tab=verbs]');ok(await p.locator('main [data-cell]').count()==1,'an unknown verb is left out');await p.goBack();await p.waitForSelector('#main');ok((await state(p)).cells['ventanear|pret'],'but kept');
+ /* the back button closes an open card, not the app: the close request that Android's back sends, and the way without it */
+ for(const old of [false,true]){await p.addInitScript(old=>{const C=window.CloseWatcher;if(old)delete window.CloseWatcher;else window.CloseWatcher=class extends C{constructor(){super();window.lastWatch=this}}},old);await put(p,base());
+  const back=()=>old?p.goBack():p.evaluate(()=>lastWatch.requestClose()),shut=async m=>{await p.waitForFunction(()=>document.getElementById('veil').hidden,null,{timeout:3000}).catch(()=>{});ok(await p.locator('#veil').isHidden(),m+(old?', without CloseWatcher':''))};
+  for(let i=0;i<2;i++){await p.click('#set');await back();await shut('back closes the settings');ok(await p.locator('#main').count(),'and stays on the home screen')}
+  await p.click('#book');await p.click('[data-guide]');await back();await shut('back closes a grammar card');ok(await p.locator('[data-tab]').count(),'and stays in the book');await p.goBack();await p.waitForSelector('#main')}
  /* back from another app: the home screen is where it was */
  await p.evaluate(()=>{document.querySelector('.home').scrollTop=500;document.dispatchEvent(new Event('visibilitychange'))});ok(await p.locator('.home').evaluate(e=>e.scrollTop)==500,'the home screen stays where it was');
  await ctx.close()}

@@ -26,9 +26,11 @@ function es(s,fill=()=>''){s=own(s);let i=0;const word=w=>`<w>${w}</w>`,words=t=
  return s.split(/(\[[^\]]+\]|\{[^}]+\})/).map(p=>{if(p[0]=='['){const [t,k]=p.slice(1,-1).split('|');return `<w class="key" data-k="${esc(k||t.toLowerCase())}">${t}</w>`}if(p[0]=='{')return fill(i++);return words(p)}).join('')}
 const plain=s=>own(s).replace(/\[([^\]|]+)(\|[^\]]+)?\]/g,'$1');
 const star=(s,hide)=>s.replace(/\*(.+?)\*/,(m,a)=>hide?`<span class="gap">${hide===1?'&nbsp;':hide}</span>`:`<b>${a}</b>`);
-let backTo=null;
-function sheet(html,back){$('sheet').innerHTML=html;$('sheet').scrollTop=0;if($('veil').hidden){backTo=document.activeElement;$('veil').hidden=false;$('sheet').focus({preventScroll:true})}$('sheet').querySelector('[data-back]')?.addEventListener('click',()=>back())}
-const closeSheet=()=>{if($('veil').hidden)return false;$('veil').hidden=true;$('sheet').innerHTML='';if(backTo?.isConnected&&backTo.tagName!='INPUT')backTo.focus({preventScroll:true});return true};
+/* While a card is open, the back button is its own (CloseWatcher). Browsers without one get an entry in the history to go back from. */
+let backTo=null,watch=null;
+const holdBack=()=>{if(!window.CloseWatcher){if(!history.state?.in)history.pushState({in:1},'');return}watch=new CloseWatcher();watch.onclose=()=>{watch=null;closeSheet()}};
+function sheet(html,back){$('sheet').innerHTML=html;$('sheet').scrollTop=0;if($('veil').hidden){backTo=document.activeElement;$('veil').hidden=false;holdBack();$('sheet').focus({preventScroll:true})}$('sheet').querySelector('[data-back]')?.addEventListener('click',()=>back())}
+const closeSheet=()=>{if($('veil').hidden)return false;$('veil').hidden=true;$('sheet').innerHTML='';watch?.destroy();watch=null;if(backTo?.isConnected&&backTo.tagName!='INPUT')backTo.focus({preventScroll:true});return true};
 $('veil').addEventListener('click',e=>{if(e.target==$('veil')||e.target.closest('[data-close]'))closeSheet()});
 addEventListener('keydown',e=>{if(e.key=='Escape'&&!e.isComposing&&closeSheet())e.preventDefault()});
 /* a card also closes with a swipe down, once it is scrolled to its top */
@@ -54,7 +56,7 @@ document.addEventListener('click',e=>{const w=e.target.closest('w');if(w){e.prev
  if(e.target.closest('[data-home]'))history.back()});
 /* Android's back button closes the sheet, then the screen. */
 let deep=false;const enter=()=>{if(!deep){deep=true;if(!history.state?.in)history.pushState({in:1},'')}};
-addEventListener('popstate',()=>{if(!deep)return;if(closeSheet()){history.pushState({in:1},'');return}deep=false;TURN=null;home()});
+addEventListener('popstate',()=>{if(closeSheet()){if(deep)history.pushState({in:1},'');return}if(!deep)return;deep=false;TURN=null;home()});
 const goHome=()=>{if(deep)history.back();else home()};
 const guideHTML=g=>`<h2>${g.t}</h2>${g.p.map(p=>`<p>${esc(p)}</p>`).join('')}<div>${g.x.map(x=>`<div class="ex">${es(x[0])}<small>${esc(x[1])}</small></div>`).join('')}</div>`;
 const guideSheet=id=>sheet(guideHTML(DATA.guide.find(g=>g.id==id))+closeBtn);
