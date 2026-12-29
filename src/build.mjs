@@ -13,7 +13,7 @@ fs.mkdirSync(path.join(OUT,'dist/claude'),{recursive:true});fs.writeFileSync(pat
 const head='<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#4b0f45">\n<link rel="icon" href="icon-192.png">\n<link rel="apple-touch-icon" href="mask-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n';
 /* Updates as in the sibling apps: look on open and on return; reload at once when just opened or hidden, otherwise on the next return. */
 const sw=`<script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{const l=+(sessionStorage.mssup||0);if(Date.now()-l<15000)return;sessionStorage.mssup=Date.now();location.reload()};
-sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r.update().catch(()=>{});setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
+sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r?.update().catch(()=>{});setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
 sw.addEventListener("controllerchange",()=>{if(!had)return;if(Date.now()-t0<20000||document.visibilityState!="visible")go();else pend=true})}</script>\n</body>`;
 fs.writeFileSync(path.join(OUT,'index.html'),html.replace('<title>',()=>head+'<title>').replace('</body>',()=>sw));
 const icons=['icon-192.png','icon-512.png','mask-192.png','mask-512.png'];for(const f of icons)fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,f));

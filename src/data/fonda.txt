@@ -483,7 +483,7 @@ OFELIA: Que coman carne, para que aguanten. Y el que pierda va a querer algo fr�
 @acierto8 CORREO: Ganó Contabilidad. Todavía no puede hablar, pero ganó. || Accounts won. She still can't speak, but she won.
 @fallo8 CORREO: Empatamos todos. Mi abuela lo hace más picoso, y es para el desayuno. || It was a draw. My grandma makes it hotter than that, and that's for breakfast.
 @lleno8 OFELIA: Se acabó. Y la jarra de agua también, y la del florero. || It's all gone. And so is the jug of water, and the one in the vase.
-@sobra8 OFELIA: Sobró. En esta oficina hay más apuesta que hambre. || There's some left. At that office they've got more bets than appetite.
+@sobra8 OFELIA: Sobró. En esa oficina hay más apuestas que hambre. || There's some left. At that office they've got more bets than appetite.
 QUETA: Le falta sal. || It needs salt.
 YO: Ya se le {echar.pret.2.hayque} más hoy, señora. || More has been put in today, madam.
  !pres QUETA: ¿Se le «echa»? ¿Cuándo? Yo ya me la comí. || It "is put" in? When? I've already eaten it.
