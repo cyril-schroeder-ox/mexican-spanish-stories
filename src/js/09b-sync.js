@@ -1,6 +1,6 @@
 /* ---- how this game's progress is merged, and the switch in the settings; the helper is 05c-sync.js ---- */
 const cardRule=(l,r)=>(l.t||0)!=(r.t||0)?(l.t||0)>(r.t||0)?l:r:l.b>=r.b?l:r;
-const RULES={'cells.*':cardRule,'words.*':cardRule,'glue.*':cardRule,'days.*':'sum',wins:'sum','sk.*':'newer',acc:'newer','gos.*':'newer','phr.*':'newer',cross:'newer',story:'local',note2:'local',
+const RULES={'cells.*':cardRule,'words.*':cardRule,'glue.*':cardRule,'days.*':'sum',wins:'sum','sk.*':'newer',acc:'newer','gos.*':'newer','phr.*':'newer',cross:'newer',story:'local',rude:'newer',note2:'local',
   /* an episode: the copy that got further */
   'ep.*':(l,r)=>{const far=x=>(x.end?1e6:0)+(x.i||0),a=far(l)>=far(r)?l:r;return {...a,...(l.done||r.done?{done:1}:{})}},
   /* a fonda is one piece: the one that got further */
