@@ -1991,3 +1991,34 @@ jarro|clay mug
 atole|hot maize drink
 tuna|prickly pear
 bautizo|christening
+mames|no mames: no way, very crude (mamar: to suck)
+jodas,jodiste|from joder: to screw, to annoy (crude)
+pinche|damn, bloody (crude, Mexico)
+cabrón|bastard; between friends, mate (crude)
+pendejo|idiot (crude)
+culero|mean, nasty (very crude)
+ojete|mean bastard (very crude)
+chingar,chinga|to screw, to annoy, to steal (crude)
+chingón,chingona|brilliant, badass (crude)
+chingo|un chingo: a hell of a lot (crude)
+chingadera|piece of crap; dirty trick (crude)
+chíngale|get on with it (crude)
+chingada|vete a la chingada: go to hell (very crude)
+desmadre|chaos, mess (crude)
+madrazo|hard knock (crude)
+pedo|fart; drunk; trouble (crude)
+peda|booze-up; drunk, of a woman (crude)
+cagarla|to screw up (crude)
+cagué|la cagué: I screwed up (crude)
+caga|me caga: I can't stand it (crude)
+cagado|está cagado: it's hilarious (crude, Mexico)
+cagando|shitting (crude)
+huevón|lazy (crude)
+hueva|laziness, boredom (crude)
+verga|cock; valer verga: to be worthless (very crude)
+mural|mural
+rock|rock music
+concierto|concert
+archivo|file; archive
+impresora|printer
+oficial|officer

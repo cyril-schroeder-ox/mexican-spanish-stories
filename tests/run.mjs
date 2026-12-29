@@ -124,7 +124,14 @@ async function family({p,shot,state,inView,wide,step,home,cards,episodes}){
    const [per,tn]=g[1].split(' · '),f=V.forms(g[0],Object.keys(V.TN).find(t=>V.TN[t][0]==tn),['yo','tú','él / ella / usted','nosotros','ellos / ustedes'].indexOf(per))[0],T=await p.locator('.hand .dom').evaluateAll(L=>L.map(x=>x.querySelector('b').textContent)),i=T.indexOf(f);ok(i>=0,'the tile for '+g+' is in the hand');if(i<0)break;
    if(k%4==2){const w=p.locator('.hand .dom').nth(i?0:1);await w.click();ok(await p.locator('.say.no').count(),'a wrong tile is explained')}if(!r&&k<9)await shot('51-domino-'+k);await inView('.hand .dom','dominoes');const last=await p.locator('.hand .dom').last().boundingBox();ok(last.y+last.height<=p.viewportSize().height,'the whole hand is on screen');await p.locator('.hand .dom').nth(i).click()}
   ok(k<250,'dominoes end');if(!r)await shot('52-domino-end');await p.locator('[data-b]').last().click();await p.waitForSelector('#main')}
- for(const g of ['trato','albur'])for(let i=0;i<2;i++)await cards(g,1)}
+ for(const g of ['trato','albur'])for(let i=0;i<2;i++)await cards(g,1);
+ /* the crude words: hidden until they are switched on, asked only after their list has been opened, and gone from the revision when switched off */
+ ok(!await p.locator('[data-game=groserias]').count(),'crude words are off at first');await p.click('#set');await p.click('#sr [data-k="1"]');await shot('g-crude-set');await p.keyboard.press('Escape');
+ await p.click('[data-game=groserias]');ok(!await p.locator('#go').count(),'no round before a list was opened');await shot('g-crude-menu');
+ for(const f of D.decks.groserias){await p.click(`[data-fam=${f.id}]`);await inView('#fam','crude list');await wide('crude list');ok(await p.locator('#sheet .force').count()==(f.w||[]).length,'every expression is listed');if(f.w)await shot('g-crude-'+f.id);await p.click('#fam');let k=0;while(!await p.locator('[data-b]').count()&&k++<60)await step(q=>q%5==4,1);ok(k<60,f.id+' ends');if(f.id.endsWith('donde'))await shot('g-crude-end');await p.locator('[data-b]').last().click();await p.waitForSelector('#go')}
+ await home();await cards('groserias',1);
+ const crude=await p.evaluate(()=>{const g=JSON.parse(localStorage.mss1);return Object.keys(g.glue).length});ok(crude>=40,'and kept for revision');
+ await p.click('#set');await p.click('#sr [data-k=""]');await p.keyboard.press('Escape');ok(!await p.locator('[data-game=groserias]').count(),'and can be switched off again')}
 async function arcade({p,shot,state,inView,wide}){
  await p.setViewportSize({width:300,height:545});await p.click('[data-g=o]');await wide('small home');
  const open=async g=>{await p.click(`[data-game=${g}]`)},over=()=>p.locator('[data-b]').count(),end=async(g,k,max)=>{ok(k<max,g+' ends');await shot(`n-${g}-end`);await inView('[data-b="0"]',g+' end');await p.locator('[data-b]').last().click();await p.waitForSelector('#main')},

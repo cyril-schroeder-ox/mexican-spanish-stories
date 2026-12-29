@@ -50,7 +50,7 @@ const whatIf=turned('What if…?',DATA.whatif,6),heSaid=turned('He said, she sai
 const phrItem=(p,i)=>({q:p.q,o:p.o,right:p.o[0],note:`<b>${esc(p.o[0])}</b><p>${esc(p.n)}</p>`,phr:i,lead:'What do you say?'});
 function phrases(){const L=shuffle(DATA.phrases.map(phrItem)).sort((a,b)=>(G.phr[a.phr]||0)-(G.phr[b.phr]||0)).slice(0,8);drill(L,{title:'What do you say?',each:(it,g)=>{G.phr[it.phr]=g?(G.phr[it.phr]||0)+1:0},end:({ok,n})=>result('What do you say?',`${ok} of ${n}`,'right the first time.','',[['Play again',phrases],['Done',goHome]])})}
 /* ---- decks: families of small things to tell apart, each with its note and its items ---- */
-const DECKS={glue:['Glue words','The small words that tie a sentence together.'],spain:['Mexico against Spain','What changes when you cross the ocean, and what people hear.'],pairs:['Easily confused','Two or three Spanish words where English has one.'],signs:['Read the signs','What is written along the road and on every door.'],trato:['Tú or usted','Who gets which, and how to ask for things.'],refran:['Refranes','Proverbs, and the moments they are for.'],albur:['Double meanings','Words that make the whole table laugh.'],modales:['Manners and customs','What to say, what to do, and what they really mean.'],mundo:['World tour','']};
+const DECKS={glue:['Glue words','The small words that tie a sentence together.'],spain:['Mexico against Spain','What changes when you cross the ocean, and what people hear.'],pairs:['Easily confused','Two or three Spanish words where English has one.'],signs:['Read the signs','What is written along the road and on every door.'],trato:['Tú or usted','Who gets which, and how to ask for things.'],refran:['Refranes','Proverbs, and the moments they are for.'],albur:['Double meanings','Words that make the whole table laugh.'],modales:['Manners and customs','What to say, what to do, and what they really mean.'],mundo:['World tour',''],groserias:['Crude words','What you hear among friends: what it means, how strong it is, and what to say instead.']};
 const FAMS=Object.entries(DATA.decks).flatMap(([k,L])=>L.map(f=>Object.assign(f,{deck:k}))),GL=new Map(FAMS.flatMap(f=>f.x.map(x=>[x.es,{f,x}])));
 const answerOf=x=>x.a||(x.g?best(x.g[0]):x.es.match(/\*(.+?)\*/)[1]);
 function deckItem(k){const {f,x}=GL.get(k),o={glue:k,fam:f.id,en:x.en},a=answerOf(x),note=`<p>${esc(x.n)}</p>`;
@@ -64,14 +64,19 @@ function deckItem(k){const {f,x}=GL.get(k),o={glue:k,fam:f.id,en:x.en},a=answerO
 const said=l=>`<div class="said">${bubble(l)}</div>`;
 const famPart=f=>f.x.filter(x=>G.glue[x.es]?.b>0).length/f.x.length;
 const deckEach=(it,good)=>{if(it.again)return;const s=G.glue[it.glue];if(!s){G.glue[it.glue]=good?{b:1,d:Date.now()+STEP[1]}:{b:0,d:Date.now()+STEP[0]}}else good?rise(s):lapse(s);if(good&&G.glue[it.glue].b==0)G.glue[it.glue]={b:1,d:Date.now()+STEP[1]}};
+/* the crude words are asked only once their chapter has been opened */
+const famOpen=f=>f.deck!='groserias'||!!G.rudef?.[f.id];
 /* missed ones first, then new ones, then those seen longest ago */
-const deckRound=(deck,f)=>{const [title]=DECKS[deck],K=(f?[f]:DATA.decks[deck]).flatMap(x=>x.x.map(y=>y.es)),r=k=>{const s=G.glue[k];return !s?1:s.b==0?0:due(s)?2:3+s.b};
+const deckRound=(deck,f)=>{const [title]=DECKS[deck],K=(f?[f]:DATA.decks[deck].filter(famOpen)).flatMap(x=>x.x.map(y=>y.es)),r=k=>{const s=G.glue[k];return !s?1:s.b==0?0:due(s)?2:3+s.b};
  const L=shuffle(shuffle(K).sort((a,b)=>r(a)-r(b)).slice(0,10)).map(deckItem),n=L.length;
  drill(L,{title:f?f.t:title,again:1,endless:1,each:deckEach,
  end:({missed})=>{save();const bad=[...new Set(missed.map(x=>x.glue))];result(title,`${n-bad.length} of ${n}`,'right the first time.',bad.map(k=>{const {f,x}=GL.get(k);return `<button class="row" data-fam="${f.id}"><span><b>${esc(own(answerOf(x)))}</b><small>${esc(own(x.en))}</small></span></button>`}).join(''),[['Play again',()=>deckRound(deck,f)],['Done',()=>deckMenu(deck)]])}})};
-function deckMenu(deck){if(deck=='mundo')return world();enter();const [t,p]=DECKS[deck];screen(`${head(t)}<main class="scroll"><p class="mute">${p}</p>${DATA.decks[deck].map(f=>`<button class="row" data-fam="${f.id}"><span><b>${f.t}</b><small>${esc(f.en)}</small><span class="meter ${famPart(f)==1?'good':''}" style="display:block"><i style="width:${famPart(f)*100}%"></i></span></span></button>`).join('')}</main><footer class="foot"><button class="btn" id="go">Play a mixed round</button></footer>`);$('go').onclick=()=>deckRound(deck)}
+function deckMenu(deck){if(deck=='mundo')return world();enter();const [t,p]=DECKS[deck];screen(`${head(t)}<main class="scroll"><p class="mute">${p}</p>${DATA.decks[deck].map(f=>`<button class="row" data-fam="${f.id}"><span><b>${f.t}</b><small>${esc(f.en)}</small><span class="meter ${famPart(f)==1?'good':''}" style="display:block"><i style="width:${famPart(f)*100}%"></i></span></span></button>`).join('')}</main>${DATA.decks[deck].some(famOpen)?'<footer class="foot"><button class="btn" id="go">Play a mixed round</button></footer>':''}`);if($('go'))$('go').onclick=()=>deckRound(deck)}
+const STRONG=['Mild','Rude','Very rude','Fighting words'];
+const wordList=W=>`<div>${W.map(w=>`<div class="ex"><b>${es(w.es)}</b> <span class="force" role="img" aria-label="${STRONG[w.s-1]}">${[1,2,3,4].map(i=>`<i class="${i<=w.s?'on':''}"></i>`).join('')}</span><small>${STRONG[w.s-1]}</small><p>${esc(w.m)}</p><p>${es(w.x)}</p><small>${esc(w.xe)}</small><small><b>With:</b> ${esc(w.who)}</small><small><b>Milder:</b> ${esc(w.mild)}</small></div>`).join('')}</div>`;
 /* a family's note shows examples only where they give no answer away */
-document.addEventListener('click',e=>{const b=e.target.closest('[data-fam]');if(!b)return;const f=FAMS.find(f=>f.id==b.dataset.fam),x=f.x.filter(x=>!x.k&&!x.g).slice(0,4).map(x=>[x.es.replace(/\*/g,''),x.en]);sheet(`${guideHTML({t:f.t,p:f.p,x})}<div class="stick"><button class="btn" id="fam">Practise these</button></div>${closeBtn}`);$('fam').onclick=()=>{closeSheet();deckRound(f.deck,f)}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fam]');if(!b)return;const f=FAMS.find(f=>f.id==b.dataset.fam),x=f.x.filter(x=>!x.k&&!x.g).slice(0,4).map(x=>[x.es.replace(/\*/g,''),x.en]);if(!famOpen(f)){(G.rudef=G.rudef||{})[f.id]=1;save()}
+ sheet(`${guideHTML({t:f.t,p:f.p,x:f.w?[]:x})}${f.w?wordList(f.w):''}<div class="stick"><button class="btn" id="fam">Practise these</button></div>${closeBtn}`);$('fam').onclick=()=>{closeSheet();deckRound(f.deck,f)}});
 /* ---- gossip: a story in the past, told to Doña Lucha ---- */
 function gossipMenu(){enter();screen(`${head('Gossip round')}<main class="scroll"><p class="mute">Tell Doña Lucha what happened. She notices every tense.</p>${DATA.gossip.map((g,i)=>`<button class="row" data-g="${i}"><span><b>${g.es}</b><small>${esc(g.en)}</small></span><em>${G.gos?.[g.id]||'New'}</em></button>`).join('')}</main>`);
  app.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>gossip(DATA.gossip[b.dataset.g]))}
@@ -89,7 +94,7 @@ const others=(k,a,f)=>{const met=v=>G.words[v.k]||G.ep[v.ep]?1:0;return [...new 
 function wordItem(k){const w=G.words[k],V=VOC.get(k),x=V?.x||w.x,m=V?.m||w.m,note=`<b>${esc(k)}</b>: ${esc(m)}${V?`<p>${esc(V.n)}</p>`:''}`;
  if(V&&w.b>1){const s=x.match(/\*(.+?)\*/)[1];return {word:k,html:star(esc(x),1),tr:V.xe,o:others(k,s,v=>v.x.match(/\*(.+?)\*/)[1]),right:s,note}}
  return {word:k,html:star(esc(x)),o:others(k,m,v=>v.m),right:m,note,bare:!V}}
-const dueGlue=()=>Object.keys(G.glue).filter(k=>GL.has(k)&&due(G.glue[k]));
+const dueGlue=()=>Object.keys(G.glue).filter(k=>GL.has(k)&&(G.rude||GL.get(k).f.deck!='groserias')&&due(G.glue[k]));
 const dueN=()=>dueCells().length+dueWords().length+dueGlue().length;
 function revise(n=12){bank();const c=shuffle(dueCells()).map(cellItem),w=shuffle(dueWords()).map(wordItem),gl=shuffle(dueGlue()).map(deckItem);let L=shuffle([...c,...w,...gl]).slice(0,n);
  if(L.length<Math.min(8,n)){const more=duelItems(Math.min(8,n)-L.length);L=[...L,...more]}
