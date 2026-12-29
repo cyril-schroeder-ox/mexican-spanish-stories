@@ -50,11 +50,13 @@ function newWords(ep,after){const W=DATA.vocab.filter(v=>v.ep==ep.id&&!G.words[v
   const lab=()=>$('go').textContent=on.size?`Add ${on.size} to revision`:'Continue';lab();
   app.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const k=b.dataset.w,h=on.has(k);h?on.delete(k):on.add(k);b.setAttribute('aria-pressed',!h);b.style.opacity=h?.5:1;b.querySelector('em').textContent=h?'I know it':'Learn';lab()});
   $('go').onclick=()=>{for(const k of on)learnWord(k);after()}}
+/* which ending the choices lead to; an episode with several keeps those found */
+function ending(ep,S){const has=flagsOf(ep,S),k=Math.max(0,ep.next.findIndex(x=>!x[2]||has(x[2])));if(ep.next.length>1){const E=G.ends=G.ends||{},L=E[ep.id]=E[ep.id]||[];if(!L.includes(k)){L.push(k);save()}}return ep.next[k]}
 /* After an episode: the verbs that went wrong, then the words worth keeping. */
 function epEnd(ep,S,ok,all){const bad=Object.entries(S.res).filter(x=>!x[1]).map(([k])=>{const [a,b]=k.split(':');return {l:ep.L[a],g:ep.L[a]?.g?.[b]}}).filter(x=>x.g),E=epsOf(ep.st),i=E.indexOf(ep),nx=E[i+1],other=!nx&&Object.keys(STORIES).find(k=>k!=ep.st&&!epsOf(k).every(e=>G.ep[e.id]?.done));
  screen(`${head(ep.es)}<main class="scroll"><h2 style="font-size:32px">${ok} of ${all}</h2><p>verbs right the first time.</p>${bad.length?`<p class="mute" style="margin-top:14px">These come back in your revision.</p>${bad.map(({l,g})=>`<button class="row" data-cell="${cellOf(g)}|${g.p}"><span><b>${best(g)}</b><small>${esc(own(l.en))}</small></span><em>${g.v}</em></button>`).join('')}`:''}</main><footer class="foot"><button class="btn" id="go">Words from this episode</button></footer>`);
  $('go').onclick=()=>newWords(ep,after);
- const has=flagsOf(ep,S),k=ep.next.findIndex(x=>!x[2]||has(x[2])),end=ep.next[k<0?0:k],many=ep.next.length>1;if(many){const E=G.ends=G.ends||{},L=E[ep.id]=E[ep.id]||[];if(!L.includes(k)){L.push(k);save()}}
+ const end=ending(ep,S),many=ep.next.length>1;
  const after=()=>{screen(`${head(ep.es)}<main class="card"><p class="big">${es(end[0])}</p>${enT(end[1])}${many?`<p style="margin-top:12px">Ending ${G.ends[ep.id].length} of ${ep.next.length} found</p>`:''}</main><footer class="foot">${nx?`<button class="btn" id="go">Play episode ${i+2}<small>${own(nx.es)} · ${esc(nx.en)}</small></button>`:other?`<button class="btn" id="go">Next story<small>${STORIES[other].es}</small></button>`:'<button class="btn" data-home>Done</button>'}</footer>`);if(nx)$('go').onclick=()=>startEp(nx);else if(other)$('go').onclick=()=>{G.story=other;save();goHome()}}}
 const startEp=ep=>play(ep,{over:(S,ok,all)=>epEnd(ep,S,ok,all)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cell]');if(b){const [v,t,p]=b.dataset.cell.split('|');verbSheet(v,t,+p)}});

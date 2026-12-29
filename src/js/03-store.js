@@ -48,4 +48,6 @@ function grade(g,ok,how){worked();tally(ok);const c=cellOf(g),ch=choiceOf(g),fo=
  else{if(how=='tense'||how=='hint'||how=='other'||how=='reg')mark(ch,0);else mark(fo||ch,0);lapse(G.cells[c]=G.cells[c]||{p:g.p});G.cells[c].p=g.p}
  save()}
 const learnWord=(k,o={})=>{if(!G.words[k]){G.words[k]={b:0,t:Date.now(),d:Date.now()+STEP[0],...o};(G.fresh=G.fresh||[]).push('w:'+k);save()}};
-const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])),knownWords=()=>Object.keys(G.words).filter(k=>VOC.has(k)||G.words[k].m),dueWords=()=>knownWords().filter(k=>due(G.words[k]));
+/* progress from another device may name verbs that this version doesn't have yet */
+const knownCell=k=>{const [v,t]=k.split('|');return DATA.verbs[v]&&TN[t]};
+const dueCells=()=>Object.keys(G.cells).filter(k=>due(G.cells[k])&&knownCell(k)),knownWords=()=>Object.keys(G.words).filter(k=>VOC.has(k)||G.words[k].m),dueWords=()=>knownWords().filter(k=>due(G.words[k]));
