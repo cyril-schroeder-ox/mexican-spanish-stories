@@ -48,8 +48,7 @@ SOFI: ¿QUÉ? || WHAT?
 
 = El muelle
 NAR: Doña Graciela no ha dicho nada desde hace seis minutos. Es un récord. || Doña Graciela hasn't said anything for six minutes. It's a record.
-YO: Señora, le prometo que {venir.fut.3/near} cada mes. || Señora, I promise you that we'll come every month.
- !pres GRACIELA: ¿Que «venimos»? Ustedes se van, no vienen. || That we "come"? You're leaving, not coming.
+YO: Señora, le prometo que {venir.fut.3/near/pres} cada mes. || Señora, I promise you that we'll come every month.
  !cond GRACIELA: ¿Que «vendríamos»? ¿Si qué? ¿Si llueve? || That we "would come"? If what? If it rains?
  why: Venir has the short future stem vendr-: vendremos. Vamos a venir is more usual in speech and is fine too.
 GRACIELA: Cada quince días. || Every two weeks.

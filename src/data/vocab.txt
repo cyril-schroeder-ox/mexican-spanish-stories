@@ -212,7 +212,7 @@ ola | wave | Cuidado con las *olas*. || Mind the waves. | Same sound as hola. A 
 a la primera | first time, at the first attempt | Lo entendió *a la primera*. || She got it first time. | A la tercera va la vencida: third time lucky.
 @ f1
 de tú, de usted | on tú terms, on usted terms | Háblame *de tú*. || Call me tú. | Tutear a alguien says the same. The offer comes from the older person.
-suegros | parents-in-law | Mis *suegros* llegan el viernes. || My parents-in-law arrive on Friday. | Suegro and suegra, from Latin socer and socrus. The game's title in Mexico and in life.
+suegros | parents-in-law | Mis *suegros* llegan el viernes. || My parents-in-law arrive on Friday. | Suegro and suegra, from Latin socer and socrus. The masculine plural covers both.
 cuñado | brother-in-law | Mi *cuñado* me debe dinero desde 2015. || My brother-in-law has owed me money since 2015. | Latin cognatus, "born together". In Spain a cuñado is also a know-all.
 de arriba abajo | from top to bottom | Me miró *de arriba abajo*. || She looked me up and down. | Without a second preposition: arriba abajo.
 cempasúchil | Mexican marigold | En noviembre todo huele a *cempasúchil*. || In November everything smells of marigolds. | From Nahuatl cempohualxochitl, flower of twenty petals. It guides the dead home, so not a first gift.
@@ -381,7 +381,7 @@ yo que tú | if I were you | *Yo que tú*, no contestaba. || If I were you, I wo
 huésped | guest (in a hotel or a home) | Tenemos dos *huéspedes*. || We have two guests. | At a party the guests are invitados.
 velador | night watchman | El *velador* tiene la llave. || The night watchman has the key. | From velar, to stay awake, as with a vela, a candle.
 barrer | to sweep | ¿Quién *barrió*? || Who swept up? | Una barrida; la escoba is the broom.
-callejón | alley | Un *callejón* sin salida. || A dead-end alley. | Bigger than calle in form, smaller in fact: -ón here means narrow.
+callejón | alley | Un *callejón* sin salida. || A dead-end alley. | From calleja, a small street. The ending -ón doesn't make this one big.
 tierra | land, earth | Compró unas *tierras* en el norte. || He bought some land up north. | Tierra is earth, soil, homeland, and what is on your shoes.
 soplar | to blow | *Sopla* las velas y pide un deseo. || Blow out the candles and make a wish. | In class, soplar is whispering the answer to someone.
 tubería | pipes, plumbing | Se rompió la *tubería*. || The pipes burst. | From tubo.
@@ -399,7 +399,7 @@ mostrador | counter | Deje la llave en el *mostrador*. || Leave the key on the c
 enfermera | nurse | La *enfermera* pasa a las ocho. || The nurse comes round at eight. | From enfermo, ill: she who looks after them.
 jubilado | retired | Está *jubilado* desde mayo. || He's been retired since May. | Nothing to do with being jubilant, although it helps.
 planchar | to iron | No sé *planchar* camisas. || I can't iron shirts. | La plancha is the iron, and the griddle: a la plancha.
-almidón | starch | Camisa con *almidón*. || A starched shirt. | One more word from Arabic with al-.
+almidón | starch | Camisa con *almidón*. || A starched shirt. | It looks Arabic with its al-, but it is Latin amylum.
 tender la cama | to make the bed | No *tendí la cama*. || I didn't make my bed. | Hacer la cama in Spain. Tender la ropa: to hang out the washing.
 sábana | sheet | *Sábanas* limpias. || Clean sheets. | Se me pegaron las sábanas: I overslept.
 grave | serious, seriously ill | No es *grave*. || It's not serious. | Of illness and accidents. A serious person is serio.
@@ -462,7 +462,7 @@ catarro | a cold | Traigo *catarro*. || I've got a cold. | Also gripa in Mexico,
 @ m4
 pastel | cake (Mexico) | *Pastel* de chocolate. || Chocolate cake. | Tarta in Spain.
 horno | oven | Mételo al *horno*. || Put it in the oven. | French four, Latin furnus: the f turned into a silent h.
-quemar | to burn | Me *quemé* la mano. || I burnt my hand. | Quemarse también with the sun.
+quemar | to burn | Me *quemé* la mano. || I burnt my hand. | Quemarse is also for the sun.
 lista | list; ready, clever | ¿Ya estás *lista*? || Are you ready? | Ser listo: to be clever. Estar listo: to be ready.
 a medias | half, halfway | Lo dejó *a medias*. || He left it half finished. | Also: to split the cost, vamos a medias.
 sorpresa | surprise | Es una *sorpresa*. || It's a surprise. | Llevarse una sorpresa: to get a surprise.

@@ -21,7 +21,7 @@ YO: El traje era elegante; el caballo, enorme. No se le {ver.imp.2} la cara. || 
  !pret VENDEDOR: ¿No se le «vio»? ¿Y en algún momento sí se le veía? || And at some point could you see it?
  why: Description of how he looked the entire time: imperfecto. Ver keeps its e: veía.
 TRAILERO: El Charro le dijo: «Súbase. Lo llevo.» || The Charro said to him: "Get on. I'll take you."
-YO: El arriero estaba cansado. {querer.pret.2.mean} decir que no, pero su boca dijo que sí. || The mule driver was tired. He tried to say no, but his mouth said yes.
+YO: El arriero estaba cansado. Tres veces {querer.pret.2.mean} decir que no, pero su boca dijo que sí. || The mule driver was tired. Three times he tried to say no, but his mouth said yes.
  !imp CHEMA: «Quería» es tener ganas. Este hombre hizo el intento. || Quería is feeling like it. This man made the attempt.
  why: Quiso + infinitive: he tried to, he meant to, and it came to nothing. Quería only says what he felt.
 VENDEDOR: Eso les pasa a mis clientes. || That happens to my clients.
@@ -39,8 +39,8 @@ NAR: Tres golpes. Lentos. || Three knocks. Slow ones.
 @lleno NAR: Silencio. Por debajo de la puerta entra un papel. Es una propina. Quinientos pesos, de 1920. || Silence. A piece of paper comes in under the door. It's a tip. Five hundred pesos, from 1920.
 @reserva NAR: Una voz educadísima, desde afuera: «No esta noche. Pero gracias por preguntar. Nadie pregunta.» || An extremely polite voice from outside: "Not tonight. But thank you for asking. Nobody asks."
 CHEMA: Siga. No se deja un cuento a la mitad. || Go on. You don't leave a story in the middle.
-YO: El caballo empezó a volar. El arriero quiso bajar, pero no {poder.pret.2.mean}. || The horse began to fly. The mule driver tried to get off, but he couldn't.
- !imp TRAILERO: ¿No «podía»? ¿Y al final sí? || He "wasn't able"? And in the end he was?
+YO: El caballo empezó a volar. El arriero quiso bajar, pero al final no {poder.pret.2.mean}. || The horse began to fly. The mule driver tried to get off, but in the end he couldn't.
+ !imp TRAILERO: ¿Al final no «podía»? Al final ya se sabe: o pudo o no pudo. || In the end you know: either he managed or he didn't.
  why: He tried and failed: no pudo. No podía leaves the outcome open.
 YO: En la mañana lo encontraron en su puerta, con el pelo blanco. Nadie {saber.pret.2.mean} nunca qué le había pasado. || In the morning they found him at his door, his hair white. Nobody ever found out what had happened to him.
  !imp VENDEDOR: ¿Nadie «sabía»? Y luego sí. ¿Quién? ¿Cuánto cobró? || Nobody "knew"? And then somebody did. Who? How much did they charge?

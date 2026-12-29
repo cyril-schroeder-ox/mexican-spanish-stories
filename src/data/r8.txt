@@ -38,10 +38,9 @@ NAR: Suena «La Sandunga». Itzel baila como si no tuviera tablas en la cabeza. 
 TOÑO: Me duele algo. || Something hurts.
 YO: ¿Qué? || What?
 TOÑO: No sé. Aquí. Será el camarón. || I don't know. Here. It must be the prawns.
-YO: Por más que lo {negar.ps.1.aunque}, se te nota. || However much you deny it, it shows.
- !pres TOÑO: «Por más que lo niego»… ¡Yo no niego nada! ¿Qué cosa? || I'm not denying anything! What thing?
+YO: Por más que lo {negar.ps.1.aunque/pres}, se te nota. || However much you deny it, it shows.
  !fut TOÑO: ¿Lo «negaré»? Sí. Hasta la muerte. || I "will deny" it? Yes. To the death.
- why: Por más que, however much: usually subjunctive. Negar goes e to ie, with gu before e: niegues.
+ why: Por más que, however much: usually subjunctive, though por más que lo niegas, for a plain fact, is right too. Negar goes e to ie, with gu before e: niegues.
 TOÑO: Somos amigos desde los doce años. || We've been friends since we were twelve.
 YO: ¿Y qué? || So what?
 TOÑO: Que si le digo y sale mal, pierdo a la única persona que revisa mis llantas. || So if I tell her and it goes wrong, I lose the only person who checks my tyres.

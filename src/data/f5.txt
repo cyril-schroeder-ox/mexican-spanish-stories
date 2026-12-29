@@ -36,14 +36,13 @@ EMI: ¿Se pelearon? || Did you have a fight?
 RULO: Emi, come. || Emi, eat.
 SOFI: Rulo, tú mejor ni hables. || Rulo, you'd better not say anything.
 RULO: ¡Yo pensé que ya sabías! || I thought you knew!
-YO: Rulo, te {pedir.pret.0} que no dijeras nada. || Rulo, I asked you not to say anything.
+YO: Rulo, te {pedir.pret.0/plup} que no dijeras nada. || Rulo, I asked you not to say anything.
  !imp RULO: ¿Me lo «pedías»? ¿Con los ojos? || You "were asking" me? With your eyes?
- !plup RULO: ¿Me lo «habías pedido»? Fue el martes. Ese día no oigo. || You "had asked"? That was Tuesday. I don't hear on Tuesdays.
  why: You asked once: pedí. After it, no dijeras, because the asking is in the past.
 RULO: Me lo hubieras puesto por escrito. || You should have put it in writing.
 MECHE: ¿Quién se va a Monterrey? || Who's going to Monterrey?
 NAR: Todos los tenedores se detienen. || Every fork stops.
-YO: Nadie, doña Meche. Todavía no {decidir.pres.0} nada. || Nobody, Doña Meche. I haven't decided anything yet.
+YO: Nadie, doña Meche. Todavía no {decidir.pres.0/perf} nada. || Nobody, Doña Meche. I haven't decided anything yet.
  !pret MECHE: ¿Que «no decidí»? Todavía estás a tiempo, entonces. || "I didn't decide"? There's still time, then.
  !fut MECHE: ¿Que no «decidirás»? Tampoco exageres. || You "won't decide"? Don't exaggerate either.
  why: Todavía no + present is the Mexican way for something that hasn't happened yet. Todavía no he decidido is right as well, and more careful.

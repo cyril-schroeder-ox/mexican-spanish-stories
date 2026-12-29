@@ -36,10 +36,9 @@ AURORA: Cuando despertó, corrió a verlo. Estaba sentado. Tenía color. || When
 
 @quien3 AURORA: Él dijo que la otra enfermera. La del uniforme antiguo. || He said the other nurse. The one in the old uniform.
 @cama AURORA: Perfecta. Ni una arruga. Las sábanas, almidonadas. En ese hospital no había almidón desde 1960. || Perfect. Not a crease. The sheets were starched. That hospital had had no starch since 1960.
-YO: ¿Y su compañera le preguntó al enfermo qué le {decir.plup.2.said} esa enfermera? || And did your colleague ask the patient what that nurse had said to him?
- !pret AURORA: También se vale en la plática. Pero vamos por orden: primero habló, luego le preguntaron. || Fine in conversation too. But let's keep the order: first she spoke, then they asked him.
+YO: ¿Y su compañera le preguntó al enfermo qué le {decir.plup.2.said/pret} esa enfermera? || And did your colleague ask the patient what that nurse had said to him?
  !imp AURORA: ¿Qué le «decía»? ¿Toda la noche? Fue una sola frase. || What she "was saying"? All night long? It was a single sentence.
- why: Asked afterwards about something earlier: qué le había dicho. Indirect questions keep the accent on qué.
+ why: Asked afterwards about something earlier: qué le había dicho. In conversation, qué le dijo is just as good. Indirect questions keep the accent on qué.
 AURORA: «Perdón por la tardanza.» || "I'm sorry I took so long."
 NAR: Nadie habla. La linterna de Leo se apaga. || Nobody speaks. Leo's torch goes out.
 CHEMA: Qué bonito. Volver para terminar el trabajo. || How beautiful. Coming back to finish the job.

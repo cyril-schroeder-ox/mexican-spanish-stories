@@ -44,7 +44,7 @@ YO: {ser.cond.4} las diez, más o menos. || It must have been about ten.
  !imp QUIROGA: ¿«Eran»? ¿Lo dice un reloj o lo dices tú? || "Eran"? Does a clock say so or do you?
  why: Guessing at a time in the past: serían las diez. If you were certain, eran las diez.
 NAR: En la pared hay una foto de 1995: don Evaristo, joven, con una mujer. Alguien recortó la cara de ella. || On the wall there is a photo from 1995: Don Evaristo, young, with a woman. Someone has cut out her face.
-YO: ¿Quién {recortar.cond.2/fut} la foto? || I wonder who cut up the photo.
+YO: ¿Quién {recortar.cond.2/futp} la foto? || I wonder who cut up the photo.
  !pret QUIROGA: ¿Quién la «recortó»? Esa es la pregunta, sí. Pero dila como duda. || Who "cut" it? That's the question, yes. But say it like you're wondering.
  why: Wondering about the past: ¿quién recortaría la foto? In speech you will also hear habrá recortado.
 QUIROGA: El que la recortó no la tiró. La colgó así. Eso duele más. || Whoever cut it didn't throw it away. They hung it up like that. That hurts more.

@@ -53,9 +53,8 @@ QUETA: Mañana vengo. A ver si ya compraron sal. || I'll be back tomorrow. Let's
 NAR: Llega tu primera reseña. || Your first review comes in.
 @acierto1 OPINA: ★★★★★ «Afuera, once grados. Adentro, sopa caliente y nadie me apuró. Volveré.» || ★★★★★ "Eleven degrees outside. Inside, hot soup and nobody rushed me. I'll be back."
 @!acierto1 OPINA: ★★★ «El lugar es bonito. El menú lo escogió alguien que hoy no salió a la calle.» || ★★★ "It's a nice place. The menu was chosen by someone who didn't go outside today."
-YO: «Gracias por venir. Mañana {hacer.fut.3/near} algo todavía mejor.» || "Thank you for coming. Tomorrow we'll make something even better."
+YO: «Gracias por venir. Mañana {hacer.fut.3/near/pres} algo todavía mejor.» || "Thank you for coming. Tomorrow we'll make something even better."
  !cond OFELIA: ¿«Haríamos»? ¿Si quién nos deja? || We "would make"? If who lets us?
- !pres OFELIA: ¿Mañana «hacemos»? Bueno, también se dice. Pero está prometiendo: póngale más ganas. || People say that too. But you're making a promise: put more into it.
  why: A promise for tomorrow: haremos, with the short stem har-, or vamos a hacer.
 > «Mañana consiga a alguien que cargue las charolas», dice doña Ofelia. «Yo tengo dos manos, y una es para regañar.» || "Tomorrow, find somebody to carry the trays," says Doña Ofelia. "I've got two hands, and one of them is for telling people off."
 

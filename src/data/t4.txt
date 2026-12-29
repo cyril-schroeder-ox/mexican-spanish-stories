@@ -93,7 +93,7 @@ YO: ¿Qué te dijo? || What did she say to you?
 XIMENA: Que la [perdonara|perdonar]. Que había esperado demasiado. || To forgive her. That she had waited too long.
 YO: A mí me escribió que me {esperar.imp.2} en Navidad. || She wrote to me that she was expecting me at Christmas.
  !pret XIMENA: ¿Que te «esperó»? ¿Y no llegaste? || That she "waited" for you? And you didn't come?
- !ps XIMENA: ¿Que me «espere»? ¿Que quién espere? Me perdiste. || "Me espere"? Who should wait? You've lost me.
+ !ps XIMENA: ¿Que me «espere»? ¿Que quién espere? Ya me perdí. || "Me espere"? Who should wait? You've lost me.
  why: Her words were "te espero en Navidad". Told from the past, the present turns into the imperfecto: me esperaba.
 YO: Y yo le contesté que no {poder.imp.0} viajar. Por el trabajo. || And I answered that I couldn't travel. Because of work.
  !pret XIMENA: ¿Que no «pudiste»? ¿Lo intentaste? || That you "didn't manage to"? Did you try?

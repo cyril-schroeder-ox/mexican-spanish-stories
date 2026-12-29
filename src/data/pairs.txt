@@ -18,10 +18,10 @@ Ese cuadro *es* de mi mamá. || That painting is my mum's. | está, hay, tiene |
 Para looks forward: purpose, recipient, destination, deadline. Para ti, para mañana, para aprender. French pour.
 Por looks back or through: cause, exchange, duration, means, passing along. Por ti, por cien pesos, por la calle. French par, and sometimes pour.
 Test: "in order to" is para. "Because of", "in exchange for" and "through" are por.
-Este regalo es *para* mi suegra. || This present is for my mother-in-law. | por, de, a | The recipient: para.
-Lo hice *por* mi suegra. Yo no quería. || I did it for my mother-in-law. I didn't want to. | para, de, a | Because of her, for her sake: por.
+Este regalo es *para* mi suegra. || This present is for my mother-in-law. | por, en, a | The recipient: para.
+Fuimos a misa *por* mi suegra. Yo no quería. || We went to mass because of my mother-in-law. I didn't want to. | para, de, a | Because of her, to please her: por.
 Pagué cien pesos *por* este sombrero. || I paid a hundred pesos for this hat. | para, de, a | An exchange: por.
-Necesito el informe *para* el lunes. || I need the report by Monday. | por, hasta, en | A deadline: para.
+Necesito el informe *para* el lunes. || I need the report by Monday. | por, a, en | A deadline: para.
 Caminamos *por* la playa toda la tarde. || We walked along the beach all afternoon. | para, a, de | Moving along or through: por.
 Estudio *para* no olvidar. || I study so as not to forget. | por, de, sin | Purpose + infinitive: para.
 Gracias *por* venir. || Thank you for coming. | para, de, a | Thanks are for something that has been done, a cause: por.
@@ -29,23 +29,23 @@ Gracias *por* venir. || Thank you for coming. | para, de, a | Thanks are for som
 *Por* mí, que se vaya. || He can go, for all I care. | Para, De, A | Por mí: as far as I'm concerned.
 Voy *por* tortillas. || I'm going to get tortillas. | para, a, de | Ir por: to go and fetch. In Spain, a por.
 Es muy alto *para* su edad. || He's very tall for his age. | por, de, en | A comparison with what you would expect: para.
-Me regañaron *por* llegar tarde. || I got told off for being late. | para, de, al | The cause: por + infinitive.
+Me regañaron *por* llegar tarde. || I got told off for being late. | para, de, a | The cause: por + infinitive.
 @ ask | Pedir or preguntar | Two ways of asking
 Preguntar wants an answer. Pedir wants a thing, or wants somebody to do something.
 French separates them too: demander un café is pedir, but demander l'heure is preguntar.
 Pedir que takes the subjunctive: te pido que vengas. Preguntar si takes the indicative.
-Le *pedí* un favor a mi vecina. || I asked my neighbour for a favour. | pregunté, dije, hice | You want something: pedir.
+Le *pedí* un favor a mi vecina. || I asked my neighbour for a favour. | pregunté, dije, conté | You want something: pedir.
 Me *preguntó* si tenía hambre. || She asked me if I was hungry. | pidió, dijo, hizo | She wants an answer: preguntar si.
-*Pregúntale* a qué hora sale. || Ask him what time it leaves. | Pídele, Dile, Hazle | A question with a question word inside.
+*Pregúntale* a qué hora sale. || Ask him what time it leaves. | Pídele, Háblale, Hazle | A question with a question word inside.
 ¿Ya *pidieron*, o les traigo la carta? || Have you ordered, or shall I bring you the menu? | preguntaron, dijeron, contestaron | In a restaurant, pedir is to order.
-Te *pido* que no le digas nada. || I'm asking you not to tell him anything. | pregunto, digo, quiero | A request: pedir que + subjunctive.
+Te *pido* que no le digas nada. || I'm asking you not to tell him anything. | pregunto, hago, quiero | A request: pedir que + subjunctive.
 Quiero *hacerte* una pregunta. || I want to ask you a question. | pedirte, preguntarte, decirte | A question is made: hacer una pregunta.
 @ know | Saber or conocer | Knowing facts, knowing people
 Saber is for facts, answers and skills: sé nadar, sé dónde vive. Conocer is for people, places and things you have met: conozco Puebla.
 French savoir and connaître divide in the same way.
 In the pretérito they change: supe, I found out; conocí, I met.
 ¿*Conoces* a mi hermana? || Do you know my sister? | Sabes, Puedes, Dices | A person: conocer, with a before the person.
-No *sé* nadar. || I can't swim. | conozco, puedo, tengo | A skill you learned: saber. No puedo nadar: something is stopping me.
+No *sé* nadar. Nunca aprendí. || I can't swim. I never learned. | conozco, puedo, tengo | A skill you learned: saber. No puedo nadar: something is stopping me.
 *Conozco* un lugar donde hacen buen pozole. || I know a place where they make good pozole. | Sé, Supe, Digo | A place you have been to: conocer.
 ¿*Sabes* dónde está el baño? || Do you know where the toilet is? | Conoces, Puedes, Dices | A fact, with a question word: saber.
 Nos *conocimos* en una boda. || We met at a wedding. | supimos, conocíamos, sabíamos | The pretérito of conocer is the first meeting.
@@ -54,8 +54,8 @@ Ayer *supe* que se casaron. || Yesterday I found out that they got married. | co
 Ir and llevar move away from the speaker. Venir and traer move towards the speaker.
 So on the phone: ya voy, I'm coming. Ya vengo would mean I'll be right back.
 Traer is also what you have on you: ¿traes dinero? And llevar is time spent: llevo dos horas aquí.
-¡Ya *voy*! No toques tanto. || I'm coming! Stop ringing. | vengo, llego, traigo | You leave where you are to get to the other person: ir. English and French change the point of view here.
-¿Me *traes* un vaso de agua? || Will you bring me a glass of water? | llevas, vas, quitas | Towards the speaker: traer.
+¡Ya *voy*! No toques tanto. || I'm coming! Stop ringing. | vengo, llevo, traigo | You leave where you are to get to the other person: ir. English and French change the point of view here.
+¿Me *traes* un vaso de agua? || Will you bring me a glass of water? | llevas, vas, vienes | Towards the speaker: traer.
 Mañana te *llevo* el libro a tu casa. || Tomorrow I'll bring the book to your house. | traigo, vengo, voy | Away from where I am now: llevar, even though English says bring.
 ¿*Traes* cambio de quinientos? || Have you got change for five hundred? | Vienes, Quedas, Haces | What you have on you: traer, in Mexico. Spain says llevar.
 *Llevo* tres años en México. || I've been in Mexico for three years. | Traigo, Estoy, Tengo | Time spent so far: llevar + time.
@@ -76,22 +76,22 @@ Esa camisa te *queda* muy bien. || That shirt suits you very well. | cabe, se qu
 Hay introduces something new: hay un perro, hay dos, hay gente, hay que. It never changes: hay un problema, hay mil problemas.
 Estar places something already known: el perro está afuera.
 Look at the article: un, dos, mucho, or nothing: hay. El, mi, este or a name: estar.
-*Hay* un señor en la puerta. || There is a man at the door. | Está, Es, Son | Un señor is new to the listener: hay.
+En esta calle *hay* un banco. || There is a bank in this street. | está, es, son | Un banco is new to the listener: hay.
 El señor de ayer *está* en la puerta. || The man from yesterday is at the door. | hay, es, son | He is already known: estar.
 ¿*Hay* leche? || Is there any milk? | Está, Es, Son | Without an article: hay.
 ¿*Está* Beto? Soy Lucha. || Is Beto there? It's Lucha. | Hay, Es, Son | A name is always known: estar.
 Ayer *hubo* un temblor. || There was an earthquake yesterday. | hubieron, estuvo, fue | The pretérito of hay is hubo, always singular.
-*Había* mucha gente en el metro. || There were a lot of people on the underground. | Habían, Estaba, Era | The imperfecto of hay is había. Habían is heard often, but it isn't standard.
-*Hay* que llegar temprano. || You have to arrive early. | Es, Está, Tiene | Hay que + infinitive: one has to. French il faut.
+*Había* mucha gente en el metro. || There were a lot of people on the underground. | Habían, Tenía, Era | The imperfecto of hay is había. Habían is heard often, but it isn't standard.
+*Hay* que llegar temprano. || You have to arrive early. | Es, Está, Debe | Hay que + infinitive: one has to. French il faut.
 @ small | Little words that look alike | También, tampoco, muy, mucho, ya, todavía
 Tampoco is "neither": a yo tampoco. También agrees with a yes, tampoco with a no.
 Ya no is "no longer". Todavía no is "not yet".
 Muy goes with adjectives and adverbs, mucho with nouns and verbs. Before mejor, peor, mayor and menor: mucho.
 Nadie me escribió, y ella *tampoco*. || Nobody wrote to me, and neither did she. | también, además, siquiera | Agreeing with a no: tampoco. French non plus.
-*Ya no* vivo ahí. Me mudé. || I don't live there any more. I moved. | Todavía no, Aún, Tampoco | Ya no: no longer. French ne plus.
-*Todavía no* llega. Dale cinco minutos. || He isn't here yet. Give him five minutes. | Ya no, Ya, Tampoco | Not yet: todavía no. Mexico likes the present here: todavía no llega.
+*Ya no* vivo ahí. Me mudé. || I don't live there any more. I moved. | Todavía no, Aún, También | Ya no: no longer. French ne plus.
+*Todavía no* llega, pero ya viene en camino. || He isn't here yet, but he's on his way. | Ya no, Ya, Tampoco | Not yet: todavía no. Mexico likes the present here: todavía no llega.
 Esta salsa es *mucho* mejor. || This salsa is much better. | muy, más, tan | Before a comparative: mucho. Muy mejor doesn't exist.
-Estoy *muy* cansado. || I'm very tired. | mucho, tanto, más | Before an adjective: muy.
+Estoy *muy* cansado. || I'm very tired. | mucho, tanto, muchos | Before an adjective: muy.
 No me dio *ni* las gracias. || He didn't even thank me. | sino, pero, aunque | Ni, or ni siquiera: not even.
-*Cada vez que* llueve, se va la luz. || Every time it rains, the power goes. | A la vez que, De vez en cuando, Tal vez | Cada vez que: every time. A la vez: at the same time. Tal vez: maybe.
+*Cada vez que* llueve, se va la luz. || Every time it rains, the power goes. | A la vez, De vez en cuando, Tal vez | Cada vez que: every time. A la vez: at the same time. Tal vez: maybe.
 *Tal vez* llueva. || It may rain. | Cada vez, A la vez, Una vez | Tal vez, with the subjunctive when you really don't know.

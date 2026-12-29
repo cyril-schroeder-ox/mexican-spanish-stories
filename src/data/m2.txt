@@ -10,9 +10,8 @@ YO: ¿Yo? Bueno. Güicho, {batir.cmd.1} la masa. || Me? All right. Güicho, beat
  why: The tú command is the él form of the present: él bate, ¡bate!
 GÜICHO: ¿Cuánto tiempo? || How long for?
 CUCA: Hasta que una bolita de masa flote en el agua. Si se hunde, sigues. || Until a little ball of dough floats in water. If it sinks, you carry on.
-YO: Perla, {poner.cmd.1} las hojas a secar. || Perla, put the husks out to dry.
- !pres PERLA: ¿«Pones»? También se dice así. Pero mándame bien, que me gusta. || People say that too. But order me about properly, I like it.
- why: One of the short irregular commands: pon, ten, ven, sal, haz, di, ve, sé.
+YO: Perla, {poner.cmd.1/pres} las hojas a secar. || Perla, put the husks out to dry.
+ why: One of the short irregular commands: pon, ten, ven, sal, haz, di, ve, sé. Pones, the plain present, is heard as an order too.
 NACHO: ¿Y yo? || And me?
 YO: Don Nacho, usted {sentar.cmd.2=siéntese:se}, por favor. || Don Nacho, you sit down, please.
  why: Usted command with its pronoun joined on: siéntese. The accent keeps the stress where it was.

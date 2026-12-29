@@ -68,10 +68,10 @@ Para su ofrenda, mire qué frescas. {p} el manojo grande. || For your altar, loo
 - -10 | Huelen riquísimo. ¿De dónde las trae? || They smell wonderful. Where do you bring them from? | De Atlixco, a las tres de la mañana. {p}. || From Atlixco, at three in the morning. {p}. | Oler: huelen, with an h. They get up early, so ask.
 - 0 | ¿Cuánto duran? || How long do they last? | Lo que dura la visita de los muertos. || As long as the visit of the dead lasts. | Durar, for things. Two days, that is.
 - +0! | Solo son flores. || They're only flowers. | Son el camino, «joven|güera». || They're the path. | On 1 November, no.
-¿Una o dos? || One or two?
+¿Uno o dos? || One or two?
 - -20 | ¿En cuánto me deja los dos manojos? || How much for the two bunches? | A {p} cada uno. || {p} each. | ¿En cuánto me deja…? en with a price you agree on.
 - -5 | Deme una rebajita, ándele. || Give me a little reduction, go on. | Cinco menos, por el ándele. || Five less, for the ándele. | Deme with usted, a diminutive and ándele: friendly begging.
-- 0 | Una. || One. | Una será. || One it is. | Clear and quick, at full price.
+- 0 | Uno. || One. | Uno será. || One it is. | Clear and quick, at full price.
 ¿Le pongo papel? || Shall I put paper round them?
 - 0 | Sí, por favor. Y que venda todo. || Yes, please. And I hope you sell everything. | Dios lo oiga. || May God hear you. | Que + subjunctive, a wish. It costs nothing, and she'll remember you.
 - 0 | No, gracias, así. || No, thanks, like that. | Cuidado con la ropa, mancha. || Careful with your clothes, it stains. | It really does.

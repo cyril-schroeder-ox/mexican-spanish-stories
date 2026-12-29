@@ -16,8 +16,8 @@ NAR: Dejaste la carta sobre la mesa toda la noche. Te despiertas y sigue ahí. |
 - La guardo. No es para mí. || I put it away. It isn't for me. => guardar
 @abrir NAR: Una sola línea, con tinta azul: «Hoy tampoco me atreví a tocar tu puerta.» || A single line, in blue ink: "Today, again, I didn't dare to knock on your door."
 @guardar NAR: A contraluz se lee una línea: «Hoy tampoco me atreví a tocar tu puerta.» || Against the light you can read one line: "Today, again, I didn't dare to knock on your door."
-YO: ¿Quién la {escribir.condp.2}? || Who could have written it?
- why: A guess about the past: habría escrito. In speech you also hear quién la escribiría.
+YO: ¿Quién la {escribir.futp.2/condp/cond}? || Who could have written it?
+ why: A guess about the past: habrá escrito. Quién la escribiría says the same.
 NAR: Tocan a la puerta. Tres golpes, muy despacio. || There's a knock at the door. Three knocks, very slow.
 > Miras por la mirilla. No hay nadie. Pero la escalera cruje. || You look through the peephole. There's nobody there. But the stairs are creaking.
 @@h3|El cartero|The postman|
@@ -35,7 +35,7 @@ NAR: El piano sonó hasta las tres. Una canción lenta, siempre la misma. Siempr
 YO: Doña Teo, ¿quién {vivir.pres.2} en el 402? || Doña Teo, who lives in 402?
  why: You are asking about now, so the presente. Her answer won't be about now.
 TEO: Nadie. || Nobody.
-YO: Pues anoche nadie {estar.imp.2} tocando el piano. || Well, last night nobody was playing the piano.
+YO: Pues anoche nadie {estar.imp.2/pret} tocando el piano. || Well, last night nobody was playing the piano.
  why: An action that was in progress: estaba tocando.
 TEO: Son las tuberías, «joven|señorita». || It's the pipes, my dear.
 NAR: Lo dice sin mirarte. Tiene harina en las manos, y le tiemblan. || She says it without looking at you. There's flour on her hands, and they're shaking.
