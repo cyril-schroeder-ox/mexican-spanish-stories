@@ -3,7 +3,7 @@ function fixit(){enter();const N=8,seen=G.fix=G.fix||{},key=x=>x.en,rank=x=>Math
  screen(`${head('Fix the message')}<div class="bar"><i></i></div><main class="card chat" id="card"></main><footer class="foot" id="foot"></footer>`);const card=$('card'),foot=$('foot');
  const next=()=>{app.querySelector('.bar i').style.width=n/N*100+'%';if(n==N){save();return result('Fix the message',`${ok} of ${N}`,ok==N?'Every message went out clean.':'messages right the first time.',missRows(missed),[['More messages',fixit],['Done',goHome]])}
   const it=Q[n],T=it.es.split(/\s+/).map(t=>t.replace(/\{.+\}/,it.bad)).flatMap((t,i)=>[{t,bad:it.es.split(/\s+/)[i].includes('{')}]);
-  card.innerHTML=`<p class="mute">You're about to send this. Is a verb wrong?</p><div class="mine"><div class="bub">${T.map((x,i)=>`<button data-i="${i}">${esc(x.t)}</button>`).join(' ')}</div></div>${enT(it.en,'want')}`;
+  card.innerHTML=`<p class="task">You're about to send this. Is a verb wrong?</p><div class="mine"><div class="bub">${T.map((x,i)=>`<button data-i="${i}">${esc(x.t)}</button>`).join(' ')}</div></div>${enT(it.en,'want')}`;
   foot.innerHTML='<button class="btn" id="send">Nothing wrong, send it</button>';
   const done=(right,html)=>{n++;if(right)ok++;seen[key(it)]=right?(seen[key(it)]||0)+1:0;worked();save();foot.innerHTML=`<div class="say ${right?'ok':'no'}">${html}</div><button class="btn" id="go">Continue</button>`;$('go').focus({preventScroll:true});$('go').onclick=next};
   const fine=right=>{card.querySelectorAll('.bub button').forEach(b=>b.disabled=true);done(right,`<p>${esc(it.n)}</p>`)};
