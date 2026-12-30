@@ -11,7 +11,7 @@ function domTiles(n){const all=shuffle(DUEL.map(x=>x[0]).filter((v,i,a)=>a.index
 function domino(){enter();const foe=pick(story().foes),N=11,T=domTiles(N+2),C=shuffle(T.slice(0,N)),spare=T.slice(N),chain=[];let i=0,me=0,her=0,miss=0,mine=true,note='',live=true;const missed=[];
  const tile=(g,nx)=>({g,nx});let hand=[...C.flatMap((g,k)=>k%2==0?[tile(g,C[k+1])]:[]),...spare.map((g,k)=>tile(g,C[(k*3+4)%N]))];hand=shuffle(hand);
  const half=g=>g?`<span><b>${g.v}</b><small>${PSHORT[g.p]} · ${TN[g.t][0].replace('presente de subjuntivo','subj. pres.').replace('imperfecto de subjuntivo','subj. imp.').replace('condicional','cond.')}</small></span>`:'<span><b>★</b></span>';
- const face_=(f,nx,cls='',tag='div',at='')=>`<${tag} class="dom ${f.length+(nx?.g||nx)?.v?.length>8?'long':''} ${cls}" ${at}><span><b>${f}</b></span>${half(nx)}</${tag}>`;
+ const face_=(f,nx,cls='',tag='div',at='')=>`<${tag} class="dom ${f.length+(nx?.g||nx)?.v?.length>8?'long':''} ${f.length>10?'xl':''} ${cls}" ${at}><span><b>${f}</b></span>${half(nx)}</${tag}>`;
  screen(`${head('Verb dominoes')}<div class="bar"><i></i></div><main class="table" id="card"></main><footer class="foot" id="foot"></footer>`,()=>{live=false});
  const draw=()=>{const g=C[i];app.querySelector('.bar i').style.width=i/N*100+'%';
   $('card').innerHTML=`<div class="duel"><div>${face('YO')}<br>You</div><strong>${me} : ${her}</strong><div>${face(foe)}<br>${WHO[foe]}</div></div><div class="chain">${face_('★',C[0])}${chain.map(c=>face_(c.g.f,c.nx,c.her?'her':'')).join('')}</div>${g?`<div class="open"><b>${g.v}</b><em>${esc((DATA.verbs[g.v]||'').split(/[;,(]/)[0])}</em><span>${PERS[g.p]} · ${TN[g.t][0]}</span></div>`:''}`;
